@@ -85,6 +85,10 @@ def collect_stats(today=None):
                  .filter(AiUsage.created_at >= month_start,
                          AiUsage.user_id.isnot(None)).scalar()) or 0
     last_ai = db.session.query(func.max(AiUsage.created_at)).scalar()
+    # The warning box stays up for 30 days after an error, so it must say when
+    # the last one happened — otherwise a problem fixed weeks ago looks current.
+    last_ai_error = (db.session.query(func.max(AiUsage.created_at))
+                     .filter(AiUsage.outcome == 'error').scalar())
 
     by_month = Counter(u.created_at.strftime('%Y-%m') for u in users)
     by_source = Counter((u.signup_source or '(direct)') for u in users
@@ -110,6 +114,7 @@ def collect_stats(today=None):
         'ai_errors': dict(ai_errors),
         'ai_people': ai_people,
         'last_ai': last_ai,
+        'last_ai_error': last_ai_error,
         'by_month': sorted(by_month.items()),
         'by_source': by_source.most_common(),
         'recent_accounts': users[:RECENT_ACCOUNTS],

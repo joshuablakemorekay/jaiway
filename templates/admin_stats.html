@@ -53,7 +53,8 @@
     {% if s.ai_errors %}
     <p class="adm-warn"><strong>Errors:</strong>
         {% for kind, n in s.ai_errors.items() %}{{ kind }} × {{ n }}{{ ', ' if not loop.last }}{% endfor %}
-        {% if 'out_of_budget' in s.ai_errors %}— the Anthropic spend limit was reached, so the tutor stopped answering.{% endif %}
+        {% if 'out_of_budget' in s.ai_errors %}— the Anthropic credit or spend limit ran out, so the tutor stopped answering.{% endif %}
+        {% if s.last_ai_error %}<br><span class="adm-note">Last error: {{ s.last_ai_error.strftime('%d %b %Y %H:%M') }} UTC. If that's before you topped up or raised the limit, it's already fixed.</span>{% endif %}
     </p>
     {% endif %}
 
