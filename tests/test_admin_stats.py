@@ -89,6 +89,24 @@ def test_test_mode_money_is_not_real_money(people):
     assert refs[old_ref] is False       # before Stripe went live
 
 
+def test_the_ai_warning_says_when_the_last_error_was():
+    from app import AiUsage
+    with app.app_context():
+        row = AiUsage(feature="chat", outcome="error", error_type="out_of_budget",
+                      created_at=datetime(2026, 11, 18, 18, 28))
+        db.session.add(row)
+        db.session.commit()
+        row_id = row.id
+    try:
+        text = client_for(developer=True).get("/admin").get_data(as_text=True)
+        assert "credit or spend limit ran out" in text
+        assert "Last error:" in text
+    finally:
+        with app.app_context():
+            AiUsage.query.filter_by(id=row_id).delete()
+            db.session.commit()
+
+
 def test_an_expired_active_plan_is_not_counted_as_paying(people):
     with app.app_context(), app.test_request_context():
         paying = {u.id for u in admin_stats.collect_stats()["paying"]}
