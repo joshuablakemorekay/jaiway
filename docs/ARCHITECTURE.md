@@ -127,8 +127,10 @@ hook into the app gets an `init_app(app)` function that `app.py` calls once.
 Organised top to bottom roughly like this:
 
 1. **Setup & secrets.** It loads `.env`, creates the Flask app, and *fails fast* if
-   `ANTHROPIC_API_KEY` or `FLASK_SECRET_KEY` is missing. It also redirects the old domains
-   (`thaibridge-ai.smoald.com`, `thaibridge.smoald.com`) to the new one with a permanent 301.
+   `ANTHROPIC_API_KEY` or `FLASK_SECRET_KEY` is missing. The old domains
+   (`thaibridge-ai.smoald.com`, `thaibridge.smoald.com`) are forwarded before they reach
+   the app, by the Cloudflare Worker in `redirect-worker/`; the app keeps a backstop 301
+   for `thaibridge-ai.smoald.com`.
 2. **Database setup.** Postgres when `DATABASE_URL` is set, otherwise SQLite. Two tables are
    defined here: `AiUsage` (one row per AI request) and `Payment` (one row per time money
    moved). Then `db.create_all()` and `ensure_user_columns()` bring any database up to date

@@ -123,8 +123,10 @@ Please don't test against other people's accounts or try to access data that isn
 - **The app only redirects to its own pages.** Where it sends someone back to the page
   they came from (after claiming the earned unlock), it checks the address belongs to
   Jaiway first.
-- **The old domains** (`thaibridge-ai.smoald.com` and `thaibridge.smoald.com`) redirect
-  permanently to `jaiway.smoald.com`.
+- **The old domains** (`thaibridge-ai.smoald.com` and `thaibridge.smoald.com`) are
+  forwarded by a Cloudflare Worker (`redirect-worker/`): page visits get a permanent
+  redirect to `jaiway.smoald.com`, and anything else (such as a Stripe webhook) is passed
+  through unchanged, because Stripe doesn't follow redirects.
 - **Security headers on every response** (`security_headers.py`): `nosniff` (the browser
   uses the file type it's told), no framing by other sites (`X-Frame-Options: DENY` and
   `frame-ancestors 'none'`, which stops clickjacking), a referrer policy that sends other
