@@ -128,13 +128,15 @@ app.config.update(
 # The site has moved twice: thaibridge-ai.smoald.com -> thaibridge.smoald.com
 # (2026-11-08), then -> jaiway.smoald.com with the Jaiway rebrand
 # (2026-11-22). The old addresses stay live forever (ads, TikTok links and the
-# printed chanting-book proof point at them), and this sends anyone who
-# arrives on one to the same page on the new address. thaibridge-ai is also
-# forwarded by a Cloudflare redirect rule, so for it this is a backstop.
+# printed chanting-book proof point at them). Since 2026-12-01 both are
+# forwarded by the Cloudflare Worker in redirect-worker/, so they never reach
+# Render; thaibridge.smoald.com was taken off Render to free a custom-domain
+# slot. This is a backstop for thaibridge-ai in case its DNS record is ever
+# switched back to DNS-only.
 #
 # Only GET/HEAD are moved. A POST (a form, or a Stripe webhook) can't safely
 # follow a redirect, so those are answered on whichever address they hit.
-OLD_HOSTS = {'thaibridge-ai.smoald.com', 'thaibridge.smoald.com'}
+OLD_HOSTS = {'thaibridge-ai.smoald.com'}
 NEW_HOST = 'jaiway.smoald.com'
 
 

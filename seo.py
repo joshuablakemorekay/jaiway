@@ -29,9 +29,9 @@ from flask import Blueprint, Response, current_app, request, url_for
 
 bp = Blueprint('seo', __name__)
 
-# The one public address. Pages can also be reached on the old
-# thaibridge.smoald.com or thaibridge-ai.smoald.com (both 301-redirect)
-# or on Render's own URL; the canonical link tells search engines which
+# The one public address. The old thaibridge.smoald.com and
+# thaibridge-ai.smoald.com addresses 301-redirect here (via a Cloudflare
+# Worker), but pages can also be reached on Render's own URL; the canonical link tells search engines which
 # one to list.
 SITE_URL = os.environ.get('SITE_URL', 'https://jaiway.smoald.com').rstrip('/')
 
