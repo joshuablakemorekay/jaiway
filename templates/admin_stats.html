@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+
+{% block title %}Admin (private) - Jaiway{% endblock %}
+
+{% block content %}
+{# Developer mode only (admin_stats.admin_page). Read-only numbers for Josh. #}
+<div class="container adm">
+    <h1>Jaiway admin (private)</h1>
+    <p class="adm-note">Read-only. Test-mode payments from before {{ s.stripe_live_since.strftime('%d %b %Y') }} are left out of the money totals.</p>
+
+    <h2>People</h2>
+    <div class="adm-tiles">
+        <div class="adm-tile"><span class="adm-num">{{ s.total_accounts }}</span>accounts in total</div>
+        <div class="adm-tile"><span class="adm-num">{{ s.joined_7 }} / {{ s.joined_30 }}</span>new in the last 7 / 30 days</div>
+        <div class="adm-tile"><span class="adm-num">{{ s.active_7 }} / {{ s.active_30 }}</span>signed-in and active, last 7 / 30 days</div>
+        <div class="adm-tile"><span class="adm-num">{{ s.paying|length }}</span>paying now (plan still running)</div>
+        <div class="adm-tile"><span class="adm-num">{{ s.pass_holders }}</span>have the Instant Access Pass</div>
+    </div>
+    <p class="adm-note">"Active" is only recorded since {{ s.activity_tracked_since.strftime('%d %b %Y') }}.</p>
+
+    {% if s.paying %}
+    <p><strong>Paying now:</strong>
+        {% for u in s.paying %}{{ u.username }} ({{ u.effective_tier }}, until {{ u.current_period_end.strftime('%d %b %Y') if u.current_period_end else '?' }}){{ ', ' if not loop.last }}{% endfor %}
+    </p>
+    {% endif %}
+
+    <h2>Money</h2>
+    <p><strong>£{{ '%.2f'|format(s.real_total_pence / 100) }}</strong> from {{ s.real_payments|length }} real payment{{ 's' if s.real_payments|length != 1 }}
+        <span class="adm-note">({{ s.test_payment_count }} test payment{{ 's' if s.test_payment_count != 1 }} not counted)</span></p>
+    {% if s.real_payments %}
+    <div class="adm-scroll">
+    <table class="adm-table">
+        <thead><tr><th scope="col">Date</th><th scope="col">What</th><th scope="col">Amount</th><th scope="col">Who</th></tr></thead>
+        <tbody>
+        {% for p in s.real_payments %}
+            <tr>
+                <td>{{ p.created_at.strftime('%d %b %Y') }}</td>
+                <td>{{ p.kind }}{% if p.tier %} ({{ p.tier }}){% endif %}</td>
+                <td>£{{ '%.2f'|format((p.amount_pence or 0) / 100) }}</td>
+                <td>{{ s.usernames.get(p.user_id, 'signed out') }}</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+    </div>
+    {% endif %}
+
+    <h2>AI tutor, last 30 days</h2>
+    <p>{{ s.ai_total }} request{{ 's' if s.ai_total != 1 }} from {{ s.ai_people }} signed-in learner{{ 's' if s.ai_people != 1 }}:
+        {% for outcome, n in s.ai_by_outcome.items() %}{{ outcome }} {{ n }}{{ ' · ' if not loop.last }}{% endfor %}
+        {% if s.last_ai %}<br><span class="adm-note">Last request: {{ s.last_ai.strftime('%d %b %Y %H:%M') }} UTC</span>{% endif %}
+    </p>
+    {% if s.ai_errors %}
+    <p class="adm-warn"><strong>Errors:</strong>
+        {% for kind, n in s.ai_errors.items() %}{{ kind }} × {{ n }}{{ ', ' if not loop.last }}{% endfor %}
+        {% if 'out_of_budget' in s.ai_errors %}— the Anthropic spend limit was reached, so the tutor stopped answering.{% endif %}
+    </p>
+    {% endif %}
+
+    <h2>Sign-ups</h2>
+    <p>Per month:
+        {% for month, n in s.by_month %}{{ month }}: {{ n }}{{ ' · ' if not loop.last }}{% else %}none yet{% endfor %}
+    </p>
+    <p>Where from (last 90 days):
+        {% for source, n in s.by_source %}{{ source }}: {{ n }}{{ ' · ' if not loop.last }}{% else %}none{% endfor %}
+    </p>
+
+    <h2>Newest accounts</h2>
+    <div class="adm-scroll">
+    <table class="adm-table">
+        <thead><tr><th scope="col">Joined</th><th scope="col">Learner</th><th scope="col">Plan (stored → real)</th><th scope="col">Pass</th><th scope="col">Last active</th><th scope="col">Source</th></tr></thead>
+        <tbody>
+        {% for u in s.recent_accounts %}
+            <tr>
+                <td>{{ u.created_at.strftime('%d %b %Y') }}</td>
+                <td>{{ u.username }}<br><small>{{ u.email }}</small></td>
+                <td>{{ u.subscription_tier }}/{{ u.subscription_status }} → <strong>{{ u.effective_tier }}</strong></td>
+                <td>{{ 'yes' if u.full_unlock else '—' }}</td>
+                <td>{{ u.last_active_on.strftime('%d %b %Y') if u.last_active_on else '—' }}</td>
+                <td>{{ u.signup_source or '(direct)' }}</td>
+            </tr>
+        {% endfor %}
+        </tbody>
+    </table>
+    </div>
+</div>
+
+<style>
+    .adm h2 { margin-top: 2rem; }
+    .adm-note { color: #666; font-size: 0.9rem; }
+    .adm-warn { background: #fff4e5; border-left: 4px solid #d97706; padding: 0.6rem 0.8rem; }
+    .adm-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 0.8rem; }
+    .adm-tile { background: white; border: 1px solid #eee; border-radius: 8px; padding: 0.8rem; }
+    .adm-num { display: block; font-size: 1.8rem; font-weight: bold; }
+    .adm-scroll { overflow-x: auto; }
+    .adm-table { width: 100%; border-collapse: collapse; background: white; }
+    .adm-table th, .adm-table td { padding: 0.6rem; border-bottom: 1px solid #eee; text-align: left; vertical-align: top; }
+</style>
+{% endblock %}
