@@ -433,6 +433,8 @@ import app_reviews  # noqa: E402  (the review prompt on /progress; needs the lim
 app_reviews.init_app(app)
 import live_lessons  # noqa: E402  (the live-lessons interest box on /premium; needs the limiter)
 live_lessons.init_app(app)
+import admin_stats  # noqa: E402  (/admin: Josh's private usage numbers, developer mode only)
+admin_stats.init_app(app)
 import activity  # noqa: E402  (LTV tracking: last active day, Level 3 date, cancel reason)
 activity.init_app(app)
 import security_headers  # noqa: E402  (nosniff, no framing, HSTS on the live site)

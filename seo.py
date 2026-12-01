@@ -51,7 +51,7 @@ NOINDEX_PREFIXES = (
     '/progress', '/login', '/logout', '/forgot-password', '/reset-password',
     '/developer-login', '/account-deleted', '/subscribe', '/subscription-',
     '/addon', '/paypal', '/stripe', '/dana/thanks', '/reviews/private', '/search',
-    '/api/', '/set-', '/chat', '/exercise/',
+    '/api/', '/set-', '/chat', '/exercise/', '/admin',
 )
 
 # Crawlers can skip these entirely: machine endpoints and one-click switches.
