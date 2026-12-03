@@ -275,7 +275,7 @@ def test_a_lifetime_owner_can_buy_the_ai_plan_monthly_only(user):
     c = signed_in(user)
     page = c.get("/subscribe/ai?period=year").get_data(as_text=True)
     assert "Yearly" not in page
-    assert "£6.99" in page
+    assert "£5.99" in page
     fake = type("S", (), {"url": "https://checkout.stripe.test/x"})()
     with patch("app.stripe.api_key", "sk_test_fake"), \
          patch("app.stripe.checkout.Session.create", return_value=fake) as create, \
@@ -283,7 +283,7 @@ def test_a_lifetime_owner_can_buy_the_ai_plan_monthly_only(user):
         r = c.get("/subscribe/ai/stripe?period=year")   # a year asked for, a month given
     assert r.status_code == 303
     price = create.call_args.kwargs["line_items"][0]["price_data"]
-    assert price["unit_amount"] == 699
+    assert price["unit_amount"] == 599
     assert price["recurring"]["interval"] == "month"
 
 

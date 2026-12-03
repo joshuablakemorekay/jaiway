@@ -75,14 +75,16 @@ PRO_FAIR_USE_DAILY = 40
 
 # The AI Tutor plan: the AI on its own, for Lifetime Course owners only, so a
 # lifetime buyer who wants the AI is not charged again for lessons they own.
-# Settled with Josh 2026-12-03: £6.99 a month, 10 tutor messages a day, plus
+# Settled with Josh 2026-12-03: £5.99 a month, 10 tutor messages a day, plus
 # the same separate 5 Dhamma questions as Thai Reader. Fewer than Thai
 # Reader's 15 at first; Thai Reader came down to 10 the same day, so the two
-# now match and the difference is the lessons. The price is VAT-inclusive, so about £5.50 reaches
-# us after VAT and Stripe; the heaviest possible use (10 + 5 every day at
-# about 0.85p a message) costs about £3.80 a month, so it never loses money.
-# £7.99 was considered and turned down: only £2 under Thai Reader, which has
-# the same AI AND the lessons, it would not be worth buying.
+# now match and the difference is the lessons. The price is VAT-inclusive, so
+# about £4.70 reaches us after VAT and Stripe; the heaviest possible use
+# (10 + 5 every day at about 0.85p a message) costs about £3.80 a month, so it
+# never loses money. First set at £6.99, lowered the same day: that valued
+# Thai Reader's lessons at only £3 a month, which felt steep to someone who
+# had just paid £149 for them. £7.99 was turned down for the same reason.
+# Don't go below about £5: at £4.99 the heaviest user only just breaks even.
 AI_ONLY_DAILY_LIMIT = 10
 
 
@@ -174,7 +176,7 @@ SUBSCRIPTION_TIERS = {
     # lessons come from the Lifetime Course. Monthly only: no price_year.
     'ai': {
         'name': 'AI Tutor',
-        'price': 6.99,
+        'price': 5.99,
         'lifetime_only': True,
         'features': [
             f'✓ AI Thai tutor — {AI_ONLY_DAILY_LIMIT} messages a day',
