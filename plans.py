@@ -24,11 +24,13 @@ import os
 # the session (app._ai_usage_today), so clearing cookies resets nothing.
 #
 # History: Thai Reader's 15 was set on 2026-06-06 on Haiku; Free was a taste of
-# 5 from 2026-10-14 until it was removed.
+# 5 from 2026-10-14 until it was removed. Thai Reader cut from 15 to 10 with
+# Josh on 2026-12-03, before anyone had subscribed, so nobody lost what they
+# bought; it now matches the AI Tutor plan. Pro keeps its own ceiling below.
 FREE_AI_DAILY_LIMIT = 0                        # Free has no AI (see above)
 
 
-BASIC_AI_DAILY_LIMIT = 15                      # tutor messages/day, Thai Reader
+BASIC_AI_DAILY_LIMIT = 10                      # tutor messages/day, Thai Reader
 
 
 # The Dhamma gets its OWN daily allowance, drawn from a separate counter.
@@ -61,7 +63,7 @@ FREE_DHAMMA_DAILY_LIMIT = 5
 # which is a loss on the annual plan. Cut to 40 with Josh on 2026-11-21: even
 # that worst case (40 x 30 days x 0.85p) is about £10, so every Pro subscriber
 # is profitable however they use it. 40 is still double Thai Reader's whole
-# daily allowance (15 tutor + 5 Dhamma), so Pro stays clearly worth paying for
+# daily allowance (10 tutor + 5 Dhamma since 2026-12-03), so Pro stays clearly worth paying for
 # (test_the_ceiling_is_well_above_the_thai_reader_allowance). The Anthropic
 # Console spend limit is the hard backstop if anyone ever finds a pattern that
 # costs more.
@@ -75,11 +77,12 @@ PRO_FAIR_USE_DAILY = 40
 # lifetime buyer who wants the AI is not charged again for lessons they own.
 # Settled with Josh 2026-12-03: £6.99 a month, 10 tutor messages a day, plus
 # the same separate 5 Dhamma questions as Thai Reader. Fewer than Thai
-# Reader's 15 on purpose. The price is VAT-inclusive, so about £5.50 reaches
+# Reader's 15 at first; Thai Reader came down to 10 the same day, so the two
+# now match and the difference is the lessons. The price is VAT-inclusive, so about £5.50 reaches
 # us after VAT and Stripe; the heaviest possible use (10 + 5 every day at
 # about 0.85p a message) costs about £3.80 a month, so it never loses money.
 # £7.99 was considered and turned down: only £2 under Thai Reader, which has
-# more AI AND the lessons, it would not be worth buying.
+# the same AI AND the lessons, it would not be worth buying.
 AI_ONLY_DAILY_LIMIT = 10
 
 
