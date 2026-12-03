@@ -1,7 +1,7 @@
 """Points: what each action earns, the daily drill cap, and awarding XP.
 
 add_xp() applies the visitor's plan multiplier, so it reads the plan through
-access.active_tier(); the XP-to-level maths stays in progress.py.
+access.content_tier(); the XP-to-level maths stays in progress.py.
 
 Moved out of app.py so routes in their own modules can award XP without
 importing app.py. app.py imports these names back.
@@ -11,7 +11,7 @@ from datetime import datetime
 
 from flask import session
 
-from access import active_tier
+from access import content_tier
 from activity import mark_level3
 from plans import SUBSCRIPTION_TIERS
 from progress import get_user_level, init_user_progress
@@ -61,7 +61,9 @@ def add_xp(points, action_description=""):
     init_user_progress()
     user = session['user_progress']
 
-    tier = active_tier()
+    # content_tier, not active_tier: the multiplier comes with the course,
+    # so a Lifetime Course owner earns Thai Reader's 2x too.
+    tier = content_tier()
     multiplier = SUBSCRIPTION_TIERS[tier].get('points_multiplier', 1)
     points = int(points * multiplier)
     

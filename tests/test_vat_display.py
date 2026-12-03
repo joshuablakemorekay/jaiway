@@ -62,9 +62,9 @@ def test_both_products_declare_inclusive_pricing():
         ln for ln in SOURCE.splitlines()
         if "'tax_behavior': 'inclusive'" in ln and not ln.lstrip().startswith("#")
     ]
-    assert len(code_lines) == 2, (
-        "expected inclusive pricing on both the subscription and the "
-        f"Instant Access Pass, found {len(code_lines)}: {code_lines}"
+    assert len(code_lines) == 3, (
+        "expected inclusive pricing on the subscription, the Instant Access "
+        f"Pass and the Lifetime Course, found {len(code_lines)}: {code_lines}"
     )
 
 

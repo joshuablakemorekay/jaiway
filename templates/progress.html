@@ -404,7 +404,7 @@
     <div id="subscriptions" class="subscriptions-section">
         <h2>Subscription Plans</h2>
         <div class="subscription-grid">
-            {% for tier_id, tier_info in subscription_tiers.items() %}
+            {% for tier_id, tier_info in subscription_tiers.items() if not tier_info.lifetime_only %}
             <div class="subscription-card {% if tier == tier_id %}current{% endif %}">
                 <h3>{{ tier_info.name }}</h3>
                 <p class="price">

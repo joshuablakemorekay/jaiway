@@ -71,6 +71,18 @@ FREE_DHAMMA_DAILY_LIMIT = 5
 PRO_FAIR_USE_DAILY = 40
 
 
+# The AI Tutor plan: the AI on its own, for Lifetime Course owners only, so a
+# lifetime buyer who wants the AI is not charged again for lessons they own.
+# Settled with Josh 2026-12-03: £6.99 a month, 10 tutor messages a day, plus
+# the same separate 5 Dhamma questions as Thai Reader. Fewer than Thai
+# Reader's 15 on purpose. The price is VAT-inclusive, so about £5.50 reaches
+# us after VAT and Stripe; the heaviest possible use (10 + 5 every day at
+# about 0.85p a message) costs about £3.80 a month, so it never loses money.
+# £7.99 was considered and turned down: only £2 under Thai Reader, which has
+# more AI AND the lessons, it would not be worth buying.
+AI_ONLY_DAILY_LIMIT = 10
+
+
 # Pronunciation Analysis (🎤 Say it) is built but HIDDEN until a native speaker
 # has tried it (docs/pronunciation-review-*.xlsx): it cannot yet tell the mid
 # tone from the low one, and it should not be sold in Pro before someone who
@@ -152,5 +164,45 @@ SUBSCRIPTION_TIERS = {
         ],
         'max_level_access': 10,
         'points_multiplier': 3,
-    }
+    },
+    # Not a plan anyone can pick from the grid: 'lifetime_only' hides it from
+    # the plan lists and /subscribe refuses it without a Lifetime Course. It
+    # opens no lessons itself (access.TIER_RANK puts it level with free); the
+    # lessons come from the Lifetime Course. Monthly only: no price_year.
+    'ai': {
+        'name': 'AI Tutor',
+        'price': 6.99,
+        'lifetime_only': True,
+        'features': [
+            f'✓ AI Thai tutor — {AI_ONLY_DAILY_LIMIT} messages a day',
+            f'✓ AI Dhamma Q&A — {FREE_DHAMMA_DAILY_LIMIT} questions a day, on its own allowance',
+        ],
+        'max_level_access': 5,
+    },
+}
+
+
+# Lifetime Course: pay once, keep the Thai Reader COURSE for good. NO AI.
+#
+# Settled with Josh 2026-12-03. The course costs almost nothing to serve to one
+# more learner once it is built, so a one-off price can pay for it. The AI
+# cannot be sold that way: every message costs money for as long as someone
+# keeps asking, so a single payment would be spent and then lose money every
+# month after. A lifetime buyer who wants the AI subscribes like anyone else
+# (no AI-only add-on at launch; build one if lifetime buyers ask).
+#
+# It opens Thai Reader's sections and points multiplier only. Pro's sections
+# (the dictionary, the premium pages) stay Pro, as reasons to upgrade.
+#
+# £149 is fifteen months of Thai Reader: half as much again as the £99 annual
+# plan, so it never undercuts it, and in line with what Ling charges.
+# "Lifetime" means for as long as Jaiway runs (said on /policies).
+LIFETIME_COURSE = {
+    'name': 'Lifetime Course',
+    'price': 149.00,
+    'tier': 'basic',          # the plan whose COURSE it opens, never its AI
+    'blurb': ('Pay once and keep every Thai Reader lesson for good: reading and writing, '
+              'tones, vocabulary, grammar, sentences with audio, culture guides, '
+              'Tour Guide and Business Thai.'),
+    'not_included': 'The AI tutor is not included. Lifetime owners can add it any time for a small monthly fee.',
 }

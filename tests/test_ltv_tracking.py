@@ -137,7 +137,7 @@ def test_add_xp_past_level_3_records_it(user):
         session["user_progress"] = {"xp": _xp_for_level(3) - 1, "level": 2}
         session["user_progress"].update({k: v for k, v in {
             "subscription_tier": "free", "is_developer": False}.items()})
-        with patch("rewards.active_tier", return_value="free"):
+        with patch("rewards.content_tier", return_value="free"):
             add_xp(5)
         assert u.level3_reached_at is not None
         db.session.rollback()

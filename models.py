@@ -62,6 +62,9 @@ class User(UserMixin, db.Model):
     stripe_subscription_id = db.Column(db.String(64), index=True)   # 'sub_...' — the active subscription, if any
     current_period_end     = db.Column(db.DateTime)                 # when the paid period runs out (renewal/expiry)
     full_unlock            = db.Column(db.Boolean, default=False, nullable=False)  # one-time "Instant Access Pass" add-on: skips the level gates
+    # One-off "Lifetime Course" (plans.LIFETIME_COURSE): opens Thai Reader's
+    # sections for good, but NEVER its AI, which stays with effective_tier.
+    lifetime_course        = db.Column(db.Boolean, default=False, nullable=False)
     # The one Thai Reader section this learner opened by levelling rather than
     # paying (see EARNED_UNLOCK_LEVEL). A column, not a progress key, for the
     # same reason as the flags above: it is an entitlement, so the browser must
@@ -256,6 +259,7 @@ def ensure_user_columns():
         'stripe_subscription_id': "VARCHAR(64)",
         'current_period_end':     dt,
         'full_unlock':            f"BOOLEAN NOT NULL DEFAULT {false}",
+        'lifetime_course':        f"BOOLEAN NOT NULL DEFAULT {false}",
         'earned_unlock_section':  "VARCHAR(50)",
         'alphabet_completed':     f"BOOLEAN NOT NULL DEFAULT {false}",
         'alphabet_completed_at':  dt,

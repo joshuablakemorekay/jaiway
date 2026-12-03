@@ -12,7 +12,7 @@ same question without importing app.py. app.py imports these names back.
 from flask import session
 from flask_login import current_user
 
-from plans import SUBSCRIPTION_TIERS
+from plans import LIFETIME_COURSE, SUBSCRIPTION_TIERS
 from progress import init_user_progress
 
 
@@ -141,6 +141,32 @@ def has_full_unlock():
     return session.get('user_progress', {}).get('full_unlock', False)
 
 
+def has_lifetime_course():
+    """Whether the current visitor owns the one-off Lifetime Course. Same split
+    as has_full_unlock(): the DATABASE for a logged-in user, the session copy
+    for anyone else."""
+    if current_user.is_authenticated:
+        return bool(getattr(current_user, 'lifetime_course', False))
+    return session.get('user_progress', {}).get('lifetime_course', False)
+
+
+TIER_RANK = {'free': 0, 'ai': 0, 'basic': 1, 'pro': 2}   # 'ai' opens no lessons, only the AI
+
+
+def content_tier():
+    """The tier whose COURSE this visitor can open: active_tier(), raised to
+    Thai Reader for a Lifetime Course owner.
+
+    Only the course gates and the points multiplier read this. The AI gates
+    keep reading active_tier(), which is the whole point: a lifetime purchase
+    opens the lessons and never the AI (see plans.LIFETIME_COURSE).
+    """
+    tier = active_tier()
+    if has_lifetime_course() and TIER_RANK[tier] < TIER_RANK[LIFETIME_COURSE['tier']]:
+        return LIFETIME_COURSE['tier']
+    return tier
+
+
 # ── The earned unlock ────────────────────────────────────────────────────────
 # One paid section, opened by levelling instead of by paying.
 #
@@ -226,8 +252,7 @@ def tier_still_owed(required_tier, user):
     the hierarchy. Monk Mode does not change the answer — it opens the monk
     track only, never a paid section.
     """
-    tier_hierarchy = {'free': 0, 'basic': 1, 'pro': 2}
-    return tier_hierarchy[active_tier()] < tier_hierarchy[required_tier]
+    return TIER_RANK[content_tier()] < TIER_RANK[required_tier]
 
 
 def check_section_access(section_id):

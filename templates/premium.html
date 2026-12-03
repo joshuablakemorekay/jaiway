@@ -222,7 +222,7 @@
 </p>
 
 <div class="pricing-grid">
-    {% for key, tier in tiers.items() %}
+    {% for key, tier in tiers.items() if not tier.lifetime_only %}
     <div class="price-card{% if key == current_tier %} is-current{% endif %}{% if key == 'pro' %} is-featured{% endif %}">
         {% if key == 'pro' %}<span class="price-flag">Best value</span>{% endif %}
 
@@ -274,6 +274,38 @@
             <a href="/addon/instant-access/stripe" class="btn price-btn price-btn-buy">Get the Pass</a>
         {% else %}
             <span class="addon-need-pro">Available with <strong>Thai Master (Pro)</strong></span>
+        {% endif %}
+    </div>
+</div>
+
+<!-- ============================================================
+     LIFETIME COURSE — pay once for Thai Reader's lessons, no AI
+     (plans.LIFETIME_COURSE says why the AI cannot be sold this way)
+     ============================================================ -->
+<div id="lifetime" class="addon-banner">
+    <div class="addon-banner-body">
+        <span class="addon-badge">Pay once · no subscription</span>
+        <h3>{{ lifetime.name }}</h3>
+        <p>{{ lifetime.blurb }}</p>
+        <p class="lifetime-no-ai">{{ lifetime.not_included }}</p>
+    </div>
+    <div class="addon-banner-buy">
+        <div class="addon-price">
+            <span class="addon-price-big">£{{ '%.0f'|format(lifetime.price) }}</span><span class="addon-price-per">once</span>
+            <span class="price-tax">VAT included</span>
+        </div>
+        {% if has_lifetime %}
+            <span class="btn price-btn price-btn-current">✓ Yours for good</span>
+            {% if current_tier == 'ai' %}
+            <span class="addon-need-pro">✓ {{ tiers.ai.name }} added</span>
+            {% elif current_tier == 'free' %}
+            <a href="/subscribe/ai" class="btn price-btn price-btn-buy lifetime-add-ai">Add the {{ tiers.ai.name }} — £{{ '%.2f'|format(tiers.ai.price) }}/month</a>
+            <span class="addon-need-pro">{{ ai_only_daily_limit }} tutor messages and {{ free_dhamma_daily_limit }} Dhamma questions a day</span>
+            {% endif %}
+        {% elif current_tier == 'free' %}
+            <a href="/lifetime/stripe" class="btn price-btn price-btn-buy">Buy once</a>
+        {% else %}
+            <span class="addon-need-pro">Your plan already includes these lessons. To switch, cancel it from your <a href="/progress" style="color:#fff;">dashboard</a> first.</span>
         {% endif %}
     </div>
 </div>
@@ -776,6 +808,8 @@
     .addon-price-per { color: #cbb8e6; font-size: 0.9rem; margin-left: 0.25rem; }
     /* The banner is dark, so the shared .price-tax grey would disappear. */
     .addon-banner .price-tax { color: #cbb8e6; }
+    .addon-banner .lifetime-add-ai { display: block; margin-top: 0.6rem; }
+    .addon-banner .lifetime-no-ai { margin-top: 0.5rem; font-weight: 600; color: #fff; }
     .addon-need-pro { display: block; font-size: 0.85rem; color: #cbb8e6; max-width: 190px; }
 
     @media (max-width: 600px) {

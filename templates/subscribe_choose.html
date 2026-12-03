@@ -22,6 +22,7 @@
                 <span class="period-price">£{{ '%.2f'|format(monthly_amount) }}</span>
                 <span class="period-unit">per month</span>
             </a>
+            {% if yearly_amount %}
             <a href="/subscribe/{{ tier }}?period=year"
                class="period-card {% if period == 'year' %}is-active{% endif %}"
                {% if period == 'year' %}aria-current="true"{% endif %}>
@@ -32,6 +33,7 @@
                     per year — works out at £{{ '%.2f'|format(yearly_amount / 12) }}/month
                 </span>
             </a>
+            {% endif %}
         </div>
 
         <p class="choose-total">
