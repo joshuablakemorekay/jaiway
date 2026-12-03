@@ -86,6 +86,20 @@
                     exercise generator, translator) up to {{ tiers.pro_ai }} messages a day, and the dictionary.</td>
             </tr>
             <tr>
+                <td><strong>{{ lifetime.name }}</strong></td>
+                <td>£{{ '%.0f'|format(lifetime.price) }} once</td>
+                <td>Every lesson in {{ tiers.basic.name }}, yours to keep, with no subscription. The AI tutor
+                    is not included. "Lifetime" means for as long as Jaiway runs. The 14-day refund applies,
+                    and a refund ends access to the lessons.</td>
+            </tr>
+            <tr>
+                <td><strong>{{ tiers.ai.name }}</strong></td>
+                <td>£{{ '%.2f'|format(tiers.ai.price) }} a month</td>
+                <td>Only for {{ lifetime.name }} owners: the AI on its own, so you never pay twice for lessons you
+                    already own. {{ tiers.ai_only }} AI tutor messages and {{ free_dhamma_daily_limit }} AI Dhamma
+                    questions a day.</td>
+            </tr>
+            <tr>
                 <td><strong>{{ addon.name }}</strong></td>
                 <td>£{{ '%.2f'|format(addon.price) }} once</td>
                 <td>Optional, for {{ tiers.pro.name }} members: opens every Thai section straight away instead of
@@ -97,6 +111,11 @@
         Why: the Thai course takes real work to build, and every lesson is being checked by a paid
         native-speaking teacher so you are not taught a mistake. Every AI message also costs money to run. Your
         subscription pays for exactly those things — it is what lets the free parts stay free.
+    </p>
+    <p class="pol-why">
+        Why the {{ lifetime.name }} leaves out the AI: a lesson, once written, costs almost nothing to
+        show to one more learner, so a single payment can cover it. Every AI reply costs money for as
+        long as you keep asking, so a single payment can't.
     </p>
 </div>
 

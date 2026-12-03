@@ -43,9 +43,10 @@ from sentence_content import SENTENCE_PATTERNS, CONVERSATIONS, CONVERSATIONAL_PH
 # The plan, access and points rules, imported back under the same names.
 from plans import (FREE_AI_DAILY_LIMIT, BASIC_AI_DAILY_LIMIT, FREE_DHAMMA_DAILY_LIMIT,
                    PRO_FAIR_USE_DAILY, PRONUNCIATION_LIVE, pronunciation_testers,
-                   SUBSCRIPTION_TIERS)
+                   AI_ONLY_DAILY_LIMIT,
+                   SUBSCRIPTION_TIERS, LIFETIME_COURSE)
 from access import (SECTION_REQUIREMENTS, EARNED_UNLOCK_LEVEL, EARNED_UNLOCK_TIER,
-                    active_tier, has_full_unlock, check_alphabet_completion,
+                    active_tier, has_full_unlock, has_lifetime_course, check_alphabet_completion,
                     earned_unlock_spent_on, earned_unlock_status, earned_unlock_offer,
                     tier_still_owed, check_section_access)
 from rewards import POINT_REWARDS, DRILL_XP_DAILY_CAP, drill_xp_today, add_xp
@@ -374,8 +375,9 @@ class Payment(db.Model):
     billing_period = db.Column(db.String(10))
 
     # 'subscription' is the first payment of a plan, 'renewal' each one after
-    # it, 'addon' the Instant Access Pass, 'dana' a gift that grants nothing.
-    KINDS = ('subscription', 'renewal', 'addon', 'dana')
+    # it, 'addon' the Instant Access Pass, 'lifetime' the one-off Lifetime
+    # Course, 'dana' a gift that grants nothing.
+    KINDS = ('subscription', 'renewal', 'addon', 'lifetime', 'dana')
 
     @property
     def label(self):
@@ -385,6 +387,7 @@ class Payment(db.Model):
             'subscription': f"{tier_name} — new subscription",
             'renewal':      f"{tier_name} — renewal",
             'addon':        INSTANT_ACCESS_ADDON['name'],
+            'lifetime':     LIFETIME_COURSE['name'],
             'dana':         'Dāna gift',
         }.get(self.kind, self.kind)
 
@@ -596,6 +599,8 @@ def ai_pool_limit(pool_name, tier=None):
     pool is the same for everyone, because the teaching is not tiered."""
     if pool_name == 'tutor' and tier == 'basic':
         return BASIC_AI_DAILY_LIMIT
+    if pool_name == 'tutor' and tier == 'ai':
+        return AI_ONLY_DAILY_LIMIT
     return globals()[AI_POOLS[pool_name]['limit_name']]
 
 # The longest reply the AI may write. At the old 500, half the answers in a
@@ -1145,7 +1150,7 @@ def _ai_usage_today():
 # Plans that include the AI. Free has none since 2026-11-21: every reply is
 # paid for out of Josh's own pocket, and with no subscribers yet a free
 # allowance was pure cost and an open door for anyone clearing cookies.
-AI_PLANS = {'basic', 'pro'}
+AI_PLANS = {'ai', 'basic', 'pro'}
 
 
 def ai_plan_required():
@@ -5735,10 +5740,13 @@ def premium():
                            current_tier=active_tier(),
                            addon=INSTANT_ACCESS_ADDON,
                            has_addon=has_full_unlock(),
+                           lifetime=LIFETIME_COURSE,
+                           has_lifetime=has_lifetime_course(),
                            pronunciation_live=PRONUNCIATION_LIVE,
                            dana=DANA,
                            free_ai_daily_limit=FREE_AI_DAILY_LIMIT,
                            basic_ai_daily_limit=BASIC_AI_DAILY_LIMIT,
+                           ai_only_daily_limit=AI_ONLY_DAILY_LIMIT,
                            free_dhamma_daily_limit=FREE_DHAMMA_DAILY_LIMIT,
                            pro_fair_use_daily=PRO_FAIR_USE_DAILY,
                            live_lesson_interest=live_lessons.my_interest(),
@@ -5774,9 +5782,10 @@ def policies():
     the page cannot promise a number the app no longer gives."""
     tiers = dict(SUBSCRIPTION_TIERS)
     tiers.update(free_ai=FREE_AI_DAILY_LIMIT, basic_ai=BASIC_AI_DAILY_LIMIT,
-                 pro_ai=PRO_FAIR_USE_DAILY)
+                 pro_ai=PRO_FAIR_USE_DAILY, ai_only=AI_ONLY_DAILY_LIMIT)
     return render_template('policies.html', tiers=tiers,
                            addon=INSTANT_ACCESS_ADDON,
+                           lifetime=LIFETIME_COURSE,
                            free_dhamma_daily_limit=FREE_DHAMMA_DAILY_LIMIT)
 
 
@@ -6164,9 +6173,20 @@ def developer_logout():
 BILLING_PERIODS = ('month', 'year')
 
 
-def _billing_period(default='month'):
-    """Read the billing period from the request. Only 'year' opts in."""
+def _billing_period(default='month', tier_info=None):
+    """Read the billing period from the request. Only 'year' opts in, and
+    only for a plan that has an annual price (the AI Tutor plan is monthly only)."""
+    if tier_info is not None and not tier_info.get('price_year'):
+        return 'month'
     return 'year' if request.args.get('period') == 'year' else default
+
+
+def _lifetime_only_refused(tier):
+    """A plan only Lifetime Course owners may buy, asked for by someone else:
+    where to send them instead, or None to go ahead."""
+    if SUBSCRIPTION_TIERS.get(tier, {}).get('lifetime_only') and not current_user.lifetime_course:
+        return redirect('/premium#lifetime')
+    return None
 
 
 def _tier_amount(tier_info, period):
@@ -6209,16 +6229,21 @@ def subscribe(tier):
                                tier_info=SUBSCRIPTION_TIERS['free'],
                                expires=None)
 
+    refused = _lifetime_only_refused(tier)
+    if refused:
+        return refused
+
     # Paid tier — let the user pick the billing period and how they want to pay.
-    period = _billing_period()
     tier_info = SUBSCRIPTION_TIERS[tier]
+    period = _billing_period(tier_info=tier_info)
     return render_template('subscribe_choose.html',
                            tier=tier,
                            tier_info=tier_info,
                            period=period,
                            amount=_tier_amount(tier_info, period),
                            monthly_amount=tier_info['price'],
-                           yearly_amount=_tier_amount(tier_info, 'year'),
+                           yearly_amount=(_tier_amount(tier_info, 'year')
+                                          if tier_info.get('price_year') else None),
                            stripe_enabled=bool(stripe.api_key),
                            paypal_enabled=paypal_configured())
 
@@ -6229,6 +6254,9 @@ def subscribe_stripe(tier):
     """Send the user to Stripe Checkout for a paid tier."""
     if tier not in SUBSCRIPTION_TIERS or tier == 'free':
         return redirect('/progress')
+    refused = _lifetime_only_refused(tier)
+    if refused:
+        return refused
 
     # We need Stripe configured to take a (test) payment.
     if not stripe.api_key:
@@ -6240,7 +6268,7 @@ def subscribe_stripe(tier):
 
     tier_info = SUBSCRIPTION_TIERS[tier]
     base_url = request.url_root.rstrip('/')
-    period = _billing_period()
+    period = _billing_period(tier_info=tier_info)
     amount = _tier_amount(tier_info, period)
     period_noun, period_adj = _period_words(period)
 
@@ -6379,6 +6407,55 @@ def addon_instant_access_stripe():
     return redirect(checkout_session.url, code=303)
 
 
+@app.route('/lifetime/stripe')
+@login_required
+def lifetime_course_stripe():
+    """One-time Stripe Checkout for the Lifetime Course (plans.LIFETIME_COURSE).
+
+    Opens Thai Reader's course for good and never its AI. Not offered to
+    someone whose plan already includes the course (Thai Reader or Pro): they
+    would be paying twice for the same lessons while their subscription runs.
+    They can cancel and buy it, which /premium says. A no-op if already owned.
+    """
+    if current_user.lifetime_course:
+        return redirect('/progress')
+    if current_user.effective_tier != 'free':
+        return redirect('/premium#lifetime')
+    if not stripe.api_key:
+        return render_template('subscription_success.html',
+                               stripe_unconfigured=True, tier='basic',
+                               tier_info=SUBSCRIPTION_TIERS['basic'], expires=None), 503
+
+    base_url = request.url_root.rstrip('/')
+    checkout_kwargs = dict(
+        mode='payment',   # one-time charge, not a subscription
+        line_items=[{
+            'price_data': {
+                'currency': 'gbp',
+                'unit_amount': int(round(LIFETIME_COURSE['price'] * 100)),  # pence
+                'tax_behavior': 'inclusive',   # the price shown is the price paid
+                'product_data': {
+                    'name': f"Jaiway — {LIFETIME_COURSE['name']}",
+                    'tax_code': TAX_CODE_COURSE,   # the same course, paid for once
+                },
+            },
+            'quantity': 1,
+        }],
+        success_url=f"{base_url}/lifetime/success?session_id={{CHECKOUT_SESSION_ID}}",
+        cancel_url=f"{base_url}/subscribe/cancel",
+        client_reference_id=str(current_user.id),
+        metadata={'kind': 'lifetime', 'user_id': str(current_user.id)},
+    )
+    checkout_kwargs.update(_checkout_customer_kwargs(current_user))
+
+    try:
+        checkout_session = stripe.checkout.Session.create(**checkout_kwargs)
+    except Exception:
+        app.logger.exception("Stripe lifetime checkout session creation failed")
+        return CHECKOUT_FAILED_MESSAGE, 502
+    return redirect(checkout_session.url, code=303)
+
+
 DANA_AMOUNT_MESSAGE = ("Please choose an amount between £{min_amount} and £{max_amount}."
                        .format(**DANA))
 
@@ -6476,6 +6553,9 @@ def subscribe_paypal(tier):
     """Create a PayPal order (sandbox or live, per PAYPAL_MODE) and send the user to PayPal to approve it."""
     if tier not in SUBSCRIPTION_TIERS or tier == 'free':
         return redirect('/progress')
+    refused = _lifetime_only_refused(tier)
+    if refused:
+        return refused
 
     if not paypal_configured():
         return render_template('subscription_success.html',
@@ -6486,7 +6566,7 @@ def subscribe_paypal(tier):
 
     tier_info = SUBSCRIPTION_TIERS[tier]
     base_url = request.url_root.rstrip('/')
-    period = _billing_period()
+    period = _billing_period(tier_info=tier_info)
     amount = _tier_amount(tier_info, period)
     period_noun, period_adj = _period_words(period)
 
@@ -6614,6 +6694,7 @@ def _mirror_tier_to_session(user):
             user.current_period_end.isoformat() if user.current_period_end else None
         )
         session['user_progress']['full_unlock'] = bool(user.full_unlock)
+        session['user_progress']['lifetime_course'] = bool(user.lifetime_course)
         session.modified = True
 
 
@@ -6739,6 +6820,34 @@ def _sync_addon_session(cs):
                     amount_pence=cs.get('amount_total'),
                     currency=cs.get('currency'))
     app.logger.info("Granted Instant Access Pass (full_unlock) to user %s", user.id)
+    return user
+
+
+def _sync_lifetime_session(cs):
+    """A Lifetime Course Checkout finished -> set lifetime_course. Idempotent.
+    Returns the User. Touches nothing else: the subscription fields, and so
+    the AI, are left exactly as they were."""
+    meta = cs.get('metadata') or {}
+    user_id = meta.get('user_id') or cs.get('client_reference_id')
+    if not user_id:
+        app.logger.warning("Lifetime session %s missing user_id", cs.get('id'))
+        return None
+    user = _find_user_for_stripe(user_id=user_id, customer_id=cs.get('customer'))
+    if not user:
+        app.logger.warning("No user matched lifetime session %s", cs.get('id'))
+        return None
+    if not user.lifetime_course:
+        user.lifetime_course = True
+        try:
+            db.session.commit()
+        except Exception:
+            db.session.rollback()
+            app.logger.exception("Failed to grant lifetime_course for user %s", user.id)
+            return None
+    _record_payment(provider_ref=cs.get('id'), kind='lifetime', user=user,
+                    amount_pence=cs.get('amount_total'),
+                    currency=cs.get('currency'))
+    app.logger.info("Granted Lifetime Course to user %s", user.id)
     return user
 
 
@@ -6974,6 +7083,31 @@ def addon_success():
     return render_template('addon_success.html', addon=INSTANT_ACCESS_ADDON)
 
 
+@app.route('/lifetime/success')
+@login_required
+def lifetime_success():
+    """Stripe returns here after the Lifetime Course is paid. Same pattern as
+    /addon/success: the webhook is the source of truth, this syncs too, and
+    only grants if Stripe says paid."""
+    session_id = request.args.get('session_id')
+    if not session_id:
+        return redirect('/progress')
+    try:
+        checkout_session = stripe.checkout.Session.retrieve(session_id)
+    except Exception:
+        app.logger.exception("Could not retrieve lifetime checkout session")
+        return redirect('/progress')
+    if checkout_session.payment_status not in ('paid', 'no_payment_required'):
+        return redirect('/subscribe/cancel')
+    if (checkout_session.metadata or {}).get('kind') != 'lifetime':
+        return redirect('/progress')
+    user = _sync_lifetime_session(checkout_session) or current_user
+    _mirror_tier_to_session(user)
+    meta_pixel.queue_purchase(checkout_session.amount_total,
+                              checkout_session.currency, event_id=session_id)
+    return render_template('lifetime_success.html', lifetime=LIFETIME_COURSE)
+
+
 @app.route('/dana/thanks')
 def dana_thanks():
     """Stripe returns here after a dāna gift.
@@ -7116,6 +7250,8 @@ def stripe_webhook():
             app.logger.info("Received dāna gift (session %s)", obj.get('id'))
         elif meta.get('addon') == 'full_unlock':
             _sync_addon_session(obj)
+        elif meta.get('kind') == 'lifetime':
+            _sync_lifetime_session(obj)
         else:
             _sync_checkout_session(obj)
     elif etype == 'invoice.paid':
@@ -7279,7 +7415,13 @@ def _ai_chat_gate(tier, mode):
         # Logged for the same reason as blocked_mode below: it costs nothing,
         # and it answers "do people who hit this wall go on to subscribe?"
         log_ai_usage('chat', 'blocked_plan', mode=mode)
-        if current_user.is_authenticated:
+        if current_user.is_authenticated and has_lifetime_course():
+            # A lifetime owner is not on a "free account", and should not be
+            # told they are. The course is theirs; the AI was never in it.
+            message = ("Your Lifetime Course covers every Thai Reader lesson, but not the "
+                       f"AI tutor. You can add it for £{SUBSCRIPTION_TIERS['ai']['price']:.2f} a month "
+                       "from the plans page.")
+        elif current_user.is_authenticated:
             message = ("The AI tutor is part of the Thai Reader and Pro plans. "
                        "Everything else on your free account (the alphabet, "
                        "Survival Thai, the chanting book, the Dhamma pages) is still yours.")

@@ -64,7 +64,7 @@ def collect_stats(today=None):
         return sum(1 for u in users
                    if u.last_active_on and u.last_active_on > today - timedelta(days=days))
 
-    paying = [u for u in users if u.effective_tier in ('basic', 'pro')]
+    paying = [u for u in users if u.effective_tier != 'free']
 
     payments = Payment.query.order_by(Payment.created_at.desc()).all()
     real = [p for p in payments if is_real_money(p)]

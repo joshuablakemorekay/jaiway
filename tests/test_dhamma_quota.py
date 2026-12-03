@@ -103,7 +103,7 @@ class TestThePoolsAreSeparate:
         decisions with nothing to do with the Dhamma's own separate pool."""
         assert appmod.AI_POOLS['tutor']['key'] != appmod.AI_POOLS['dhamma']['key']
         assert appmod.FREE_AI_DAILY_LIMIT == 0
-        assert appmod.BASIC_AI_DAILY_LIMIT == 15
+        assert appmod.BASIC_AI_DAILY_LIMIT == 10   # was 15 until 2026-12-03
 
     def test_thai_reader_gets_more_tutor_than_free_but_the_same_dhamma(self):
         assert appmod.ai_pool_limit('tutor', 'basic') > appmod.ai_pool_limit('tutor', 'free')
