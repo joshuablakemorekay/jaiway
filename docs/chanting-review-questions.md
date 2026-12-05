@@ -53,6 +53,10 @@ Progress is kept at the bottom of this file.
 - **Blocks in the wrong place, footnotes twice.** `check_render` passes
   even when a page's notes are out of order or a footnote prints twice
   (block + `source_printed`), so render each page and read it.
+- **A line printed between a chant's title and its first verse** (the
+  occasion line under สังคะหะวัตถุคาถา, page 48) can only be a page block,
+  which shows above the title. Needs a small template change — worth
+  doing once the review shows how many pages have one.
 - **Footnotes hidden in `source`.** A chant's `source` does not show on the
   page view, so a printed footnote stored only there is invisible. Check
   each page's footnotes render.
@@ -90,9 +94,11 @@ Progress is kept at the bottom of this file.
 | 32 | footnote 4 copied from footnote 1; footnote shown twice | its own printed wording; once |
 | 33 | full stop after โน อะภิกกะโมติ in มะหากัสสะปะโพชฌังคะสุตตัง | removed — the book prints none |
 | 33–43 | eleven footnotes shown twice on the page view | each shown once, at the page foot |
+| 45 | ญาณาคะเทนะ วิธินา; the stanza-count line shown at the top of the page | ญาณาคะเทนะวิธินา, one word as printed; the line after the closing |
+| 48 | เชคุจฉกายะ-; no full stop after สุเขสิโน | เชคุจฉะกายะ- and the stop, as printed |
 | 26 | footnote marker ๒ on เทวะตาทิสสะ… | 2, the Arabic digit the page prints |
 
 ## Progress
 
-- Pages 1–43 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 1741.
+- Pages 1–50 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 1706.

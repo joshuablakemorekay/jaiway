@@ -13493,17 +13493,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0307.PNG]: No number is printed with this title, where
-        #   the chant below it carries 24. book_number is therefore omitted
-        #   rather than guessed. The book's contents lists ถวายพรพระ at page
-        #   ๔๔ as an entry, which is why it is set as a chant in its own right
-        #   rather than as a heading over the one below.
-        # ‼ CHECK [IMG_0307.PNG]: No closing line is printed for this chant —
-        #   the next chant's numbered title follows straight on. The closing
-        #   key is therefore left off rather than filled in.
-        # ‼ CHECK [IMG_0307.PNG]: No Thai translation is printed, so
-        #   english_unverified is true and the English is a working
-        #   translation.
+        # Reviewed 2026-12-05 [IMG_0307.PNG]: three paragraphs match the page
+        #   word for word; unnumbered and without a closing line, as printed.
         'id': 'thawai-phon-phra',
         'title_thai': 'ถวายพรพระ',
         'title_pali': '',
@@ -13596,23 +13587,11 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0307.PNG]: Each verse here is one printed STANZA of
-        #   four lines, not one printed line. The four lines are kept inside
-        #   the verse as escaped line breaks so the page reproduces exactly,
-        #   and pali and pali_roman break in the same four places. The
-        #   alternative — one verse per printed line — would give thirty-six
-        #   verses and split a refrain off from the stanza it closes. Flagging
-        #   it because it differs from the one-line-per-verse rule used for
-        #   the prose chants earlier in the book.
-        # ‼ CHECK [IMG_0308.PNG]: Below the closing line the book prints a
-        #   bold centred colophon, ชะยะมังคะลัฏฐะกะ 8 คาถา อานิสังสะคาถา 1. It
-        #   counts the stanzas rather than being part of the chant, so it is
-        #   recorded as a page block. Its English is mine and unverified.
-        # ‼ CHECK [IMG_0307.PNG]: No Thai translation is printed, so
-        #   english_unverified is true. These stanzas each compress a whole
-        #   story into four lines, so the English is fuller than a word-for-
-        #   word rendering would be — worth your eye on whether that is the
-        #   right register for this book.
+        # Reviewed 2026-12-05 [IMG_0307/0308.PNG]: nine four-line stanzas match
+        #   the pages. Joined ญาณาคะเทนะวิธินา (stanza 8), which the book prints as
+        #   one word. The colophon 'ชะยะมังคะลัฏฐะกะ 8 คาถา อานิสังสะคาถา 1' now
+        #   shows after the closing, as printed (it was at the top of page 45).
+        #   นาฬะวะกะ, นาฬาคิริง: ฬ by the house rule.
         'id': 'jayamangala-atthaka-gatha',
         'title_thai': 'ชะยะมังคะลัฏฐะกะคาถา',
         'title_pali': 'Jayamaṅgalaṭṭhakagāthā',
@@ -13750,18 +13729,12 @@ CHANTS = [
             },
             {
                 'number': 8,
-                'pali': 'ทุคคาหะทิฏฐิภุชะเคนะ สุทัฏฐะหัตถัง\nพ๎รัห๎มัง วิสุทธิชุติมิทธิพะกาภิธานัง\nญาณาคะเทนะ วิธินา ชิตะวา มุนินโท\nตันเตชะสา ภะวะตุ เต ชะยะมังคะลานิ.',
-                'pali_roman': 'duggāhadiṭṭhibhujagena sudaṭṭhahatthaṃ\nbrahmaṃ visuddhijutimiddhibakābhidhānaṃ\nñāṇāgadena vidhinā jitavā munindo\ntantejasā bhavatu te jayamaṅgalāni.',
+                'pali': 'ทุคคาหะทิฏฐิภุชะเคนะ สุทัฏฐะหัตถัง\nพ๎รัห๎มัง วิสุทธิชุติมิทธิพะกาภิธานัง\nญาณาคะเทนะวิธินา ชิตะวา มุนินโท\nตันเตชะสา ภะวะตุ เต ชะยะมังคะลานิ.',
+                'pali_roman': 'duggāhadiṭṭhibhujagena sudaṭṭhahatthaṃ\nbrahmaṃ visuddhijutimiddhibakābhidhānaṃ\nñāṇāgadenavidhinā jitavā munindo\ntantejasā bhavatu te jayamaṅgalāni.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'The Brahmā named Baka, of pure radiance and power, his hand bitten deep by the serpent of wrong view — the Lord of Sages conquered him with the medicine of knowledge; by that power may victory and blessing be yours.',
             },
-            # ‼ CHECK [IMG_0308.PNG]: The ninth stanza is not one of the eight
-            #   victories — it is the anisamsa stanza, saying what reciting
-            #   them brings, and the colophon under the closing counts it
-            #   separately as อานิสังสะคาถา 1. Kept as verse 9 of the same
-            #   chant because the book prints it inside the chant, above its
-            #   closing line.
             {
                 'number': 9,
                 'pali': 'เอตาปิ พุทธะชะยะมังคะละอัฏฐะคาถา\nโย วาจะโน ทินะทิเน สะระเต มะตันที\nหิต๎วานะเนกะวิวิธานิ จุปัททะวานิ\nโมกขัง สุขัง อะธิคะเมยยะ นะโร สะปัญโญ.',
@@ -13773,13 +13746,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0309.PNG]: The two-column setting stops at this chant's
-        #   closing line and the page returns to a single column for chant 26
-        #   below. Recorded on the page map as columns 2 for this chant's row
-        #   and left off the next.
-        # ‼ CHECK [IMG_0309.PNG]: No Thai translation is printed, so
-        #   english_unverified is true and the English is a working
-        #   translation.
+        # Reviewed 2026-12-05 [IMG_0309.PNG]: eighteen two-column lines, read
+        #   across the row, match the page.
         'id': 'jayaparitta-gatha',
         'title_thai': 'ชะยะปะริตตะคาถา',
         'title_pali': 'Jayaparittagāthā',
@@ -13857,13 +13825,6 @@ CHANTS = [
             'english': 'Here end the Victory Protection verses.',
         },
         'verses': [
-            # ‼ CHECK [IMG_0309.PNG]: TWO COLUMNS, and this is the first
-            #   pairing I made, shown so the reading can be confirmed: left
-            #   column มะหาการุณิโก นาโถ joined to right column หิตายะ
-            #   สัพพะปาณินัง. Read down the left column alone it gives a run
-            #   of unfinished half-lines, which is the test the prompt sets
-            #   for a two-column page. Every verse in this chant is built the
-            #   same way, left half then right half, joined by one space.
             {
                 'number': 1,
                 'pali': 'มะหาการุณิโก นาโถ หิตายะ สัพพะปาณินัง',
@@ -13960,11 +13921,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Having done what is auspicious, may you gain auspicious benefits.',
             },
-            # ‼ CHECK [IMG_0309.PNG]: Verses 13, 15 and 17 are identical to
-            #   each other, as are the shapes of 14, 16 and 18 — the refrain
-            #   repeats three times, changing only Buddha, Dhamma, Sangha.
-            #   Reproduced in full each time because the book prints it in
-            #   full each time.
             {
                 'number': 13,
                 'pali': 'ภะวะตุ สัพพะมังคะลัง รักขันตุ สัพพะเทวะตา',
@@ -14016,9 +13972,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0309.PNG]: No Thai translation is printed, so
-        #   english_unverified is true and the English is a working
-        #   translation.
+        # Reviewed 2026-12-05 [IMG_0309/0310.PNG]: prose then two columns, as
+        #   printed; matches the pages word for word. Title and closing จักรวาฬ:
+        #   ฬ by the house rule.
         'id': 'mongkhon-chakkrawan-noi',
         'title_thai': 'มงคลจักรวาฬน้อย',
         'title_pali': '',
@@ -14140,10 +14096,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'by the power of the three baskets,',
             },
-            # ‼ CHECK [IMG_0309.PNG]: ชินะสาวะกา-นุภาเวนะ is broken across a
-            #   line with a hyphen. Rejoined to ชินะสาวะกานุภาเวนะ, matching
-            #   the -านุภาเวนะ ending printed whole on the six items before
-            #   it.
             {
                 'number': 7,
                 'pali': 'ชินะสาวะกานุภาเวนะ,',
@@ -14176,15 +14128,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'all your dangers,',
             },
-            # ‼ CHECK [IMG_0309.PNG]: The page ends mid-list after สัพเพ เต,
-            #   so verse 11 belongs to page 46 where it starts and carries the
-            #   gap marker. Page 47 completes it; the next batch supplies
-            #   verse 11 in full rather than starting a new verse.
-            # ‼ COMPLETED FROM p47: this line was cut by the page break and is
-            #   now whole. Was: สัพเพ เต […]
-            # ‼ CHECK [IMG_0310.PNG]: Verse 11 is completed from page 47 and
-            #   now reads whole — สัพเพ เต at the foot of page 46 joins
-            #   อุปัททะวา, at the head of this one.
             {
                 'number': 11,
                 'pali': 'สัพเพ เต อุปัททะวา,',
@@ -14274,14 +14217,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'may it be so always.',
             },
-            # ‼ CHECK [IMG_0310.PNG]: THE COLUMN LAYOUT CHANGES HERE, part way
-            #   through the chant and with no heading to announce it. Verses
-            #   11-21 are single-column prose; from verse 22 the page is set
-            #   in TWO COLUMNS and a printed line runs across both. This is
-            #   the first pairing, shown so it can be confirmed: left
-            #   ทุกขะโรคะภะยา เวรา joined to right โสกา สัตตุ จุปัททะวา. Read
-            #   down the left column alone it gives unfinished half-lines,
-            #   which is the test for a two-column page.
             {
                 'number': 22,
                 'pali': 'ทุกขะโรคะภะยา เวรา โสกา สัตตุ จุปัททะวา',
@@ -14322,11 +14257,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'a hundred years of life, and success in living — may these be yours.',
             },
-            # ‼ CHECK [IMG_0310.PNG]: Verses 27-32 are the same three-fold
-            #   refrain that closes the Jayaparitta Gatha on page 46, word for
-            #   word. Reproduced in full here because the book prints it in
-            #   full in both places; it is NOT a repeat of that chant, only a
-            #   shared closing.
             {
                 'number': 27,
                 'pali': 'ภะวะตุ สัพพะมังคะลัง รักขันตุ สัพพะเทวะตา',
@@ -14378,9 +14308,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0310.PNG]: No Thai translation is printed, so
-        #   english_unverified is true and the English is a working
-        #   translation.
+        # Reviewed 2026-12-05 [IMG_0310.PNG]: seven two-column lines match the
+        #   page. The marker on ปาณินันติ. has no footnote anywhere on the page —
+        #   the photo shows the whole foot blank — so none is shown.
         'id': 'kaladana-sutta-gatha',
         'title_thai': 'กาละทานะสุตตะคาถา',
         'title_pali': 'Kāladānasuttagāthā',
@@ -14452,10 +14382,6 @@ CHANTS = [
             'english': 'Here end the verses from the Kāladāna Sutta.',
         },
         'verses': [
-            # ‼ CHECK [IMG_0310.PNG]: TWO COLUMNS throughout. This is the
-            #   first pairing, shown so the reading can be confirmed: left
-            #   กาเล ทะทันติ สะปัญญา joined to right วะทัญญู วีตะมัจฉะรา.
-            #   Every verse in this chant is built the same way.
             {
                 'number': 1,
                 'pali': 'กาเล ทะทันติ สะปัญญา วะทัญญู วีตะมัจฉะรา',
@@ -14504,19 +14430,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'So let one give with an unhesitating mind, where what is given bears great fruit.',
             },
-            # ‼ CHECK [IMG_0310.PNG]: A superscript footnote marker 1 sits on
-            #   the last word, ปาณินันติ. — but NO footnote is printed
-            #   anywhere on this page. The foot of IMG_0310.PNG below the
-            #   closing line is blank margin down to the page edge: no rule,
-            #   no citation. source_printed is therefore left off rather than
-            #   paired with a footnote from another page, since footnote
-            #   numbers restart on every page. Josh has a crop reading 1.
-            #   ขุ.ขุ. 25/89, ขุ.อุ. 25/221 which may belong here, but it is
-            #   not on this photograph and those are Khuddakapatha and Udana
-            #   references against an Anguttara text, so it is not assumed.
-            #   Either the page really prints a marker with no note, or
-            #   IMG_0310.PNG needs retaking with the foot of the page in
-            #   frame.
             {
                 'number': 7,
                 'pali': 'ปุญญานิ ปะระโลกัส๎มิง ปะติฏฐา โหนติ ปาณินันติ.',
@@ -14528,17 +14441,10 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0311.PNG]: The Thai line under the title —
-        #   อนุโมทนาในวันทรงเริ่มเบี้ยหวัดแลสังคหมัยบุญสมัยอื่น — says WHEN
-        #   the chant is used; it is not a translation of the verses. Recorded
-        #   as a page block. Note that a block placed before the page's first
-        #   chant renders ABOVE the title, whereas the book prints this line
-        #   BETWEEN the title and the first verse. The words are all there and
-        #   on the right page, but the position is one line out; there is no
-        #   'between title and verses' slot in the page-block model.
-        # ‼ CHECK [IMG_0311.PNG]: No Thai translation of the verses is
-        #   printed, so english_unverified is true and the English is a
-        #   working translation.
+        # Reviewed 2026-12-05 [IMG_0311.PNG]: seven two-column lines match the
+        #   page, ปัปโปนติ as printed. The occasion line under the title still shows
+        #   above the title: the page view has no slot between a title and verse 1
+        #   (logged under 'Still to sweep').
         'id': 'sangahavatthu-gatha',
         'title_thai': 'สังคะหะวัตถุคาถา',
         'title_pali': 'Saṅgahavatthugāthā',
@@ -14614,10 +14520,6 @@ CHANTS = [
             'english': 'Here end the Verses on the grounds of kindness.',
         },
         'verses': [
-            # ‼ CHECK [IMG_0311.PNG]: TWO COLUMNS. First pairing shown so the
-            #   reading can be confirmed: left ทานัญจะ เปยยะวัชชัญจะ joined to
-            #   right อัตถะจะริยา จะ ยา อิธะ. Every verse in this chant is
-            #   built the same way.
             {
                 'number': 1,
                 'pali': 'ทานัญจะ เปยยะวัชชัญจะ อัตถะจะริยา จะ ยา อิธะ',
@@ -14666,12 +14568,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Because the wise consider these grounds of kindness well,',
             },
-            # ‼ CHECK [IMG_0311.PNG]: The book prints ปัปโปนติ, transliterated
-            #   faithfully as papponti. A standard edition reads pappenti.
-            #   Kept the book's spelling in both chanted layers so they agree
-            #   with each other, and raised here rather than corrected — this
-            #   book's printing differing from a standard edition is one of
-            #   the things being recorded.
             {
                 'number': 7,
                 'pali': 'ตัส๎มา มะหัตตัง ปัปโปนติ ปาสังสา จะ ภะวันติ เตติ.',
@@ -14683,13 +14579,10 @@ CHANTS = [
         ],
     },
     {
-        # ‼ COMPLETED [IMG_0311.PNG]: this chant once ran on to page 49 with
-        #   no closing line on page 48. Page 49 is in. The chant now runs 1-30
-        #   with no gap and its colophon is stored as `closing`. It no longer
-        #   continues.
-        # ‼ CHECK [IMG_0311.PNG]: No Thai translation is printed, so
-        #   english_unverified is true and the English is a working
-        #   translation.
+        # Reviewed 2026-12-05 [IMG_0311/0312.PNG]: thirty two-column lines match
+        #   the pages. Fixed as printed: เชคุจฉะกายะ- (verse 2) and the full stop
+        #   after สุเขสิโน (verse 11). อะนิจจาจะ is one word, อะวิชชาทีหี long, as
+        #   printed. ปีฬิตัตตา: ฬ by the house rule.
         'id': 'mokkhupaya-gatha',
         'title_thai': 'โมกขุปายะคาถา',
         'title_pali': 'Mokkhupāyagāthā',
@@ -14773,9 +14666,6 @@ CHANTS = [
             'english': 'Here end the Verses on the way to liberation.',
         },
         'verses': [
-            # ‼ CHECK [IMG_0311.PNG]: TWO COLUMNS. First pairing shown so the
-            #   reading can be confirmed: left สัพพะวัตถุตตะมัง นัต์วา joined
-            #   to right พุทธะธัมมะคะณัตตะยัง.
             {
                 'number': 1,
                 'pali': 'สัพพะวัตถุตตะมัง นัต๎วา พุทธะธัมมะคะณัตตะยัง',
@@ -14786,7 +14676,7 @@ CHANTS = [
             },
             {
                 'number': 2,
-                'pali': 'เชคุจฉกายะมัจจานัง โมกขุปายัง วะทามิหัง.',
+                'pali': 'เชคุจฉะกายะมัจจานัง โมกขุปายัง วะทามิหัง.',
                 'pali_roman': 'jegucchakāyamaccānaṃ mokkhupāyaṃ vadāmihaṃ.',
                 'thai': '',
                 'paiboon': '',
@@ -14856,16 +14746,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'by application and by awakening, is known as Buddha, the Awakened One.',
             },
-            # ‼ CHECK [IMG_0311.PNG]: The book breaks นะรานะระติรัจฉานะ / เภทา
-            #   across the column gutter, so the compound
-            #   narānaratiracchānabhedā is split between the two halves of the
-            #   row. Reproduced with the gutter as a single space, as the two-
-            #   column rule requires, rather than joined into one word — but
-            #   worth confirming that is how the book means it to read.
             {
                 'number': 11,
-                'pali': 'นะรานะระติรัจฉานะ เภทา สัตตา สุเขสิโน',
-                'pali_roman': 'narānaratiracchāna bhedā sattā sukhesino',
+                'pali': 'นะรานะระติรัจฉานะ เภทา สัตตา สุเขสิโน.',
+                'pali_roman': 'narānaratiracchāna bhedā sattā sukhesino.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'Beings of every kind — human, non-human and animal — seeking happiness:',
@@ -14894,10 +14778,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'the whole body is foul, repulsive in its colour and the rest.',
             },
-            # ‼ CHECK [IMG_0312.PNG]: TWO COLUMNS, continuing from page 48.
-            #   First pairing on this page shown so the reading can be
-            #   confirmed: left ชีวิตินท์ริยุปัจเฉทะ joined to right
-            #   สังขาตะมะระณัง สิยา.
             {
                 'number': 15,
                 'page': 49,
@@ -14939,9 +14819,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'They arise and they cease; having been thus, they are no more,',
             },
-            # ‼ CHECK [IMG_0312.PNG]: The book prints อะนิจจาจะ as one word,
-            #   where the sense wants อะนิจจา จะ as two. Reproduced as printed
-            #   rather than split.
             {
                 'number': 20,
                 'pali': 'เอเต ธัมมา อะนิจจาจะ ตาวะกาลิกะตาทิโต.',
@@ -15033,9 +14910,10 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0312.PNG]: No Thai translation is printed, so
-        #   english_unverified is true and the English is a working
-        #   translation.
+        # Reviewed 2026-12-05 [IMG_0312/0313.PNG]: thirty two-column lines match
+        #   the pages, including พุทธะ-/สาสะนัสสะ joined across the gutter. The
+        #   indents at verses 19 and 27 are not carried (no field for them).
+        #   วิรุฬหิง: ฬ by the house rule.
         'id': 'ratanattayappabhavasiddhi-gatha',
         'title_thai': 'ระตะนัตตะยัปปะภาวะสิทธิคาถา',
         'title_pali': 'Ratanattayappabhāvasiddhigāthā',
@@ -15117,9 +14995,6 @@ CHANTS = [
             'english': 'Here end the Verses on the accomplishing power of the Triple Gem.',
         },
         'verses': [
-            # ‼ CHECK [IMG_0312.PNG]: TWO COLUMNS. First pairing shown so the
-            #   reading can be confirmed: left อะระหัง สัมมาสัมพุทโธ joined to
-            #   right โลกานัง อะนุกัมปะโก.
             {
                 'number': 1,
                 'pali': 'อะระหัง สัมมาสัมพุทโธ โลกานัง อะนุกัมปะโก',
@@ -15168,11 +15043,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'purified in virtue and in view, joining others to the path of peace.',
             },
-            # ‼ CHECK [IMG_0312.PNG]: The page ends after this row with the
-            #   sentence unfinished — verse 7 has no closing stop and the
-            #   thought continues. Page 50 carries on; the next batch starts
-            #   at verse 8 rather than completing this one, because the ROW
-            #   itself is whole and it is the sentence that runs over.
             {
                 'number': 7,
                 'pali': 'อิจเจตัง ระตะนัง เสฏฐัง โลเก สะระณะมุตตะมัง',
@@ -15181,9 +15051,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'So this jewel is the finest, the highest refuge in the world,',
             },
-            # ‼ CHECK [IMG_0313.PNG]: TWO COLUMNS, continuing from page 49.
-            #   First pairing on this page: left ปะริกขะกานะ ธีรานัง joined to
-            #   right ญาณะสัญจาระณักขะมัง.
             {
                 'number': 8,
                 'page': 50,
@@ -15257,15 +15124,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'and having so made the Sangha sovereign in the affairs of the dispensation.',
             },
-            # ‼ CHECK [IMG_0313.PNG]: THE ONE ROW ON THIS PAGE THAT IS NOT
-            #   JOINED BY A SPACE. The left column ends พุทธะ- with a hyphen
-            #   and the right column begins สาสะนัสสะ, so the word
-            #   พุทธะสาสะนัสสะ is broken across the GUTTER rather than across
-            #   a line. The two halves are joined with no space and the hyphen
-            #   dropped, because it is typesetting; every other row on this
-            #   page joins with a single space. Worth confirming, since it is
-            #   the only place the two-column rule and the rejoin-a-hyphen
-            #   rule meet.
             {
                 'number': 17,
                 'pali': 'ปะสิชฌะนันติทัง พุทธะสาสะนัสสะ ปะสาสะนัง',
@@ -15282,13 +15140,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'and by such means of governance the dispensation stands firm.',
             },
-            # ‼ CHECK [IMG_0313.PNG]: Verses 19 and 27 are printed INDENTED
-            #   from the left margin, where every other row starts flush. The
-            #   indent marks a new movement of the chant — both begin
-            #   ระตะนัตตะย… and turn from the dispensation to a wish for the
-            #   nation. Recorded here because the indent is not carried in the
-            #   data; there is no field for it, and nothing is lost from the
-            #   words themselves.
             {
                 'number': 19,
                 'pali': 'ระตะนัตตะยานุภาเวนะ ระตะนัตตะยะเตชะสา',
@@ -74957,6 +74808,7 @@ PAGE_BLOCKS = [
     # Written from batch-044-046.json.
     {
         'page': 45,
+        'after': 'jayamangala-atthaka-gatha',
         'blocks': [
             {
                 'type': 'prose',
