@@ -63,6 +63,17 @@ Progress is kept at the bottom of this file.
 9. **Thai teachers.** Questions about the Thai and Pali wording are also
    collected, by chant name, in `chanting-teacher-checks.md`, ready to send.
 
+10. **Four printed texts are missing from the app (pages 219 and 221).**
+    Page 219 prints **คาถาโพธิบาท** (บูระพารัส๎มิง พระพุทธะคุณัง …, with a
+    หมายเหตุ listing the other eight directions) and **คาถามงคลจักรวาฬแปดทิศ**
+    (อิมัส๎มิงมงคลจักรวาฬทั้งแปดทิศ …, with its own หมายเหตุ), then a
+    `* * *` divider. Page 221 prints **คำแผ่เมตตาให้แก่ตนเอง** (อะหัง สุขิโต
+    โหมิ …) and **คำแผ่เมตตาให้ผู้อื่น** (สัพเพ สัตตา …). All four are in the
+    contents list but were never entered, so the app and the print PDF
+    skip them. Page 219 was never in the photo map either. Each needs a
+    full entry (Pali, roman, Thai, Paiboon+, English, commentary), so it is
+    bigger than a review fix. **Add them before the print build?**
+
 ## Still to sweep
 
 - **Blocks in the wrong place, footnotes twice.** `check_render` passes
@@ -92,6 +103,8 @@ Progress is kept at the bottom of this file.
   The same limit shows the other way round on page 139: the book carries
   verse 27 of มะหาสะติปัฏฐานะสุตตะปาโฐ over the page turn (อิติ สังขารา…
   starts flush left), and the app shows that run-on as its own verse.
+  Pages 188–190 (โลกะธัมมะสุตตัง and its translation) do the same with
+  paragraphs that run on across lines and pages.
 
 - **The cluster mark ์ is still in one chant.** `kham-athitthan-pha-kathin`
   writes it as ์ once. The book draws the yamakkan that way, so when the
@@ -102,6 +115,12 @@ Progress is kept at the bottom of this file.
   Page 166's rubric was anchored one chant early; `check_pages` and
   `check_render` both passed. Only rendering the page and reading it
   catches this, so keep doing that.
+
+- **One printed Thai block split across two verses.** On page 220 the
+  book prints one Thai paragraph under stanza 1 of
+  ติโลกะวิชะยะราชะปัตติทานะคาถา (two Pali lines); the app splits it between
+  verses 1 and 2. Same words, different look; would need a template
+  change to show one Thai block under two Pali lines.
 
 - **Run-on prose set as a list.** On pages 157–158 the book prints the
   "seven years … seven days" passage of มะหาสะติปัฏฐานะสุตตะปาโฐ as one
@@ -185,8 +204,18 @@ Progress is kept at the bottom of this file.
 | 183 | the section heading พระสูตรที่กำหนดสวดในวันแรม 7 ค่ำ เวลาเย็น was missing | added at the top of the page |
 | 183–186 | คิริมานันทะสุตตัง: the cluster mark as ์ (37 places) | ๎ |
 | 184–185 | อะรัญญะคะโต, พะหุทุกโข โข อะยัง, ทัททุ and a full stop the book doesn't print — the app had corrected the book | อารัญญะคะโต, พะหุทุกโข อะยัง, ทัณฑุ, no stop, as printed; teacher items 22–24 |
+| 194, 199 | two translated chants showed a Thai title the page doesn't print | `title_thai` empty, so the English title shows as the app's own |
+| 196 | ท่านจงมาดูเถิด, with a comma the page doesn't print | no comma, as printed |
+| 199 | เช่นนี้, where the page prints เช่นนี้นี้ | เช่นนี้นี้, as printed; teacher item 25 |
+| 201 | อย่างนี้ว่า :- with a space | อย่างนี้ว่า:-, as printed |
+| 214 | มะนุสสัตตัญจะ ลิงคัญจะ, split | มะนุสสัตตัญจะลิงคัญจะ, printed solid (the roman too) |
+| 216 | เยาววัย in the footnote | เยาว์วัย, as printed (the word runs over to page 217) |
+| 217 | ท์วัตติงสาการะปาโฐ, with ์ (also in the contents) | ท๎วัตติงสาการะปาโฐ, the yamakkan |
+| 217, 218, 220 | three invitations stored without the brackets the page prints | (หันทะ มะยัง … เส.), on the Pali and roman lines |
+| 218 | เขโพ / khepo (ฬ-as-พ typeface) | เขโฬ / kheḷo, by the ฬ rule |
+| 218 | the closing Thai read อย่าง นี้แล, split at the line wrap, no full stop | อย่างนี้แล., as printed |
 
 ## Progress
 
-- Pages 1–186 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 568.
+- Pages 1–221 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 377.

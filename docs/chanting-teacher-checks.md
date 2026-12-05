@@ -121,3 +121,9 @@ Josh decides those (see `chanting-review-questions.md`).
     **โข** อะยัง กาโย (bahudukkho kho ayaṃ kāyo). Is a โข missing?
 24. Page 184, the list of illnesses — **ทัณฑุ** กัณฑุ กัจฉุ. The usual
     reading is **ทัททุ** (daddu, ringworm). Should it be ทัททุ?
+
+## The translated morning service — ทำวัตรเช้าแปล
+
+25. Page 199, the Thai of อิจเจวะเมกันตะภิปูชะเนยยะกัง … — the book prints
+    "ได้กระทำแล้วเป็นอย่างยิ่ง **เช่นนี้นี้**", with นี้ twice. Is the
+    doubled นี้ a misprint for เช่นนี้?
