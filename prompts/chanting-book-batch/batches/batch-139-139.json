@@ -14,7 +14,7 @@
         "script": "thai",
         "columns": 1,
         "chant": "mahasatipatthana-sutta-patho",
-        "verses": "24-27",
+        "verses": "28-31",
         "starts_here": false,
         "note": "The whole sheet, one chant, Pali only, one column, no footnote. The last two aggregates and their refrain, then ขันธะปัพพัง. closing the second subject, then the third subject — the six internal and external sense bases — set as ONE indented paragraph per sense: the eye, the ear, and the nose, which the page foot cuts at สัญโญชะนัสสะ. ⚠️ NO completion row this batch: page 138 ended at a full stop, not mid-line, so verse 24 opens rather than completes. ⚠️ And the label rides on verse 24 as a `section_end`, because for the first time since page 135 the verse it closes is on the SAME sheet."
       }
@@ -34,7 +34,7 @@
       },
       "verses": [
         {
-          "number": 24,
+          "number": 28,
           "page": 139,
           "section_end": "ขันธะปัพพัง.",
           "pali": "อิติ สังขารา, อิติ สังขารานัง สะมุทะโย, อิติ สังขารานัง อัตถังคะโม. อิติ วิญญาณัง, อิติ วิญญาณัสสะ สะมุทะโย, อิติ วิญญาณัสสะ อัตถังคะโมติ. อิติ อัชฌัตตัง วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, พะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, วะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ. อัตถิ ธัมมาติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ โข ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, ปัญจะสุ อุปาทานักขันเธสุ.",
@@ -44,7 +44,7 @@
           "english": "'Such are formations, such the arising of formations, such the passing away of formations; such is consciousness, such the arising of consciousness, such the passing away of consciousness.' Thus he dwells contemplating mind-objects in mind-objects internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in mind-objects, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there are mind-objects' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating mind-objects in mind-objects, as regards the five aggregates of clinging."
         },
         {
-          "number": 25,
+          "number": 29,
           "pali": "ปุนะ จะปะรัง ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, ฉะสุ อัชฌัตติกะพาหิเรสุ อายะตะเนสุ. กะถัญจะ ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ ฉะสุ อัชฌัตติกะพาหิเรสุ อายะตะเนสุ. อิธะ ภิกขะเว ภิกขุ จักขุญจะ ปะชานาติ, รูเป จะ ปะชานาติ. ยัญจะ ตะทุภะยัง ปะฏิจจะ อุปปัชชะติ สัญโญชะนัง, ตัญจะ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ สัญโญชะนัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ สัญโญชะนัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ, ยะถา จะ ปะหีนัสสะ สัญโญชะนัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ.",
           "pali_roman": "Puna caparaṃ bhikkhave bhikkhu dhammesu dhammānupassī viharati, chasu ajjhattikabāhiresu āyatanesu. Kathañca bhikkhave bhikkhu dhammesu dhammānupassī viharati chasu ajjhattikabāhiresu āyatanesu. Idha bhikkhave bhikkhu cakkhuñca pajānāti, rūpe ca pajānāti. Yañca tadubhayaṃ paṭicca uppajjati saññojanaṃ, tañca pajānāti. Yathā ca anuppannassa saññojanassa uppādo hoti, tañca pajānāti, yathā ca uppannassa saññojanassa pahānaṃ hoti, tañca pajānāti, yathā ca pahīnassa saññojanassa āyatiṃ anuppādo hoti, tañca pajānāti.",
           "thai": "",
@@ -52,7 +52,7 @@
           "english": "And again, monks, a monk dwells contemplating mind-objects in mind-objects as regards the six internal and external sense bases. And how does a monk dwell contemplating mind-objects in mind-objects as regards the six internal and external sense bases? Here, monks, a monk knows the eye, and knows forms, and knows the fetter that arises dependent on them both; and he knows how the unarisen fetter comes to arise, how the arisen fetter is abandoned, and how what has been abandoned does not arise again in future."
         },
         {
-          "number": 26,
+          "number": 30,
           "pali": "โสตัญจะ ปะชานาติ, สัทเท จะ ปะชานาติ. ยัญจะ ตะทุภะยัง ปะฏิจจะ อุปปัชชะติ สัญโญชะนัง, ตัญจะ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ สัญโญชะนัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ สัญโญชะนัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ, ยะถา จะ ปะหีนัสสะ สัญโญชะนัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ.",
           "pali_roman": "Sotañca pajānāti, sadde ca pajānāti. Yañca tadubhayaṃ paṭicca uppajjati saññojanaṃ, tañca pajānāti. Yathā ca anuppannassa saññojanassa uppādo hoti, tañca pajānāti, yathā ca uppannassa saññojanassa pahānaṃ hoti, tañca pajānāti, yathā ca pahīnassa saññojanassa āyatiṃ anuppādo hoti, tañca pajānāti.",
           "thai": "",
@@ -60,7 +60,7 @@
           "english": "He knows the ear, and knows sounds, and knows the fetter that arises dependent on them both; and he knows how the unarisen fetter comes to arise, how the arisen fetter is abandoned, and how what has been abandoned does not arise again in future."
         },
         {
-          "number": 27,
+          "number": 31,
           "pali": "ฆานัญจะ ปะชานาติ คันเธ จะ ปะชานาติ, ยัญจะ ตะทุภะยัง ปะฏิจจะ อุปปัชชะติ สัญโญชะนัง, ตัญจะ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ สัญโญชะนัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ. ยะถา จะ อุปปันนัสสะ สัญโญชะนัสสะ […]",
           "pali_roman": "Ghānañca pajānāti gandhe ca pajānāti, yañca tadubhayaṃ paṭicca uppajjati saññojanaṃ, tañca pajānāti. Yathā ca anuppannassa saññojanassa uppādo hoti, tañca pajānāti. Yathā ca uppannassa saññojanassa […]",
           "thai": "",

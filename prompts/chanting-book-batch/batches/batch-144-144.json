@@ -14,7 +14,7 @@
         "script": "thai",
         "columns": 1,
         "chant": "mahasatipatthana-sutta-patho",
-        "verses": "49-55",
+        "verses": "53-59",
         "starts_here": false,
         "note": "The whole sheet, one chant, Pali only, one column, no footnote, no heading and no label. Union with the disliked, separation from the liked, and then not-getting-what-one-wants, which the book sets as FIVE separate indented paragraphs — one wish each for birth, ageing, sickness, death, and sorrow-and-the-rest, the last cut at โสกะปะริเทวะทุกขะโทมะนัสสุปายาสะธัมมา. ⚠️ NO completion row: page 143 ended at a full stop, so verse 49 opens rather than finishes one. ⚠️ THE SHEET IS LIFTED AT THE SPINE and its lines curve, so crops were taken as tall narrow columns rather than by y alone; two words needed 7x."
       }
@@ -34,7 +34,7 @@
       },
       "verses": [
         {
-          "number": 49,
+          "number": 53,
           "page": 144,
           "pali": "กะตะโม จะ ภิกขะเว อัปปิเยหิ สัมปะโยโค ทุกโข. อิธะ ภิกขะเว ยัสสะ เต โหนติ, อะนิฏฐา อะกันตา อะมะนาปา, รูปา สัททา คันธา ระสา โผฏฐัพพา, เย วา ปะนัสสะ เต โหนติ อะนัตถะกามา อะหิตะกามา อะผาสุกามา อะโยคักเขมะกามา, ยา เตหิ สังคะติ สะมาคะโม สะโมธานัง มิสสีภาโว, อะยัง วุจจะติ ภิกขะเว อัปปิเยหิ สัมปะโยโค ทุกโข.",
           "pali_roman": "Katamo ca bhikkhave appiyehi sampayogo dukkho. Idha bhikkhave yassa te honti, aniṭṭhā akantā amanāpā, rūpā saddā gandhā rasā phoṭṭhabbā, ye vā panassa te honti anatthakāmā ahitakāmā aphāsukāmā ayogakkhemakāmā, yā tehi saṅgati samāgamo samodhānaṃ missībhāvo, ayaṃ vuccati bhikkhave appiyehi sampayogo dukkho.",
@@ -43,7 +43,7 @@
           "english": "And what, monks, is union with what is disliked being suffering? Here, monks, whoever has sights, sounds, odours, tastes and tangibles that are unwished for, unwanted, disagreeable; or whoever has those who desire his loss, his harm, his discomfort, his insecurity — the meeting, coming together, association and mingling with them: this, monks, is called union with what is disliked being suffering."
         },
         {
-          "number": 50,
+          "number": 54,
           "pali": "กะตะโม จะ ภิกขะเว ปิเยหิ วิปปะโยโค ทุกโข, อิธะ ภิกขะเว ยัสสะ เต โหนติ อิฏฐา กันตา มะนาปา, รูปา สัททา คันธา ระสา โผฏฐัพพา, เย วา ปะนัสสะ เต โหนติ. อัตถะกามา หิตะกามา ผาสุกามา โยคักเขมะกามา, มาตา วา ปิตา วา, ภาตา วา ภะคินี วา, มิตตา วา อะมัจฉา วา ญาติสาโลหิตา วา, ยา เตหิ อะสังคะติ อะสะมาคะโม อะสะโมธานัง อะมิสสีภาโว, อะยัง วุจจะติ ภิกขะเว ปิเยหิ วิปปะโยโค ทุกโข.",
           "pali_roman": "Katamo ca bhikkhave piyehi vippayogo dukkho, idha bhikkhave yassa te honti iṭṭhā kantā manāpā, rūpā saddā gandhā rasā phoṭṭhabbā, ye vā panassa te honti. Atthakāmā hitakāmā phāsukāmā yogakkhemakāmā, mātā vā pitā vā, bhātā vā bhaginī vā, mittā vā amacchā vā ñātisālohitā vā, yā tehi asaṅgati asamāgamo asamodhānaṃ amissībhāvo, ayaṃ vuccati bhikkhave piyehi vippayogo dukkho.",
           "thai": "",
@@ -51,7 +51,7 @@
           "english": "And what, monks, is separation from what is liked being suffering? Here, monks, whoever has sights, sounds, odours, tastes and tangibles that are wished for, wanted, agreeable; or whoever has those who desire his good, his benefit, his comfort, his security — mother or father, brother or sister, friends, companions or kinsmen — the not meeting, not coming together, not associating and not mingling with them: this, monks, is called separation from what is liked being suffering."
         },
         {
-          "number": 51,
+          "number": 55,
           "pali": "กะตะมัญจะ ภิกขะเว ยัมปิจฉัง นะ ละภะติ ตัมปิ ทุกขัง, ชาติธัมมานัง ภิกขะเว สัตตานัง เอวัง อิจฉา อุปปัชชะติ. อะโห วะตะ มะยัง นะ ชาติธัมมา อัสสามะ, นะ จะ วะตะ โน ชาติ อาคัจเฉยยาติ, นะ โข ปะเนตัง อิจฉายะ ปัตตัพพัง, อิทัมปิ ยัมปิจฉัง นะ ละภะติ, ตัมปิ ทุกขัง.",
           "pali_roman": "Katamañca bhikkhave yampicchaṃ na labhati tampi dukkhaṃ, jātidhammānaṃ bhikkhave sattānaṃ evaṃ icchā uppajjati. Aho vata mayaṃ na jātidhammā assāma, na ca vata no jāti āgaccheyyāti, na kho panetaṃ icchāya pattabbaṃ, idampi yampicchaṃ na labhati, tampi dukkhaṃ.",
           "thai": "",
@@ -59,7 +59,7 @@
           "english": "And what, monks, is not getting what one wants being suffering? In beings subject to birth, monks, this wish arises: 'Oh that we were not subject to birth, that birth might not come to us!' But this is not to be got by wishing. This too is not getting what one wants, and that is suffering."
         },
         {
-          "number": 52,
+          "number": 56,
           "pali": "ชะราธัมมานัง ภิกขะเว สัตตานัง เอวัง อิจฉา อุปปัชชะติ. อะโห วะตะ มะยัง นะ ชะราธัมมา อัสสามะ, นะ จะ วะตะ โน ชะรา อาคัจเฉยยาติ, นะ โข ปะเนตัง อิจฉายะ ปัตตัพพัง, อิทัมปิ ยัมปิจฉัง นะ ละภะติ, ตัมปิ ทุกขัง.",
           "pali_roman": "Jarādhammānaṃ bhikkhave sattānaṃ evaṃ icchā uppajjati. Aho vata mayaṃ na jarādhammā assāma, na ca vata no jarā āgaccheyyāti, na kho panetaṃ icchāya pattabbaṃ, idampi yampicchaṃ na labhati, tampi dukkhaṃ.",
           "thai": "",
@@ -67,7 +67,7 @@
           "english": "In beings subject to ageing, monks, this wish arises: 'Oh that we were not subject to ageing, that ageing might not come to us!' But this is not to be got by wishing. This too is not getting what one wants, and that is suffering."
         },
         {
-          "number": 53,
+          "number": 57,
           "pali": "พ๎ยาธิธัมมานัง ภิกขะเว สัตตานัง เอวัง อิจฉา อุปปัชชะติ. อะโห วะตะ มะยัง นะ พ๎ยาธิธัมมา อัสสามะ, นะ จะ วะตะ โน พ๎ยาธี อาคัจเฉยยุนติ, นะ โข ปะเนตัง อิจฉายะ ปัตตัพพัง, อิทัมปิ ยัมปิจฉัง นะ ละภะติ, ตัมปิ ทุกขัง.",
           "pali_roman": "Byādhidhammānaṃ bhikkhave sattānaṃ evaṃ icchā uppajjati. Aho vata mayaṃ na byādhidhammā assāma, na ca vata no byādhī āgaccheyyunti, na kho panetaṃ icchāya pattabbaṃ, idampi yampicchaṃ na labhati, tampi dukkhaṃ.",
           "thai": "",
@@ -75,7 +75,7 @@
           "english": "In beings subject to sickness, monks, this wish arises: 'Oh that we were not subject to sickness, that sicknesses might not come to us!' But this is not to be got by wishing. This too is not getting what one wants, and that is suffering."
         },
         {
-          "number": 54,
+          "number": 58,
           "pali": "มะระณะธัมมานัง ภิกขะเว สัตตานัง เอวัง อิจฉา อุปปัชชะติ. อะโห วะตะ มะยัง นะ มะระณะธัมมา อัสสามะ, นะ จะ วะตะ โน มะระณัง อาคัจเฉยยาติ, นะ โข ปะเนตัง อิจฉายะ ปัตตัพพัง, อิทัมปิ ยัมปิจฉัง นะ ละภะติ, ตัมปิ ทุกขัง.",
           "pali_roman": "Maraṇadhammānaṃ bhikkhave sattānaṃ evaṃ icchā uppajjati. Aho vata mayaṃ na maraṇadhammā assāma, na ca vata no maraṇaṃ āgaccheyyāti, na kho panetaṃ icchāya pattabbaṃ, idampi yampicchaṃ na labhati, tampi dukkhaṃ.",
           "thai": "",
@@ -83,7 +83,7 @@
           "english": "In beings subject to death, monks, this wish arises: 'Oh that we were not subject to death, that death might not come to us!' But this is not to be got by wishing. This too is not getting what one wants, and that is suffering."
         },
         {
-          "number": 55,
+          "number": 59,
           "pali": "โสกะปะริเทวะทุกขะโทมะนัสสุปายาสะธัมมานัง ภิกขะเว สัตตานัง เอวัง อิจฉา อุปปัชชะติ. อะโห วะตะ มะยัง นะ โสกะปะริเทวะทุกขะโทมะนัสสุปายาสะธัมมา […]",
           "pali_roman": "Sokaparidevadukkhadomanassupāyāsadhammānaṃ bhikkhave sattānaṃ evaṃ icchā uppajjati. Aho vata mayaṃ na sokaparidevadukkhadomanassupāyāsadhammā […]",
           "thai": "",

@@ -58985,31 +58985,25 @@ CHANTS = [
             'english': 'The Discourse on the Mark of Not-Self is ended.',
         },
         'verses': [
-            # ‼ CHECK [IMG_0386.PNG]: THE HEADING CARRIES THE BOOK'S OWN
-            #   NUMBER, 26. อะนัตตะลักขะณะสุตตัง, recorded as book_number
-            #   '26'. The nidāna names Benares and the group of five, not
-            #   Savatthi — this is the second discourse, and the wording
-            #   differs from the nidānas on 117 and 119 accordingly.
+            # Reviewed 2026-12-05 [IMG_0386-0388.PNG]: number 26., the nidāna, all
+            #   seventeen paragraphs, the closing and colophon (no full stop) match the
+            #   pages word for word, punctuation and the split เม โส in verse 15 as
+            #   printed. Fixed: ภิกขะเว restored after the first รูปัง (the app had
+            #   dropped it); ตัต๎ระ (yamakkan as printed).
             {
                 'number': 1,
                 'page': 121,
-                'pali': 'เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา พาราณะสิยัง วิหะระติ อิสิปะตะเน มิคะทาเย. ตัตระ โข ภะคะวา ปัญจะวัคคิเย ภิกขู อามันเตสิ.',
+                'pali': 'เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา พาราณะสิยัง วิหะระติ อิสิปะตะเน มิคะทาเย. ตัต๎ระ โข ภะคะวา ปัญจะวัคคิเย ภิกขู อามันเตสิ.',
                 'pali_roman': 'Evamme sutaṃ. Ekaṃ samayaṃ bhagavā bārāṇasiyaṃ viharati isipatane migadāye. Tatra kho bhagavā pañcavaggiye bhikkhū āmantesi.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'Thus have I heard. At one time the Blessed One was staying at Benares, in the Deer Park at Isipatana. There he addressed the group of five monks.',
             },
-            # ‼ CHECK [IMG_0386.PNG]: JUSTIFICATION SPACING IS NOT REPRODUCED.
-            #   Several lines carry a visibly wider gap between words — นะ จะ
-            #   ลัพภะติ in verse 2, สังวัตตันติ, นะ จะ  ลัพภะติ in verse 5 —
-            #   where the setter has stretched a line to reach the right
-            #   margin. That is the same class of thing as a line break, which
-            #   this app stores nowhere, so single spaces are used throughout.
             {
                 'number': 2,
                 'page': 121,
-                'pali': 'รูปัง อะนัตตา, รูปัญจะ หิทัง ภิกขะเว อัตตา อะภะวิสสะ, นะยิทัง รูปัง อาพาธายะ สังวัตเตยยะ, ลัพเภถะ จะ รูเป, เอวัง เม รูปัง โหตุ, เอวัง เม รูปัง มา อะโหสีติ. ยัส๎มา จะ โข ภิกขะเว รูปัง อะนัตตา, ตัส๎มา รูปัง อาพาธายะ สังวัตตะติ, นะ จะ ลัพภะติ รูเป, เอวัง เม รูปัง โหตุ, เอวัง เม รูปัง มา อะโหสีติ.',
-                'pali_roman': 'Rūpaṃ anattā, rūpañca hidaṃ bhikkhave attā abhavissa, nayidaṃ rūpaṃ ābādhāya saṃvatteyya, labbhetha ca rūpe, evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosīti. Yasmā ca kho bhikkhave rūpaṃ anattā, tasmā rūpaṃ ābādhāya saṃvattati, na ca labbhati rūpe, evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosīti.',
+                'pali': 'รูปัง ภิกขะเว อะนัตตา, รูปัญจะ หิทัง ภิกขะเว อัตตา อะภะวิสสะ, นะยิทัง รูปัง อาพาธายะ สังวัตเตยยะ, ลัพเภถะ จะ รูเป, เอวัง เม รูปัง โหตุ, เอวัง เม รูปัง มา อะโหสีติ. ยัส๎มา จะ โข ภิกขะเว รูปัง อะนัตตา, ตัส๎มา รูปัง อาพาธายะ สังวัตตะติ, นะ จะ ลัพภะติ รูเป, เอวัง เม รูปัง โหตุ, เอวัง เม รูปัง มา อะโหสีติ.',
+                'pali_roman': 'Rūpaṃ bhikkhave anattā, rūpañca hidaṃ bhikkhave attā abhavissa, nayidaṃ rūpaṃ ābādhāya saṃvatteyya, labbhetha ca rūpe, evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosīti. Yasmā ca kho bhikkhave rūpaṃ anattā, tasmā rūpaṃ ābādhāya saṃvattati, na ca labbhati rūpe, evaṃ me rūpaṃ hotu, evaṃ me rūpaṃ mā ahosīti.',
                 'thai': '',
                 'paiboon': '',
                 'english': "Monks, form is not-self. If form were self, it would not lead to affliction, and it would be possible to say of form: 'let my form be thus, let my form not be thus.' But because form is not-self, it leads to affliction, and it is not possible to say of form: 'let my form be thus, let my form not be thus.'",
@@ -59032,13 +59026,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "Monks, perception is not-self. If perception were self, it would not lead to affliction, and it would be possible to say of perception: 'let my perception be thus, let my perception not be thus.' But because perception is not-self, it leads to affliction, and it is not possible to say of perception: 'let my perception be thus, let my perception not be thus.'",
             },
-            # ‼ CHECK [IMG_0386.PNG]: ‼ THE FORMATIONS VERSE IS PLURAL
-            #   THROUGHOUT, and the plurals are not guessable from the
-            #   singular ones: อะภะวิสสังสุ for อะภะวิสสะ, สังวัตเตยยุง for
-            #   สังวัตเตยยะ, สังขาเรสุ for the locative, โหนตุ for โหตุ,
-            #   อะเหสุนติ for อะโหสีติ, and สังวัตตันติ for สังวัตตะติ. Six
-            #   changes in one verse. Read off the sheet word by word rather
-            #   than derived.
             {
                 'number': 5,
                 'page': 121,
@@ -59048,28 +59035,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "Monks, formations is not-self. If formations were self, it would not lead to affliction, and it would be possible to say of formations: 'let my formations be thus, let my formations not be thus.' But because formations is not-self, it leads to affliction, and it is not possible to say of formations: 'let my formations be thus, let my formations not be thus.'",
             },
-            # ‼ CHECK [IMG_0386.PNG]: ‼ A COMMA WHERE THE OTHERS HAVE A FULL
-            #   STOP. Verse 6 reads …เอวัง เม วิญญาณัง มา อะโหสีติ, ยัส๎มา…
-            #   with a COMMA, read at 3.5x, where verses 2, 3 and 4 all have a
-            #   full stop at the same point in the formula. Reproduced as
-            #   printed.
-            # ‼ CHECK [IMG_0386.PNG]: CUT MID-FORMULA AT THE PAGE FOOT, so […]
-            #   is used: the sheet ends …นะ จะ ลัพภะติ วิญญาเณ, เอวัง and page
-            #   122 continues. COMPLETE it from 122 rather than starting a new
-            #   verse, and bring this record's ENGLISH up to the finished
-            #   sentence when you do.
-            # ‼ COMPLETED FROM p122: this line was cut by the page break and
-            #   is now whole. Was: วิญญาณัง อะนัตตา, วิญญาณัญจะ หิทัง ภิกขะเว
-            #   อัตตา อะภะวิสสะ, นะยิทัง วิญญาณัง อาพาธายะ สังวัตเตยยะ,
-            #   ลัพเภถะ จะ วิญญาเณ, เอวัง เม วิญญาณัง โหตุ, เอวัง เม วิญญาณัง
-            #   มา อะโหสีติ, ยัส๎มา จะ โข ภิกขะเว วิญญาณัง อะนัตตา, ตัส๎มา
-            #   วิญญาณัง อาพาธายะ สังวัตตะติ, นะ จะ ลัพภะติ วิญญาเณ, เอวัง […]
-            # ‼ CHECK [IMG_0387.PNG]: COMPLETES THE LINE PAGE 121 CUT. That
-            #   sheet ended …นะ จะ ลัพภะติ วิญญาเณ, เอวัง […] and this one
-            #   opens เม วิญญาณัง โหตุ… The whole line is given here so the
-            #   […] is replaced, and verse 6 keeps page 121. ⚠️ Its ENGLISH in
-            #   batch-121 was the hanging half and has been brought up to the
-            #   finished sentence at the same time.
             {
                 'number': 6,
                 'page': 121,
@@ -59088,12 +59053,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "What do you think, monks — is form permanent or impermanent? Impermanent, venerable sir. And what is impermanent, is it suffering or happiness? Suffering, venerable sir. And what is impermanent, suffering, of a nature to change — is it fit to be regarded thus: 'this is mine, this I am, this is my self'? No, venerable sir.",
             },
-            # ‼ CHECK [IMG_0387.PNG]: THE QUESTIONING CHANGES ONLY ITS
-            #   ADJECTIVE ENDINGS. รูปัง and วิญญาณัง take นิจจัง / อะนิจจัง;
-            #   เวทะนา, สัญญา and สังขารา take นิจจา / อะนิจจา. Everything
-            #   after the first question — ยัมปะนานิจจัง ทุกขัง วา… — is
-            #   identical in all five, including its ทุกขัง, which does NOT
-            #   change with the subject. All five were read off the sheet.
             {
                 'number': 8,
                 'page': 122,
@@ -59130,12 +59089,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "What do you think, monks — is consciousness permanent or impermanent? Impermanent, venerable sir. And what is impermanent, is it suffering or happiness? Suffering, venerable sir. And what is impermanent, suffering, of a nature to change — is it fit to be regarded thus: 'this is mine, this I am, this is my self'? No, venerable sir.",
             },
-            # ‼ CHECK [IMG_0387.PNG]: โอฬาริกัง IS WRITTEN WITH ฬ BY RULE, NOT
-            #   BY SIGHT. At 14x the letter shows as พ with no ascender, which
-            #   by the settled rule proves nothing either way, and this is a
-            #   Pali-only page so there is no lighter Thai face to check it
-            #   against. The canon has oḷārika, so ฬ. Recorded as rule-based
-            #   rather than photographed.
             {
                 'number': 12,
                 'page': 122,
@@ -59145,24 +59098,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "Therefore, monks, whatever form there is — past, future or present, internal or external, gross or subtle, inferior or superior, far or near — all form should be seen as it actually is with right wisdom: 'this is not mine, this I am not, this is not my self.'",
             },
-            # ‼ CHECK [IMG_0387.PNG]: CUT AFTER THE SECOND PAIR, so […] is
-            #   used: the sheet ends …อัชฌัตตา วา พะหิทธา วา, and page 123
-            #   continues. COMPLETE it from 123, and bring this record's
-            #   ENGLISH up to the finished sentence when you do.
-            # ‼ COMPLETED FROM p123: this line was cut by the page break and
-            #   is now whole. Was: ยา กาจิ เวทะนา อะตีตานาคะตะปัจจุปปันนา,
-            #   อัชฌัตตา วา พะหิทธา วา, […]
-            # ‼ CHECK [IMG_0388.PNG]: COMPLETES THE LINE PAGE 122 CUT. That
-            #   sheet ended …อัชฌัตตา วา พะหิทธา วา, […] and this one opens
-            #   โอฬาริกา วา สุขุมา วา… The whole line is given here so the […]
-            #   is replaced, and verse 13 keeps page 122. ⚠️ Its ENGLISH in
-            #   batch-122 was the hanging half and is brought up to the
-            #   finished sentence at the same time.
-            # ‼ CHECK [IMG_0388.PNG]: A COMMA WHERE PAGE 122's VERSE 12 HAD A
-            #   FULL STOP. All four conclusions on this sheet end …อัตตาติ,
-            #   เอวะเมตัง… with a comma; the form conclusion on 122 ends
-            #   …อัตตาติ. เอวะเมตัง… with a full stop. The five were read off
-            #   their own sheets, which is how the difference showed.
             {
                 'number': 13,
                 'page': 122,
@@ -59181,9 +59116,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "Whatever perception there is — past, future or present, internal or external, gross or subtle, inferior or superior, far or near — all perception should be seen as it actually is with right wisdom: 'this is not mine, this I am not, this is not my self.'",
             },
-            # ‼ CHECK [IMG_0388.PNG]: ‼ A SPACE INSIDE เมโส, ONCE ONLY. Verse
-            #   15 reads นะ เม โส อัตตาติ, read at 5x, where verses 13, 14 and
-            #   16 all read นะ เมโส อัตตาติ closed up. Reproduced as printed.
             {
                 'number': 15,
                 'page': 123,
@@ -59193,13 +59125,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "Whatever formations there is — past, future or present, internal or external, gross or subtle, inferior or superior, far or near — all formations should be seen as it actually is with right wisdom: 'this is not mine, this I am not, this is not my self.'",
             },
-            # ‼ CHECK [IMG_0388.PNG]: ‼ THE CONSCIOUSNESS PARAGRAPH IS
-            #   PUNCTUATED DIFFERENTLY FROM THE OTHER FOUR, and it is not a
-            #   small difference: it DROPS the commas after
-            #   อะตีตานาคะตะปัจจุปปันนัง, after พะหิทธา วา and after ปะณีตัง
-            #   วา, and ADDS one after หีนัง วา, where verses 13-15 have none
-            #   there. Read at 3.2x and 3.4x. Four changes in one paragraph,
-            #   all reproduced.
             {
                 'number': 16,
                 'page': 123,
@@ -59218,10 +59143,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Seeing thus, monks, the instructed noble disciple grows disenchanted with form, disenchanted with feeling, disenchanted with perception, disenchanted with formations, disenchanted with consciousness. Being disenchanted he becomes dispassionate; through dispassion he is released; in release there is the knowledge that he is released. He knows: birth is exhausted, the holy life has been lived, what had to be done is done, there is no more of this state.',
             },
-            # ‼ CHECK [IMG_0388.PNG]: THE COLOPHON HAS NO FULL STOP:
-            #   อะนัตตะลักขะณะสุตตัง นิฏฐิตัง, matching page 120's and unlike
-            #   117's and 119's. Four colophons now, and the ending has to be
-            #   read every time.
             {
                 'number': 18,
                 'page': 123,
@@ -61345,9 +61266,9 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Gone wholly to perfection in the means of taming those who can be led,',
             },
-            # ‼ CHECK [IMG_0389.PNG]: FULL STOPS FALL ON THE EVEN ROWS — 2, 4,
-            #   6 and 8 — so the eight rows are four closed couplets, as on
-            #   pages 114 and 120.
+            # Reviewed 2026-12-05 [IMG_0389.PNG]: eight two-column lines read across,
+            #   matching the page word for word, including the phinthu under จิณฺณ- in
+            #   row 3 (confirmed at high zoom) and its absence in row 4.
             {
                 'number': 2,
                 'page': 124,
@@ -61357,15 +61278,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'the Buddha, whose word is never in vain, who instructs from direct knowledge.',
             },
-            # ‼ CHECK [IMG_0389.PNG]: ‼ A PHINTHU — THE MARK BELOW THE LETTER
-            #   — AND IT IS NEW TO THIS RUN. Row 3 prints จิณฺณานุรูปะโต with
-            #   a dot under the first ณ, read at 10x. That is phinthu, U+0E3A,
-            #   which sits BELOW and marks a doubled consonant; it is a third
-            #   mark, distinct from yamakkan ๎ (above, for clusters) and
-            #   thanthakhat ์ (above, for silence). It already appears 22
-            #   times elsewhere in the data, mostly in citations like ฉกฺก.,
-            #   but this is the first time in a chanted line here. The
-            #   yamakkan pass did not touch it — different character.
             {
                 'number': 3,
                 'page': 124,
@@ -61375,11 +61287,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And in accordance with what they had practised, training the people by Dhamma,',
             },
-            # ‼ CHECK [IMG_0389.PNG]: ‼ AND THE VERY NEXT ROW HAS NO PHINTHU
-            #   ON THE SAME CLUSTER. Row 4 prints จิณณาคคิปาริจะริยานัง with a
-            #   plain ณณ, read at 10x — the same doubled ณ that row 3 marks.
-            #   Marked once, unmarked once, one line apart. Both reproduced as
-            #   printed.
             {
                 'number': 4,
                 'page': 124,
@@ -61475,25 +61382,19 @@ CHANTS = [
             'english': 'The Discourse on Burning is ended.',
         },
         'verses': [
-            # ‼ CHECK [IMG_0389.PNG]: THE HEADING CARRIES THE BOOK'S OWN
-            #   NUMBER, 27. อาทิตตะปะริยายะสุตตัง, recorded as book_number
-            #   '27'. The nidāna names Gaya and a thousand monks — the fire-
-            #   worshipping ascetics of the บทขัด's fourth row.
+            # Reviewed 2026-12-05 [IMG_0389-0391.PNG]: number 27., the nidāna, the six
+            #   sense paragraphs, the long disenchantment paragraph, the closing (with its
+            #   spaced final stop) and the colophon match the pages word for word.
+            #   Fixed: ตัต๎ระ (yamakkan as printed).
             {
                 'number': 1,
                 'page': 124,
-                'pali': 'เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา คะยายัง วิหะระติ คะยาสีเส สัทธิง ภิกขุสะหัสเสนะ. ตัตระ โข ภะคะวา ภิกขู อามันเตสิ.',
+                'pali': 'เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา คะยายัง วิหะระติ คะยาสีเส สัทธิง ภิกขุสะหัสเสนะ. ตัต๎ระ โข ภะคะวา ภิกขู อามันเตสิ.',
                 'pali_roman': 'Evamme sutaṃ. Ekaṃ samayaṃ bhagavā gayāyaṃ viharati gayāsīse saddhiṃ bhikkhusahassena. Tatra kho bhagavā bhikkhū āmantesi.',
                 'thai': '',
                 'paiboon': '',
                 'english': "Thus have I heard. At one time the Blessed One was staying at Gaya, at Gaya's Head, together with a thousand monks. There he addressed them.",
             },
-            # ‼ CHECK [IMG_0389.PNG]: THE EYE PARAGRAPH CARRIES THE FRAMING
-            #   SENTENCE AND AN EXTRA ภิกขะเว: it opens สัพพัง ภิกขะเว
-            #   อาทิตตัง. กิญจะ ภิกขะเว สัพพัง อาทิตตัง, จักขุง ภิกขะเว
-            #   อาทิตตัง, where the ear and nose paragraphs simply begin โสตัง
-            #   อาทิตตัง, and ฆานัง อาทิตตัง,. Read off the sheet rather than
-            #   assumed parallel.
             {
                 'number': 2,
                 'page': 124,
@@ -61503,12 +61404,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Monks, all is burning. And what is the all that is burning? The eye is burning, forms are burning, eye-consciousness is burning, eye-contact is burning; and whatever feeling arises dependent on eye-contact — pleasant, painful or neither — that too is burning. Burning with what? Burning with the fire of greed, the fire of hatred, the fire of delusion; burning with birth, ageing and death, with sorrow, lamentation, pain, grief and despair, I say.',
             },
-            # ‼ CHECK [IMG_0389.PNG]: ‼ A COMMA WITH NO SPACE AFTER IT:
-            #   โสตะวิญญาณัง อาทิตตัง,โสตะสัมผัสโส, read at 6x. The eye
-            #   paragraph above it and the nose paragraph below both have a
-            #   space at the same point. Reproduced as printed — the third
-            #   such spaceless comma in this stretch, after page 116's and
-            #   page 210's.
             {
                 'number': 3,
                 'page': 124,
@@ -61518,22 +61413,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The ear is burning, sounds are burning, ear-consciousness is burning, ear-contact is burning; and whatever feeling arises dependent on ear-contact — pleasant, painful or neither — that too is burning. Burning with what? Burning with the fire of greed, the fire of hatred, the fire of delusion; burning with birth, ageing and death, with sorrow, lamentation, pain, grief and despair, I say.',
             },
-            # ‼ CHECK [IMG_0389.PNG]: CUT MID-CLAUSE AT THE PAGE FOOT, so […]
-            #   is used: the sheet ends …อาทิตตัง ราคัคคินา โทสัคคินา and page
-            #   125 continues with โมหัคคินา. COMPLETE it from 125, and bring
-            #   this record's ENGLISH up to the finished sentence when you do.
-            # ‼ COMPLETED FROM p125: this line was cut by the page break and
-            #   is now whole. Was: ฆานัง อาทิตตัง, คันธา อาทิตตา, ฆานะวิญญาณัง
-            #   อาทิตตัง, ฆานะสัมผัสโส อาทิตโต, ยัมปิทัง ฆานะสัมผัสสะปัจจะยา
-            #   อุปปัชชะติ, เวทะยิตัง สุขัง วา ทุกขัง วา อะทุกขะมะสุขัง วา,
-            #   ตัมปิ อาทิตตัง. เกนะ อาทิตตัง. อาทิตตัง ราคัคคินา โทสัคคินา
-            #   […]
-            # ‼ CHECK [IMG_0390.PNG]: COMPLETES THE PARAGRAPH PAGE 124 CUT.
-            #   That sheet ended …อาทิตตัง ราคัคคินา โทสัคคินา […] and this
-            #   one opens โมหัคคินา… The whole paragraph is given here so the
-            #   […] is replaced, and verse 4 keeps page 124. ⚠️ Its ENGLISH in
-            #   batch-124 was the hanging half and is brought up to the
-            #   finished sentence at the same time.
             {
                 'number': 4,
                 'page': 124,
@@ -61543,11 +61422,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The nose is burning, odours are burning, nose-consciousness is burning, nose-contact is burning; and whatever feeling arises dependent on nose-contact — pleasant, painful or neither — that too is burning. Burning with what? Burning with the fire of greed, the fire of hatred, the fire of delusion; burning with birth, ageing and death, with sorrow, lamentation, pain, grief and despair, I say.',
             },
-            # ‼ CHECK [IMG_0390.PNG]: THE ORGAN'S OWN ADJECTIVE CHANGES GENDER
-            #   WITH IT and the others do not: ชิวหา อาทิตตา (feminine), กาโย
-            #   อาทิตโต and มะโน อาทิตโต (masculine), against
-            #   จักขุง/โสตัง/ฆานัง อาทิตตัง (neuter) on 124. The object word
-            #   after it is อาทิตตา in every one. All four read off the sheet.
             {
                 'number': 5,
                 'page': 125,
@@ -61575,51 +61449,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The mind is burning, mental objects are burning, mind-consciousness is burning, mind-contact is burning; and whatever feeling arises dependent on mind-contact — pleasant, painful or neither — that too is burning. Burning with what? Burning with the fire of greed, the fire of hatred, the fire of delusion; burning with birth, ageing and death, with sorrow, lamentation, pain, grief and despair, I say.',
             },
-            # ‼ CHECK [IMG_0390.PNG]: ‼ TWO LINE-BREAK HYPHENS, BOTH DROPPED.
-            #   The passage prints ยัมปิทัง จักขุ- at a right margin with
-            #   สัมผัสสะปัจจะยา on the next line, and ฆานะ- likewise with
-            #   สัมผัสเสปิ following. Both are word-wrap, so by the rule
-            #   settled at 116 they are dropped and the words stored whole.
-            #   Contrast the column-gap hyphen on 118, which IS kept because
-            #   both halves sit on one printed line.
-            # ‼ CHECK [IMG_0390.PNG]: ‼ A MISSING COMMA IN THE NOSE SECTION,
-            #   and it is kept. The passage reads ฆานะวิญญาเณปิ นิพพินทะติ
-            #   ฆานะสัมผัสเสปิ with NO comma between them, read at 4x, where
-            #   the eye and ear sections both have one at the same point.
-            #   Reproduced as printed.
-            # ‼ CHECK [IMG_0390.PNG]: CUT AFTER THE TONGUE'S FIRST CLAUSE, so
-            #   […] is used: the sheet ends …ชิวหายะปิ นิพพินทะติ, and page
-            #   126 continues. COMPLETE it from 126, and bring this record's
-            #   ENGLISH up when you do.
-            # ‼ COMPLETED FROM p126: this line was cut by the page break and
-            #   is now whole. Was: เอวัง ปัสสัง ภิกขะเว สุต๎วา อะริยะสาวะโก
-            #   จักขุส๎มิงปิ นิพพินทะติ, รูเปสุปิ นิพพินทะติ, จักขุวิญญาเณปิ
-            #   นิพพินทะติ, จักขุสัมผัสเสปิ นิพพินทะติ, ยัมปิทัง
-            #   จักขุสัมผัสสะปัจจะยา อุปปัชชะติ, เวทะยิตัง สุขัง วา ทุกขัง วา
-            #   อะทุกขะมะสุขัง วา, ตัส๎มิงปิ นิพพินทะติ. โสตัส๎มิงปิ
-            #   นิพพินทะติ, สัทเทสุปิ นิพพินทะติ, โสตะวิญญาเณปิ นิพพินทะติ,
-            #   โสตะสัมผัสเสปิ นิพพินทะติ, ยัมปิทัง โสตะสัมผัสสะปัจจะยา
-            #   อุปปัชชะติ, เวทะยิตัง สุขัง วา ทุกขัง วา อะทุกขะมะสุขัง วา,
-            #   ตัส๎มิงปิ นิพพินทะติ. ฆานัส๎มิงปิ นิพพินทะติ, คันเธสุปิ
-            #   นิพพินทะติ, ฆานะวิญญาเณปิ นิพพินทะติ ฆานะสัมผัสเสปิ
-            #   นิพพินทะติ, ยัมปิทัง ฆานะสัมผัสสะปัจจะยา อุปปัชชะติ, เวทะยิตัง
-            #   สุขัง วา ทุกขัง วา อะทุกขะมะสุขัง วา, ตัส๎มิงปิ นิพพินทะติ.
-            #   ชิวหายะปิ นิพพินทะติ, […]
-            # ‼ CHECK [IMG_0391.PNG]: COMPLETES THE PASSAGE PAGE 125 CUT. That
-            #   sheet ended …ชิวหายะปิ นิพพินทะติ, […] and this one opens
-            #   ระเสสุปิ นิพพินทะติ… The whole passage is given here so the
-            #   […] is replaced, and verse 8 keeps page 125. ⚠️ Its ENGLISH in
-            #   batch-125 was the hanging half and is brought up at the same
-            #   time.
-            # ‼ CHECK [IMG_0391.PNG]: ‼ THE BODY SECTION ENDS ON A COMMA WHERE
-            #   THE OTHERS END ON A FULL STOP: …ตัส๎มิงปิ นิพพินทะติ,
-            #   มะนัส๎มิงปิ นิพพินทะติ, read at 5x. The eye, ear, nose and
-            #   tongue sections all close with นิพพินทะติ. Reproduced as
-            #   printed. Together with the nose section's missing comma on
-            #   125, that is two punctuation slips in one passage.
-            # ‼ CHECK [IMG_0391.PNG]: TWO MORE LINE-BREAK HYPHENS, both
-            #   dropped as word-wrap: อะทุกขะ- with มะสุขัง on the next line,
-            #   and กายะสัมผัสสะ- with ปัจจะยา. Same rule as 116 and 125.
             {
                 'number': 8,
                 'page': 125,
@@ -61629,14 +61458,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Seeing thus, monks, the instructed noble disciple grows disenchanted with the eye, with forms, with eye-consciousness, with eye-contact, and with whatever feeling arises dependent on eye-contact; so too with the ear, the nose, the tongue, the body and the mind, and with all their objects, consciousnesses, contacts and feelings. Being disenchanted he becomes dispassionate; through dispassion he is released; in release there is the knowledge that he is released. He knows: birth is exhausted, the holy life has been lived, what had to be done is done, there is no more of this state.',
             },
-            # ‼ CHECK [IMG_0391.PNG]: ‼ A SPACE BEFORE THE FINAL FULL STOP:
-            #   …จิตตานิ วิมุจจิงสูติ . — read at 5x, and the gap is
-            #   unmistakable. Reproduced as printed. Page 123's parallel
-            #   sentence ends วิมุจจิงสูติ. closed up.
-            # ‼ CHECK [IMG_0391.PNG]: THE COLOPHON HAS A FULL STOP:
-            #   อาทิตตะปะริยายะสุตตัง นิฏฐิตัง. — unlike pages 120 and 123,
-            #   which have none. Five colophons now, and the ending still has
-            #   to be read every time.
             {
                 'number': 9,
                 'page': 126,
@@ -61688,10 +61509,8 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0391.PNG]: THE PAGE HEADING IS SPACED, บทขัด
-            #   สะติปัฏฐานะปาฐะ, where the สารบัญ has it unspaced — the rule
-            #   settled for every บทขัด from page 82 on. The PAGE is
-            #   reproduced.
+            # Reviewed 2026-12-05 [IMG_0391.PNG]: eight two-column lines read across,
+            #   matching the page word for word, จิตตะเก๎ลสะ's yamakkan included.
             {
                 'number': 1,
                 'page': 126,
@@ -61701,8 +61520,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The Awakened One, best of the two-footed, the Sage of great compassion,',
             },
-            # ‼ CHECK [IMG_0391.PNG]: FULL STOPS FALL ON THE EVEN ROWS — 2, 4,
-            #   6 and 8 — four closed couplets, as on pages 114, 120 and 124.
             {
                 'number': 2,
                 'page': 126,
@@ -61712,9 +61529,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'taught to those who could be led the path called the one way.',
             },
-            # ‼ CHECK [IMG_0391.PNG]: จิตตะเก๎ลสะ CARRIES A YAMAKKAN on its ก,
-            #   and the same word appears again in row 8. Written with ๎ per
-            #   the settled ruling; the cluster is kl.
             {
                 'number': 3,
                 'page': 126,
@@ -61819,15 +61633,10 @@ CHANTS = [
             'english': 'The Passage on the Foundations of Mindfulness is ended.',
         },
         'verses': [
-            # ‼ CHECK [IMG_0392.PNG]: ‼ A FULL STOP AFTER ยะทิทัง, AND IT IS
-            #   KEPT: …นิพพานัสสะ สัจฉิกิริยายะ. ยะทิทัง. จัตตาโร สะติปัฏฐานา.
-            #   The word means 'namely' and would normally run straight into
-            #   what it introduces; the book stops it. Reproduced as printed.
-            # ‼ CHECK [IMG_0392.PNG]: THE HEADING CARRIES THE BOOK'S OWN
-            #   NUMBER, 28. สะติปัฏฐานะปาโฐ, recorded as book_number '28'.
-            #   Note this is the PĀṬHA — a passage — not the full Satipatthana
-            #   Sutta: it gives the framing and the four foundations in brief,
-            #   without the long expositions.
+            # Reviewed 2026-12-05 [IMG_0392/0393.PNG]: number 28., the opening framing,
+            #   the four foundations, the closing framing with its own punctuation, the
+            #   two-row verse (kept as one unit, as on pp. 212 and 215) and the colophon
+            #   match the pages word for word.
             {
                 'number': 1,
                 'page': 127,
@@ -61837,10 +61646,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'There is, declared by the Blessed One who knows and sees, the Arahant, the Perfectly Awakened One, this one-way path, rightly proclaimed: for the purification of beings, for the surmounting of sorrow and lamentation, for the ending of pain and grief, for the attaining of the method, for the realising of Nibbana — namely, the four foundations of mindfulness. Which four?',
             },
-            # ‼ CHECK [IMG_0392.PNG]: THE FOUR FOUNDATIONS ARE NAMED WITH THE
-            #   SAME CLAUSE FOUR TIMES, printed in full each time and never
-            #   abbreviated: อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก
-            #   อะภิชฌาโทมะนัสสัง. All four read off the sheet.
             {
                 'number': 2,
                 'page': 127,
@@ -61859,9 +61664,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And how does a monk dwell contemplating the body in the body? Here a monk dwells contemplating the body in the body internally, or externally, or both; contemplating its arising, or its passing away, or both. Or his mindfulness that 'there is a body' is established just far enough for knowing and remembering. And he dwells independent, clinging to nothing in the world. That is how a monk dwells contemplating the body in the body.",
             },
-            # ‼ CHECK [IMG_0392.PNG]: A LINE-BREAK HYPHEN, dropped as word-
-            #   wrap: สะมุทะยะวะยะ- at a right margin with ธัมมานุปัสสี on the
-            #   next line. Same rule as 116, 125 and 126.
             {
                 'number': 4,
                 'page': 127,
@@ -61871,26 +61673,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And how does a monk dwell contemplating feelings in feelings? Here a monk dwells contemplating feelings in feelings internally, or externally, or both; contemplating their arising, or their passing away, or both. Or his mindfulness that 'there is feeling' is established just far enough for knowing and remembering. And he dwells independent, clinging to nothing in the world. That is how a monk dwells contemplating feelings in feelings.",
             },
-            # ‼ CHECK [IMG_0392.PNG]: CUT AFTER อัชฌัตตะพะหิทธา, so […] is
-            #   used: the sheet ends mid-clause and page 128 continues.
-            #   COMPLETE it from 128, and bring this record's ENGLISH up when
-            #   you do.
-            # ‼ COMPLETED FROM p128: this line was cut by the page break and
-            #   is now whole. Was: กะถัญจะ ภิกขุ จิตเต จิตตานุปัสสี วิหะระติ.
-            #   อิธะ ภิกขุ อัชฌัตตัง วา จิตเต จิตตานุปัสสี วิหะระติ, พะหิทธา
-            #   วา จิตเต จิตตานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา […]
-            # ‼ CHECK [IMG_0393.PNG]: COMPLETES THE PASSAGE PAGE 127 CUT. That
-            #   sheet ended …อัชฌัตตะพะหิทธา […] and this one opens วา จิตเต
-            #   จิตตานุปัสสี… The whole passage is given here so the […] is
-            #   replaced, and verse 5 keeps page 127. ⚠️ Its ENGLISH in
-            #   batch-127 was the hanging half and is brought up at the same
-            #   time.
-            # ‼ CHECK [IMG_0393.PNG]: THE MIND AND MIND-OBJECT SECTIONS ARE
-            #   PUNCTUATED DIFFERENTLY FROM THE BODY AND FEELING ONES ON 127.
-            #   Here กะถัญจะ… วิหะระติ, takes a COMMA where 127 has a full
-            #   stop, and the sequence of สะมุทะยะ… clauses is broken by a
-            #   full stop after วะยะธัมมานุปัสสี in the mind section but not
-            #   the mind-object one. Each read off the sheet.
             {
                 'number': 5,
                 'page': 127,
@@ -61909,13 +61691,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And how does a monk dwell contemplating mind-objects in mind-objects? Here a monk dwells contemplating mind-objects in mind-objects internally, or externally, or both; contemplating their arising, or their passing away, or both. Or his mindfulness that 'there are mind-objects' is established just far enough for knowing and remembering. And he dwells independent, clinging to nothing in the world. That is how a monk dwells contemplating mind-objects in mind-objects.",
             },
-            # ‼ CHECK [IMG_0393.PNG]: ‼ THE CLOSING FRAMING IS REPUNCTUATED
-            #   FROM THE OPENING ONE, and the differences are not small. Page
-            #   127's verse 1 has เอกายะโน อะยัง มัคโค with no commas inside
-            #   it, a full stop after สัจฉิกิริยายะ and another after ยะทิทัง;
-            #   this one has เอกายะโน, มัคโค — a comma splitting the phrase
-            #   and อะยัง gone — commas where 127 had full stops, and ยะทิทัง,
-            #   with a comma. Read off the sheet rather than carried across.
             {
                 'number': 7,
                 'page': 128,
@@ -61925,11 +61700,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'This is the one-way path declared by the Blessed One who knows and sees, the Arahant, the Perfectly Awakened One, rightly proclaimed: for the purification of beings, for the surmounting of sorrow and lamentation, for the ending of pain and grief, for the attaining of the method, for the realising of Nibbana — namely, the four foundations of mindfulness.',
             },
-            # ‼ CHECK [IMG_0393.PNG]: A TWO-LINE VERSE IN TWO COLUMNS closes
-            #   the passage — เอกายะนัง ชาติขะยันตะทัสสี | มัคคัง ปะชานาติ
-            #   หิตานุกัมปี and เอเตนะ มัคเคนะ ตะริงสุ ปุพเพ | ตะริสสะเร เจวะ
-            #   ตะรันติ โจฆันติ. Recorded as one unit with the pādas space-
-            #   joined, as the two-column gāthās on 212 and 215 were.
             {
                 'number': 8,
                 'page': 128,
@@ -61998,7 +61768,7 @@ CHANTS = [
             {
                 'number': 1,
                 'page': 128,
-                'pali': 'เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา กุรูสุ วิหะระติ กัมมาสะธัมมัง นามะ กุรูนัง นิคะโม. ตัตระ โข ภะคะวา ภิกขู อามันเตสิ ภิกขะโวติ. ภะทันเตติ เต ภิกขู ภะคะวะโต ปัจจัสโสสุง. ภะคะวา เอตะทะโวจะ.',
+                'pali': 'เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา กุรูสุ วิหะระติ กัมมาสะธัมมัง นามะ กุรูนัง นิคะโม. ตัต๎ระ โข ภะคะวา ภิกขู อามันเตสิ ภิกขะโวติ. ภะทันเตติ เต ภิกขู ภะคะวะโต ปัจจัสโสสุง. ภะคะวา เอตะทะโวจะ.',
                 'pali_roman': 'Evamme sutaṃ. Ekaṃ samayaṃ bhagavā kurūsu viharati kammāsadhammaṃ nāma kurūnaṃ nigamo. Tatra kho bhagavā bhikkhū āmantesi bhikkhavoti. Bhadanteti te bhikkhū bhagavato paccassosuṃ. Bhagavā etadavoca.',
                 'thai': '',
                 'paiboon': '',
@@ -62196,8 +61966,8 @@ CHANTS = [
                 'number': 8,
                 'page': 131,
                 'section_end': 'ปะฏิกูละปัพพัง',
-                'pali': 'ปุนะ จะปะรัง ภิกขะเว ภิกขุ อิมะเมวะ กายัง อุทธัง ปาทะตะลา อะโธ เกสะมัตถะกา, ตะจะปะริยันตัง ปูรันนานัปปะการัสสะ อะสุจิโน ปัจจะเวกขะติ. อัตถิ อิมัส๎มิง กาเย เกสา โลมา นะขา ทันตา ตะโจ, มังสัง นะหารู อัฏฐี อัฏฐิมิญชัง วักกัง, หะทะยัง ยะกะนัง กิโลมะกัง ปิหะกัง ปัปผาสัง, อันตัง อันตะคุณัง อุทะริยัง กะรีสัง, ปิตตัง เสมหัง ปุพโพ โลหิตัง เสโท เมโท, อัสสุ วะสา เขโพ สิงฆาณิกา ละสิกา มุตตันติ. เสยยะถาปิ ภิกขะเว อุภะโตมุขา มูโตพี ปูรา นานาวิหิตัสสะ ธัญญัสสะ. เสยยะถีทัง. สาลีนัง วีหีนัง มุคคานัง มาสานัง ติลานัง ตัณฑุลานัง. ตะเมนัง จักขุมา ปุริโส มุญจิต๎วา ปัจจะเวกเขยยะ. อิเม สาลี, อิเม วีหี, อิเม มุคคา, อิเม มาสา, อิเม ติลา, อิเม ตัณฑุลาติ. เอวะเมวะ โข ภิกขะเว ภิกขุ อิมะเมวะ กายัง อุทธัง ปาทะตะลา อะโธ เกสะมัตถะกา, ตะจะปะริยันตัง ปูรันนานัปปะการัสสะ อะสุจิโน ปัจจะเวกขะติ. อัตถิ อิมัส๎มิง กาเย เกสา โลมา นะขา ทันตา ตะโจ, มังสัง นะหารู อัฏฐี อัฏฐิมิญชัง วักกัง, หะทะยัง ยะกะนัง กิโลมะกัง ปิหะกัง ปัปผาสัง, อันตัง อันตะคุณัง อุทะริยัง กะรีสัง, ปิตตัง เสมหัง ปุพโพ โลหิตัง เสโท เมโท, อัสสุ วะสา เขโพ สิงฆาณิกา ละสิกา มุตตันติ. อิติ อัชฌัตตัง วา กาเย กายานุปัสสี วิหะระติ, พะหิทธา วา กาเย กายานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา กาเย กายานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, วะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ. อัตถิ กาโยติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ ภิกขะเว ภิกขุ กาเย กายานุปัสสี วิหะระติ.',
-                'pali_roman': 'Puna caparaṃ bhikkhave bhikkhu imameva kāyaṃ uddhaṃ pādatalā adho kesamatthakā, tacapariyantaṃ pūrannānappakārassa asucino paccavekkhati. Atthi imasmiṃ kāye kesā lomā nakhā dantā taco, maṃsaṃ nahārū aṭṭhī aṭṭhimiñjaṃ vakkaṃ, hadayaṃ yakanaṃ kilomakaṃ pihakaṃ papphāsaṃ, antaṃ antaguṇaṃ udariyaṃ karīsaṃ, pittaṃ semhaṃ pubbo lohitaṃ sedo medo, assu vasā khepo siṅghāṇikā lasikā muttanti. Seyyathāpi bhikkhave ubhatomukhā mūtopī pūrā nānāvihitassa dhaññassa. Seyyathīdaṃ. Sālīnaṃ vīhīnaṃ muggānaṃ māsānaṃ tilānaṃ taṇḍulānaṃ. Tamenaṃ cakkhumā puriso muñcitvā paccavekkheyya. Ime sālī, ime vīhī, ime muggā, ime māsā, ime tilā, ime taṇḍulāti. Evameva kho bhikkhave bhikkhu imameva kāyaṃ uddhaṃ pādatalā adho kesamatthakā, tacapariyantaṃ pūrannānappakārassa asucino paccavekkhati. Atthi imasmiṃ kāye kesā lomā nakhā dantā taco, maṃsaṃ nahārū aṭṭhī aṭṭhimiñjaṃ vakkaṃ, hadayaṃ yakanaṃ kilomakaṃ pihakaṃ papphāsaṃ, antaṃ antaguṇaṃ udariyaṃ karīsaṃ, pittaṃ semhaṃ pubbo lohitaṃ sedo medo, assu vasā khepo siṅghāṇikā lasikā muttanti. Iti ajjhattaṃ vā kāye kāyānupassī viharati, bahiddhā vā kāye kāyānupassī viharati, ajjhattabahiddhā vā kāye kāyānupassī viharati. Samudayadhammānupassī vā kāyasmiṃ viharati, vayadhammānupassī vā kāyasmiṃ viharati, samudayavayadhammānupassī vā kāyasmiṃ viharati. Atthi kāyoti vā panassa sati paccupaṭṭhitā hoti, yāvadeva ñāṇamattāya patissatimattāya. Anissito ca viharati, na ca kiñci loke upādiyati, evampi bhikkhave bhikkhu kāye kāyānupassī viharati.',
+                'pali': 'ปุนะ จะปะรัง ภิกขะเว ภิกขุ อิมะเมวะ กายัง อุทธัง ปาทะตะลา อะโธ เกสะมัตถะกา, ตะจะปะริยันตัง ปูรันนานัปปะการัสสะ อะสุจิโน ปัจจะเวกขะติ. อัตถิ อิมัส๎มิง กาเย เกสา โลมา นะขา ทันตา ตะโจ, มังสัง นะหารู อัฏฐี อัฏฐิมิญชัง วักกัง, หะทะยัง ยะกะนัง กิโลมะกัง ปิหะกัง ปัปผาสัง, อันตัง อันตะคุณัง อุทะริยัง กะรีสัง, ปิตตัง เสมหัง ปุพโพ โลหิตัง เสโท เมโท, อัสสุ วะสา เขโฬ สิงฆาณิกา ละสิกา มุตตันติ. เสยยะถาปิ ภิกขะเว อุภะโตมุขา มูโตฬี ปูรา นานาวิหิตัสสะ ธัญญัสสะ. เสยยะถีทัง. สาลีนัง วีหีนัง มุคคานัง มาสานัง ติลานัง ตัณฑุลานัง. ตะเมนัง จักขุมา ปุริโส มุญจิต๎วา ปัจจะเวกเขยยะ. อิเม สาลี, อิเม วีหี, อิเม มุคคา, อิเม มาสา, อิเม ติลา, อิเม ตัณฑุลาติ. เอวะเมวะ โข ภิกขะเว ภิกขุ อิมะเมวะ กายัง อุทธัง ปาทะตะลา อะโธ เกสะมัตถะกา, ตะจะปะริยันตัง ปูรันนานัปปะการัสสะ อะสุจิโน ปัจจะเวกขะติ. อัตถิ อิมัส๎มิง กาเย เกสา โลมา นะขา ทันตา ตะโจ, มังสัง นะหารู อัฏฐี อัฏฐิมิญชัง วักกัง, หะทะยัง ยะกะนัง กิโลมะกัง ปิหะกัง ปัปผาสัง, อันตัง อันตะคุณัง อุทะริยัง กะรีสัง, ปิตตัง เสมหัง ปุพโพ โลหิตัง เสโท เมโท, อัสสุ วะสา เขโฬ สิงฆาณิกา ละสิกา มุตตันติ. อิติ อัชฌัตตัง วา กาเย กายานุปัสสี วิหะระติ, พะหิทธา วา กาเย กายานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา กาเย กายานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, วะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ. อัตถิ กาโยติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ ภิกขะเว ภิกขุ กาเย กายานุปัสสี วิหะระติ.',
+                'pali_roman': 'Puna caparaṃ bhikkhave bhikkhu imameva kāyaṃ uddhaṃ pādatalā adho kesamatthakā, tacapariyantaṃ pūrannānappakārassa asucino paccavekkhati. Atthi imasmiṃ kāye kesā lomā nakhā dantā taco, maṃsaṃ nahārū aṭṭhī aṭṭhimiñjaṃ vakkaṃ, hadayaṃ yakanaṃ kilomakaṃ pihakaṃ papphāsaṃ, antaṃ antaguṇaṃ udariyaṃ karīsaṃ, pittaṃ semhaṃ pubbo lohitaṃ sedo medo, assu vasā kheḷo siṅghāṇikā lasikā muttanti. Seyyathāpi bhikkhave ubhatomukhā mūtoḷī pūrā nānāvihitassa dhaññassa. Seyyathīdaṃ. Sālīnaṃ vīhīnaṃ muggānaṃ māsānaṃ tilānaṃ taṇḍulānaṃ. Tamenaṃ cakkhumā puriso muñcitvā paccavekkheyya. Ime sālī, ime vīhī, ime muggā, ime māsā, ime tilā, ime taṇḍulāti. Evameva kho bhikkhave bhikkhu imameva kāyaṃ uddhaṃ pādatalā adho kesamatthakā, tacapariyantaṃ pūrannānappakārassa asucino paccavekkhati. Atthi imasmiṃ kāye kesā lomā nakhā dantā taco, maṃsaṃ nahārū aṭṭhī aṭṭhimiñjaṃ vakkaṃ, hadayaṃ yakanaṃ kilomakaṃ pihakaṃ papphāsaṃ, antaṃ antaguṇaṃ udariyaṃ karīsaṃ, pittaṃ semhaṃ pubbo lohitaṃ sedo medo, assu vasā kheḷo siṅghāṇikā lasikā muttanti. Iti ajjhattaṃ vā kāye kāyānupassī viharati, bahiddhā vā kāye kāyānupassī viharati, ajjhattabahiddhā vā kāye kāyānupassī viharati. Samudayadhammānupassī vā kāyasmiṃ viharati, vayadhammānupassī vā kāyasmiṃ viharati, samudayavayadhammānupassī vā kāyasmiṃ viharati. Atthi kāyoti vā panassa sati paccupaṭṭhitā hoti, yāvadeva ñāṇamattāya patissatimattāya. Anissito ca viharati, na ca kiñci loke upādiyati, evampi bhikkhave bhikkhu kāye kāyānupassī viharati.',
                 'thai': '',
                 'paiboon': '',
                 'english': "And again, monks, a monk reviews this very body, upward from the soles of the feet and downward from the crown of the head, bounded by skin and full of impurity of many kinds: 'In this body there are head hairs, body hairs, nails, teeth, skin; flesh, sinews, bones, bone marrow, kidneys; heart, liver, membrane, spleen, lungs; bowels, mesentery, undigested food, excrement; bile, phlegm, pus, blood, sweat, fat; tears, grease, spittle, mucus, joint fluid, urine.' Just as though there were a sack open at both ends, filled with grain of many kinds — that is to say, hill rice, paddy, mung beans, kidney beans, sesame and husked rice — and a man with eyes to see were to open it and review it: 'These are hill rice, these paddy, these mung beans, these kidney beans, these sesame, these husked rice' — even so a monk reviews this very body, upward from the soles of the feet and downward from the crown of the head, bounded by skin and full of impurity of many kinds, and names the same parts over again. Thus he dwells contemplating the body in the body internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in the body, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there is a body' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating the body in the body.",
@@ -62658,11 +62428,48 @@ CHANTS = [
             {
                 'number': 22,
                 'page': 137,
-                'pali': 'กะถัญจะ ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, ปัญจะสุ นีวะระเณสุ. อิธะ ภิกขะเว ภิกขุ สันตัง วา อัชฌัตตัง กามะฉันทัง อัตถิ เม อัชฌัตตัง กามะฉันโทติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง กามะฉันทัง นัตถิ เม อัชฌัตตัง กามะฉันโทติ ปะชานาติ, ยะถา จะ อะนุปปันนัสสะ กามะฉันทัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ กามะฉันทัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ, ยะถา จะ ปะหีนัสสะ กามะฉันทัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ. สันตัง วา อัชฌัตตัง พ๎ยาปาทัง อัตถิ เม อัชฌัตตัง พ๎ยาปาโทติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง พ๎ยาปาทัง นัตถิ เม อัชฌัตตัง พ๎ยาปาโทติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ พ๎ยาปาทัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ พ๎ยาปาทัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ. ยะถา จะ ปะหีนัสสะ พ๎ยาปาทัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ. สันตัง วา อัชฌัตตัง ถีนะมิทธัง อัตถิ เม อัชฌัตตัง ถีนะมิทธันติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง ถีนะมิทธัง นัตถิ เม อัชฌัตตัง ถีนะมิทธันติ ปะชานาติ, ยะถา จะ อะนุปปันนัสสะ ถีนะมิทธัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ ถีนะมิทธัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ, ยะถา จะ ปะหีนัสสะ ถีนะมิทธัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ. สันตัง วา อัชฌัตตัง อุทธัจจะกุกกุจจัง อัตถิ เม อัชฌัตตัง อุทธัจจะกุกกุจจันติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง อุทธัจจะกุกกุจจัง นัตถิ เม อัชฌัตตัง อุทธัจจะกุกกุจจันติ ปะชานาติ, ยะถา จะ อะนุปปันนัสสะ อุทธัจจะกุกกุจจัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ อุทธัจจะกุกกุจจัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ, ยะถา จะ ปะหีนัสสะ อุทธัจจะกุกกุจจัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ. สันตัง วา อัชฌัตตัง วิจิกิจฉัง อัตถิ เม อัชฌัตตัง วิจิกิจฉาติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง วิจิกิจฉัง นัตถิ เม อัชฌัตตัง วิจิกิจฉาติ ปะชานาติ, ยะถา จะ อะนุปปันนายะ วิจิกิจฉายะ อุปปาโท โหติ, ตัญจะ ปะชานาติ. ยะถา จะ อุปปันนายะ วิจิกิจฉายะ ปะหานัง โหติ, ตัญจะ ปะชานาติ. ยะถา จะ ปะหีนายะ วิจิกิจฉายะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ. อิติ อัชฌัตตัง วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, พะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, วะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ. อัตถิ ธัมมาติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ โข ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, ปัญจะสุ นีวะระเณสุ.',
-                'pali_roman': 'Kathañca bhikkhave bhikkhu dhammesu dhammānupassī viharati, pañcasu nīvaraṇesu. Idha bhikkhave bhikkhu santaṃ vā ajjhattaṃ kāmacchandaṃ atthi me ajjhattaṃ kāmacchandoti pajānāti, asantaṃ vā ajjhattaṃ kāmacchandaṃ natthi me ajjhattaṃ kāmacchandoti pajānāti, yathā ca anuppannassa kāmacchandassa uppādo hoti, tañca pajānāti, yathā ca uppannassa kāmacchandassa pahānaṃ hoti, tañca pajānāti, yathā ca pahīnassa kāmacchandassa āyatiṃ anuppādo hoti, tañca pajānāti. Santaṃ vā ajjhattaṃ byāpādaṃ atthi me ajjhattaṃ byāpādoti pajānāti, asantaṃ vā ajjhattaṃ byāpādaṃ natthi me ajjhattaṃ byāpādoti pajānāti. Yathā ca anuppannassa byāpādassa uppādo hoti, tañca pajānāti, yathā ca uppannassa byāpādassa pahānaṃ hoti, tañca pajānāti. Yathā ca pahīnassa byāpādassa āyatiṃ anuppādo hoti, tañca pajānāti. Santaṃ vā ajjhattaṃ thīnamiddhaṃ atthi me ajjhattaṃ thīnamiddhanti pajānāti, asantaṃ vā ajjhattaṃ thīnamiddhaṃ natthi me ajjhattaṃ thīnamiddhanti pajānāti, yathā ca anuppannassa thīnamiddhassa uppādo hoti, tañca pajānāti, yathā ca uppannassa thīnamiddhassa pahānaṃ hoti, tañca pajānāti, yathā ca pahīnassa thīnamiddhassa āyatiṃ anuppādo hoti, tañca pajānāti. Santaṃ vā ajjhattaṃ uddhaccakukkuccaṃ atthi me ajjhattaṃ uddhaccakukkuccanti pajānāti, asantaṃ vā ajjhattaṃ uddhaccakukkuccaṃ natthi me ajjhattaṃ uddhaccakukkuccanti pajānāti, yathā ca anuppannassa uddhaccakukkuccassa uppādo hoti, tañca pajānāti, yathā ca uppannassa uddhaccakukkuccassa pahānaṃ hoti, tañca pajānāti, yathā ca pahīnassa uddhaccakukkuccassa āyatiṃ anuppādo hoti, tañca pajānāti. Santaṃ vā ajjhattaṃ vicikicchaṃ atthi me ajjhattaṃ vicikicchāti pajānāti, asantaṃ vā ajjhattaṃ vicikicchaṃ natthi me ajjhattaṃ vicikicchāti pajānāti, yathā ca anuppannāya vicikicchāya uppādo hoti, tañca pajānāti. Yathā ca uppannāya vicikicchāya pahānaṃ hoti, tañca pajānāti. Yathā ca pahīnāya vicikicchāya āyatiṃ anuppādo hoti, tañca pajānāti. Iti ajjhattaṃ vā dhammesu dhammānupassī viharati, bahiddhā vā dhammesu dhammānupassī viharati, ajjhattabahiddhā vā dhammesu dhammānupassī viharati. Samudayadhammānupassī vā dhammesu viharati, vayadhammānupassī vā dhammesu viharati, samudayavayadhammānupassī vā dhammesu viharati. Atthi dhammāti vā panassa sati paccupaṭṭhitā hoti, yāvadeva ñāṇamattāya patissatimattāya. Anissito ca viharati, na ca kiñci loke upādiyati, evampi kho bhikkhave bhikkhu dhammesu dhammānupassī viharati, pañcasu nīvaraṇesu.',
+                'pali': 'กะถัญจะ ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, ปัญจะสุ นีวะระเณสุ. อิธะ ภิกขะเว ภิกขุ สันตัง วา อัชฌัตตัง กามะฉันทัง อัตถิ เม อัชฌัตตัง กามะฉันโทติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง กามะฉันทัง นัตถิ เม อัชฌัตตัง กามะฉันโทติ ปะชานาติ, ยะถา จะ อะนุปปันนัสสะ กามะฉันทัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ กามะฉันทัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ, ยะถา จะ ปะหีนัสสะ กามะฉันทัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ. สันตัง วา อัชฌัตตัง พ๎ยาปาทัง อัตถิ เม อัชฌัตตัง พ๎ยาปาโทติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง พ๎ยาปาทัง นัตถิ เม อัชฌัตตัง พ๎ยาปาโทติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ พ๎ยาปาทัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ พ๎ยาปาทัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ. ยะถา จะ ปะหีนัสสะ พ๎ยาปาทัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ.',
+                'pali_roman': 'Kathañca bhikkhave bhikkhu dhammesu dhammānupassī viharati, pañcasu nīvaraṇesu. Idha bhikkhave bhikkhu santaṃ vā ajjhattaṃ kāmacchandaṃ atthi me ajjhattaṃ kāmacchandoti pajānāti, asantaṃ vā ajjhattaṃ kāmacchandaṃ natthi me ajjhattaṃ kāmacchandoti pajānāti, yathā ca anuppannassa kāmacchandassa uppādo hoti, tañca pajānāti, yathā ca uppannassa kāmacchandassa pahānaṃ hoti, tañca pajānāti, yathā ca pahīnassa kāmacchandassa āyatiṃ anuppādo hoti, tañca pajānāti. Santaṃ vā ajjhattaṃ byāpādaṃ atthi me ajjhattaṃ byāpādoti pajānāti, asantaṃ vā ajjhattaṃ byāpādaṃ natthi me ajjhattaṃ byāpādoti pajānāti. Yathā ca anuppannassa byāpādassa uppādo hoti, tañca pajānāti, yathā ca uppannassa byāpādassa pahānaṃ hoti, tañca pajānāti. Yathā ca pahīnassa byāpādassa āyatiṃ anuppādo hoti, tañca pajānāti.',
                 'thai': '',
                 'paiboon': '',
-                'english': "And how, monks, does a monk dwell contemplating mind-objects in mind-objects as regards the five hindrances? Here, monks, a monk, when sensual desire is present in him, knows 'there is sensual desire in me'; when it is absent, knows 'there is no sensual desire in me'; and he knows how unarisen sensual desire comes to arise, how arisen sensual desire is abandoned, and how what has been abandoned does not arise again in future. So too with ill will; so too with sloth and torpor; so too with restlessness and remorse; and so too with doubt — each known as present or absent, and each known in its arising, its abandoning, and its not arising again. Thus he dwells contemplating mind-objects in mind-objects internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in mind-objects, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there are mind-objects' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating mind-objects in mind-objects, as regards the five hindrances.",
+                'english': 'And how, monks, does a monk dwell contemplating mind-objects in mind-objects as regards the five hindrances? Here, monks, a monk, when sensual desire is present in him, knows \'there is sensual desire in me\'; when it is absent, knows \'there is no sensual desire in me\'; and he knows how unarisen sensual desire comes to arise, how arisen sensual desire is abandoned, and how sensual desire once abandoned does not arise again in future. When ill will is present in him, he knows \'there is ill will in me\'; when it is absent, he knows \'there is no ill will in me\'; and he knows how unarisen ill will comes to arise, how arisen ill will is abandoned, and how ill will once abandoned does not arise again in future.',
+            },
+            {
+                'number': 23,
+                'page': 137,
+                'pali': 'สันตัง วา อัชฌัตตัง ถีนะมิทธัง อัตถิ เม อัชฌัตตัง ถีนะมิทธันติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง ถีนะมิทธัง นัตถิ เม อัชฌัตตัง ถีนะมิทธันติ ปะชานาติ, ยะถา จะ อะนุปปันนัสสะ ถีนะมิทธัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ ถีนะมิทธัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ, ยะถา จะ ปะหีนัสสะ ถีนะมิทธัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ.',
+                'pali_roman': 'Santaṃ vā ajjhattaṃ thīnamiddhaṃ atthi me ajjhattaṃ thīnamiddhanti pajānāti, asantaṃ vā ajjhattaṃ thīnamiddhaṃ natthi me ajjhattaṃ thīnamiddhanti pajānāti, yathā ca anuppannassa thīnamiddhassa uppādo hoti, tañca pajānāti, yathā ca uppannassa thīnamiddhassa pahānaṃ hoti, tañca pajānāti, yathā ca pahīnassa thīnamiddhassa āyatiṃ anuppādo hoti, tañca pajānāti.',
+                'thai': '',
+                'paiboon': '',
+                'english': 'When sloth and torpor is present in him, he knows \'there is sloth and torpor in me\'; when it is absent, he knows \'there is no sloth and torpor in me\'; and he knows how unarisen sloth and torpor comes to arise, how arisen sloth and torpor is abandoned, and how sloth and torpor once abandoned does not arise again in future.',
+            },
+            {
+                'number': 24,
+                'page': 138,
+                'pali': 'สันตัง วา อัชฌัตตัง อุทธัจจะกุกกุจจัง อัตถิ เม อัชฌัตตัง อุทธัจจะกุกกุจจันติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง อุทธัจจะกุกกุจจัง นัตถิ เม อัชฌัตตัง อุทธัจจะกุกกุจจันติ ปะชานาติ, ยะถา จะ อะนุปปันนัสสะ อุทธัจจะกุกกุจจัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ อุทธัจจะกุกกุจจัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ, ยะถา จะ ปะหีนัสสะ อุทธัจจะกุกกุจจัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ.',
+                'pali_roman': 'Santaṃ vā ajjhattaṃ uddhaccakukkuccaṃ atthi me ajjhattaṃ uddhaccakukkuccanti pajānāti, asantaṃ vā ajjhattaṃ uddhaccakukkuccaṃ natthi me ajjhattaṃ uddhaccakukkuccanti pajānāti, yathā ca anuppannassa uddhaccakukkuccassa uppādo hoti, tañca pajānāti, yathā ca uppannassa uddhaccakukkuccassa pahānaṃ hoti, tañca pajānāti, yathā ca pahīnassa uddhaccakukkuccassa āyatiṃ anuppādo hoti, tañca pajānāti.',
+                'thai': '',
+                'paiboon': '',
+                'english': 'When restlessness and remorse is present in him, he knows \'there is restlessness and remorse in me\'; when it is absent, he knows \'there is no restlessness and remorse in me\'; and he knows how unarisen restlessness and remorse comes to arise, how arisen restlessness and remorse is abandoned, and how restlessness and remorse once abandoned does not arise again in future.',
+            },
+            {
+                'number': 25,
+                'page': 138,
+                'pali': 'สันตัง วา อัชฌัตตัง วิจิกิจฉัง อัตถิ เม อัชฌัตตัง วิจิกิจฉาติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง วิจิกิจฉัง นัตถิ เม อัชฌัตตัง วิจิกิจฉาติ ปะชานาติ, ยะถา จะ อะนุปปันนายะ วิจิกิจฉายะ อุปปาโท โหติ, ตัญจะ ปะชานาติ. ยะถา จะ อุปปันนายะ วิจิกิจฉายะ ปะหานัง โหติ, ตัญจะ ปะชานาติ. ยะถา จะ ปะหีนายะ วิจิกิจฉายะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ.',
+                'pali_roman': 'Santaṃ vā ajjhattaṃ vicikicchaṃ atthi me ajjhattaṃ vicikicchāti pajānāti, asantaṃ vā ajjhattaṃ vicikicchaṃ natthi me ajjhattaṃ vicikicchāti pajānāti, yathā ca anuppannāya vicikicchāya uppādo hoti, tañca pajānāti. Yathā ca uppannāya vicikicchāya pahānaṃ hoti, tañca pajānāti. Yathā ca pahīnāya vicikicchāya āyatiṃ anuppādo hoti, tañca pajānāti.',
+                'thai': '',
+                'paiboon': '',
+                'english': 'When doubt is present in him, he knows \'there is doubt in me\'; when it is absent, he knows \'there is no doubt in me\'; and he knows how unarisen doubt comes to arise, how arisen doubt is abandoned, and how doubt once abandoned does not arise again in future.',
+            },
+            {
+                'number': 26,
+                'page': 138,
+                'section_end': 'นีวะระณะปัพพัง',
+                'pali': 'อิติ อัชฌัตตัง วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, พะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, วะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ. อัตถิ ธัมมาติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ โข ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, ปัญจะสุ นีวะระเณสุ.',
+                'pali_roman': 'Iti ajjhattaṃ vā dhammesu dhammānupassī viharati, bahiddhā vā dhammesu dhammānupassī viharati, ajjhattabahiddhā vā dhammesu dhammānupassī viharati. Samudayadhammānupassī vā dhammesu viharati, vayadhammānupassī vā dhammesu viharati, samudayavayadhammānupassī vā dhammesu viharati. Atthi dhammāti vā panassa sati paccupaṭṭhitā hoti, yāvadeva ñāṇamattāya patissatimattāya. Anissito ca viharati, na ca kiñci loke upādiyati, evampi kho bhikkhave bhikkhu dhammesu dhammānupassī viharati, pañcasu nīvaraṇesu.',
+                'thai': '',
+                'paiboon': '',
+                'english': 'Thus he dwells contemplating mind-objects in mind-objects internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in mind-objects, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that \'there are mind-objects\' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating mind-objects in mind-objects, as regards the five hindrances.',
             },
             # ‼ CHECK [IMG_0408.PNG]: ‼ THE AGGREGATES ARE SET AS ONE
             #   PARAGRAPH, where the hindrances on page 137 took two. There
@@ -62685,7 +62492,7 @@ CHANTS = [
             #   comma. One line apart, same words, different stop. Read at
             #   2.7x and reproduced both ways.
             {
-                'number': 23,
+                'number': 27,
                 'page': 138,
                 'pali': 'ปุนะ จะปะรัง ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, ปัญจะสุ อุปาทานักขันเธสุ. กะถัญจะ ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ. ปัญจะสุ อุปาทานักขันเธสุ. อิธะ ภิกขะเว ภิกขุ อิติ รูปัง, อิติ รูปัสสะ สะมุทะโย, อิติ รูปัสสะ อัตถังคะโม. อิติ เวทะนา, อิติ เวทะนายะ สะมุทะโย, อิติ เวทะนายะ อัตถังคะโม. อิติ สัญญา, อิติ สัญญายะ สะมุทะโย, อิติ สัญญายะ อัตถังคะโม.',
                 'pali_roman': 'Puna caparaṃ bhikkhave bhikkhu dhammesu dhammānupassī viharati, pañcasu upādānakkhandhesu. Kathañca bhikkhave bhikkhu dhammesu dhammānupassī viharati. Pañcasu upādānakkhandhesu. Idha bhikkhave bhikkhu iti rūpaṃ, iti rūpassa samudayo, iti rūpassa atthaṅgamo. Iti vedanā, iti vedanāya samudayo, iti vedanāya atthaṅgamo. Iti saññā, iti saññāya samudayo, iti saññāya atthaṅgamo.',
@@ -62709,7 +62516,7 @@ CHANTS = [
             #   and NOT as a page block, because verse 24 begins on this same
             #   sheet — the first label since 135 where that is true.
             {
-                'number': 24,
+                'number': 28,
                 'page': 139,
                 'section_end': 'ขันธะปัพพัง.',
                 'pali': 'อิติ สังขารา, อิติ สังขารานัง สะมุทะโย, อิติ สังขารานัง อัตถังคะโม. อิติ วิญญาณัง, อิติ วิญญาณัสสะ สะมุทะโย, อิติ วิญญาณัสสะ อัตถังคะโมติ. อิติ อัชฌัตตัง วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, พะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, วะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ. อัตถิ ธัมมาติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ โข ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, ปัญจะสุ อุปาทานักขันเธสุ.',
@@ -62737,7 +62544,7 @@ CHANTS = [
             #   sheet, and the two subjects still to come will have to be read
             #   the same way rather than assumed.
             {
-                'number': 25,
+                'number': 29,
                 'pali': 'ปุนะ จะปะรัง ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, ฉะสุ อัชฌัตติกะพาหิเรสุ อายะตะเนสุ. กะถัญจะ ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ ฉะสุ อัชฌัตติกะพาหิเรสุ อายะตะเนสุ. อิธะ ภิกขะเว ภิกขุ จักขุญจะ ปะชานาติ, รูเป จะ ปะชานาติ. ยัญจะ ตะทุภะยัง ปะฏิจจะ อุปปัชชะติ สัญโญชะนัง, ตัญจะ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ สัญโญชะนัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ สัญโญชะนัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ, ยะถา จะ ปะหีนัสสะ สัญโญชะนัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ.',
                 'pali_roman': 'Puna caparaṃ bhikkhave bhikkhu dhammesu dhammānupassī viharati, chasu ajjhattikabāhiresu āyatanesu. Kathañca bhikkhave bhikkhu dhammesu dhammānupassī viharati chasu ajjhattikabāhiresu āyatanesu. Idha bhikkhave bhikkhu cakkhuñca pajānāti, rūpe ca pajānāti. Yañca tadubhayaṃ paṭicca uppajjati saññojanaṃ, tañca pajānāti. Yathā ca anuppannassa saññojanassa uppādo hoti, tañca pajānāti, yathā ca uppannassa saññojanassa pahānaṃ hoti, tañca pajānāti, yathā ca pahīnassa saññojanassa āyatiṃ anuppādo hoti, tañca pajānāti.',
                 'thai': '',
@@ -62745,7 +62552,7 @@ CHANTS = [
                 'english': 'And again, monks, a monk dwells contemplating mind-objects in mind-objects as regards the six internal and external sense bases. And how does a monk dwell contemplating mind-objects in mind-objects as regards the six internal and external sense bases? Here, monks, a monk knows the eye, and knows forms, and knows the fetter that arises dependent on them both; and he knows how the unarisen fetter comes to arise, how the arisen fetter is abandoned, and how what has been abandoned does not arise again in future.',
             },
             {
-                'number': 26,
+                'number': 30,
                 'pali': 'โสตัญจะ ปะชานาติ, สัทเท จะ ปะชานาติ. ยัญจะ ตะทุภะยัง ปะฏิจจะ อุปปัชชะติ สัญโญชะนัง, ตัญจะ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ สัญโญชะนัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ สัญโญชะนัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ, ยะถา จะ ปะหีนัสสะ สัญโญชะนัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ.',
                 'pali_roman': 'Sotañca pajānāti, sadde ca pajānāti. Yañca tadubhayaṃ paṭicca uppajjati saññojanaṃ, tañca pajānāti. Yathā ca anuppannassa saññojanassa uppādo hoti, tañca pajānāti, yathā ca uppannassa saññojanassa pahānaṃ hoti, tañca pajānāti, yathā ca pahīnassa saññojanassa āyatiṃ anuppādo hoti, tañca pajānāti.',
                 'thai': '',
@@ -62773,7 +62580,7 @@ CHANTS = [
             #   opens ปะหานัง โหติ,. The verse keeps page 139, and carries
             #   `page: 139` explicitly.
             {
-                'number': 27,
+                'number': 31,
                 'page': 139,
                 'pali': 'ฆานัญจะ ปะชานาติ คันเธ จะ ปะชานาติ, ยัญจะ ตะทุภะยัง ปะฏิจจะ อุปปัชชะติ สัญโญชะนัง, ตัญจะ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ สัญโญชะนัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ. ยะถา จะ อุปปันนัสสะ สัญโญชะนัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ. ยะถา จะ ปะหีนัสสะ สัญโญชะนัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ.',
                 'pali_roman': 'Ghānañca pajānāti gandhe ca pajānāti, yañca tadubhayaṃ paṭicca uppajjati saññojanaṃ, tañca pajānāti. Yathā ca anuppannassa saññojanassa uppādo hoti, tañca pajānāti. Yathā ca uppannassa saññojanassa pahānaṃ hoti, tañca pajānāti. Yathā ca pahīnassa saññojanassa āyatiṃ anuppādo hoti, tañca pajānāti.',
@@ -62788,7 +62595,7 @@ CHANTS = [
             #   assumed, because a formula repeated six times with two words
             #   changing is where a block goes missing without looking wrong.
             {
-                'number': 28,
+                'number': 32,
                 'page': 140,
                 'pali': 'ชิวหัญจะ ปะชานาติ, ระเส จะ ปะชานาติ, ยัญจะ ตะทุภะยัง ปะฏิจจะ อุปปัชชะติ สัญโญชะนัง, ตัญจะ ปะชานาติ, ยะถา จะ อะนุปปันนัสสะ สัญโญชะนัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ. ยะถา จะ อุปปันนัสสะ สัญโญชะนัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ. ยะถา จะ ปะหีนัสสะ สัญโญชะนัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ.',
                 'pali_roman': 'Jivhañca pajānāti, rase ca pajānāti, yañca tadubhayaṃ paṭicca uppajjati saññojanaṃ, tañca pajānāti, yathā ca anuppannassa saññojanassa uppādo hoti, tañca pajānāti. Yathā ca uppannassa saññojanassa pahānaṃ hoti, tañca pajānāti. Yathā ca pahīnassa saññojanassa āyatiṃ anuppādo hoti, tañca pajānāti.',
@@ -62797,7 +62604,7 @@ CHANTS = [
                 'english': 'He knows the tongue, and knows tastes, and knows the fetter that arises dependent on them both; and he knows how the unarisen fetter comes to arise, how the arisen fetter is abandoned, and how what has been abandoned does not arise again in future.',
             },
             {
-                'number': 29,
+                'number': 33,
                 'pali': 'กายัญจะ ปะชานาติ, โผฏฐัพเพ จะ ปะชานาติ, ยัญจะ ตะทุภะยัง ปะฏิจจะ อุปปัชชะติ สัญโญชะนัง, ตัญจะ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ สัญโญชะนัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ. ยะถา จะ อุปปันนัสสะ สัญโญชะนัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ. ยะถา จะ ปะหีนัสสะ สัญโญชะนัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ.',
                 'pali_roman': 'Kāyañca pajānāti, phoṭṭhabbe ca pajānāti, yañca tadubhayaṃ paṭicca uppajjati saññojanaṃ, tañca pajānāti. Yathā ca anuppannassa saññojanassa uppādo hoti, tañca pajānāti. Yathā ca uppannassa saññojanassa pahānaṃ hoti, tañca pajānāti. Yathā ca pahīnassa saññojanassa āyatiṃ anuppādo hoti, tañca pajānāti.',
                 'thai': '',
@@ -62817,7 +62624,7 @@ CHANTS = [
             #   It rides on verse 30 as a `section_end` because that verse is
             #   on this sheet.
             {
-                'number': 30,
+                'number': 34,
                 'section_end': 'อายะตะนะปัพพัง',
                 'pali': 'มะนัญจะ ปะชานาติ, ธัมเม จะ ปะชานาติ, ยัญจะ ตะทุภะยัง ปะฏิจจะ อุปปัชชะติ สัญโญชะนัง, ตัญจะ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ สัญโญชะนัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ. ยะถา จะ อุปปันนัสสะ สัญโญชะนัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ. ยะถา จะ ปะหีนัสสะ สัญโญชะนัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ. อิติ อัชฌัตตัง วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, พะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ. อัชฌัตตะพะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, วะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ. อัตถิ ธัมมาติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ โข ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, ฉะสุ อัชฌัตติกะพาหิเรสุ อายะตะเนสุ.',
                 'pali_roman': 'Manañca pajānāti, dhamme ca pajānāti, yañca tadubhayaṃ paṭicca uppajjati saññojanaṃ, tañca pajānāti. Yathā ca anuppannassa saññojanassa uppādo hoti, tañca pajānāti. Yathā ca uppannassa saññojanassa pahānaṃ hoti, tañca pajānāti. Yathā ca pahīnassa saññojanassa āyatiṃ anuppādo hoti, tañca pajānāti. Iti ajjhattaṃ vā dhammesu dhammānupassī viharati, bahiddhā vā dhammesu dhammānupassī viharati. Ajjhattabahiddhā vā dhammesu dhammānupassī viharati. Samudayadhammānupassī vā dhammesu viharati, vayadhammānupassī vā dhammesu viharati, samudayavayadhammānupassī vā dhammesu viharati. Atthi dhammāti vā panassa sati paccupaṭṭhitā hoti, yāvadeva ñāṇamattāya patissatimattāya. Anissito ca viharati, na ca kiñci loke upādiyati, evampi kho bhikkhave bhikkhu dhammesu dhammānupassī viharati, chasu ajjhattikabāhiresu āyatanesu.',
@@ -62845,7 +62652,7 @@ CHANTS = [
             #   one opens โพชฌังเคสุ. on a line of its own. The verse keeps
             #   page 140 and carries `page: 140` explicitly.
             {
-                'number': 31,
+                'number': 35,
                 'page': 140,
                 'pali': 'ปุนะ จะปะรัง ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, สัตตะสุ โพชฌังเคสุ. กะถัญจะ ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, สัตตะสุ โพชฌังเคสุ.',
                 'pali_roman': 'Puna caparaṃ bhikkhave bhikkhu dhammesu dhammānupassī viharati, sattasu bojjhaṅgesu. Kathañca bhikkhave bhikkhu dhammesu dhammānupassī viharati, sattasu bojjhaṅgesu.',
@@ -62859,7 +62666,7 @@ CHANTS = [
             #   factor block on this sheet closes ปะชานาติ. with a stop.
             #   Reproduced without one.
             {
-                'number': 32,
+                'number': 36,
                 'page': 141,
                 'pali': 'อิธะ ภิกขะเว ภิกขุ สันตัง วา อัชฌัตตัง สะติสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง สะติสัมโพชฌังโคติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง สะติสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง สะติสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ สะติสัมโพชฌังคัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ สะติสัมโพชฌังคัสสะ ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ',
                 'pali_roman': 'Idha bhikkhave bhikkhu santaṃ vā ajjhattaṃ satisambojjhaṅgaṃ atthi me ajjhattaṃ satisambojjhaṅgoti pajānāti, asantaṃ vā ajjhattaṃ satisambojjhaṅgaṃ natthi me ajjhattaṃ satisambojjhaṅgoti pajānāti. Yathā ca anuppannassa satisambojjhaṅgassa uppādo hoti, tañca pajānāti, yathā ca uppannassa satisambojjhaṅgassa bhāvanāpāripūri hoti, tañca pajānāti',
@@ -62876,7 +62683,7 @@ CHANTS = [
             #   clause it answers, which is why it is worth recording rather
             #   than smoothing.
             {
-                'number': 33,
+                'number': 37,
                 'pali': 'สันตัง วา อัชฌัตตัง ธัมมะวิจะยะสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง ธัมมะวิจะยะสัมโพชฌังโคติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง ธัมมะวิจะยะสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง ธัมมะวิจะยะสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ ธัมมะวิจะยะสัมโพชฌังคัสสะ อุปปาโท โหติ. ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ ธัมมะวิจะยะสัมโพชฌังคัสสะ ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ.',
                 'pali_roman': 'Santaṃ vā ajjhattaṃ dhammavicayasambojjhaṅgaṃ atthi me ajjhattaṃ dhammavicayasambojjhaṅgoti pajānāti, asantaṃ vā ajjhattaṃ dhammavicayasambojjhaṅgaṃ natthi me ajjhattaṃ dhammavicayasambojjhaṅgoti pajānāti. Yathā ca anuppannassa dhammavicayasambojjhaṅgassa uppādo hoti. Tañca pajānāti, yathā ca uppannassa dhammavicayasambojjhaṅgassa bhāvanāpāripūri hoti, tañca pajānāti.',
                 'thai': '',
@@ -62889,7 +62696,7 @@ CHANTS = [
             #   all print ปะชานาติ, อะสันตัง. Read at 2.7x, and it is a plain
             #   word space, not a faint mark.
             {
-                'number': 34,
+                'number': 38,
                 'pali': 'สันตัง วา อัชฌัตตัง วิริยะสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง วิริยะสัมโพชฌังโคติ ปะชานาติ อะสันตัง วา อัชฌัตตัง วิริยะสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง วิริยะสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ วิริยะสัมโพชฌังคัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ วิริยะสัมโพชฌังคัสสะ ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ.',
                 'pali_roman': 'Santaṃ vā ajjhattaṃ viriyasambojjhaṅgaṃ atthi me ajjhattaṃ viriyasambojjhaṅgoti pajānāti asantaṃ vā ajjhattaṃ viriyasambojjhaṅgaṃ natthi me ajjhattaṃ viriyasambojjhaṅgoti pajānāti. Yathā ca anuppannassa viriyasambojjhaṅgassa uppādo hoti, tañca pajānāti, yathā ca uppannassa viriyasambojjhaṅgassa bhāvanāpāripūri hoti, tañca pajānāti.',
                 'thai': '',
@@ -62897,7 +62704,7 @@ CHANTS = [
                 'english': 'When the awakening factor of energy is present in him, he knows it is present; when it is absent, he knows it is absent; and he knows how the unarisen awakening factor of energy comes to arise, and how the arisen awakening factor of energy comes to fulfilment by development.',
             },
             {
-                'number': 35,
+                'number': 39,
                 'pali': 'สันตัง วา อัชฌัตตัง ปีติสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง ปีติสัมโพชฌังโคติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง ปีติสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง ปีติสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ ปีติสัมโพชฌังคัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ ปีติสัมโพชฌังคัสสะ ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ.',
                 'pali_roman': 'Santaṃ vā ajjhattaṃ pītisambojjhaṅgaṃ atthi me ajjhattaṃ pītisambojjhaṅgoti pajānāti, asantaṃ vā ajjhattaṃ pītisambojjhaṅgaṃ natthi me ajjhattaṃ pītisambojjhaṅgoti pajānāti. Yathā ca anuppannassa pītisambojjhaṅgassa uppādo hoti, tañca pajānāti, yathā ca uppannassa pītisambojjhaṅgassa bhāvanāpāripūri hoti, tañca pajānāti.',
                 'thai': '',
@@ -62922,7 +62729,7 @@ CHANTS = [
             #   141 and carries `page: 141` explicitly. Its mid-clause full
             #   stop at อุปปาโท โหติ. is preserved from the 141 reading.
             {
-                'number': 36,
+                'number': 40,
                 'page': 141,
                 'pali': 'สันตัง วา อัชฌัตตัง ปัสสัทธิสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง ปัสสัทธิสัมโพชฌังโคติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง ปัสสัทธิสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง ปัสสัทธิสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ ปัสสัทธิสัมโพชฌังคัสสะ อุปปาโท โหติ. ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ ปัสสัทธิสัมโพชฌังคัสสะ ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ.',
                 'pali_roman': 'Santaṃ vā ajjhattaṃ passaddhisambojjhaṅgaṃ atthi me ajjhattaṃ passaddhisambojjhaṅgoti pajānāti, asantaṃ vā ajjhattaṃ passaddhisambojjhaṅgaṃ natthi me ajjhattaṃ passaddhisambojjhaṅgoti pajānāti. Yathā ca anuppannassa passaddhisambojjhaṅgassa uppādo hoti. Tañca pajānāti, yathā ca uppannassa passaddhisambojjhaṅgassa bhāvanāpāripūri hoti, tañca pajānāti.',
@@ -62939,7 +62746,7 @@ CHANTS = [
             #   one word earlier instead. No two of the seven are punctuated
             #   alike.
             {
-                'number': 37,
+                'number': 41,
                 'page': 142,
                 'pali': 'สันตัง วา อัชฌัตตัง สะมาธิสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง สะมาธิสัมโพชฌังโคติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง สะมาธิสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง สะมาธิสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ สะมาธิสัมโพชฌังคัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ. ยะถา จะ อุปปันนัสสะ สะมาธิสัมโพชฌังคัสสะ ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ.',
                 'pali_roman': 'Santaṃ vā ajjhattaṃ samādhisambojjhaṅgaṃ atthi me ajjhattaṃ samādhisambojjhaṅgoti pajānāti, asantaṃ vā ajjhattaṃ samādhisambojjhaṅgaṃ natthi me ajjhattaṃ samādhisambojjhaṅgoti pajānāti. Yathā ca anuppannassa samādhisambojjhaṅgassa uppādo hoti, tañca pajānāti. Yathā ca uppannassa samādhisambojjhaṅgassa bhāvanāpāripūri hoti, tañca pajānāti.',
@@ -62948,7 +62755,7 @@ CHANTS = [
                 'english': 'When the awakening factor of concentration is present in him, he knows it is present; when it is absent, he knows it is absent; and he knows how the unarisen awakening factor of concentration comes to arise, and how the arisen awakening factor of concentration comes to fulfilment by development.',
             },
             {
-                'number': 38,
+                'number': 42,
                 'pali': 'สันตัง วา อัชฌัตตัง อุเปกขาสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง อุเปกขาสัมโพชฌังโคติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง อุเปกขาสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง อุเปกขาสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ อุเปกขาสัมโพชฌังคัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ. ยะถา จะ อุปปันนัสสะ อุเปกขาสัมโพชฌังคัสสะ ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ.',
                 'pali_roman': 'Santaṃ vā ajjhattaṃ upekkhāsambojjhaṅgaṃ atthi me ajjhattaṃ upekkhāsambojjhaṅgoti pajānāti, asantaṃ vā ajjhattaṃ upekkhāsambojjhaṅgaṃ natthi me ajjhattaṃ upekkhāsambojjhaṅgoti pajānāti. Yathā ca anuppannassa upekkhāsambojjhaṅgassa uppādo hoti, tañca pajānāti. Yathā ca uppannassa upekkhāsambojjhaṅgassa bhāvanāpāripūri hoti, tañca pajānāti.',
                 'thai': '',
@@ -62973,7 +62780,7 @@ CHANTS = [
             #   and indented. So it is its own verse and it carries the
             #   closing label. Read off the indentation, not assumed.
             {
-                'number': 39,
+                'number': 43,
                 'section_end': 'โพชฌังคะปัพพัง ปะฐะมะภาณะวาโร.',
                 'pali': 'อิติ อัชฌัตตัง วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, พะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, วะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ. อัตถิ ธัมมาติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ โข ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, สัตตะสุ โพชฌังเคสุ.',
                 'pali_roman': 'Iti ajjhattaṃ vā dhammesu dhammānupassī viharati, bahiddhā vā dhammesu dhammānupassī viharati, ajjhattabahiddhā vā dhammesu dhammānupassī viharati. Samudayadhammānupassī vā dhammesu viharati, vayadhammānupassī vā dhammesu viharati, samudayavayadhammānupassī vā dhammesu viharati. Atthi dhammāti vā panassa sati paccupaṭṭhitā hoti, yāvadeva ñāṇamattāya patissatimattāya. Anissito ca viharati, na ca kiñci loke upādiyati, evampi kho bhikkhave bhikkhu dhammesu dhammānupassī viharati, sattasu bojjhaṅgesu.',
@@ -62988,7 +62795,7 @@ CHANTS = [
             #   different answer to the same repeated join; the truths agree
             #   with the factors.
             {
-                'number': 40,
+                'number': 44,
                 'pali': 'ปุนะ จะปะรัง ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, จะตูสุ อะริยะสัจเจสุ. กะถัญจะ ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, จะตูสุ อะริยะสัจเจสุ. อิธะ ภิกขะเว ภิกขุ อิทัง ทุกขันติ ยะถาภูตัง ปะชานาติ, อะยัง ทุกขะสะมุทะโยติ ยะถาภูตัง ปะชานาติ, อะยัง ทุกขะนิโรโธติ ยะถาภูตัง ปะชานาติ, อะยัง ทุกขะนิโรธะคามินี ปะฏิปะทาติ ยะถาภูตัง ปะชานาติ.',
                 'pali_roman': 'Puna caparaṃ bhikkhave bhikkhu dhammesu dhammānupassī viharati, catūsu ariyasaccesu. Kathañca bhikkhave bhikkhu dhammesu dhammānupassī viharati, catūsu ariyasaccesu. Idha bhikkhave bhikkhu idaṃ dukkhanti yathābhūtaṃ pajānāti, ayaṃ dukkhasamudayoti yathābhūtaṃ pajānāti, ayaṃ dukkhanirodhoti yathābhūtaṃ pajānāti, ayaṃ dukkhanirodhagāminī paṭipadāti yathābhūtaṃ pajānāti.',
                 'thai': '',
@@ -63016,7 +62823,7 @@ CHANTS = [
             #   อัปปิเยหิ […] and this one opens สัมปะโยโค ทุกโข,. The verse
             #   keeps page 142 and carries `page: 142` explicitly.
             {
-                'number': 41,
+                'number': 45,
                 'page': 142,
                 'pali': 'กะตะมัญจะ ภิกขะเว ทุกขัง อะริยะสัจจัง. ชาติปิ ทุกขา, ชะราปิ ทุกขา, มะระณัมปิ ทุกขัง, โสกะปะริเทวะทุกขะโทมะนัสสุปายาสาปิ ทุกขา, อัปปิเยหิ สัมปะโยโค ทุกโข, ปิเยหิ วิปปะโยโค ทุกโข, ยัมปิจฉัง นะ ละภะติ, ตัมปิ ทุกขัง. สังขิตเตนะ ปัญจุปาทานักขันธา ทุกขา.',
                 'pali_roman': 'Katamañca bhikkhave dukkhaṃ ariyasaccaṃ. Jātipi dukkhā, jarāpi dukkhā, maraṇampi dukkhaṃ, sokaparidevadukkhadomanassupāyāsāpi dukkhā, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṃ na labhati, tampi dukkhaṃ. Saṅkhittena pañcupādānakkhandhā dukkhā.',
@@ -63032,7 +62839,7 @@ CHANTS = [
             #   otherwise identical closing formulas — the same shape page
             #   142's ทุกขา/ทุกขัง list raised.
             {
-                'number': 42,
+                'number': 46,
                 'page': 143,
                 'pali': 'กะตะมา จะ ภิกขะเว ชาติ. ยา เตสัง เตสัง สัตตานัง ตัมหิ ตัมหิ สัตตะนิกาเย ชาติ สัญชาติ โอกกันติ, นิพพัตติ อะภินิพพัตติ, ขันธานัง ปาตุภาโว, อายะตะนานัง ปะฏิลาโภ, อะยัง วุจจะติ ภิกขะเว ชาติ.',
                 'pali_roman': 'Katamā ca bhikkhave jāti. Yā tesaṃ tesaṃ sattānaṃ tamhi tamhi sattanikāye jāti sañjāti okkanti, nibbatti abhinibbatti, khandhānaṃ pātubhāvo, āyatanānaṃ paṭilābho, ayaṃ vuccati bhikkhave jāti.',
@@ -63041,7 +62848,7 @@ CHANTS = [
                 'english': 'And what, monks, is birth? The birth of beings into this or that order of beings, their being born, their descent into the womb, their production, their coming forth, the appearing of the aggregates, the obtaining of the sense bases — this, monks, is called birth.',
             },
             {
-                'number': 43,
+                'number': 47,
                 'pali': 'กะตะมา จะ ภิกขะเว ชะรา. ยา เตสัง เตสัง สัตตานัง ตัมหิ ตัมหิ สัตตะนิกาเย ชะรา ชีระณะตา, ขัณฑิจจัง ปาลิจจัง วะลิตะจะตา, อายุโน สังหานิ อินท๎ริยานัง ปะริปาโก, อะยัง วุจจะติ ภิกขะเว ชะรา.',
                 'pali_roman': 'Katamā ca bhikkhave jarā. Yā tesaṃ tesaṃ sattānaṃ tamhi tamhi sattanikāye jarā jīraṇatā, khaṇḍiccaṃ pāliccaṃ valitacatā, āyuno saṅhāni indriyānaṃ paripāko, ayaṃ vuccati bhikkhave jarā.',
                 'thai': '',
@@ -63064,7 +62871,7 @@ CHANTS = [
             #   reproduced; it is the kind of one-letter difference a later
             #   pass would level.
             {
-                'number': 44,
+                'number': 48,
                 'pali': 'กะตะมัญจะ ภิกขะเว มะระณัง. ยา เตสัง เตสัง สัตตานัง ตัมหา ตัมหา สัตตะนิกายา จุติ จะวะนะตา เภโท อันตะระธานัง, มัจจุ มะระณัง กาละกิริยา, ขันธานัง เภโท, กะเพวะรัสสะ นิกเขโป, ชีวิตินท๎ริยัสสะ อุปัจเฉโท, อิทัง วุจจะติ ภิกขะเว มะระณัง.',
                 'pali_roman': 'Katamañca bhikkhave maraṇaṃ. Yā tesaṃ tesaṃ sattānaṃ tamhā tamhā sattanikāyā cuti cavanatā bhedo antaradhānaṃ, maccu maraṇaṃ kālakiriyā, khandhānaṃ bhedo, kapevarassa nikkhepo, jīvitindriyassa upacchedo, idaṃ vuccati bhikkhave maraṇaṃ.',
                 'thai': '',
@@ -63079,7 +62886,7 @@ CHANTS = [
             #   saying — the last four pages have had no two repetitions
             #   alike.
             {
-                'number': 45,
+                'number': 49,
                 'pali': 'กะตะโม จะ ภิกขะเว โสโก. โย โข ภิกขะเว อัญญะตะรัญญะตะเรนะ พ๎ยะสะเนนะ สะมันนาคะตัสสะ อัญญะตะรัญญะตะเรนะ ทุกขะธัมเมนะ ผุฏฐัสสะ โสโก โสจะนา โสจิตัตตัง, อันโตโสโก อันโตปะริโสโก, อะยัง วุจจะติ ภิกขะเว โสโก.',
                 'pali_roman': 'Katamo ca bhikkhave soko. Yo kho bhikkhave aññataraññatarena byasanena samannāgatassa aññataraññatarena dukkhadhammena phuṭṭhassa soko socanā socitattaṃ, antosoko antoparisoko, ayaṃ vuccati bhikkhave soko.',
                 'thai': '',
@@ -63087,7 +62894,7 @@ CHANTS = [
                 'english': 'And what, monks, is sorrow? The sorrow, sorrowing and sorrowfulness of one visited by some misfortune or other, touched by some painful state or other; the inward sorrow, the inward grieving — this, monks, is called sorrow.',
             },
             {
-                'number': 46,
+                'number': 50,
                 'pali': 'กะตะโม จะ ภิกขะเว ปะริเทโว. โย โข ภิกขะเว อัญญะตะรัญญะตะเรนะ พ๎ยะสะเนนะ สะมันนาคะตัสสะ อัญญะตะรัญญะตะเรนะ ทุกขะธัมเมนะ ผุฏฐัสสะ อาเทโว ปะริเทโว, อาเทวะนา ปะริเทวะนา, อาเทวิตัตตัง ปะริเทวิตัตตัง, อะยัง วุจจะติ ภิกขะเว ปะริเทโว.',
                 'pali_roman': 'Katamo ca bhikkhave paridevo. Yo kho bhikkhave aññataraññatarena byasanena samannāgatassa aññataraññatarena dukkhadhammena phuṭṭhassa ādevo paridevo, ādevanā paridevanā, ādevitattaṃ paridevitattaṃ, ayaṃ vuccati bhikkhave paridevo.',
                 'thai': '',
@@ -63102,7 +62909,7 @@ CHANTS = [
             #   ภิกขะเว ทุกขัง, กะตะมัญจะ ภิกขะเว โทมะนัสสัง, — where every
             #   other definition opens after a full stop.
             {
-                'number': 47,
+                'number': 51,
                 'pali': 'กะตะมัญจะ ภิกขะเว ทุกขัง. ยัง โข ภิกขะเว กายิกัง ทุกขัง กายิกัง อะสาตัง, กายะสัมผัสสะชัง ทุกขัง อะสาตัง เวทะยิตัง, อิทัง วุจจะติ ภิกขะเว ทุกขัง, กะตะมัญจะ ภิกขะเว โทมะนัสสัง, ยัง โข ภิกขะเว เจตะสิกัง ทุกขัง, เจตะสิกัง อะสาตัง, เจโตสัมผัสสะชัง ทุกขัง อะสาตัง เวทะยิตัง, อิทัง วุจจะติ ภิกขะเว โทมะนัสสัง.',
                 'pali_roman': 'Katamañca bhikkhave dukkhaṃ. Yaṃ kho bhikkhave kāyikaṃ dukkhaṃ kāyikaṃ asātaṃ, kāyasamphassajaṃ dukkhaṃ asātaṃ vedayitaṃ, idaṃ vuccati bhikkhave dukkhaṃ, katamañca bhikkhave domanassaṃ, yaṃ kho bhikkhave cetasikaṃ dukkhaṃ, cetasikaṃ asātaṃ, cetosamphassajaṃ dukkhaṃ asātaṃ vedayitaṃ, idaṃ vuccati bhikkhave domanassaṃ.',
                 'thai': '',
@@ -63115,7 +62922,7 @@ CHANTS = [
             #   treatment page 138 had. The chant continues — the remaining
             #   three truths are still to come.
             {
-                'number': 48,
+                'number': 52,
                 'pali': 'กะตะโม จะ ภิกขะเว อุปายาโส. โย โข ภิกขะเว อัญญะตะรัญญะตะเรนะ พ๎ยะสะเนนะ สะมันนาคะตัสสะ อัญญะตะรัญญะตะเรนะ ทุกขะธัมเมนะ ผุฏฐัสสะ อายาโส อุปายาโส, อายาสิตัตตัง อุปายาสิตัตตัง, อะยัง วุจจะติ ภิกขะเว อุปายาโส.',
                 'pali_roman': 'Katamo ca bhikkhave upāyāso. Yo kho bhikkhave aññataraññatarena byasanena samannāgatassa aññataraññatarena dukkhadhammena phuṭṭhassa āyāso upāyāso, āyāsitattaṃ upāyāsitattaṃ, ayaṃ vuccati bhikkhave upāyāso.',
                 'thai': '',
@@ -63133,7 +62940,7 @@ CHANTS = [
             #   lists read separately rather than one derived from the other,
             #   and they agree exactly apart from the อะ- prefixes.
             {
-                'number': 49,
+                'number': 53,
                 'page': 144,
                 'pali': 'กะตะโม จะ ภิกขะเว อัปปิเยหิ สัมปะโยโค ทุกโข. อิธะ ภิกขะเว ยัสสะ เต โหนติ, อะนิฏฐา อะกันตา อะมะนาปา, รูปา สัททา คันธา ระสา โผฏฐัพพา, เย วา ปะนัสสะ เต โหนติ อะนัตถะกามา อะหิตะกามา อะผาสุกามา อะโยคักเขมะกามา, ยา เตหิ สังคะติ สะมาคะโม สะโมธานัง มิสสีภาโว, อะยัง วุจจะติ ภิกขะเว อัปปิเยหิ สัมปะโยโค ทุกโข.',
                 'pali_roman': 'Katamo ca bhikkhave appiyehi sampayogo dukkho. Idha bhikkhave yassa te honti, aniṭṭhā akantā amanāpā, rūpā saddā gandhā rasā phoṭṭhabbā, ye vā panassa te honti anatthakāmā ahitakāmā aphāsukāmā ayogakkhemakāmā, yā tehi saṅgati samāgamo samodhānaṃ missībhāvo, ayaṃ vuccati bhikkhave appiyehi sampayogo dukkho.',
@@ -63156,7 +62963,7 @@ CHANTS = [
             #   printing rather than in the sense. Verse 50 also opens ทุกโข,
             #   with a comma where verse 49 opens ทุกโข. with a full stop.
             {
-                'number': 50,
+                'number': 54,
                 'pali': 'กะตะโม จะ ภิกขะเว ปิเยหิ วิปปะโยโค ทุกโข, อิธะ ภิกขะเว ยัสสะ เต โหนติ อิฏฐา กันตา มะนาปา, รูปา สัททา คันธา ระสา โผฏฐัพพา, เย วา ปะนัสสะ เต โหนติ. อัตถะกามา หิตะกามา ผาสุกามา โยคักเขมะกามา, มาตา วา ปิตา วา, ภาตา วา ภะคินี วา, มิตตา วา อะมัจฉา วา ญาติสาโลหิตา วา, ยา เตหิ อะสังคะติ อะสะมาคะโม อะสะโมธานัง อะมิสสีภาโว, อะยัง วุจจะติ ภิกขะเว ปิเยหิ วิปปะโยโค ทุกโข.',
                 'pali_roman': 'Katamo ca bhikkhave piyehi vippayogo dukkho, idha bhikkhave yassa te honti iṭṭhā kantā manāpā, rūpā saddā gandhā rasā phoṭṭhabbā, ye vā panassa te honti. Atthakāmā hitakāmā phāsukāmā yogakkhemakāmā, mātā vā pitā vā, bhātā vā bhaginī vā, mittā vā amacchā vā ñātisālohitā vā, yā tehi asaṅgati asamāgamo asamodhānaṃ amissībhāvo, ayaṃ vuccati bhikkhave piyehi vippayogo dukkho.',
                 'thai': '',
@@ -63171,7 +62978,7 @@ CHANTS = [
             #   its own verse. Read off the indentation on a curved sheet, so
             #   worth confirming.
             {
-                'number': 51,
+                'number': 55,
                 'pali': 'กะตะมัญจะ ภิกขะเว ยัมปิจฉัง นะ ละภะติ ตัมปิ ทุกขัง, ชาติธัมมานัง ภิกขะเว สัตตานัง เอวัง อิจฉา อุปปัชชะติ. อะโห วะตะ มะยัง นะ ชาติธัมมา อัสสามะ, นะ จะ วะตะ โน ชาติ อาคัจเฉยยาติ, นะ โข ปะเนตัง อิจฉายะ ปัตตัพพัง, อิทัมปิ ยัมปิจฉัง นะ ละภะติ, ตัมปิ ทุกขัง.',
                 'pali_roman': 'Katamañca bhikkhave yampicchaṃ na labhati tampi dukkhaṃ, jātidhammānaṃ bhikkhave sattānaṃ evaṃ icchā uppajjati. Aho vata mayaṃ na jātidhammā assāma, na ca vata no jāti āgaccheyyāti, na kho panetaṃ icchāya pattabbaṃ, idampi yampicchaṃ na labhati, tampi dukkhaṃ.',
                 'thai': '',
@@ -63179,7 +62986,7 @@ CHANTS = [
                 'english': "And what, monks, is not getting what one wants being suffering? In beings subject to birth, monks, this wish arises: 'Oh that we were not subject to birth, that birth might not come to us!' But this is not to be got by wishing. This too is not getting what one wants, and that is suffering.",
             },
             {
-                'number': 52,
+                'number': 56,
                 'pali': 'ชะราธัมมานัง ภิกขะเว สัตตานัง เอวัง อิจฉา อุปปัชชะติ. อะโห วะตะ มะยัง นะ ชะราธัมมา อัสสามะ, นะ จะ วะตะ โน ชะรา อาคัจเฉยยาติ, นะ โข ปะเนตัง อิจฉายะ ปัตตัพพัง, อิทัมปิ ยัมปิจฉัง นะ ละภะติ, ตัมปิ ทุกขัง.',
                 'pali_roman': 'Jarādhammānaṃ bhikkhave sattānaṃ evaṃ icchā uppajjati. Aho vata mayaṃ na jarādhammā assāma, na ca vata no jarā āgaccheyyāti, na kho panetaṃ icchāya pattabbaṃ, idampi yampicchaṃ na labhati, tampi dukkhaṃ.',
                 'thai': '',
@@ -63194,7 +63001,7 @@ CHANTS = [
             #   because one differing verb inside five otherwise identical
             #   paragraphs is exactly what a later pass would regularise.
             {
-                'number': 53,
+                'number': 57,
                 'pali': 'พ๎ยาธิธัมมานัง ภิกขะเว สัตตานัง เอวัง อิจฉา อุปปัชชะติ. อะโห วะตะ มะยัง นะ พ๎ยาธิธัมมา อัสสามะ, นะ จะ วะตะ โน พ๎ยาธี อาคัจเฉยยุนติ, นะ โข ปะเนตัง อิจฉายะ ปัตตัพพัง, อิทัมปิ ยัมปิจฉัง นะ ละภะติ, ตัมปิ ทุกขัง.',
                 'pali_roman': 'Byādhidhammānaṃ bhikkhave sattānaṃ evaṃ icchā uppajjati. Aho vata mayaṃ na byādhidhammā assāma, na ca vata no byādhī āgaccheyyunti, na kho panetaṃ icchāya pattabbaṃ, idampi yampicchaṃ na labhati, tampi dukkhaṃ.',
                 'thai': '',
@@ -63202,7 +63009,7 @@ CHANTS = [
                 'english': "In beings subject to sickness, monks, this wish arises: 'Oh that we were not subject to sickness, that sicknesses might not come to us!' But this is not to be got by wishing. This too is not getting what one wants, and that is suffering.",
             },
             {
-                'number': 54,
+                'number': 58,
                 'pali': 'มะระณะธัมมานัง ภิกขะเว สัตตานัง เอวัง อิจฉา อุปปัชชะติ. อะโห วะตะ มะยัง นะ มะระณะธัมมา อัสสามะ, นะ จะ วะตะ โน มะระณัง อาคัจเฉยยาติ, นะ โข ปะเนตัง อิจฉายะ ปัตตัพพัง, อิทัมปิ ยัมปิจฉัง นะ ละภะติ, ตัมปิ ทุกขัง.',
                 'pali_roman': 'Maraṇadhammānaṃ bhikkhave sattānaṃ evaṃ icchā uppajjati. Aho vata mayaṃ na maraṇadhammā assāma, na ca vata no maraṇaṃ āgaccheyyāti, na kho panetaṃ icchāya pattabbaṃ, idampi yampicchaṃ na labhati, tampi dukkhaṃ.',
                 'thai': '',
@@ -63226,7 +63033,7 @@ CHANTS = [
             #   refines the check raised on page 144, which had only the
             #   sickness one to go on.
             {
-                'number': 55,
+                'number': 59,
                 'page': 144,
                 'pali': 'โสกะปะริเทวะทุกขะโทมะนัสสุปายาสะธัมมานัง ภิกขะเว สัตตานัง เอวัง อิจฉา อุปปัชชะติ. อะโห วะตะ มะยัง นะ โสกะปะริเทวะทุกขะโทมะนัสสุปายาสะธัมมา อัสสามะ, นะ จะ วะตะ โน โสกะปะริเทวะทุกขะโทมะนัสสุปายาสา อาคัจเฉยยุนติ, นะ โข ปะเนตัง อิจฉายะ ปัตตัพพัง, อิทัมปิ ยัมปิจฉัง นะ ละภะติ, ตัมปิ ทุกขัง.',
                 'pali_roman': 'Sokaparidevadukkhadomanassupāyāsadhammānaṃ bhikkhave sattānaṃ evaṃ icchā uppajjati. Aho vata mayaṃ na sokaparidevadukkhadomanassupāyāsadhammā assāma, na ca vata no sokaparidevadukkhadomanassupāyāsā āgaccheyyunti, na kho panetaṃ icchāya pattabbaṃ, idampi yampicchaṃ na labhati, tampi dukkhaṃ.',
@@ -63240,7 +63047,7 @@ CHANTS = [
             #   no space between them. The four truths are one subject and
             #   will close with one label when all four are given.
             {
-                'number': 56,
+                'number': 60,
                 'page': 145,
                 'pali': 'กะตะเม จะ ภิกขะเว สังขิตเตนะ ปัญจุปาทานักขันธา ทุกขา. เสยยะถีทัง. รูปูปาทานักขันโธ, เวทะนูปาทานักขันโธ, สัญญูปาทานักขันโธ, สังขารูปาทานักขันโธ, วิญญาณูปาทานักขันโธ. อิเม วุจจันติ ภิกขะเว สังขิตเตนะ ปัญจุปาทานักขันธา ทุกขา, อิทัง วุจจะติ ภิกขะเว ทุกขัง อะริยะสัจจัง.',
                 'pali_roman': 'Katame ca bhikkhave saṅkhittena pañcupādānakkhandhā dukkhā. Seyyathīdaṃ. Rūpupādānakkhandho, vedanupādānakkhandho, saññupādānakkhandho, saṅkhārupādānakkhandho, viññāṇupādānakkhandho. Ime vuccanti bhikkhave saṅkhittena pañcupādānakkhandhā dukkhā, idaṃ vuccati bhikkhave dukkhaṃ ariyasaccaṃ.',
@@ -63262,7 +63069,7 @@ CHANTS = [
             #   ภะวิกา. The typesetter's, so the word is written whole as
             #   โปโนพภะวิกา, per the run-on-passage rule.
             {
-                'number': 57,
+                'number': 61,
                 'pali': 'กะตะมัญจะ ภิกขะเว ทุกขะสะมุทะโย อะริยะสัจจัง, ยายัง ตัณหา โปโนพภะวิกา นันทิราคะสะหะคะตา ตัต๎ระตัต๎ราภินันทินี เสยยะถีทัง. กามะตัณหา, ภะวะตัณหา. วิภะวะตัณหา.',
                 'pali_roman': 'Katamañca bhikkhave dukkhasamudayo ariyasaccaṃ, yāyaṃ taṇhā ponobbhavikā nandirāgasahagatā tatratatrābhinandinī seyyathīdaṃ. Kāmataṇhā, bhavataṇhā. Vibhavataṇhā.',
                 'thai': '',
@@ -63270,7 +63077,7 @@ CHANTS = [
                 'english': 'And what, monks, is the noble truth of the arising of suffering? It is this craving which leads to renewed becoming, accompanied by delight and lust, delighting now here now there — namely, craving for sensual pleasures, craving for becoming, craving for non-becoming.',
             },
             {
-                'number': 58,
+                'number': 62,
                 'pali': 'สา โข ปะเนสา ภิกขะเว ตัณหา กัตถะ อุปปัชชะมานา อุปปัชชะติ, กัตถะ นิวีสะมานา นิวีสะติ. ยัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ. กิญจะ โลเก ปิยะรูปัง สาตะรูปัง.',
                 'pali_roman': 'Sā kho panesā bhikkhave taṇhā kattha uppajjamānā uppajjati, kattha nivīsamānā nivīsati. Yaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati. Kiñca loke piyarūpaṃ sātarūpaṃ.',
                 'thai': '',
@@ -63286,7 +63093,7 @@ CHANTS = [
             #   the rule — the six sense blocks on pages 139-140 were
             #   punctuated six different ways.
             {
-                'number': 59,
+                'number': 63,
                 'pali': 'จักขุง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Cakkhuṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63294,7 +63101,7 @@ CHANTS = [
                 'english': 'The eye in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 60,
+                'number': 64,
                 'pali': 'โสตัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Sotaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63302,7 +63109,7 @@ CHANTS = [
                 'english': 'The ear in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 61,
+                'number': 65,
                 'pali': 'ฆานัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Ghānaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63310,7 +63117,7 @@ CHANTS = [
                 'english': 'The nose in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 62,
+                'number': 66,
                 'pali': 'ชิวหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Jivhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63318,7 +63125,7 @@ CHANTS = [
                 'english': 'The tongue in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 63,
+                'number': 67,
                 'pali': 'กาโย โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Kāyo loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63326,7 +63133,7 @@ CHANTS = [
                 'english': 'The body in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 64,
+                'number': 68,
                 'pali': 'มะโน โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Mano loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63345,7 +63152,7 @@ CHANTS = [
             #   open a new verse rather than complete this one. Third time in
             #   this chant, after pages 138 and 143.
             {
-                'number': 65,
+                'number': 69,
                 'pali': 'รูปา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Rūpā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63386,7 +63193,7 @@ CHANTS = [
             #   anywhere, and the thumb in the left margin covers no text.
             #   Recorded because 'nothing else on the page' is a finding.
             {
-                'number': 66,
+                'number': 70,
                 'page': 146,
                 'pali': 'สัททา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Saddā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
@@ -63395,7 +63202,7 @@ CHANTS = [
                 'english': 'Sounds in the world are dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 67,
+                'number': 71,
                 'pali': 'คันธา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Gandhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63403,7 +63210,7 @@ CHANTS = [
                 'english': 'Odours in the world are dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 68,
+                'number': 72,
                 'pali': 'ระสา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Rasā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63415,7 +63222,7 @@ CHANTS = [
             #   The most involved spelling on the sheet and the one most
             #   likely to be misread at low magnification.
             {
-                'number': 69,
+                'number': 73,
                 'pali': 'โผฏฐัพพา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Phoṭṭhabbā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63429,7 +63236,7 @@ CHANTS = [
             #   head of a paragraph is exactly what a section heading looks
             #   like in this sutta, and reading it as one would lose a verse.
             {
-                'number': 70,
+                'number': 74,
                 'pali': 'ธัมมา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Dhammā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63437,7 +63244,7 @@ CHANTS = [
                 'english': 'Mind-objects in the world are dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 71,
+                'number': 75,
                 'pali': 'จักขุวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Cakkhuviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63445,7 +63252,7 @@ CHANTS = [
                 'english': 'Eye-consciousness in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 72,
+                'number': 76,
                 'pali': 'โสตะวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Sotaviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63457,7 +63264,7 @@ CHANTS = [
             #   are close in this face at page scale and the word appears
             #   nowhere else on the sheet to check it against.
             {
-                'number': 73,
+                'number': 77,
                 'pali': 'ฆานะวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Ghānaviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63465,7 +63272,7 @@ CHANTS = [
                 'english': 'Nose-consciousness in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 74,
+                'number': 78,
                 'pali': 'ชิวหาวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Jivhāviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63473,7 +63280,7 @@ CHANTS = [
                 'english': 'Tongue-consciousness in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 75,
+                'number': 79,
                 'pali': 'กายะวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Kāyaviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63481,7 +63288,7 @@ CHANTS = [
                 'english': 'Body-consciousness in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 76,
+                'number': 80,
                 'pali': 'มะโนวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Manoviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63489,7 +63296,7 @@ CHANTS = [
                 'english': 'Mind-consciousness in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 77,
+                'number': 81,
                 'pali': 'จักขุสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Cakkhusamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63502,7 +63309,7 @@ CHANTS = [
             #   complete this one. Fourth time in this chant, after pages 138,
             #   143 and 145. Expect 147 to carry on with ฆานะสัมผัสโส.
             {
-                'number': 78,
+                'number': 82,
                 'pali': 'โสตะสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Sotasamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63543,7 +63350,7 @@ CHANTS = [
             #   carries no completion row and no […]. Fourth time in this
             #   chant, after pages 139, 144 and 146.
             {
-                'number': 79,
+                'number': 83,
                 'page': 147,
                 'pali': 'ฆานะสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Ghānasamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
@@ -63552,7 +63359,7 @@ CHANTS = [
                 'english': 'Nose-contact in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 80,
+                'number': 84,
                 'pali': 'ชิวหาสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Jivhāsamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63560,7 +63367,7 @@ CHANTS = [
                 'english': 'Tongue-contact in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 81,
+                'number': 85,
                 'pali': 'กายะสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Kāyasamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63573,7 +63380,7 @@ CHANTS = [
             #   the same column position; both read at 2.9x and confirmed
             #   distinct.
             {
-                'number': 82,
+                'number': 86,
                 'pali': 'มะโนสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Manosamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63587,7 +63394,7 @@ CHANTS = [
             #   on all six. The paragraph is still the unit and the tail is
             #   unchanged, so the six are one verse each as before.
             {
-                'number': 83,
+                'number': 87,
                 'pali': 'จักขุสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Cakkhusamphassajā vedanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63601,7 +63408,7 @@ CHANTS = [
             #   like the rest, and recorded because it is visible at page
             #   scale and looks like something.
             {
-                'number': 84,
+                'number': 88,
                 'pali': 'โสตะสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Sotasamphassajā vedanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63609,7 +63416,7 @@ CHANTS = [
                 'english': 'Feeling born of ear-contact in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 85,
+                'number': 89,
                 'pali': 'ฆานะสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Ghānasamphassajā vedanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63617,7 +63424,7 @@ CHANTS = [
                 'english': 'Feeling born of nose-contact in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 86,
+                'number': 90,
                 'pali': 'ชิวหาสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Jivhāsamphassajā vedanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63625,7 +63432,7 @@ CHANTS = [
                 'english': 'Feeling born of tongue-contact in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 87,
+                'number': 91,
                 'pali': 'กายะสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Kāyasamphassajā vedanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63633,7 +63440,7 @@ CHANTS = [
                 'english': 'Feeling born of body-contact in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 88,
+                'number': 92,
                 'pali': 'มะโนสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Manosamphassajā vedanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63641,7 +63448,7 @@ CHANTS = [
                 'english': 'Feeling born of mind-contact in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 89,
+                'number': 93,
                 'pali': 'รูปะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Rūpasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63649,7 +63456,7 @@ CHANTS = [
                 'english': 'Perception of forms in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 90,
+                'number': 94,
                 'pali': 'สัททะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Saddasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63663,7 +63470,7 @@ CHANTS = [
             #   143, 145 and 146. Expect 148 to carry on with ระสะสัญญา, the
             #   perception of tastes.
             {
-                'number': 91,
+                'number': 95,
                 'pali': 'คันธะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Gandhasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63703,7 +63510,7 @@ CHANTS = [
             #   carries no completion row and no […]. Fifth time in this
             #   chant, after pages 139, 144, 146 and 147.
             {
-                'number': 92,
+                'number': 96,
                 'page': 148,
                 'pali': 'ระสะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Rasasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
@@ -63712,7 +63519,7 @@ CHANTS = [
                 'english': 'Perception of tastes in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 93,
+                'number': 97,
                 'pali': 'โผฏฐัพพะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Phoṭṭhabbasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63720,7 +63527,7 @@ CHANTS = [
                 'english': 'Perception of tangibles in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 94,
+                'number': 98,
                 'pali': 'ธัมมะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Dhammasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63728,7 +63535,7 @@ CHANTS = [
                 'english': 'Perception of mind-objects in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 95,
+                'number': 99,
                 'pali': 'รูปะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Rūpasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63736,7 +63543,7 @@ CHANTS = [
                 'english': 'Volition regarding forms in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 96,
+                'number': 100,
                 'pali': 'สัททะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Saddasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63744,7 +63551,7 @@ CHANTS = [
                 'english': 'Volition regarding sounds in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 97,
+                'number': 101,
                 'pali': 'คันธะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Gandhasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63752,7 +63559,7 @@ CHANTS = [
                 'english': 'Volition regarding odours in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 98,
+                'number': 102,
                 'pali': 'ระสะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Rasasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63767,7 +63574,7 @@ CHANTS = [
             #   Read at 2.7x. โผฏฐัพพะ keeps the ฏ and ฐ it has throughout
             #   this chant.
             {
-                'number': 99,
+                'number': 103,
                 'pali': 'โผฏฐัพพะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Phoṭṭhabbasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63775,7 +63582,7 @@ CHANTS = [
                 'english': 'Volition regarding tangibles in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 100,
+                'number': 104,
                 'pali': 'ธัมมะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Dhammasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63790,7 +63597,7 @@ CHANTS = [
             #   reads as a duplication and would be an easy thing for a later
             #   pass to tidy away.
             {
-                'number': 101,
+                'number': 105,
                 'pali': 'รูปะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Rūpataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63798,7 +63605,7 @@ CHANTS = [
                 'english': 'Craving for forms in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 102,
+                'number': 106,
                 'pali': 'สัททะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Saddataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63806,7 +63613,7 @@ CHANTS = [
                 'english': 'Craving for sounds in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 103,
+                'number': 107,
                 'pali': 'คันธะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Gandhataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63820,7 +63627,7 @@ CHANTS = [
             #   remain — โผฏฐัพพะตัณหา and ธัมมะตัณหา — so 149 should close
             #   that set of six and move on.
             {
-                'number': 104,
+                'number': 108,
                 'pali': 'ระสะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Rasataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63860,7 +63667,7 @@ CHANTS = [
             #   carries no completion row and no […]. Sixth time in this
             #   chant, after pages 139, 144, 146, 147 and 148.
             {
-                'number': 105,
+                'number': 109,
                 'page': 149,
                 'pali': 'โผฏฐัพพะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Phoṭṭhabbataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
@@ -63869,7 +63676,7 @@ CHANTS = [
                 'english': 'Craving for tangibles in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 106,
+                'number': 110,
                 'pali': 'ธัมมะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Dhammataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63877,7 +63684,7 @@ CHANTS = [
                 'english': 'Craving for mind-objects in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 107,
+                'number': 111,
                 'pali': 'รูปะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Rūpavitakko loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63885,7 +63692,7 @@ CHANTS = [
                 'english': 'Thought about forms in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 108,
+                'number': 112,
                 'pali': 'สัททะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Saddavitakko loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63893,7 +63700,7 @@ CHANTS = [
                 'english': 'Thought about sounds in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 109,
+                'number': 113,
                 'pali': 'คันธะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Gandhavitakko loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63901,7 +63708,7 @@ CHANTS = [
                 'english': 'Thought about odours in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 110,
+                'number': 114,
                 'pali': 'ระสะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Rasavitakko loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63913,7 +63720,7 @@ CHANTS = [
             #   โผฏฐัพพะ keeps the ฏ and ฐ it has throughout this chant,
             #   matching page 148 and page 140.
             {
-                'number': 111,
+                'number': 115,
                 'pali': 'โผฏฐัพพะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Phoṭṭhabbavitakko loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63921,7 +63728,7 @@ CHANTS = [
                 'english': 'Thought about tangibles in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 112,
+                'number': 116,
                 'pali': 'ธัมมะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Dhammavitakko loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63938,7 +63745,7 @@ CHANTS = [
             #   ธัมมะวิจาโร, and then the closing formula of the second noble
             #   truth.
             {
-                'number': 113,
+                'number': 117,
                 'pali': 'รูปะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Rūpavicāro loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63946,7 +63753,7 @@ CHANTS = [
                 'english': 'Examination of forms in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 114,
+                'number': 118,
                 'pali': 'สัททะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Saddavicāro loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63954,7 +63761,7 @@ CHANTS = [
                 'english': 'Examination of sounds in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 115,
+                'number': 119,
                 'pali': 'คันธะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Gandhavicāro loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63962,7 +63769,7 @@ CHANTS = [
                 'english': 'Examination of odours in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
             {
-                'number': 116,
+                'number': 120,
                 'pali': 'ระสะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Rasavicāro loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63976,7 +63783,7 @@ CHANTS = [
             #   remains, ธัมมะวิจาโร, so 150 should close the whole survey and
             #   move on to what follows the second noble truth.
             {
-                'number': 117,
+                'number': 121,
                 'pali': 'โผฏฐัพพะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Phoṭṭhabbavicāro loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
                 'thai': '',
@@ -63998,7 +63805,7 @@ CHANTS = [
             #   the sixty-item survey of the second truth: ten sets of six,
             #   begun at verse 59 on page 145 and ending here.
             {
-                'number': 118,
+                'number': 122,
                 'page': 150,
                 'pali': 'ธัมมะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
                 'pali_roman': 'Dhammavicāro loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.',
@@ -64014,7 +63821,7 @@ CHANTS = [
             #   extra space marks the boundary between the truths anywhere on
             #   this sheet.
             {
-                'number': 119,
+                'number': 123,
                 'pali': 'อิทัง วุจจะติ ภิกขะเว ทุกขะสะมุทะโย อะริยะสัจจัง.',
                 'pali_roman': 'Idaṃ vuccati bhikkhave dukkhasamudayo ariyasaccaṃ.',
                 'thai': '',
@@ -64054,7 +63861,7 @@ CHANTS = [
             #   recorded because the word appears roughly sixty more times
             #   before the third truth is done.
             {
-                'number': 120,
+                'number': 124,
                 'pali': 'กะตะมัญจะ ภิกขะเว ทุกขะนิโรโธ อะริยะสัจจัง. โย ตัสสาเยวะ ตัณหายะ อะเสสะวิราคะนิโรโธ จาโค ปะฏินิสสัคโค มุตติ อะนาละโย. สา โข ปะเนสา ภิกขะเว ตัณหา กัตถะ ปะหิยยะมานา ปะหิยยะติ, กัตถะ นิรุชฌะมานา นิรุชฌะติ, ยัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ กิญจะ โลเก ปิยะรูปัง สาตะรูปัง.',
                 'pali_roman': 'Katamañca bhikkhave dukkhanirodho ariyasaccaṃ. Yo tassāyeva taṇhāya asesavirāganirodho cāgo paṭinissaggo mutti anālayo. Sā kho panesā bhikkhave taṇhā kattha pahiyyamānā pahiyyati, kattha nirujjhamānā nirujjhati, yaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati kiñca loke piyarūpaṃ sātarūpaṃ.',
                 'thai': '',
@@ -64062,7 +63869,7 @@ CHANTS = [
                 'english': 'And what, monks, is the noble truth of the cessation of suffering? It is the remainderless fading away and cessation of that same craving, the giving up of it, the letting go of it, freedom from it, non-reliance upon it. And where, monks, is this craving abandoned when it is abandoned, and where does it cease when it ceases? Wherever in the world there is what is dear and agreeable, there this craving is abandoned when it is abandoned, and there it ceases when it ceases. And what in the world is dear and agreeable?',
             },
             {
-                'number': 121,
+                'number': 125,
                 'pali': 'จักขุง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Cakkhuṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64070,7 +63877,7 @@ CHANTS = [
                 'english': 'The eye in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 122,
+                'number': 126,
                 'pali': 'โสตัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Sotaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64078,7 +63885,7 @@ CHANTS = [
                 'english': 'The ear in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 123,
+                'number': 127,
                 'pali': 'ฆานัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Ghānaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64086,7 +63893,7 @@ CHANTS = [
                 'english': 'The nose in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 124,
+                'number': 128,
                 'pali': 'ชิวหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Jivhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64101,7 +63908,7 @@ CHANTS = [
             #   the words and punctuation are identical to the rest. Read at
             #   2.5x.
             {
-                'number': 125,
+                'number': 129,
                 'pali': 'กาโย โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Kāyo loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64109,7 +63916,7 @@ CHANTS = [
                 'english': 'The body in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 126,
+                'number': 130,
                 'pali': 'มะโน โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Mano loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64117,7 +63924,7 @@ CHANTS = [
                 'english': 'The mind in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 127,
+                'number': 131,
                 'pali': 'รูปา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Rūpā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64125,7 +63932,7 @@ CHANTS = [
                 'english': 'Forms in the world are dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 128,
+                'number': 132,
                 'pali': 'สัททา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Saddā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64139,7 +63946,7 @@ CHANTS = [
             #   in, so 151 should carry on with ระสา, the fourth external
             #   base.
             {
-                'number': 129,
+                'number': 133,
                 'pali': 'คันธา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Gandhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64173,7 +63980,7 @@ CHANTS = [
             #   finishing one, and the batch carries no completion row and no
             #   […]. Eighth time in this chant.
             {
-                'number': 130,
+                'number': 134,
                 'page': 151,
                 'pali': 'ระสา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Rasā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
@@ -64182,7 +63989,7 @@ CHANTS = [
                 'english': 'Tastes in the world are dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 131,
+                'number': 135,
                 'pali': 'โผฏฐัพพา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Phoṭṭhabbā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64190,7 +63997,7 @@ CHANTS = [
                 'english': 'Tangibles in the world are dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 132,
+                'number': 136,
                 'pali': 'ธัมมา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Dhammā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64198,7 +64005,7 @@ CHANTS = [
                 'english': 'Mind-objects in the world are dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 133,
+                'number': 137,
                 'pali': 'จักขุวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Cakkhuviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64206,7 +64013,7 @@ CHANTS = [
                 'english': 'Eye-consciousness in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 134,
+                'number': 138,
                 'pali': 'โสตะวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Sotaviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64214,7 +64021,7 @@ CHANTS = [
                 'english': 'Ear-consciousness in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 135,
+                'number': 139,
                 'pali': 'ฆานะวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Ghānaviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64228,7 +64035,7 @@ CHANTS = [
             #   like the rest, and recorded because it is visible at page
             #   scale.
             {
-                'number': 136,
+                'number': 140,
                 'pali': 'ชิวหาวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Jivhāviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64236,7 +64043,7 @@ CHANTS = [
                 'english': 'Tongue-consciousness in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 137,
+                'number': 141,
                 'pali': 'กายะวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Kāyaviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64256,7 +64063,7 @@ CHANTS = [
             #   the same position in the first run of this survey, which ends
             #   with a full stop — so the two runs disagree here.
             {
-                'number': 138,
+                'number': 142,
                 'pali': 'มะโนวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ,',
                 'pali_roman': 'Manoviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati,',
                 'thai': '',
@@ -64264,7 +64071,7 @@ CHANTS = [
                 'english': 'Mind-consciousness in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 139,
+                'number': 143,
                 'pali': 'จักขุสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Cakkhusamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64272,7 +64079,7 @@ CHANTS = [
                 'english': 'Eye-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 140,
+                'number': 144,
                 'pali': 'โสตะสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Sotasamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64280,7 +64087,7 @@ CHANTS = [
                 'english': 'Ear-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 141,
+                'number': 145,
                 'pali': 'ฆานะสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Ghānasamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64294,7 +64101,7 @@ CHANTS = [
             #   มะโนสัมผัสโส — so 152 should close that set and move on to the
             #   feelings.
             {
-                'number': 142,
+                'number': 146,
                 'pali': 'ชิวหาสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Jivhāsamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64330,7 +64137,7 @@ CHANTS = [
             #   finishing one, and the batch carries no completion row and no
             #   […]. Ninth time in this chant.
             {
-                'number': 143,
+                'number': 147,
                 'page': 152,
                 'pali': 'กายะสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Kāyasamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
@@ -64339,7 +64146,7 @@ CHANTS = [
                 'english': 'Body-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 144,
+                'number': 148,
                 'pali': 'มะโนสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Manosamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64353,7 +64160,7 @@ CHANTS = [
             #   on all six, the same reading page 147 made of the same six
             #   paragraphs in the first run.
             {
-                'number': 145,
+                'number': 149,
                 'pali': 'จักขุสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Cakkhusamphassajā vedanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64361,7 +64168,7 @@ CHANTS = [
                 'english': 'Feeling born of eye-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 146,
+                'number': 150,
                 'pali': 'โสตะสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Sotasamphassajā vedanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64369,7 +64176,7 @@ CHANTS = [
                 'english': 'Feeling born of ear-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 147,
+                'number': 151,
                 'pali': 'ฆานะสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Ghānasamphassajā vedanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64377,7 +64184,7 @@ CHANTS = [
                 'english': 'Feeling born of nose-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 148,
+                'number': 152,
                 'pali': 'ชิวหาสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Jivhāsamphassajā vedanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64385,7 +64192,7 @@ CHANTS = [
                 'english': 'Feeling born of tongue-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 149,
+                'number': 153,
                 'pali': 'กายะสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Kāyasamphassajā vedanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64393,7 +64200,7 @@ CHANTS = [
                 'english': 'Feeling born of body-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 150,
+                'number': 154,
                 'pali': 'มะโนสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Manosamphassajā vedanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64401,7 +64208,7 @@ CHANTS = [
                 'english': 'Feeling born of mind-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 151,
+                'number': 155,
                 'pali': 'รูปะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Rūpasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64409,7 +64216,7 @@ CHANTS = [
                 'english': 'Perception of forms in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 152,
+                'number': 156,
                 'pali': 'สัททะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Saddasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64417,7 +64224,7 @@ CHANTS = [
                 'english': 'Perception of sounds in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 153,
+                'number': 157,
                 'pali': 'คันธะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Gandhasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64425,7 +64232,7 @@ CHANTS = [
                 'english': 'Perception of odours in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 154,
+                'number': 158,
                 'pali': 'ระสะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Rasasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64438,7 +64245,7 @@ CHANTS = [
             #   in this chant. One perception remains, ธัมมะสัญญา, so 153
             #   should close that set and move on to the volitions.
             {
-                'number': 155,
+                'number': 159,
                 'pali': 'โผฏฐัพพะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Phoṭṭhabbasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64473,7 +64280,7 @@ CHANTS = [
             #   finishing one, and the batch carries no completion row and no
             #   […]. Tenth time in this chant.
             {
-                'number': 156,
+                'number': 160,
                 'page': 153,
                 'pali': 'ธัมมะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Dhammasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
@@ -64482,7 +64289,7 @@ CHANTS = [
                 'english': 'Perception of mind-objects in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 157,
+                'number': 161,
                 'pali': 'รูปะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Rūpasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64490,7 +64297,7 @@ CHANTS = [
                 'english': 'Volition regarding forms in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 158,
+                'number': 162,
                 'pali': 'สัททะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Saddasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64498,7 +64305,7 @@ CHANTS = [
                 'english': 'Volition regarding sounds in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 159,
+                'number': 163,
                 'pali': 'คันธะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Gandhasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64506,7 +64313,7 @@ CHANTS = [
                 'english': 'Volition regarding odours in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 160,
+                'number': 164,
                 'pali': 'ระสะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Rasasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64520,7 +64327,7 @@ CHANTS = [
             #   words and their order are identical to the other twelve. The
             #   same thing happened to the same word at verse 99 on page 148.
             {
-                'number': 161,
+                'number': 165,
                 'pali': 'โผฏฐัพพะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Phoṭṭhabbasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64528,7 +64335,7 @@ CHANTS = [
                 'english': 'Volition regarding tangibles in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 162,
+                'number': 166,
                 'pali': 'ธัมมะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Dhammasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64542,7 +64349,7 @@ CHANTS = [
             #   The same construction was flagged at verse 101 on page 148 in
             #   the first run; it reads as a doubled word and is not one.
             {
-                'number': 163,
+                'number': 167,
                 'pali': 'รูปะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Rūpataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64550,7 +64357,7 @@ CHANTS = [
                 'english': 'Craving for forms in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 164,
+                'number': 168,
                 'pali': 'สัททะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Saddataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64558,7 +64365,7 @@ CHANTS = [
                 'english': 'Craving for sounds in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 165,
+                'number': 169,
                 'pali': 'คันธะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Gandhataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64566,7 +64373,7 @@ CHANTS = [
                 'english': 'Craving for odours in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 166,
+                'number': 170,
                 'pali': 'ระสะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Rasataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64574,7 +64381,7 @@ CHANTS = [
                 'english': 'Craving for tastes in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 167,
+                'number': 171,
                 'pali': 'โผฏฐัพพะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Phoṭṭhabbataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64588,7 +64395,7 @@ CHANTS = [
             #   the six thoughts and the six examinations, twelve items — so
             #   154 should carry them and then close the third truth.
             {
-                'number': 168,
+                'number': 172,
                 'pali': 'ธัมมะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Dhammataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64623,7 +64430,7 @@ CHANTS = [
             #   paper below the cut line. A hand grips the left edge, outside
             #   the text block.
             {
-                'number': 169,
+                'number': 173,
                 'page': 154,
                 'pali': 'รูปะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Rūpavitakko loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
@@ -64632,7 +64439,7 @@ CHANTS = [
                 'english': 'Thought about forms in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 170,
+                'number': 174,
                 'pali': 'สัททะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Saddavitakko loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64640,7 +64447,7 @@ CHANTS = [
                 'english': 'Thought about sounds in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 171,
+                'number': 175,
                 'pali': 'คันธะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Gandhavitakko loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64648,7 +64455,7 @@ CHANTS = [
                 'english': 'Thought about odours in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 172,
+                'number': 176,
                 'pali': 'ระสะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Rasavitakko loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64659,7 +64466,7 @@ CHANTS = [
             #   the two longest terms on the sheet and both were read at 2.7x.
             #   โผฏฐัพพะ keeps the ฏ and ฐ it has throughout this chant.
             {
-                'number': 173,
+                'number': 177,
                 'pali': 'โผฏฐัพพะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Phoṭṭhabbavitakko loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64667,7 +64474,7 @@ CHANTS = [
                 'english': 'Thought about tangibles in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 174,
+                'number': 178,
                 'pali': 'ธัมมะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Dhammavitakko loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64675,7 +64482,7 @@ CHANTS = [
                 'english': 'Thought about mind-objects in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 175,
+                'number': 179,
                 'pali': 'รูปะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Rūpavicāro loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64683,7 +64490,7 @@ CHANTS = [
                 'english': 'Examination of forms in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 176,
+                'number': 180,
                 'pali': 'สัททะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Saddavicāro loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64691,7 +64498,7 @@ CHANTS = [
                 'english': 'Examination of sounds in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 177,
+                'number': 181,
                 'pali': 'คันธะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Gandhavicāro loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64699,7 +64506,7 @@ CHANTS = [
                 'english': 'Examination of odours in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 178,
+                'number': 182,
                 'pali': 'ระสะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Rasavicāro loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64707,7 +64514,7 @@ CHANTS = [
                 'english': 'Examination of tastes in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 179,
+                'number': 183,
                 'pali': 'โผฏฐัพพะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Phoṭṭhabbavicāro loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64715,7 +64522,7 @@ CHANTS = [
                 'english': 'Examination of tangibles in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
             {
-                'number': 180,
+                'number': 184,
                 'pali': 'ธัมมะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
                 'pali_roman': 'Dhammavicāro loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.',
                 'thai': '',
@@ -64729,7 +64536,7 @@ CHANTS = [
             #   after จัง and no mark at all, read at 3.4x. Same formula, one
             #   truth apart, punctuated differently. Reproduced as printed.
             {
-                'number': 181,
+                'number': 185,
                 'pali': 'อิทัง วุจจะติ ภิกขะเว ทุกขะนิโรโธ อะริยะสัจจัง',
                 'pali_roman': 'Idaṃ vuccati bhikkhave dukkhanirodho ariyasaccaṃ',
                 'thai': '',
@@ -64776,7 +64583,7 @@ CHANTS = [
             #   the commentaries use, which would group 2-3-3 the other way
             #   round, so it is recorded rather than explained.
             {
-                'number': 182,
+                'number': 186,
                 'pali': 'กะตะมัญจะ ภิกขะเว ทุกขะนิโรธะคามินี ปะฏิปะทา อะริยะสัจจัง. อะยะเมวะ อะริโย อัฏฐังคิโก มัคโค. เสยยะถีทัง. สัมมาทิฏฐิ สัมมาสังกัปโป, สัมมาวาจา สัมมากัมมันโต สัมมาอาชีโว, สัมมาวายาโม สัมมาสะติ สัมมาสะมาธิ.',
                 'pali_roman': 'Katamañca bhikkhave dukkhanirodhagāminī paṭipadā ariyasaccaṃ. Ayameva ariyo aṭṭhaṅgiko maggo. Seyyathīdaṃ. Sammādiṭṭhi sammāsaṅkappo, sammāvācā sammākammanto sammāājīvo, sammāvāyāmo sammāsati sammāsamādhi.',
                 'thai': '',
@@ -64784,7 +64591,7 @@ CHANTS = [
                 'english': 'And what, monks, is the noble truth of the way leading to the cessation of suffering? It is this very noble eightfold path. That is to say: right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness, right concentration.',
             },
             {
-                'number': 183,
+                'number': 187,
                 'page': 155,
                 'pali': 'กะตะมา จะ ภิกขะเว สัมมาทิฏฐิ. ยัง โข ภิกขะเว ทุกเข ญาณัง, ทุกขะสะมุทะเย ญาณัง, ทุกขะนิโรเธ ญาณัง, ทุกขะนิโรธะคามินิยา ปะฏิปะทายะ ญาณัง, อะยัง วุจจะติ ภิกขะเว สัมมาทิฏฐิ.',
                 'pali_roman': 'Katamā ca bhikkhave sammādiṭṭhi. Yaṃ kho bhikkhave dukkhe ñāṇaṃ, dukkhasamudaye ñāṇaṃ, dukkhanirodhe ñāṇaṃ, dukkhanirodhagāminiyā paṭipadāya ñāṇaṃ, ayaṃ vuccati bhikkhave sammādiṭṭhi.',
@@ -64806,7 +64613,7 @@ CHANTS = [
             #   yamakkan ๎ and written อัพ๎ยาปาทะ, per the convention settled
             #   across the whole book. Romanised abyāpāda-.
             {
-                'number': 184,
+                'number': 188,
                 'pali': 'กะตะโม จะ ภิกขะเว สัมมาสังกัปโป เนกขัมมะสังกัปโป อัพ๎ยาปาทะสังกัปโป อะวิหิงสาสังกัปโป, อะยัง วุจจะติ ภิกขะเว สัมมาสังกัปโป.',
                 'pali_roman': 'Katamo ca bhikkhave sammāsaṅkappo nekkhammasaṅkappo abyāpādasaṅkappo avihiṃsāsaṅkappo, ayaṃ vuccati bhikkhave sammāsaṅkappo.',
                 'thai': '',
@@ -64814,7 +64621,7 @@ CHANTS = [
                 'english': 'And what, monks, is right intention? The intention of renunciation, the intention of non-ill-will, the intention of harmlessness — this, monks, is called right intention.',
             },
             {
-                'number': 185,
+                'number': 189,
                 'pali': 'กะตะมา จะ ภิกขะเว สัมมาวาจา. มุสาวาทา เวระมะณี, ปิสุณายะ วาจายะ เวระมะณี, ผะรุสายะ วาจายะ เวระมะณี, สัมผัปปะลาปา เวระมะณี, อะยัง วุจจะติ ภิกขะเว สัมมาวาจา.',
                 'pali_roman': 'Katamā ca bhikkhave sammāvācā. Musāvādā veramaṇī, pisuṇāya vācāya veramaṇī, pharusāya vācāya veramaṇī, samphappalāpā veramaṇī, ayaṃ vuccati bhikkhave sammāvācā.',
                 'thai': '',
@@ -64830,7 +64637,7 @@ CHANTS = [
             #   Reproduced as printed and recorded because the two look like
             #   an inconsistency and are two genuine formulations.
             {
-                'number': 186,
+                'number': 190,
                 'pali': 'กะตะโม จะ ภิกขะเว สัมมากัมมันโต. ปาณาติปาตา เวระมะณี, อะทินนาทานา เวระมะณี, กาเมสุ มิจฉาจารา เวระมะณี, อะยัง วุจจะติ ภิกขะเว สัมมากัมมันโต.',
                 'pali_roman': 'Katamo ca bhikkhave sammākammanto. Pāṇātipātā veramaṇī, adinnādānā veramaṇī, kāmesu micchācārā veramaṇī, ayaṃ vuccati bhikkhave sammākammanto.',
                 'thai': '',
@@ -64838,7 +64645,7 @@ CHANTS = [
                 'english': 'And what, monks, is right action? Refraining from killing living beings, refraining from taking what is not given, refraining from sexual misconduct — this, monks, is called right action.',
             },
             {
-                'number': 187,
+                'number': 191,
                 'pali': 'กะตะโม จะ ภิกขะเว สัมมาอาชีโว. อิธะ ภิกขะเว อะริยะสาวะโก มิจฉาอาชีวัง ปะหายะ, สัมมาอาชีเวนะ ชีวิกัง กัปเปติ, อะยัง วุจจะติ ภิกขะเว สัมมาอาชีโว.',
                 'pali_roman': 'Katamo ca bhikkhave sammāājīvo. Idha bhikkhave ariyasāvako micchāājīvaṃ pahāya, sammāājīvena jīvikaṃ kappeti, ayaṃ vuccati bhikkhave sammāājīvo.',
                 'thai': '',
@@ -64854,7 +64661,7 @@ CHANTS = [
             #   ภิยโยภาวายะ เวปุลลายะ ภาวะนายะ ปาริปูริยา — where the other
             #   three take one, which is correct and not a run-on.
             {
-                'number': 188,
+                'number': 192,
                 'pali': 'กะตะโม จะ ภิกขะเว สัมมาวายาโม. อิธะ ภิกขะเว ภิกขุ อะนุปปันนานัง ปาปะกานัง อะกุสะลานัง ธัมมานัง อะนุปปาทายะ, ฉันทัง ชะเนติ วายะมะติ วิริยัง อาระภะติ จิตตัง ปัคคัณหาติ ปะทะหะติ. อุปปันนานัง ปาปะกานัง อะกุสะลานัง ธัมมานัง ปะหานายะ, ฉันทัง ชะเนติ วายะมะติ วิริยัง อาระภะติ จิตตัง ปัคคัณหาติ ปะทะหะติ. อะนุปปันนานัง กุสะลานัง ธัมมานัง อุปปาทายะ, ฉันทัง ชะเนติ วายะมะติ วิริยัง อาระภะติ จิตตัง ปัคคัณหาติ ปะทะหะติ. อุปปันนานัง กุสะลานัง ธัมมานัง ฐิติยา อะสัมโมสายะ ภิยโยภาวายะ เวปุลลายะ ภาวะนายะ ปาริปูริยา, ฉันทัง ชะเนติ วายะมะติ วิริยัง อาระภะติ จิตตัง ปัคคัณหาติ ปะทะหะติ. อะยัง วุจจะติ ภิกขะเว สัมมาวายาโม.',
                 'pali_roman': 'Katamo ca bhikkhave sammāvāyāmo. Idha bhikkhave bhikkhu anuppannānaṃ pāpakānaṃ akusalānaṃ dhammānaṃ anuppādāya, chandaṃ janeti vāyamati viriyaṃ ārabhati cittaṃ paggaṇhāti padahati. Uppannānaṃ pāpakānaṃ akusalānaṃ dhammānaṃ pahānāya, chandaṃ janeti vāyamati viriyaṃ ārabhati cittaṃ paggaṇhāti padahati. Anuppannānaṃ kusalānaṃ dhammānaṃ uppādāya, chandaṃ janeti vāyamati viriyaṃ ārabhati cittaṃ paggaṇhāti padahati. Uppannānaṃ kusalānaṃ dhammānaṃ ṭhitiyā asammosāya bhiyyobhāvāya vepullāya bhāvanāya pāripūriyā, chandaṃ janeti vāyamati viriyaṃ ārabhati cittaṃ paggaṇhāti padahati. Ayaṃ vuccati bhikkhave sammāvāyāmo.',
                 'thai': '',
@@ -64907,7 +64714,7 @@ CHANTS = [
             #   all take one. Read at 3.0x. Three commas and one bare join, in
             #   one sentence.
             {
-                'number': 189,
+                'number': 193,
                 'pali': 'กะตะมา จะ ภิกขะเว สัมมาสะติ. อิธะ ภิกขะเว ภิกขุ กาเย กายานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง เวทะนาสุ เวทะนานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง, จิตเต จิตตานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง, ธัมเมสุ ธัมมานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง, อะยัง วุจจะติ ภิกขะเว สัมมาสะติ.',
                 'pali_roman': 'Katamā ca bhikkhave sammāsati. Idha bhikkhave bhikkhu kāye kāyānupassī viharati, ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ vedanāsu vedanānupassī viharati, ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ, citte cittānupassī viharati, ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ, dhammesu dhammānupassī viharati, ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ, ayaṃ vuccati bhikkhave sammāsati.',
                 'thai': '',
@@ -64930,7 +64737,7 @@ CHANTS = [
             #   rather than silently split, per the rule that the printed form
             #   wins over the standard one.
             {
-                'number': 190,
+                'number': 194,
                 'page': 156,
                 'pali': 'กะตะโม จะ ภิกขะเว สัมมาสะมาธิ, อิธะ ภิกขะเว ภิกขุ วิวิจเจวะ กาเมหิ วิวิจจะ อะกุสะเลหิ ธัมเมหิ, สะวิตักกัง สะวิจารัง วิเวกะชัมปีติสุขัง ปะฐะมัง ฌานัง อุปะสัมปัชชะ วิหะระติ. วิตักกะวิจารานัง วูปะสะมา, อัชฌัตตัง สัมปะสาทะนัง เจตะโส เอโกทิภาวัง อะวิตักกัง อะวิจารัง, สะมาธิชัมปีติสุขัง ทุติยัง ฌานัง อุปะสัมปัชชะ วิหะระติ. ปีติยา จะ วิราคา, อุเปกขะโก จะ วิหะระติ, สะโต จะ สัมปะชาโน สุขัญจะ กาเยนะ ปะฏิสังเวเทติ, ยันตัง อะริยา อาจิกขันติ อุเปกขะโก สะติมา สุขะวิหารีติ, ตะติยัง ฌานัง อุปะสัมปัชชะ วิหะระติ. สุขัสสะ จะ ปะหานา ทุกขัสสะ จะ ปะหานา, ปุพเพวะ โสมะนัสสะโทมะนัสสานัง อัตถังคะมา, อะทุกขะมะสุขัง อุเปกขาสะติปาริสุทธิง, จะตุตถัง ฌานัง อุปะสัมปัชชะ วิหะระติ, อะยัง วุจจะติ ภิกขะเว สัมมาสะมาธิ.',
                 'pali_roman': 'Katamo ca bhikkhave sammāsamādhi, idha bhikkhave bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi, savitakkaṃ savicāraṃ vivekajampītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati. Vitakkavicārānaṃ vūpasamā, ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ, samādhijampītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharati. Pītiyā ca virāgā, upekkhako ca viharati, sato ca sampajāno sukhañca kāyena paṭisaṃvedeti, yantaṃ ariyā ācikkhanti upekkhako satimā sukhavihārīti, tatiyaṃ jhānaṃ upasampajja viharati. Sukhassa ca pahānā dukkhassa ca pahānā, pubbeva somanassadomanassānaṃ atthaṅgamā, adukkhamasukhaṃ upekkhāsatipārisuddhiṃ, catutthaṃ jhānaṃ upasampajja viharati, ayaṃ vuccati bhikkhave sammāsamādhi.',
@@ -64945,7 +64752,7 @@ CHANTS = [
             #   a stop and one without. Read at 3.0x. Neither was levelled to
             #   the other.
             {
-                'number': 191,
+                'number': 195,
                 'pali': 'อิทัง วุจจะติ ภิกขะเว ทุกขะนิโรธะคามินี ปะฏิปะทา อะริยะสัจจัง.',
                 'pali_roman': 'Idaṃ vuccati bhikkhave dukkhanirodhagāminī paṭipadā ariyasaccaṃ.',
                 'thai': '',
@@ -64972,7 +64779,7 @@ CHANTS = [
             #   ฏ of paṭissati in most editions, matching how this book has
             #   set it throughout.
             {
-                'number': 192,
+                'number': 196,
                 'section_end': 'จะตูสุ อะริยะสัจเจสุ สัจจะปัพพัง.',
                 'pali': 'อิติ อัชฌัตตัง วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, พะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, วะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ. อัตถิ ธัมมาติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ โข ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ.',
                 'pali_roman': 'Iti ajjhattaṃ vā dhammesu dhammānupassī viharati, bahiddhā vā dhammesu dhammānupassī viharati, ajjhattabahiddhā vā dhammesu dhammānupassī viharati. Samudayadhammānupassī vā dhammesu viharati, vayadhammānupassī vā dhammesu viharati, samudayavayadhammānupassī vā dhammesu viharati. Atthi dhammāti vā panassa sati paccupaṭṭhitā hoti, yāvadeva ñāṇamattāya paṭissatimattāya. Anissito ca viharati, na ca kiñci loke upādiyati, evampi kho bhikkhave bhikkhu dhammesu dhammānupassī viharati.',
@@ -65028,7 +64835,7 @@ CHANTS = [
             #   read at 3.0x, and both follow the convention settled across
             #   the whole book.
             {
-                'number': 193,
+                'number': 197,
                 'page': 157,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ สัตตะ วัสสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว สัตตะ วัสสานิ.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya satta vassāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave satta vassāni.',
@@ -65037,7 +64844,7 @@ CHANTS = [
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for seven years, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone seven years, monks.',
             },
             {
-                'number': 194,
+                'number': 198,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ฉะ วัสสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว ฉะ วัสสานิ.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya cha vassāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave cha vassāni.',
                 'thai': '',
@@ -65045,7 +64852,7 @@ CHANTS = [
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for six years, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone six years, monks.',
             },
             {
-                'number': 195,
+                'number': 199,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ปัญจะ วัสสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว ปัญจะ วัสสานิ.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya pañca vassāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave pañca vassāni.',
                 'thai': '',
@@ -65053,7 +64860,7 @@ CHANTS = [
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for five years, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone five years, monks.',
             },
             {
-                'number': 196,
+                'number': 200,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ จัตตาริ วัสสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว จัตตาริ วัสสานิ.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya cattāri vassāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave cattāri vassāni.',
                 'thai': '',
@@ -65061,7 +64868,7 @@ CHANTS = [
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for four years, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone four years, monks.',
             },
             {
-                'number': 197,
+                'number': 201,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ตีณิ วัสสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว ตีณิ วัสสานิ.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya tīṇi vassāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave tīṇi vassāni.',
                 'thai': '',
@@ -65069,7 +64876,7 @@ CHANTS = [
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for three years, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone three years, monks.',
             },
             {
-                'number': 198,
+                'number': 202,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ท๎เว วัสสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว ท๎เว วัสสานิ.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya dve vassāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave dve vassāni.',
                 'thai': '',
@@ -65081,7 +64888,7 @@ CHANTS = [
             #   Pali, and recorded because eight blocks of วัสสานิ / มาสานิ
             #   around it make the singular look like a slip. Read at 3.0x.
             {
-                'number': 199,
+                'number': 203,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ เอกัง วัสสัง. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว เอกัง วัสสัง.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya ekaṃ vassaṃ. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave ekaṃ vassaṃ.',
                 'thai': '',
@@ -65089,7 +64896,7 @@ CHANTS = [
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for one year, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone one year, monks.',
             },
             {
-                'number': 200,
+                'number': 204,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ สัตตะ มาสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว สัตตะ มาสานิ.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya satta māsāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave satta māsāni.',
                 'thai': '',
@@ -65152,7 +64959,7 @@ CHANTS = [
             #   อัญญา. The verse keeps page 157, where its statement began,
             #   and carries no page key.
             {
-                'number': 201,
+                'number': 205,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ฉะ มาสานิ, ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว ฉะ มาสานิ.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya cha māsāni, tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave cha māsāni.',
                 'thai': '',
@@ -65160,7 +64967,7 @@ CHANTS = [
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for six months, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone six months, monks.',
             },
             {
-                'number': 202,
+                'number': 206,
                 'page': 158,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ปัญจะ มาสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว ปัญจะ มาสานิ.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya pañca māsāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave pañca māsāni.',
@@ -65169,7 +64976,7 @@ CHANTS = [
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for five months, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone five months, monks.',
             },
             {
-                'number': 203,
+                'number': 207,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ จัตตาริ มาสานิ, ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว จัตตาริ มาสานิ.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya cattāri māsāni, tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave cattāri māsāni.',
                 'thai': '',
@@ -65177,7 +64984,7 @@ CHANTS = [
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for four months, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone four months, monks.',
             },
             {
-                'number': 204,
+                'number': 208,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ตีณิ มาสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว ตีณิ มาสานิ.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya tīṇi māsāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave tīṇi māsāni.',
                 'thai': '',
@@ -65185,7 +64992,7 @@ CHANTS = [
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for three months, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone three months, monks.',
             },
             {
-                'number': 205,
+                'number': 209,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ท๎เว มาสานิ, ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว ท๎เว มาสานิ.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya dve māsāni, tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave dve māsāni.',
                 'thai': '',
@@ -65203,7 +65010,7 @@ CHANTS = [
             #   durations two different ways, one page apart. Both stand as
             #   printed.
             {
-                'number': 206,
+                'number': 210,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ มาสัง, ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐะตุ ภิกขะเว มาโส.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya māsaṃ, tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhatu bhikkhave māso.',
                 'thai': '',
@@ -65211,7 +65018,7 @@ CHANTS = [
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for a month, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone a month, monks.',
             },
             {
-                'number': 207,
+                'number': 211,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ อัฑฒะมาสัง. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐะตุ ภิกขะเว อัฑฒะมาโส.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya aḍḍhamāsaṃ. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhatu bhikkhave aḍḍhamāso.',
                 'thai': '',
@@ -65225,7 +65032,7 @@ CHANTS = [
             #   begins. Read at 3.0x. Recorded because a missing closing
             #   clause reads as a dropped line.
             {
-                'number': 208,
+                'number': 212,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ สัตตาหัง, ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya sattāhaṃ, tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā.',
                 'thai': '',
@@ -65241,7 +65048,7 @@ CHANTS = [
             #   was harmonised, and page 156 was re-checked rather than
             #   assumed to be the misreading.
             {
-                'number': 209,
+                'number': 213,
                 'pali': 'เอกายะโน อะยัง ภิกขะเว มัคโค, สัตตานัง วิสุทธิยา, โสกะปะริเทวานัง สะมะติกกะมายะ, ทุกขะโทมะนัสสานัง อัฏฐังคะมายะ, ญายัสสะ อะธิคะมายะ, นิพพานัสสะ สัจฉิกิริยายะ, ยะทิทัง จัตตาโร สะติปัฏฐานาติ. อิติ ยันตัง วุตตัง อิทะเมตัง ปะฏิจจะ วุตตันติ. อิทะมะโวจะ ภะคะวา. อัตตะมะนา เต ภิกขู ภะคะวะโต ภาสิตัง อะภินันทุนติ.',
                 'pali_roman': 'Ekāyano ayaṃ bhikkhave maggo, sattānaṃ visuddhiyā, sokaparidevānaṃ samatikkamāya, dukkhadomanassānaṃ aṭṭhaṅgamāya, ñāyassa adhigamāya, nibbānassa sacchikiriyāya, yadidaṃ cattāro satipaṭṭhānāti. Iti yantaṃ vuttaṃ idametaṃ paṭicca vuttanti. Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.',
                 'thai': '',
@@ -72154,19 +71961,6 @@ PAGE_BLOCKS = [
                 'major': True,
                 'thai': 'จิตตานุปัสสะนาสะติปัฏฐานัง',
                 'english': 'The Establishing of Mindfulness through Contemplation of Mind.',
-                'english_unverified': True,
-            },
-        ],
-    },
-    # ── Page 138 ───────────────────────────────────────────────────
-    # Written from batch-138-138.json.
-    {
-        'page': 138,
-        'blocks': [
-            {
-                'type': 'heading',
-                'thai': 'นีวะระณะปัพพัง',
-                'english': 'The Section on the Hindrances.',
                 'english_unverified': True,
             },
         ],

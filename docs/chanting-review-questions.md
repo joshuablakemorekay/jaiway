@@ -143,12 +143,15 @@ Progress is kept at the bottom of this file.
 | 106 | title อะภิณ์หะ… | อะภิณ๎หะ, the yamakkan, everywhere it appears |
 | 114 | สาราณียะธัมมะสุตตัง item 4 had lost its printed number 4. | number restored |
 | 115 | สีลสามัญญะคะโต; footnote without its marker | สีละสามัญญะคะโต as printed; numbered footnote 1 |
-| 116, 117, 119 | ตัตระ in three nidānas | ตัต๎ระ, the yamakkan, as printed |
+| 116–128 | ตัตระ in seven nidānas (pp. 116, 117, 119, 121, 124, 128) | ตัต๎ระ, the yamakkan, as printed |
 | 117 | Thai note on when to chant shown at the top of the page | after the colophon, where it is printed |
 | 118 | ยะถากะมัง in บทขัด จะตุรัปปะมัญญาปาฐะ; footnote without its marker | ยะถากกะมัง as printed; numbered footnote 1 |
 | 120 | Thai note on ปัญญาเปติ shown at the top of the page; footnote without its marker | after the colophon; numbered footnote 1 |
+| 121 | อะนัตตะลักขะณะสุตตัง had dropped ภิกขะเว after the first รูปัง | restored, as printed |
+| 131 | เขโพ, มูโตพี in มะหาสะติปัฏฐานะ (the book's type makes ฬ look like พ) | เขโฬ, มูโตฬี — ฬ by the typeface rule, like โอฬาริกา on page 64 |
+| 137–138 | the five-hindrance passage shown as one block, though the book prints five indented paragraphs | five verses, as printed; later verses renumbered; นีวะระณะปัพพัง now shows after the fifth |
 
 ## Progress
 
-- Pages 1–120 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 1041.
+- Pages 1–140 reviewed (2026-12-05). มะหาสะติปัฏฐานะสุตตะปาโฐ (pp. 128–158) is part-way: its notes close when the sutta ends. CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 998.

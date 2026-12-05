@@ -14,7 +14,7 @@
         "script": "thai",
         "columns": 1,
         "chant": "mahasatipatthana-sutta-patho",
-        "verses": "193-201",
+        "verses": "197-205",
         "starts_here": false,
         "blocks": [
           {
@@ -43,7 +43,7 @@
       },
       "verses": [
         {
-          "number": 193,
+          "number": 197,
           "page": 157,
           "pali": "โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ สัตตะ วัสสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว สัตตะ วัสสานิ.",
           "pali_roman": "Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya satta vassāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave satta vassāni.",
@@ -52,7 +52,7 @@
           "english": "Whoever, monks, should develop these four foundations of mindfulness in this way for seven years, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone seven years, monks."
         },
         {
-          "number": 194,
+          "number": 198,
           "pali": "โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ฉะ วัสสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว ฉะ วัสสานิ.",
           "pali_roman": "Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya cha vassāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave cha vassāni.",
           "thai": "",
@@ -60,7 +60,7 @@
           "english": "Whoever, monks, should develop these four foundations of mindfulness in this way for six years, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone six years, monks."
         },
         {
-          "number": 195,
+          "number": 199,
           "pali": "โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ปัญจะ วัสสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว ปัญจะ วัสสานิ.",
           "pali_roman": "Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya pañca vassāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave pañca vassāni.",
           "thai": "",
@@ -68,7 +68,7 @@
           "english": "Whoever, monks, should develop these four foundations of mindfulness in this way for five years, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone five years, monks."
         },
         {
-          "number": 196,
+          "number": 200,
           "pali": "โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ จัตตาริ วัสสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว จัตตาริ วัสสานิ.",
           "pali_roman": "Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya cattāri vassāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave cattāri vassāni.",
           "thai": "",
@@ -76,7 +76,7 @@
           "english": "Whoever, monks, should develop these four foundations of mindfulness in this way for four years, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone four years, monks."
         },
         {
-          "number": 197,
+          "number": 201,
           "pali": "โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ตีณิ วัสสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว ตีณิ วัสสานิ.",
           "pali_roman": "Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya tīṇi vassāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave tīṇi vassāni.",
           "thai": "",
@@ -84,7 +84,7 @@
           "english": "Whoever, monks, should develop these four foundations of mindfulness in this way for three years, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone three years, monks."
         },
         {
-          "number": 198,
+          "number": 202,
           "pali": "โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ท๎เว วัสสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว ท๎เว วัสสานิ.",
           "pali_roman": "Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya dve vassāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave dve vassāni.",
           "thai": "",
@@ -92,7 +92,7 @@
           "english": "Whoever, monks, should develop these four foundations of mindfulness in this way for two years, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone two years, monks."
         },
         {
-          "number": 199,
+          "number": 203,
           "pali": "โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ เอกัง วัสสัง. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว เอกัง วัสสัง.",
           "pali_roman": "Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya ekaṃ vassaṃ. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave ekaṃ vassaṃ.",
           "thai": "",
@@ -100,7 +100,7 @@
           "english": "Whoever, monks, should develop these four foundations of mindfulness in this way for one year, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone one year, monks."
         },
         {
-          "number": 200,
+          "number": 204,
           "pali": "โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ สัตตะ มาสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว สัตตะ มาสานิ.",
           "pali_roman": "Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya satta māsāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave satta māsāni.",
           "thai": "",
@@ -108,7 +108,7 @@
           "english": "Whoever, monks, should develop these four foundations of mindfulness in this way for seven months, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone seven months, monks."
         },
         {
-          "number": 201,
+          "number": 205,
           "pali": "โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ฉะ มาสานิ, ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ […]",
           "pali_roman": "Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya cha māsāni, tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva […]",
           "thai": "",

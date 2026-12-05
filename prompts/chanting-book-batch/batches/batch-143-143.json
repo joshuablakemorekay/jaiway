@@ -14,7 +14,7 @@
         "script": "thai",
         "columns": 1,
         "chant": "mahasatipatthana-sutta-patho",
-        "verses": "41",
+        "verses": "45",
         "starts_here": false,
         "note": "NOT a fresh reading of page 142 — that sheet is entered, as batch-142-142.json. The row is here because verse 41 is re-sent in this batch to complete the line the page turn cut, and the completed verse still belongs to page 142, where it began."
       },
@@ -24,7 +24,7 @@
         "script": "thai",
         "columns": 1,
         "chant": "mahasatipatthana-sutta-patho",
-        "verses": "42-48",
+        "verses": "46-52",
         "starts_here": false,
         "note": "The whole sheet, one chant, Pali only, one column, no footnote, no heading and no label. The definition of dukkha finished, then each of its terms taken in turn and defined — birth, ageing, death, sorrow, lamentation, pain-and-grief, despair — one indented paragraph each. ⚠️ Pain and grief share ONE paragraph, so they are one verse where the other six are one apiece. The page ends at a full stop after อุปายาโส., so nothing is cut and no […] is marked."
       }
@@ -44,7 +44,7 @@
       },
       "verses": [
         {
-          "number": 41,
+          "number": 45,
           "page": 142,
           "pali": "กะตะมัญจะ ภิกขะเว ทุกขัง อะริยะสัจจัง. ชาติปิ ทุกขา, ชะราปิ ทุกขา, มะระณัมปิ ทุกขัง, โสกะปะริเทวะทุกขะโทมะนัสสุปายาสาปิ ทุกขา, อัปปิเยหิ สัมปะโยโค ทุกโข, ปิเยหิ วิปปะโยโค ทุกโข, ยัมปิจฉัง นะ ละภะติ, ตัมปิ ทุกขัง. สังขิตเตนะ ปัญจุปาทานักขันธา ทุกขา.",
           "pali_roman": "Katamañca bhikkhave dukkhaṃ ariyasaccaṃ. Jātipi dukkhā, jarāpi dukkhā, maraṇampi dukkhaṃ, sokaparidevadukkhadomanassupāyāsāpi dukkhā, appiyehi sampayogo dukkho, piyehi vippayogo dukkho, yampicchaṃ na labhati, tampi dukkhaṃ. Saṅkhittena pañcupādānakkhandhā dukkhā.",
@@ -53,7 +53,7 @@
           "english": "And what, monks, is the noble truth of suffering? Birth is suffering, ageing is suffering, death is suffering; sorrow, lamentation, pain, grief and despair are suffering; union with what is disliked is suffering, separation from what is liked is suffering, not getting what one wants is suffering. In short, the five aggregates of clinging are suffering."
         },
         {
-          "number": 42,
+          "number": 46,
           "page": 143,
           "pali": "กะตะมา จะ ภิกขะเว ชาติ. ยา เตสัง เตสัง สัตตานัง ตัมหิ ตัมหิ สัตตะนิกาเย ชาติ สัญชาติ โอกกันติ, นิพพัตติ อะภินิพพัตติ, ขันธานัง ปาตุภาโว, อายะตะนานัง ปะฏิลาโภ, อะยัง วุจจะติ ภิกขะเว ชาติ.",
           "pali_roman": "Katamā ca bhikkhave jāti. Yā tesaṃ tesaṃ sattānaṃ tamhi tamhi sattanikāye jāti sañjāti okkanti, nibbatti abhinibbatti, khandhānaṃ pātubhāvo, āyatanānaṃ paṭilābho, ayaṃ vuccati bhikkhave jāti.",
@@ -62,7 +62,7 @@
           "english": "And what, monks, is birth? The birth of beings into this or that order of beings, their being born, their descent into the womb, their production, their coming forth, the appearing of the aggregates, the obtaining of the sense bases — this, monks, is called birth."
         },
         {
-          "number": 43,
+          "number": 47,
           "pali": "กะตะมา จะ ภิกขะเว ชะรา. ยา เตสัง เตสัง สัตตานัง ตัมหิ ตัมหิ สัตตะนิกาเย ชะรา ชีระณะตา, ขัณฑิจจัง ปาลิจจัง วะลิตะจะตา, อายุโน สังหานิ อินท๎ริยานัง ปะริปาโก, อะยัง วุจจะติ ภิกขะเว ชะรา.",
           "pali_roman": "Katamā ca bhikkhave jarā. Yā tesaṃ tesaṃ sattānaṃ tamhi tamhi sattanikāye jarā jīraṇatā, khaṇḍiccaṃ pāliccaṃ valitacatā, āyuno saṅhāni indriyānaṃ paripāko, ayaṃ vuccati bhikkhave jarā.",
           "thai": "",
@@ -70,7 +70,7 @@
           "english": "And what, monks, is ageing? The ageing of beings in this or that order of beings, their growing old, brokenness of teeth, greyness of hair, wrinkling of skin, the dwindling of the life span, the wearing out of the faculties — this, monks, is called ageing."
         },
         {
-          "number": 44,
+          "number": 48,
           "pali": "กะตะมัญจะ ภิกขะเว มะระณัง. ยา เตสัง เตสัง สัตตานัง ตัมหา ตัมหา สัตตะนิกายา จุติ จะวะนะตา เภโท อันตะระธานัง, มัจจุ มะระณัง กาละกิริยา, ขันธานัง เภโท, กะเพวะรัสสะ นิกเขโป, ชีวิตินท๎ริยัสสะ อุปัจเฉโท, อิทัง วุจจะติ ภิกขะเว มะระณัง.",
           "pali_roman": "Katamañca bhikkhave maraṇaṃ. Yā tesaṃ tesaṃ sattānaṃ tamhā tamhā sattanikāyā cuti cavanatā bhedo antaradhānaṃ, maccu maraṇaṃ kālakiriyā, khandhānaṃ bhedo, kapevarassa nikkhepo, jīvitindriyassa upacchedo, idaṃ vuccati bhikkhave maraṇaṃ.",
           "thai": "",
@@ -78,7 +78,7 @@
           "english": "And what, monks, is death? The passing of beings out of this or that order of beings, their passing away, breaking up, disappearance, dying, death, completion of time, the breaking up of the aggregates, the laying down of the body, the cutting off of the life faculty — this, monks, is called death."
         },
         {
-          "number": 45,
+          "number": 49,
           "pali": "กะตะโม จะ ภิกขะเว โสโก. โย โข ภิกขะเว อัญญะตะรัญญะตะเรนะ พ๎ยะสะเนนะ สะมันนาคะตัสสะ อัญญะตะรัญญะตะเรนะ ทุกขะธัมเมนะ ผุฏฐัสสะ โสโก โสจะนา โสจิตัตตัง, อันโตโสโก อันโตปะริโสโก, อะยัง วุจจะติ ภิกขะเว โสโก.",
           "pali_roman": "Katamo ca bhikkhave soko. Yo kho bhikkhave aññataraññatarena byasanena samannāgatassa aññataraññatarena dukkhadhammena phuṭṭhassa soko socanā socitattaṃ, antosoko antoparisoko, ayaṃ vuccati bhikkhave soko.",
           "thai": "",
@@ -86,7 +86,7 @@
           "english": "And what, monks, is sorrow? The sorrow, sorrowing and sorrowfulness of one visited by some misfortune or other, touched by some painful state or other; the inward sorrow, the inward grieving — this, monks, is called sorrow."
         },
         {
-          "number": 46,
+          "number": 50,
           "pali": "กะตะโม จะ ภิกขะเว ปะริเทโว. โย โข ภิกขะเว อัญญะตะรัญญะตะเรนะ พ๎ยะสะเนนะ สะมันนาคะตัสสะ อัญญะตะรัญญะตะเรนะ ทุกขะธัมเมนะ ผุฏฐัสสะ อาเทโว ปะริเทโว, อาเทวะนา ปะริเทวะนา, อาเทวิตัตตัง ปะริเทวิตัตตัง, อะยัง วุจจะติ ภิกขะเว ปะริเทโว.",
           "pali_roman": "Katamo ca bhikkhave paridevo. Yo kho bhikkhave aññataraññatarena byasanena samannāgatassa aññataraññatarena dukkhadhammena phuṭṭhassa ādevo paridevo, ādevanā paridevanā, ādevitattaṃ paridevitattaṃ, ayaṃ vuccati bhikkhave paridevo.",
           "thai": "",
@@ -94,7 +94,7 @@
           "english": "And what, monks, is lamentation? The wailing and lamenting of one visited by some misfortune or other, touched by some painful state or other; the state of wailing, the state of lamenting — this, monks, is called lamentation."
         },
         {
-          "number": 47,
+          "number": 51,
           "pali": "กะตะมัญจะ ภิกขะเว ทุกขัง. ยัง โข ภิกขะเว กายิกัง ทุกขัง กายิกัง อะสาตัง, กายะสัมผัสสะชัง ทุกขัง อะสาตัง เวทะยิตัง, อิทัง วุจจะติ ภิกขะเว ทุกขัง, กะตะมัญจะ ภิกขะเว โทมะนัสสัง, ยัง โข ภิกขะเว เจตะสิกัง ทุกขัง, เจตะสิกัง อะสาตัง, เจโตสัมผัสสะชัง ทุกขัง อะสาตัง เวทะยิตัง, อิทัง วุจจะติ ภิกขะเว โทมะนัสสัง.",
           "pali_roman": "Katamañca bhikkhave dukkhaṃ. Yaṃ kho bhikkhave kāyikaṃ dukkhaṃ kāyikaṃ asātaṃ, kāyasamphassajaṃ dukkhaṃ asātaṃ vedayitaṃ, idaṃ vuccati bhikkhave dukkhaṃ, katamañca bhikkhave domanassaṃ, yaṃ kho bhikkhave cetasikaṃ dukkhaṃ, cetasikaṃ asātaṃ, cetosamphassajaṃ dukkhaṃ asātaṃ vedayitaṃ, idaṃ vuccati bhikkhave domanassaṃ.",
           "thai": "",
@@ -102,7 +102,7 @@
           "english": "And what, monks, is pain? Whatever bodily pain there is, whatever bodily unpleasantness, whatever painful or unpleasant feeling born of bodily contact — this, monks, is called pain. And what, monks, is grief? Whatever mental pain there is, whatever mental unpleasantness, whatever painful or unpleasant feeling born of mental contact — this, monks, is called grief."
         },
         {
-          "number": 48,
+          "number": 52,
           "pali": "กะตะโม จะ ภิกขะเว อุปายาโส. โย โข ภิกขะเว อัญญะตะรัญญะตะเรนะ พ๎ยะสะเนนะ สะมันนาคะตัสสะ อัญญะตะรัญญะตะเรนะ ทุกขะธัมเมนะ ผุฏฐัสสะ อายาโส อุปายาโส, อายาสิตัตตัง อุปายาสิตัตตัง, อะยัง วุจจะติ ภิกขะเว อุปายาโส.",
           "pali_roman": "Katamo ca bhikkhave upāyāso. Yo kho bhikkhave aññataraññatarena byasanena samannāgatassa aññataraññatarena dukkhadhammena phuṭṭhassa āyāso upāyāso, āyāsitattaṃ upāyāsitattaṃ, ayaṃ vuccati bhikkhave upāyāso.",
           "thai": "",
