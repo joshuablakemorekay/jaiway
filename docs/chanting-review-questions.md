@@ -96,9 +96,11 @@ Progress is kept at the bottom of this file.
 | 33–43 | eleven footnotes shown twice on the page view | each shown once, at the page foot |
 | 45 | ญาณาคะเทนะ วิธินา; the stanza-count line shown at the top of the page | ญาณาคะเทนะวิธินา, one word as printed; the line after the closing |
 | 48 | เชคุจฉกายะ-; no full stop after สุเขสิโน | เชคุจฉะกายะ- and the stop, as printed |
+| 52–53 | ส์วากขาโต, ส์วากขาตะตา, พุทธ์วา in the rubrics (the verses below use ๎) | the yamakkan, matching the verses |
+| 56 | two printed paragraphs of instructions run together as one | two paragraphs, as printed |
 | 26 | footnote marker ๒ on เทวะตาทิสสะ… | 2, the Arabic digit the page prints |
 
 ## Progress
 
-- Pages 1–50 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 1706.
+- Pages 1–56 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 1644.
