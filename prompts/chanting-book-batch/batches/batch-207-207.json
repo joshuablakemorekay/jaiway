@@ -51,7 +51,7 @@
      "thai": "เราย่อมพิจารณา โดยแยบคายแล้ว บริโภคเภสัชบริขารอันเกื้อกูลแก่คนไข้,",
      "paiboon": "rao yɔ̂m pí-jaa-rá-naa dooy yɛ̂ɛp-kaai lɛ́ɛo bɔɔ-rí-pôok pee-sàt bɔɔ-rí-kǎan an gʉ̂a-gùun gɛ̀ɛ kon-kâi,",
      "english": "Reflecting wisely, I make use of medicine as a support for the sick,",
-     "rubric": "(ขณะบริโภคคิลานเภสัช)"
+     "rubric_before": "(ขณะบริโภคคิลานเภสัช)"
     },
     {
      "number": 24,
@@ -127,7 +127,7 @@
      "thai": "สิ่งเหล่านี้ นี่เป็นสักว่าธาตุตามธรรมชาติเท่านั้น, กำลังเป็นไปตามเหตุตามปัจจัยอยู่เนืองนิจ,",
      "paiboon": "sìŋ lào níi nîi bpen sàk wâa tâat dtaam tam-má-châat tâo-nán, gam-laŋ bpen bpai dtaam hèet dtaam bpàt-jai yùu nʉaŋ-nít,",
      "english": "These are mere elements, occurring according to their conditions,",
-     "rubric": "(ขณะรับจีวร)"
+     "rubric_before": "(ขณะรับจีวร)"
     },
     {
      "number": 2,

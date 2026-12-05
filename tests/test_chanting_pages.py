@@ -684,6 +684,29 @@ class TestTheInvitationIsPrintedOnce:
         assert page.count('(กราบพร้อมกัน)') == 3
         assert 'verse-rubric' in page
 
+    def test_a_rubric_printed_above_a_verse_shows_above_it(self, monkeypatch):
+        """Pages 205-209 print an occasion line, (ขณะใช้สอยจีวร), ABOVE the
+        lines it governs. Stored as `rubric` it rendered below its verse, one
+        line late, so a line printed before a verse has its own key."""
+        import copy
+
+        import app as flask_app
+        import chanting as chanting_module
+
+        chant = copy.deepcopy(chanting_module.CHANTS[0])
+        chant['id'] = 'occasions'
+        chant['page_start'] = 70
+        first = chant['verses'][0]
+        first['rubric_before'] = '(ขณะใช้สอยจีวร)'
+        first.pop('rubric', None)
+
+        monkeypatch.setattr(chanting_module, 'CHANTS', [chant])
+        monkeypatch.setattr(chanting_module, 'PAGE_BLOCKS', [])
+        page = flask_app.app.test_client().get(
+            '/chanting/page/70', follow_redirects=True).get_data(as_text=True)
+
+        assert page.index('(ขณะใช้สอยจีวร)') < page.index(first['pali'])
+
     def test_a_page_offers_a_way_back_to_the_contents(self):
         """The page view was a one-way trip: you could reach a page from the
         contents and had no way back to it."""

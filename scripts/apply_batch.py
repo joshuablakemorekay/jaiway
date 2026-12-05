@@ -75,7 +75,8 @@ LAYERS = ("pali", "pali_roman", "thai", "paiboon", "english")
 # writer, and the completion path, which replaces a verse wholesale and would
 # otherwise drop any of these the incoming half does not repeat.
 STRUCTURAL_KEYS = ("page", "section", "section_end", "section_end_major",
-                   "printed_number", "rubric", "para_start", "para_layout")
+                   "printed_number", "rubric_before", "rubric", "para_start",
+                   "para_layout")
 # What a merge may bring. Scalars first, in the order CHANT_KEYS writes them;
 # `closing` is separate because it renders as a block rather than a line.
 MERGE_SCALARS = ("book_number", "book_number_printed", "page_start", "layout",
