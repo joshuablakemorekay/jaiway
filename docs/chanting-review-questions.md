@@ -48,6 +48,12 @@ Progress is kept at the bottom of this file.
    same as footnote 3), so the references look shifted by one. **Correct them
    (probably อภิ.ก. 37/1 and อภิ.ยม. 38/1), or keep the book's wording?**
 
+7. **Two misprints in the novices' chants (pages 57–58).** บทขัดสิกขาบท 10
+   prints มะหาการุณิโก **มุน**, where the word is มุนี (the Sage).
+   บทขัดนาสะนังคะ prints สัก๎ยะปุตโต **ปะนันทะสะ** … **ทุสิ**, where the
+   Vinaya reads สัก๎ยะปุตตัสสะ อุปะนันทัสสะ … ทูเสสิ. All are clearly
+   printed and kept. **Correct them, or keep the book's wording?**
+
 ## Still to sweep
 
 - **Blocks in the wrong place, footnotes twice.** `check_render` passes
@@ -63,6 +69,11 @@ Progress is kept at the bottom of this file.
 - **์ where the yamakkan (๎) probably belongs**, in about a dozen Pali words
   (ตัส์มา, ภัท์รานิ, พ์ราห์มะณัสสะ, ท์วัตติงสาการะปาโฐ, …). Each is checked
   against its own photograph when the review reaches its page.
+
+- **Footnotes held in `source_printed` show as "— ref"** at the page foot,
+  without the printed marker number (1., ๑.). 23 pages do this (7, 22, 25,
+  29, 60, 78, 82, …). Not wrong text, but not the page's look either; one
+  template change would add the marker. Page 59's is now a real footnote.
 
 ## Fixed so far (for the record)
 
@@ -99,8 +110,12 @@ Progress is kept at the bottom of this file.
 | 52–53 | ส์วากขาโต, ส์วากขาตะตา, พุทธ์วา in the rubrics (the verses below use ๎) | the yamakkan, matching the verses |
 | 56 | two printed paragraphs of instructions run together as one | two paragraphs, as printed |
 | 26 | footnote marker ๒ on เทวะตาทิสสะ… | 2, the Arabic digit the page prints |
+| 59 | footnote 1 shown as a plain reference line | a numbered footnote at the page foot |
+| 60 | หิริโกปีนะ- (long ี) | หิริโกปินะ-, short ิ as printed |
+| 60 | ขิต์วา in the rubric (the verses below use ๎) | the yamakkan, matching the verses |
+| 62 | หัส์มิ in note 1 | หัส๎มิ, matching the verses it quotes |
 
 ## Progress
 
-- Pages 1–56 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 1644.
+- Pages 1–63 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 1586.

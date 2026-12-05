@@ -36,7 +36,7 @@
         "blocks": [
           {
             "type": "prose",
-            "thai": "ต่อจากพระสูตร หรือ พระปริตร หรือปาฐะ สวด อะตีตะปัจจะเวกขะณะปาฐะ ประธานกล่าวเชิญชวน ว่า หันทะ มะยัง อะตีตะปัจจะเวกขะณะปาฐัง ภะณามะ เส รองประธานขึ้นต้นบทว่า อัชชะ มะยา นอกนั้นรับต่อ อะปัจจะเวกขิต์วา ฯเปฯ พร้อมกันไป หยุดตามจุดลูกน้ำ ดังนี้.",
+            "thai": "ต่อจากพระสูตร หรือ พระปริตร หรือปาฐะ สวด อะตีตะปัจจะเวกขะณะปาฐะ ประธานกล่าวเชิญชวน ว่า หันทะ มะยัง อะตีตะปัจจะเวกขะณะปาฐัง ภะณามะ เส รองประธานขึ้นต้นบทว่า อัชชะ มะยา นอกนั้นรับต่อ อะปัจจะเวกขิต๎วา ฯเปฯ พร้อมกันไป หยุดตามจุดลูกน้ำ ดังนี้.",
             "english": "After the sutta, the paritta or the paṭha, the Atītapaccavekkhaṇa-pāṭha is chanted. The presiding monk gives the invitation, saying Handa mayaṃ atītapaccavekkhaṇapāṭhaṃ bhaṇāma se. The deputy begins the passage with Ajja mayā, and the rest take it up from Apaccavekkhitvā and so on, going on together, pausing at each comma, thus.",
             "english_unverified": true
           }
@@ -128,8 +128,8 @@
         },
         {
           "number": 5,
-          "pali": "ยาวะเทวะ หิริโกปีนะปะฏิจฉาทะนัตถัง.",
-          "pali_roman": "Yāvadeva hirikopīnapaṭicchādanatthaṃ.",
+          "pali": "ยาวะเทวะ หิริโกปินะปะฏิจฉาทะนัตถัง.",
+          "pali_roman": "Yāvadeva hirikopinapaṭicchādanatthaṃ.",
           "thai": "",
           "paiboon": "",
           "english": "and only for the sake of covering what modesty conceals."
