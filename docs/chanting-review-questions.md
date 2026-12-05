@@ -89,6 +89,16 @@ Progress is kept at the bottom of this file.
   Page 111 therefore doesn't show the opening lines of
   กะระณียากะระณียะสุตตัง's second paragraph. Would need a template change
   to split a paragraph across pages.
+  The same limit shows the other way round on page 139: the book carries
+  verse 27 of มะหาสะติปัฏฐานะสุตตะปาโฐ over the page turn (อิติ สังขารา…
+  starts flush left), and the app shows that run-on as its own verse.
+
+- **Run-on prose set as a list.** On pages 157–158 the book prints the
+  "seven years … seven days" passage of มะหาสะติปัฏฐานะสุตตะปาโฐ as one
+  continuous paragraph. The app shows it as sixteen verses, one per
+  duration, because the prose layout can only be set for a whole chant.
+  Same words, different look. **Josh's call:** leave it, or add a
+  per-verse prose flag so a passage can run on.
 
 ## Fixed so far (for the record)
 
@@ -150,8 +160,9 @@ Progress is kept at the bottom of this file.
 | 121 | อะนัตตะลักขะณะสุตตัง had dropped ภิกขะเว after the first รูปัง | restored, as printed |
 | 131 | เขโพ, มูโตพี in มะหาสะติปัฏฐานะ (the book's type makes ฬ look like พ) | เขโฬ, มูโตฬี — ฬ by the typeface rule, like โอฬาริกา on page 64 |
 | 137–138 | the five-hindrance passage shown as one block, though the book prints five indented paragraphs | five verses, as printed; later verses renumbered; นีวะระณะปัพพัง now shows after the fifth |
+| 143 | กะเพวะรัสสะ in มะหาสะติปัฏฐานะ (the ฬ-as-พ typeface) | กะเฬวะรัสสะ (kaḷevarassa), by the ฬ rule |
 
 ## Progress
 
-- Pages 1–140 reviewed (2026-12-05). มะหาสะติปัฏฐานะสุตตะปาโฐ (pp. 128–158) is part-way: its notes close when the sutta ends. CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 998.
+- Pages 1–158 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 788.

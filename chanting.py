@@ -61761,10 +61761,19 @@ CHANTS = [
             'english': 'Here ends the recitation of the Mahāsatipaṭṭhāna Sutta.',
         },
         'verses': [
-            # ‼ CHECK [IMG_0393.PNG]: THE HEADING CARRIES THE BOOK'S OWN
-            #   NUMBER, 29. มะหาสะติปัฏฐานะสุตตะปาโฐ, recorded as book_number
-            #   '29'. This one has a full nidāna naming Kammasadhamma, where
-            #   sutta 28 opened with no setting at all.
+            # Reviewed 2026-12-05 [IMG_0393, IMG_0397-IMG_0428]: pages 128-158 checked
+            #   against the photographs. Fixed: ตัต๎ระ in the nidāna; เขโฬ, มูโตฬี
+            #   (p. 131) and กะเฬวะรัสสะ (p. 143) by the ฬ typeface rule (the earlier
+            #   notes read พ against a known พ, which cannot tell the two apart in this
+            #   face); the five hindrances (pp. 137-138) split into the five paragraphs
+            #   the book prints, later verses renumbered, นีวะระณะปัพพัง as verse 26's
+            #   section_end. Everything else, including both spellings อัฏฐังคะมายะ /
+            #   อัตถังคะมายะ, the comma-ended paragraph on p. 151 and the cut
+            #   sentences completed across page turns, is as printed. Open, logged in
+            #   docs/chanting-review-questions.md: the book runs the seven-years-to-
+            #   seven-days passage (pp. 157-158) as one paragraph, the app as one verse
+            #   per duration; a paragraph continued at the top of p. 139 shows as its
+            #   own verse.
             {
                 'number': 1,
                 'page': 128,
@@ -61774,25 +61783,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': "Thus have I heard. At one time the Blessed One was staying among the Kurus, at a market town of the Kurus called Kammasadhamma. There he addressed the monks: 'Monks.' 'Venerable sir,' they replied, and the Blessed One said this.",
             },
-            # ‼ CHECK [IMG_0393.PNG]: ‼ อัฏฐังคะมายะ HERE, อัตถังคะมายะ ONE
-            #   PAGE EARLIER. Sutta 29 spells it with ฏฐ, read at 6x; sutta 28
-            #   on page 127 spells the same word with ตถ, and so does sutta
-            #   28's own closing framing at verse 7 on THIS sheet. Two
-            #   spellings of one word on one page. Both reproduced.
-            # ‼ CHECK [IMG_0393.PNG]: CUT AFTER ญายัสสะ อะธิคะมายะ, so […] is
-            #   used, and page 129 continues. COMPLETE it from 129, and bring
-            #   this record's ENGLISH up when you do.
             # ‼ COMPLETED FROM p129: this line was cut by the page break and
             #   is now whole. Was: เอกายะโน อะยัง ภิกขะเว มัคโค สัตตานัง
             #   วิสุทธิยา, โสกะปะริเทวานัง สะมะติกกะมายะ, ทุกขะโทมะนัสสานัง
             #   อัฏฐังคะมายะ, ญายัสสะ อะธิคะมายะ, […]
-            # ‼ CHECK [IMG_0397.PNG]: COMPLETES THE SENTENCE PAGE 128 CUT.
-            #   That sheet ended …ญายัสสะ อะธิคะมายะ, […] and this one opens
-            #   นิพพานัสสะ สัจฉิกิริยายะ… The whole sentence is given here so
-            #   the […] is replaced, and verse 2 keeps page 128. ⚠️ Its
-            #   ENGLISH in batch-128 was the hanging half and is brought up at
-            #   the same time. Note the completion carries อัฏฐังคะมายะ, sutta
-            #   29's spelling, not sutta 28's อัตถังคะมายะ.
             {
                 'number': 2,
                 'page': 128,
@@ -61802,10 +61796,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'This, monks, is the one-way path for the purification of beings, for the surmounting of sorrow and lamentation, for the ending of pain and grief, for the attaining of the method, for the realising of Nibbana — namely, the four foundations of mindfulness. Which four?',
             },
-            # ‼ CHECK [IMG_0397.PNG]: อิธะ ภิกขะเว ภิกขุ HERE, อิธะ ภิกขุ ON
-            #   PAGE 127. The long sutta keeps ภิกขะเว in the clause where the
-            #   short ปาโฐ drops it, and does the same at the start of verse
-            #   4. Reproduced as printed.
             {
                 'number': 3,
                 'page': 129,
@@ -61816,22 +61806,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Here, monks, a monk dwells contemplating the body in the body, ardent, clearly comprehending and mindful, having put away covetousness and grief for the world; contemplating feelings in feelings; contemplating mind in mind; contemplating mind-objects in mind-objects — each in the same way.',
             },
-            # ‼ CHECK [IMG_0397.PNG]: ‼ A SECTION LABEL INSIDE THE SUTTA: a
-            #   centred bold อุทเทโส. — 'the summary' — stands between verse 3
-            #   and verse 4, closing the brief statement before the detailed
-            #   exposition begins. It was first recorded as a heading BLOCK on
-            #   the page, which rendered it above verse 3 rather than after it,
-            #   because a block can only sit above every chant on the page or
-            #   after a whole one. Moved to `section_end` on verse 3 when page
-            #   130 brought two more of these (2026-09-05); it now prints where
-            #   the book prints it. The Mahāsatipaṭṭhāna marks every one of its
-            #   movements this way, so expect one per section from here.
-            # ‼ CHECK [IMG_0397.PNG]: ‼ THE SAME FOUR สิกขะติ CLAUSES ARE
-            #   PUNCTUATED DIFFERENTLY IN THEIR TWO RUNS. Before the turner
-            #   simile they read …ปัสสะสิสสามีติ สิกขะติ. ปัสสัมภะยัง… with a
-            #   FULL STOP; after it they read …ปัสสะสิสสามีติ สิกขะติ,
-            #   ปัสสัมภะยัง… with a COMMA. Both runs read off the sheet
-            #   separately.
             {
                 'number': 4,
                 'page': 129,
@@ -61841,19 +61815,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And how does a monk dwell contemplating the body in the body? Here a monk, gone to the forest, to the root of a tree or to an empty place, sits down cross-legged, holding his body straight and setting mindfulness before him. Mindful he breathes in, mindful he breathes out. Breathing in long he knows 'I breathe in long'; breathing out long he knows 'I breathe out long'; breathing in short he knows 'I breathe in short'; breathing out short he knows 'I breathe out short'. He trains: 'sensitive to the whole body I shall breathe in'; he trains: 'sensitive to the whole body I shall breathe out'. He trains: 'calming the bodily formation I shall breathe in'; he trains: 'calming the bodily formation I shall breathe out'. Just as a skilled turner or his apprentice, making a long turn, knows 'I make a long turn', and making a short turn knows 'I make a short turn' — so too the monk knows his breathing, long and short, and trains in the same way. Thus he dwells contemplating the body in the body internally, or externally, or both.",
             },
-            # ‼ CHECK [IMG_0400.PNG]: ‼ A HYPHEN MID-LINE, NOT AT A LINE END.
-            #   Line 2 reads สะมุทะยะวะยะ-ธัมมานุปัสสี with the whole word on
-            #   one line and text continuing after it. Read at 3x. So it is
-            #   NOT the typesetter's line-break hyphen the run-on-passage rule
-            #   says to drop, and it is reproduced as printed, in the roman
-            #   too. ⚠️ The SAME word is printed three times on this one sheet
-            #   and set three ways: hyphenated mid-line here, bare in verse 6,
-            #   and broken across a line end in verse 7.
-            # ‼ CHECK [IMG_0400.PNG]: ปะติสสะติมัตตายะ WITH ต, NOT ฏ, in both
-            #   places it is printed on this sheet. That agrees with the short
-            #   satipaṭṭhāna ปาโฐ already in the app at pages 127-128, which
-            #   prints the same spelling four times, so the roman keeps
-            #   patissatimattāya rather than the canonical paṭissati-.
             {
                 'number': 5,
                 'page': 130,
@@ -61864,18 +61825,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "He dwells contemplating the nature of arising in the body, or he dwells contemplating the nature of passing away in the body, or he dwells contemplating the nature of both arising and passing away in the body. Or else mindfulness that 'there is a body' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating the body in the body.",
             },
-            # ‼ CHECK [IMG_0400.PNG]: NO CLUSTER MARK ON ฐิโตมหีติ,
-            #   นิสินโนมหีติ OR สะยาโนมหีติ. Read at 5x — the space above ม is
-            #   plainly empty in all three. Reproduced bare. The roman gives
-            #   ṭhitomhīti / nisinnomhīti / sayānomhīti, following the
-            #   decision already recorded in the file for พ๎ยาธิธัมโมมหิ →
-            #   byādhidhammomhi, where the book also leaves the mark off and
-            #   the roman does not.
-            # ‼ CHECK [IMG_0400.PNG]: อิติ อัชฌัตตัง is set with a visibly
-            #   wider space after อิติ than the words around it, in verse 6
-            #   only. Taken as justification rather than as anything the book
-            #   means, and written with a single space. Verse 7 sets the same
-            #   phrase tight.
             {
                 'number': 6,
                 'section_end': 'อิริยาปะถะปัพพัง',
@@ -61885,16 +61834,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And again, monks, a monk, when walking, knows 'I am walking'; when standing, knows 'I am standing'; when sitting, knows 'I am sitting'; when lying down, knows 'I am lying down'. In whatever way his body is disposed, so he understands it. Thus he dwells contemplating the body in the body internally, or he dwells contemplating the body in the body externally, or he dwells contemplating the body in the body both internally and externally. He dwells contemplating the nature of arising in the body, or the nature of passing away in the body, or the nature of both arising and passing away in the body. Or else mindfulness that 'there is a body' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating the body in the body.",
             },
-            # ‼ CHECK [IMG_0400.PNG]: A LINE-END HYPHEN REJOINED. The second-
-            #   to-last line of the page ends สะมุทะยะวะยะ- and the last line
-            #   opens ธัมมานุปัสสี. That one IS typesetting, so the word is
-            #   written whole as สะมุทะยะวะยะธัมมานุปัสสี, per the run-on-
-            #   passage rule. Compare the mid-line hyphen kept in verse 5.
-            # ‼ CHECK [IMG_0400.PNG]: THE PAGE FOOT CUTS THIS SENTENCE. The
-            #   last words printed are …สะติ ปัจจุปัฏฐิตา and the line stops
-            #   there, so the verse is marked […] in pali, pali_roman and
-            #   english and is completed from page 131. Its refrain's
-            #   punctuation cannot be read until that page is in.
             # ‼ COMPLETED FROM p130: this line was cut by the page break and
             #   is now whole. Was: ปุนะ จะปะรัง ภิกขะเว ภิกขุ อะภิกกันเต
             #   ปะฏิกกันเต สัมปะชานะการี โหติ, อาโลกิเต วิโลกิเต สัมปะชานะการี
@@ -61908,13 +61847,6 @@ CHANTS = [
             #   สะมุทะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, วะยะธัมมานุปัสสี
             #   วา กายัส๎มิง วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา กายัส๎มิง
             #   วิหะระติ. อัตถิ กาโยติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา […]
-            # ‼ CHECK [IMG_0401.PNG]: COMPLETES THE LINE PAGE 130 CUT. That
-            #   sheet ended …ปะนัสสะ สะติ ปัจจุปัฏฐิตา […] and this one opens
-            #   โหติ, ยาวะเทวะ… The verse keeps page 130, where it began. ⚠️
-            #   Its punctuation is now settled and it follows verse 6's run,
-            #   not verse 5's: โหติ takes a COMMA here, and อะนิสสิโต จะ
-            #   วิหะระติ, takes one too. So of the three runs of this refrain
-            #   on page 130, two are punctuated one way and one the other.
             {
                 'number': 7,
                 'pali': 'ปุนะ จะปะรัง ภิกขะเว ภิกขุ อะภิกกันเต ปะฏิกกันเต สัมปะชานะการี โหติ, อาโลกิเต วิโลกิเต สัมปะชานะการี โหติ, สัมมิญชิเต ปะสาริเต สัมปะชานะการี โหติ, สังฆาฏิปัตตะจีวะระธาระเณ สัมปะชานะการี โหติ, อะสิเต ปีเต ขายิเต สายิเต สัมปะชานะการี โหติ, อุจจาระปัสสาวะกัมเม สัมปะชานะการี โหติ, คะเต ฐิเต นิสินเน สุตเต ชาคะริเต ภาสิเต ตุณ๎หีภาเว สัมปะชานะการี โหติ, อิติ อัชฌัตตัง วา กาเย กายานุปัสสี วิหะระติ, พะหิทธา วา กาเย กายานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา กาเย กายานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, วะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ. อัตถิ กาโยติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ ภิกขะเว ภิกขุ กาเย กายานุปัสสี วิหะระติ.',
@@ -61923,45 +61855,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And again, monks, a monk is one who acts in clear comprehension when going forward and returning; who acts in clear comprehension when looking ahead and looking away; who acts in clear comprehension when bending and stretching his limbs; who acts in clear comprehension in carrying his outer cloak, his robes and his bowl; who acts in clear comprehension when eating, drinking, chewing and tasting; who acts in clear comprehension in passing excrement and urine; who acts in clear comprehension in walking, standing, sitting, falling asleep, waking, speaking and keeping silent. Thus he dwells contemplating the body in the body internally, or he dwells contemplating the body in the body externally, or he dwells contemplating the body in the body both internally and externally. He dwells contemplating the nature of arising in the body, or the nature of passing away in the body, or the nature of both arising and passing away in the body. Or else mindfulness that 'there is a body' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating the body in the body.",
             },
-            # ‼ CHECK [IMG_0401.PNG]: ‼ TWO LETTERS SETTLED AT 14x AGAINST A
-            #   KNOWN พ ON THE SAME LINE. เขโพ and มูโตพี both show two humps
-            #   with the right stem stopping at x-height and NO ascender,
-            #   where the ป of ปูรา beside มูโตพี plainly rises. So both are
-            #   พ, not ฬ — the canon has kheḷo and mūtoḷī, and this is exactly
-            #   the reading the book's bold Pali face has fooled before, which
-            #   is why it was checked at that magnification. Romanised
-            #   faithfully as khepo and mūtopī. เขโพ AGREES with the app's
-            #   other copy of this list at page 217, which Josh typed from the
-            #   book.
-            # ‼ CHECK [IMG_0401.PNG]: ‼ สิงฆาณิกา HERE, สิงฆานิกา AT PAGE 217
-            #   — ณ against น. Read at 12x on this sheet; the left curl and
-            #   the foot of ณ are unmistakable. Page 217's copy is Josh's own
-            #   typing and is left exactly as it is, per the rule that the
-            #   file wins. Both printings stand, as the อัคคัปปะสาทะ gatha
-            #   does at 113 and 273. ⚠️ Worth one look at the physical book,
-            #   since one of the two is likely a slip and only the book can
-            #   say which.
-            # ‼ CHECK [IMG_0401.PNG]: ปูรันนานัปปะการัสสะ IS SET AS ONE WORD,
-            #   twice on this sheet, where page 217 sets ปูโร นานัปปะการัสสะ
-            #   as two. Not the same form either: 217 has the nominative ปูโร
-            #   ตะจะปะริยันโต describing อะยัง กาโย, and this page has the
-            #   accusative ปูรัน… ตะจะปะริยันตัง describing อิมะเมวะ กายัง,
-            #   because here the body is the OBJECT of ปัจจะเวกขะติ. Both are
-            #   correct grammar and neither is to be normalised to the other.
-            #   Romanised letter for letter as pūrannānappakārassa.
-            # ‼ CHECK [IMG_0401.PNG]: THE LIST HAS THIRTY-ONE PARTS AND ENDS
-            #   AT มุตตันติ. The brain — มัตถะเก มัตถะลุงคัง — which page
-            #   217's ทะวัตติงสาการ prints as its thirty-second, is NOT here.
-            #   That is correct for this sutta rather than a dropped line, and
-            #   it is recorded because a missing final item is exactly what a
-            #   later pass would try to restore.
-            # ‼ CHECK [IMG_0401.PNG]: THE LIST IS PRINTED TWICE ON THIS SHEET,
-            #   once before the sack simile and once after it, and the two
-            #   runs were read separately. They agree word for word AND comma
-            #   for comma — unusual for this book, which has punctuated
-            #   repeated formulas differently four times running elsewhere.
-            #   Recorded because the agreement, not the difference, is what is
-            #   surprising here.
             {
                 'number': 8,
                 'page': 131,
@@ -61972,26 +61865,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And again, monks, a monk reviews this very body, upward from the soles of the feet and downward from the crown of the head, bounded by skin and full of impurity of many kinds: 'In this body there are head hairs, body hairs, nails, teeth, skin; flesh, sinews, bones, bone marrow, kidneys; heart, liver, membrane, spleen, lungs; bowels, mesentery, undigested food, excrement; bile, phlegm, pus, blood, sweat, fat; tears, grease, spittle, mucus, joint fluid, urine.' Just as though there were a sack open at both ends, filled with grain of many kinds — that is to say, hill rice, paddy, mung beans, kidney beans, sesame and husked rice — and a man with eyes to see were to open it and review it: 'These are hill rice, these paddy, these mung beans, these kidney beans, these sesame, these husked rice' — even so a monk reviews this very body, upward from the soles of the feet and downward from the crown of the head, bounded by skin and full of impurity of many kinds, and names the same parts over again. Thus he dwells contemplating the body in the body internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in the body, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there is a body' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating the body in the body.",
             },
-            # ‼ CHECK [IMG_0401.PNG]: THE PAGE FOOT CUTS THIS SENTENCE. The
-            #   last words printed are …ปะฐะวีธาตุ อาโปธาตุ เตโชธาตุ and the
-            #   line stops there, so the verse is marked […] in pali,
-            #   pali_roman and english and is completed from page 132. The
-            #   fourth element and the simile that follows it are overleaf.
             # ‼ COMPLETED FROM p131: this line was cut by the page break and
             #   is now whole. Was: ปุนะ จะปะรัง ภิกขะเว ภิกขุ อิมะเมวะ กายัง
             #   ยะถาฐิตัง ยะถาปะณิหิตัง ธาตุโส ปัจจะเวกขะติ. อัตถิ อิมัส๎มิง
             #   กาเย ปะฐะวีธาตุ อาโปธาตุ เตโชธาตุ […]
-            # ‼ CHECK [IMG_0402.PNG]: COMPLETES THE LINE PAGE 131 CUT. That
-            #   sheet ended …ปะฐะวีธาตุ อาโปธาตุ เตโชธาตุ […] and this one
-            #   opens วาโยธาตูติ. The verse keeps page 131, where it began.
-            #   Its refrain is punctuated like verses 6 to 8: โหติ, with a
-            #   comma and ปะติสสะติมัตตายะ. with a full stop.
-            # ‼ CHECK [IMG_0402.PNG]: THE BUTCHER SIMILE, read word by word
-            #   because it is short and easy to smooth over: ทักโข โคฆาตะโก วา
-            #   โคฆาตะกันเตวาสี วา คาวิง วะธิต๎วา จาตุมมะหาปะเถ วิละโส
-            #   ปะฏิวิภะชิต๎วา นิสินโน อัสสะ. วิละโส in particular is one word
-            #   here, not วิ ละโส, and the cluster marks on วะธิต๎วา and
-            #   ปะฏิวิภะชิต๎วา are both present on the sheet.
             {
                 'number': 9,
                 'pali': 'ปุนะ จะปะรัง ภิกขะเว ภิกขุ อิมะเมวะ กายัง ยะถาฐิตัง ยะถาปะณิหิตัง ธาตุโส ปัจจะเวกขะติ. อัตถิ อิมัส๎มิง กาเย ปะฐะวีธาตุ อาโปธาตุ เตโชธาตุ วาโยธาตูติ. เสยยะถาปิ ภิกขะเว ทักโข โคฆาตะโก วา โคฆาตะกันเตวาสี วา คาวิง วะธิต๎วา จาตุมมะหาปะเถ วิละโส ปะฏิวิภะชิต๎วา นิสินโน อัสสะ. เอวะเมวะ โข ภิกขะเว ภิกขุ อิมะเมวะ กายัง ยะถาฐิตัง ยะถาปะณิหิตัง ธาตุโส ปัจจะเวกขะติ. อัตถิ อิมัส๎มิง กาเย ปะฐะวีธาตุ อาโปธาตุ เตโชธาตุ วาโยธาตูติ. อิติ อัชฌัตตัง วา กาเย กายานุปัสสี วิหะระติ, พะหิทธา วา กาเย กายานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา กาเย กายานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, วะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ. อัตถิ กาโยติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ ภิกขะเว ภิกขุ กาเย กายานุปัสสี วิหะระติ.',
@@ -62000,21 +61877,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And again, monks, a monk reviews this very body, however it stands and however it is disposed, by way of the elements: 'In this body there is the earth element, the water element, the fire element, the air element.' Just as a skilled butcher or his apprentice, having slaughtered a cow, might sit at a crossroads with it divided into portions — even so a monk reviews this very body, however it stands and however it is disposed, by way of the elements: 'In this body there is the earth element, the water element, the fire element, the air element.' Thus he dwells contemplating the body in the body internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in the body, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there is a body' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating the body in the body.",
             },
-            # ‼ CHECK [IMG_0402.PNG]: ‼ ปะติสสะติมัตตายะ TAKES A COMMA HERE,
-            #   NOT A FULL STOP. Read at 8x: the mark has the curved tail of a
-            #   comma and sits on the baseline, and the sentence runs straight
-            #   on into อะนิสสิโต จะ วิหะระติ,. Every other run of this
-            #   refrain in this chant — verses 5, 6, 7, 8 and 9 — ends that
-            #   clause with a full stop. First occurrence in the sutta,
-            #   reproduced as printed.
-            # ‼ CHECK [IMG_0402.PNG]: ‼ THE CHARNEL GROUNDS CARRY NO LABEL OF
-            #   THEIR OWN ON THIS SHEET, and that is not an omission. Every
-            #   movement so far has closed with its own ปัพพัง, but the book
-            #   runs the nine charnel-ground contemplations together as one
-            #   section and closes the whole set with a single label some
-            #   pages ahead. So verses 10 and 11 have no `section_end`, and
-            #   the next few pages should not be expected to produce one per
-            #   contemplation.
             {
                 'number': 10,
                 'page': 132,
@@ -62024,19 +61886,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And again, monks, a monk, as though he were to see a body cast away in a charnel ground — one day dead, or two days dead, or three days dead, bloated, discoloured and festering — compares this very body with it: 'This body too is of such a nature, will come to be like that, and is not exempt from it.' Thus he dwells contemplating the body in the body internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in the body, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there is a body' is established in him just so far as is needed for knowledge and for remembrance, and he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating the body in the body.",
             },
-            # ‼ CHECK [IMG_0402.PNG]: THE PAGE FOOT CUTS THIS SENTENCE. The
-            #   last words printed are …อิติ อัชฌัตตัง วา กาเย กายานุปัสสี
-            #   วิหะระติ, พะหิทธา วา กาเย and the line stops there, so the
-            #   verse is marked […] in pali, pali_roman and english and is
-            #   completed from page 133. Its refrain's punctuation — which the
-            #   last verse has just shown can vary — cannot be read until that
-            #   page is in.
-            # ‼ CHECK [IMG_0402.PNG]: THE SIX EATERS ARE EACH GIVEN THEIR OWN
-            #   ขัชชะมานัง, and the book repeats the word six times rather
-            #   than listing the creatures and saying it once: กาเกหิ,
-            #   คิชเฌหิ, กุละเลหิ, สุวาเณหิ, สิงคาเลหิ, วิวิเธหิ วา
-            #   ปาณะกะชาเตหิ. Reproduced in full; the repetition is the
-            #   chanted form and must not be contracted.
             # ‼ COMPLETED FROM p132: this line was cut by the page break and
             #   is now whole. Was: ปุนะ จะปะรัง ภิกขะเว ภิกขุ เสยยะถาปิ
             #   ปัสเสยยะ สะรีรัง สีวะถิกายะ ฉัฑฑิตัง, กาเกหิ วา ขัชชะมานัง,
@@ -62045,25 +61894,6 @@ CHANTS = [
             #   ขัชชะมานัง. โส อิมะเมวะ กายัง อุปะสังหะระติ. อะยัมปิ โข กาโย
             #   เอวังธัมโม เอวังภาวี เอวัง อะนะตีโตติ. อิติ อัชฌัตตัง วา กาเย
             #   กายานุปัสสี วิหะระติ, พะหิทธา วา กาเย […]
-            # ‼ CHECK [IMG_0403.PNG]: COMPLETES THE LINE PAGE 132 CUT. That
-            #   sheet ended …พะหิทธา วา กาเย […] and this one opens
-            #   กายานุปัสสี วิหะระติ,. The verse keeps page 132, where it
-            #   began. ⚠️ Its completed refrain carries TWO stops no earlier
-            #   verse has: วะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ. takes a
-            #   FULL STOP, and so does อุปาทิยะติ. before เอวัมปิ.
-            # ‼ CHECK [IMG_0403.PNG]: อุปาทิยะติ. IS A FULL STOP, AND THE
-            #   PROOF IS ON THE SAME PRINTED LINE. That line reads …อะนิสสิโต
-            #   จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ. เอวัมปิ… — a comma
-            #   after วิหะระติ with its tail below the baseline, and a round
-            #   dot on the baseline after อุปาทิยะติ, four words later in the
-            #   same size and face. Every other verse in this chant has a
-            #   comma there.
-            # ‼ CHECK [IMG_0403.PNG]: TWO LINE-END HYPHENS REJOINED. Line 1 of
-            #   the sheet ends สะมุทะยะ- with ธัมมานุปัสสี opening line 2, and
-            #   further down สะมุทะยะวะยะ- ends a line with ธัมมานุปัสสี
-            #   opening the next. Both are the typesetter's, so both words are
-            #   written whole, per the run-on-passage rule. Unlike page 130's,
-            #   neither of these is mid-line.
             {
                 'number': 11,
                 'pali': 'ปุนะ จะปะรัง ภิกขะเว ภิกขุ เสยยะถาปิ ปัสเสยยะ สะรีรัง สีวะถิกายะ ฉัฑฑิตัง, กาเกหิ วา ขัชชะมานัง, คิชเฌหิ วา ขัชชะมานัง, กุละเลหิ วา ขัชชะมานัง, สุวาเณหิ วา ขัชชะมานัง, สิงคาเลหิ วา ขัชชะมานัง, วิวิเธหิ วา ปาณะกะชาเตหิ ขัชชะมานัง. โส อิมะเมวะ กายัง อุปะสังหะระติ. อะยัมปิ โข กาโย เอวังธัมโม เอวังภาวี เอวัง อะนะตีโตติ. อิติ อัชฌัตตัง วา กาเย กายานุปัสสี วิหะระติ, พะหิทธา วา กาเย กายานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา กาเย กายานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, วะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ. สะมุทะยะวะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ. อัตถิ กาโยติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ. เอวัมปิ ภิกขะเว ภิกขุ กาเย กายานุปัสสี วิหะระติ.',
@@ -62072,14 +61902,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And again, monks, a monk, as though he were to see a body cast away in a charnel ground, being eaten by crows, or eaten by vultures, or eaten by hawks, or eaten by dogs, or eaten by jackals, or eaten by various kinds of small creatures — compares this very body with it: 'This body too is of such a nature, will come to be like that, and is not exempt from it.' Thus he dwells contemplating the body in the body internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in the body, or the nature of passing away. He dwells contemplating the nature of both arising and passing away. Or else mindfulness that 'there is a body' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating the body in the body.",
             },
-            # ‼ CHECK [IMG_0403.PNG]: ‼ นะหารุ WITH A SHORT ุ, three times on
-            #   this sheet, in verses 12, 13 and 14. Read at 10x: a single
-            #   hook below ร, not the doubled tail of ู. ⚠️ The app's
-            #   ทะวัตติงสาการ at page 217 lists the same body part as นะหารู
-            #   with the LONG vowel, and page 131's own thirty-one parts do
-            #   too. Both stand — the compound here is นะหารุ สัมพันธัง, a
-            #   different form from the bare noun in a list — but it is worth
-            #   one look at the book.
             {
                 'number': 12,
                 'page': 133,
@@ -62097,22 +61919,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And again, monks, a monk, as though he were to see a body cast away in a charnel ground — a skeleton without flesh, smeared with blood, held together by sinews — compares this very body with it: 'This body too is of such a nature, will come to be like that, and is not exempt from it.' Thus he dwells contemplating the body in the body internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in the body, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there is a body' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating the body in the body.",
             },
-            # ‼ CHECK [IMG_0403.PNG]: THE PAGE FOOT CUTS THIS SENTENCE. The
-            #   last words printed are …นะหารุ สัมพันธัง. โส อิมะเมวะ กายัง
-            #   and the line stops there, so the verse is marked […] in pali,
-            #   pali_roman and english and is completed from page 134. Its
-            #   refrain's punctuation cannot be read until that page is in,
-            #   and on this sheet's evidence it must not be guessed.
             # ‼ COMPLETED FROM p133: this line was cut by the page break and
             #   is now whole. Was: ปุนะ จะปะรัง ภิกขะเว ภิกขุ เสยยะถาปิ
             #   ปัสเสยยะ สะรีรัง สีวะถิกายะ ฉัฑฑิตัง, อัฏฐิสังขะลิกัง
             #   อะปะคะตะมังสะโลหิตัง นะหารุ สัมพันธัง. โส อิมะเมวะ กายัง […]
-            # ‼ CHECK [IMG_0404.PNG]: COMPLETES THE LINE PAGE 133 CUT. That
-            #   sheet ended …นะหารุ สัมพันธัง. โส อิมะเมวะ กายัง […] and this
-            #   one opens อุปะสังหะระติ. The verse keeps page 133, where it
-            #   began. Its refrain uses the comma pattern of verses 6-9, not
-            #   either of the two variants page 133 turned up. A line-end
-            #   hyphen at สะมุทะยะวะยะ- was rejoined.
             {
                 'number': 14,
                 'pali': 'ปุนะ จะปะรัง ภิกขะเว ภิกขุ เสยยะถาปิ ปัสเสยยะ สะรีรัง สีวะถิกายะ ฉัฑฑิตัง, อัฏฐิสังขะลิกัง อะปะคะตะมังสะโลหิตัง นะหารุ สัมพันธัง. โส อิมะเมวะ กายัง อุปะสังหะระติ. อะยัมปิ โข กาโย เอวังธัมโม เอวังภาวี เอวัง อะนะตีโตติ. อิติ อัชฌัตตัง วา กาเย กายานุปัสสี วิหะระติ, พะหิทธา วา กาเย กายานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา กาเย กายานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, วะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ. อัตถิ กาโยติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ ภิกขะเว ภิกขุ กาเย กายานุปัสสี วิหะระติ.',
@@ -62121,37 +61931,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And again, monks, a monk, as though he were to see a body cast away in a charnel ground — a skeleton with flesh and blood gone from it, held together by sinews — compares this very body with it: 'This body too is of such a nature, will come to be like that, and is not exempt from it.' Thus he dwells contemplating the body in the body internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in the body, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there is a body' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating the body in the body.",
             },
-            # ‼ CHECK [IMG_0404.PNG]: ‼‼ TWO THINGS THIS REFRAIN DOES THAT NO
-            #   EARLIER VERSE DOES, both read at 8x on the same line. (1) A
-            #   COMMA AFTER ญาณะมัตตายะ — …ยาวะเทวะ ญาณะมัตตายะ,
-            #   ปะติสสะติมัตตายะ… where every other verse in the sutta runs
-            #   the two words together with no mark. (2) NO STOP AT ALL after
-            #   ปะติสสะติมัตตายะ: the next word อะนิสสิโต follows on a plain
-            #   word space, where every other verse has a full stop or a
-            #   comma. The sentence therefore runs unbroken from โหติ to
-            #   วิหะระติ.
-            # ‼ CHECK [IMG_0404.PNG]: AND THE REST OF THE SAME REFRAIN IS ALL
-            #   COMMAS. อัชฌัตตะพะหิทธา วา กาเย กายานุปัสสี วิหะระติ, takes a
-            #   comma, where verses 12, 13, 14 and 16 all put a full stop
-            #   there, and so does สะมุทะยะวะยะธัมมานุปัสสี…วิหะระติ, before
-            #   อัตถิ กาโยติ. Verse 15 is the only run of this refrain in the
-            #   sutta so far with no full stop anywhere inside it.
-            # ‼ CHECK [IMG_0404.PNG]: THE FOURTEEN BONES, read one at a time
-            #   rather than against a remembered list: หัตถัฏฐิกัง,
-            #   ปาทัฏฐิกัง, ชังฆัฏฐิกัง, อูรุฏฐิกัง, กะฏิฏฐิกัง,
-            #   ปิฏฐิกัณฏะกัฏฐิกัง, ผาสุกัฏฐิกัง, อุรัฏฐิกัง, พาหุฏฐิกัง,
-            #   อังสัฏฐิกัง, คีวัฏฐิกัง, หะนุฏฐิกัง, ทันตัฏฐิกัง, สีสะกะฏาหัง.
-            #   ⚠️ This is NOT the list the standard editions print — there is
-            #   no ankle bone (gopphaka) and no shoulder-blade (khandha), and
-            #   the order differs. Reproduced exactly as printed; a later pass
-            #   must not 'restore' the missing items. อูรุฏฐิกัง has a long อู
-            #   and อุรัฏฐิกัง a short อุ: thigh and breast, two different
-            #   bones, four items apart.
-            # ‼ CHECK [IMG_0404.PNG]: อะปะคะตะนะหารุสัมพันธานิ IS SET AS ONE
-            #   WORD, and it carries the same นะหารุ with a short ุ that page
-            #   133 raised three times. So the short vowel is now consistent
-            #   across two sheets and four occurrences, against the long
-            #   นะหารู of the parts lists at 131 and 217.
             {
                 'number': 15,
                 'page': 134,
@@ -62161,12 +61940,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And again, monks, a monk, as though he were to see a body cast away in a charnel ground — the bones no longer held by sinews, scattered in all directions and between them: a hand bone here, a foot bone there, a shin bone, a thigh bone, a hip bone, a bone of the spine, a rib, a breast bone, an arm bone, a shoulder bone, a neck bone, a jaw bone, a tooth, the skull — compares this very body with it: 'This body too is of such a nature, will come to be like that, and is not exempt from it.' Thus he dwells contemplating the body in the body internally, or externally, or both internally and externally, contemplating the nature of arising in the body, or the nature of passing away, or the nature of both arising and passing away, and mindfulness that 'there is a body' is established in him just so far as is needed for knowledge and for remembrance. Independent he dwells, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating the body in the body.",
             },
-            # ‼ CHECK [IMG_0404.PNG]: THE PAGE FOOT CUTS THIS SENTENCE mid-
-            #   refrain, after สะมุทะยะวะยะธัมมานุปัสสี วา กายัส๎มิง and
-            #   before its วิหะระติ. Marked […] in pali, pali_roman and
-            #   english and completed from page 135. On this sheet's evidence
-            #   its remaining stops must be read, not inferred — verse 15 has
-            #   just shown the refrain can drop a mark entirely.
             # ‼ COMPLETED FROM p134: this line was cut by the page break and
             #   is now whole. Was: ปุนะ จะปะรัง ภิกขะเว ภิกขุ เสยยะถาปิ
             #   ปัสเสยยะ สะรีรัง สีวะถิกายะ ฉัฑฑิตัง, อัฏฐิกานิ เสตานิ
@@ -62177,11 +61950,6 @@ CHANTS = [
             #   สะมุทะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, วะยะธัมมานุปัสสี
             #   วา กายัส๎มิง วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา กายัส๎มิง
             #   […]
-            # ‼ CHECK [IMG_0405.PNG]: COMPLETES THE LINE PAGE 134 CUT. That
-            #   sheet ended …สะมุทะยะวะยะธัมมานุปัสสี วา กายัส๎มิง […] and
-            #   this one opens วิหะระติ. The verse keeps page 134, where it
-            #   began. Its refrain uses the ordinary comma pattern, not verse
-            #   15's run-on.
             {
                 'number': 16,
                 'pali': 'ปุนะ จะปะรัง ภิกขะเว ภิกขุ เสยยะถาปิ ปัสเสยยะ สะรีรัง สีวะถิกายะ ฉัฑฑิตัง, อัฏฐิกานิ เสตานิ สังขะวัณณุปะนิภานิ. โส อิมะเมวะ กายัง อุปะสังหะระติ. อะยัมปิ โข กาโย เอวังธัมโม เอวังภาวี เอวัง อะนะตีโตติ. อิติ อัชฌัตตัง วา กาเย กายานุปัสสี วิหะระติ, พะหิทธา วา กาเย กายานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา กาเย กายานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, วะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา กายัส๎มิง วิหะระติ. อัตถิ กาโยติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ ภิกขะเว ภิกขุ กาเย กายานุปัสสี วิหะระติ.',
@@ -62199,28 +61967,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And again, monks, a monk, as though he were to see a body cast away in a charnel ground — the bones heaped together, more than a year old — compares this very body with it: 'This body too is of such a nature, will come to be like that, and is not exempt from it.' Thus he dwells contemplating the body in the body internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in the body, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there is a body' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating the body in the body.",
             },
-            # ‼ CHECK [IMG_0405.PNG]: ‼‼ TWO NESTED CLOSES AT ONE POINT, AND
-            #   THE BOOK SETS THEM AT TWO SIZES. After verse 18 come
-            #   นะวะสีวะถิกาปัพพัง — bold, centred, the size of every other
-            #   ปัพพัง label — and then, beneath it and about half again as
-            #   large, กายานุปัสสะนาสะติปัฏฐานัง. The first closes the nine
-            #   charnel grounds; the second closes the whole first foundation.
-            #   Both name what PRECEDES them, and verse 19 follows on the same
-            #   sheet, so neither could be a page block. Recorded as
-            #   `section_end` and `section_end_major` on verse 18, a key added
-            #   for this page. ⚠️ Expect the same shape three more times —
-            #   feelings, mind and mind-objects each end this way.
-            # ‼ CHECK [IMG_0405.PNG]: ‼ เอวัมปิ โข ภิกขะเว — WITH โข, and this
-            #   is a WORD difference, not punctuation. Read at 4x. All
-            #   eighteen verses before it close เอวัมปิ ภิกขะเว ภิกขุ; only
-            #   this one, the last of the nine and the last of the whole body
-            #   section, inserts โข. Reproduced, and romanised evampi kho
-            #   bhikkhave.
-            # ‼ CHECK [IMG_0405.PNG]: AND ITS โส อิมะเมวะ กายัง อุปะสังหะระติ,
-            #   TAKES A COMMA, where verses 10 to 17 all print a full stop
-            #   there and run อะยัมปิ โข กาโย as a new sentence. Two
-            #   departures in one verse, both on the sheet that closes the
-            #   section.
             {
                 'number': 18,
                 'section_end': 'นะวะสีวะถิกาปัพพัง',
@@ -62231,60 +61977,11 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And again, monks, a monk, as though he were to see a body cast away in a charnel ground — the bones rotted away and gone to powder — compares this very body with it: 'This body too is of such a nature, will come to be like that, and is not exempt from it.' Thus he dwells contemplating the body in the body internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in the body, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there is a body' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Just so, monks, does a monk dwell contemplating the body in the body.",
             },
-            # ‼ CHECK [IMG_0405.PNG]: THE SECOND FOUNDATION BEGINS ON THIS
-            #   SHEET, with no invitation, no number and no heading of its own
-            #   — the text simply starts กะถัญจะ ภิกขะเว ภิกขุ เวทะนาสุ… under
-            #   the label that closed the first. The page foot cuts it at
-            #   ทุกขัง เวทะนัง, so the verse is marked […] and completed from
-            #   page 136.
             # ‼ COMPLETED FROM p135: this line was cut by the page break and
             #   is now whole. Was: กะถัญจะ ภิกขะเว ภิกขุ เวทะนาสุ
             #   เวทะนานุปัสสี วิหะระติ. อิธะ ภิกขะเว ภิกขุ สุขัง เวทะนัง
             #   เวทิยะมาโน, สุขัง เวทะนัง เวทิยามีติ ปะชานาติ. ทุกขัง เวทะนัง
             #   […]
-            # ‼ CHECK [IMG_0406.PNG]: COMPLETES THE LINE PAGE 135 CUT. That
-            #   sheet ended …สุขัง เวทะนัง เวทิยามีติ ปะชานาติ. ทุกขัง เวทะนัง
-            #   […] and this one opens เวทิยะมาโน,. The verse keeps page 135,
-            #   where it began.
-            # ‼ CHECK [IMG_0406.PNG]: ‼ A THIRD FORM OF THE CLOSING FORMULA,
-            #   and this one is words again, not stops. The sutta has now used
-            #   all three: เอวัมปิ ภิกขะเว ภิกขุ in verses 5-17, เอวัมปิ โข
-            #   ภิกขะเว ภิกขุ in verse 18 which closed the body, and here
-            #   เอวัง โข ภิกขะเว ภิกขุ closing the feelings. Read at 2.7x. ⚠️
-            #   Do not normalise them to each other; the closing verse of each
-            #   foundation appears to take its own form, which the third and
-            #   fourth foundations will test.
-            # ‼ CHECK [IMG_0406.PNG]: ‼ ONE LABEL HERE, NOT TWO, AND IT IS THE
-            #   MAJOR SIZE. เวทะนานุปัสสะนาสะติปัฏฐานัง stands alone: the
-            #   feelings foundation has no sub-sections, so there is no ปัพพัง
-            #   to close before it, where page 135 had นะวะสีวะถิกาปัพพัง
-            #   first. Its size was MEASURED rather than judged — ink band
-            #   71px, against page 135's major label at 77px and its minor at
-            #   48px, the two majors sharing the suffix นุปัสสะนาสะติปัฏฐานัง
-            #   so the comparison is fair. ⚠️ BUT IT CANNOT RIDE ON THE VERSE:
-            #   it closes verse 19, and verse 19 BEGAN ON PAGE 135, so a
-            #   `section_end_major` rendered it on 135 — off the sheet that
-            #   prints it. That was tried first and the render caught it. It
-            #   is an unanchored page block on 136 with `major: true`, which
-            #   is the rule pages 131 and 132 set for a label stranded across
-            #   a turn; `major` on a block is new and was added for it.
-            # ‼ CHECK [IMG_0406.PNG]: THE REFRAIN CHANGES ITS OBJECT WITH THE
-            #   FOUNDATION, and this is grammar rather than a variant reading:
-            #   สะมุทะยะธัมมานุปัสสี วา เวทะนาสุ วิหะระติ where the body
-            #   section had วา กายัส๎มิง วิหะระติ, and อัตถิ เวทะนาติ where it
-            #   had อัตถิ กาโยติ. Reproduced; nothing here should be matched
-            #   back to the body's wording. Its stops are the ordinary comma
-            #   pattern.
-            # ‼ CHECK [IMG_0406.PNG]: A LINE-END HYPHEN REJOINED at
-            #   สะมุทะยะวะยะ- / ธัมมานุปัสสี. The typesetter's, so the word is
-            #   written whole, per the run-on-passage rule.
-            # ‼ CHECK [IMG_0406.PNG]: THE NINE FEELINGS ARE ALL PRESENT AND IN
-            #   THIS ORDER: the three bare tones first — สุขัง, ทุกขัง,
-            #   อะทุกขะมะสุขัง — and then the same three again doubled by
-            #   สามิสัง and นิรามิสัง, six more. Counted on the sheet rather
-            #   than assumed, because a formula repeated nine times with two
-            #   words changing is where a line goes missing without looking
-            #   wrong.
             {
                 'number': 19,
                 'pali': 'กะถัญจะ ภิกขะเว ภิกขุ เวทะนาสุ เวทะนานุปัสสี วิหะระติ. อิธะ ภิกขะเว ภิกขุ สุขัง เวทะนัง เวทิยะมาโน, สุขัง เวทะนัง เวทิยามีติ ปะชานาติ. ทุกขัง เวทะนัง เวทิยะมาโน, ทุกขัง เวทะนัง เวทิยามีติ ปะชานาติ. อะทุกขะมะสุขัง เวทะนัง เวทิยะมาโน, อะทุกขะมะสุขัง เวทะนัง เวทิยามีติ ปะชานาติ. สามิสัง วา สุขัง เวทะนัง เวทิยะมาโน, สามิสัง สุขัง เวทะนัง เวทิยามีติ ปะชานาติ. นิรามิสัง วา สุขัง เวทะนัง เวทิยะมาโน, นิรามิสัง สุขัง เวทะนัง เวทิยามีติ ปะชานาติ. สามิสัง วา ทุกขัง เวทะนัง เวทิยะมาโน, สามิสัง ทุกขัง เวทะนัง เวทิยามีติ ปะชานาติ. นิรามิสัง วา ทุกขัง เวทะนัง เวทิยะมาโน, นิรามิสัง ทุกขัง เวทะนัง เวทิยามีติ ปะชานาติ. สามิสัง วา อะทุกขะมะสุขัง เวทะนัง เวทิยะมาโน, สามิสัง อะทุกขะมะสุขัง เวทะนัง เวทิยามีติ ปะชานาติ. นิรามิสัง วา อะทุกขะมะสุขัง เวทะนัง เวทิยะมาโน, นิรามิสัง อะทุกขะมะสุขัง เวทะนัง เวทิยามีติ ปะชานาติ. อิติ อัชฌัตตัง วา เวทะนาสุ เวทะนานุปัสสี วิหะระติ, พะหิทธา วา เวทะนาสุ เวทะนานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา เวทะนาสุ เวทะนานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา เวทะนาสุ วิหะระติ, วะยะธัมมานุปัสสี วา เวทะนาสุ วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา เวทะนาสุ วิหะระติ. อัตถิ เวทะนาติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัง โข ภิกขะเว ภิกขุ เวทะนาสุ เวทะนานุปัสสี วิหะระติ.',
@@ -62293,19 +61990,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And how, monks, does a monk dwell contemplating feelings in feelings? Here, monks, a monk, feeling a pleasant feeling, knows 'I feel a pleasant feeling'; feeling a painful feeling, knows 'I feel a painful feeling'; feeling a feeling neither painful nor pleasant, knows 'I feel a feeling neither painful nor pleasant'. Feeling a pleasant feeling of the flesh, he knows it as such; feeling a pleasant feeling not of the flesh, he knows it as such; and so with the painful, and with the neither-painful-nor-pleasant — each known as of the flesh or not of the flesh. Thus he dwells contemplating feelings in feelings internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in feelings, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there is feeling' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Just so, monks, does a monk dwell contemplating feelings in feelings.",
             },
-            # ‼ CHECK [IMG_0406.PNG]: THE THIRD FOUNDATION BEGINS ON THIS
-            #   SHEET, with no invitation, no number and no heading of its
-            #   own, exactly as the second did on page 135. The page foot cuts
-            #   it at สะมาหิตัง, mid-pair, so the verse is marked […] and
-            #   completed from page 137. Its remaining pairs —
-            #   concentrated/unconcentrated and liberated/unliberated — must
-            #   be read off that sheet, not supplied.
-            # ‼ CHECK [IMG_0406.PNG]: THE MIND-STATE PAIRS ARE PUNCTUATED
-            #   CONSISTENTLY, which is worth recording because so little else
-            #   in this chant is: within a pair the two halves take a COMMA,
-            #   and between pairs the book prints a FULL STOP. Six pairs on
-            #   this sheet, all six the same. If page 137 breaks the pattern,
-            #   that is a finding.
             # ‼ COMPLETED FROM p136: this line was cut by the page break and
             #   is now whole. Was: กะถัญจะ ภิกขะเว ภิกขุ จิตเต จิตตานุปัสสี
             #   วิหะระติ. อิธะ ภิกขะเว ภิกขุ สะราคัง วา จิตตัง สะราคัง
@@ -62319,26 +62003,6 @@ CHANTS = [
             #   อะมะหัคคะตัง วา จิตตัง อะมะหัคคะตัง จิตตันติ ปะชานาติ.
             #   สะอุตตะรัง วา จิตตัง สะอุตตะรัง จิตตันติ ปะชานาติ, อะนุตตะรัง
             #   วา จิตตัง อะนุตตะรัง จิตตันติ ปะชานาติ. สะมาหิตัง […]
-            # ‼ CHECK [IMG_0407.PNG]: COMPLETES THE LINE PAGE 136 CUT. That
-            #   sheet ended …อะนุตตะรัง จิตตันติ ปะชานาติ. สะมาหิตัง […] and
-            #   this one opens วา จิตตัง สะมาหิตัง จิตตันติ. The verse keeps
-            #   page 136, where it began. Its last two pairs are
-            #   สะมาหิตัง/อะสะมาหิตัง and วิมุตตัง/อะวิมุตตัง, making EIGHT
-            #   pairs in all, and the pair punctuation page 136 reported —
-            #   comma within a pair, full stop between pairs — holds for both
-            #   of them. That is the first formula in this chant to stay
-            #   consistent across a page turn.
-            # ‼ CHECK [IMG_0407.PNG]: เอวัง โข ภิกขะเว AGAIN, matching verse
-            #   19. So the closing formula now reads: เอวัมปิ ภิกขะเว in
-            #   verses 5-17, เอวัมปิ โข ภิกขะเว in verse 18 which closed the
-            #   body, and เอวัง โข ภิกขะเว in verses 19 and 20, closing the
-            #   feelings and the mind. The body's is the odd one; the last two
-            #   agree. Whether the fourth foundation joins them is still open.
-            # ‼ CHECK [IMG_0407.PNG]: จิตตัส๎มิง IN THE REFRAIN, with the
-            #   cluster mark, matching กายัส๎มิง in the body section — and
-            #   against เวทะนาสุ in the feelings, which takes a plain locative
-            #   plural. The book varies the case with the noun and not by any
-            #   rule of its own; reproduced as printed in each foundation.
             {
                 'number': 20,
                 'page': 136,
@@ -62348,14 +62012,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And how, monks, does a monk dwell contemplating mind in mind? Here, monks, a monk knows a mind with lust as a mind with lust, and a mind without lust as a mind without lust; a mind with hate as such, and a mind without hate as such; a mind with delusion as such, and a mind without delusion as such; a contracted mind as contracted, and a distracted mind as distracted; an exalted mind as exalted, and an unexalted mind as unexalted; a surpassable mind as surpassable, and an unsurpassable mind as unsurpassable; a concentrated mind as concentrated, and an unconcentrated mind as unconcentrated; a liberated mind as liberated, and an unliberated mind as unliberated. Thus he dwells contemplating mind in mind internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in mind, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there is mind' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Just so, monks, does a monk dwell contemplating mind in mind.",
             },
-            # ‼ CHECK [IMG_0407.PNG]: TWO PARAGRAPHS, NOT ONE, and the
-            #   sentence is printed twice. Verse 21 is a one-sentence
-            #   statement ending ปัญจะสุ นีวะระเณสุ., and verse 22 opens by
-            #   repeating กะถัญจะ… ปัญจะสุ นีวะระเณสุ. before the exposition.
-            #   The book indents both, so they are set as two paragraphs and
-            #   recorded as two verses. Not a duplication to tidy away — it is
-            #   the sutta's own uddesa-then-niddesa shape, the same one page
-            #   129 showed with อุทเทโส.
             {
                 'number': 21,
                 'page': 137,
@@ -62365,19 +62021,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And how, monks, does a monk dwell contemplating mind-objects in mind-objects? Here, monks, a monk dwells contemplating mind-objects in mind-objects as regards the five hindrances.',
             },
-            # ‼ CHECK [IMG_0407.PNG]: ‼ THE SAME FIVE-CLAUSE HINDRANCE
-            #   FORMULA, PRINTED TWICE ON THIS SHEET AND PUNCTUATED
-            #   DIFFERENTLY. For กามะฉันทะ the five clauses end , / , / , / ,
-            #   / . — commas throughout and a full stop only at the end. For
-            #   พ๎ยาปาทะ they end , / . / , / . / . — a full stop after the
-            #   second and the fourth as well. Each block was read on its own
-            #   at 2.7x rather than copied from the one above. ถีนะมิทธะ so
-            #   far reads , / , / , and is cut before its fourth.
-            # ‼ CHECK [IMG_0407.PNG]: THE PAGE FOOT CUTS THIS SENTENCE mid-
-            #   formula, after ตัญจะ ปะชานาติ, ยะถา — inside the third
-            #   hindrance's fourth clause. Marked […] and completed from page
-            #   138. Its remaining stops must be read there: this sheet has
-            #   just shown the same formula punctuated two ways.
             # ‼ COMPLETED FROM p137: this line was cut by the page break and
             #   is now whole. Was: กะถัญจะ ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี
             #   วิหะระติ, ปัญจะสุ นีวะระเณสุ. อิธะ ภิกขะเว ภิกขุ สันตัง วา
@@ -62397,34 +62040,6 @@ CHANTS = [
             #   ถีนะมิทธัง นัตถิ เม อัชฌัตตัง ถีนะมิทธันติ ปะชานาติ, ยะถา จะ
             #   อะนุปปันนัสสะ ถีนะมิทธัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา
             #   […]
-            # ‼ CHECK [IMG_0408.PNG]: COMPLETES THE LINE PAGE 137 CUT. That
-            #   sheet ended …ตัญจะ ปะชานาติ, ยะถา […] and this one opens จะ
-            #   อุปปันนัสสะ ถีนะมิทธัสสะ. The verse keeps page 137, where it
-            #   began. ⚠️ It carries `page: 137` explicitly, because the
-            #   completion path replaces the verse and a missing page key
-            #   moves it — the bug page 137 found.
-            # ‼ CHECK [IMG_0408.PNG]: ‼ THE FIVE HINDRANCES, FIVE BLOCKS OF
-            #   THE SAME FORMULA, PUNCTUATED TWO WAYS. กามะฉันทะ, ถีนะมิทธะ
-            #   and อุทธัจจะกุกกุจจะ run , / , / , / , / . — commas throughout
-            #   with one full stop at the end. พ๎ยาปาทะ and วิจิกิจฉา run , /
-            #   . / , / . / . — full stops after the second and fourth clauses
-            #   as well. Each block read separately at 2.7x rather than copied
-            #   from the one above. Three against two, and nothing harmonised.
-            # ‼ CHECK [IMG_0408.PNG]: ‼ DOUBT TAKES FEMININE ENDINGS, and this
-            #   is grammar, not a variant. วิจิกิจฉา is a feminine noun, so
-            #   its three clauses read อะนุปปันนายะ / อุปปันนายะ / ปะหีนายะ
-            #   วิจิกิจฉายะ where all four hindrances before it take the
-            #   masculine -นัสสะ …-ัสสะ. The book has it right; recorded
-            #   because the odd ending in an otherwise identical formula is
-            #   exactly what a later pass would 'correct'.
-            # ‼ CHECK [IMG_0408.PNG]: เอวัมปิ โข ภิกขะเว, and it REFINES the
-            #   pattern rather than continuing it. Verse 18 closed the BODY
-            #   with เอวัมปิ โข; verses 19 and 20 closed the feelings and the
-            #   mind with เอวัง โข; this closes a SUBSECTION — the hindrances,
-            #   not the whole foundation — and returns to เอวัมปิ โข. It also
-            #   repeats ปัญจะสุ นีวะระเณสุ after วิหะระติ, which no earlier
-            #   closing does. So the form appears to follow what is being
-            #   closed, not simply where it falls.
             {
                 'number': 22,
                 'page': 137,
@@ -62471,26 +62086,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Thus he dwells contemplating mind-objects in mind-objects internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in mind-objects, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that \'there are mind-objects\' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating mind-objects in mind-objects, as regards the five hindrances.',
             },
-            # ‼ CHECK [IMG_0408.PNG]: ‼ THE AGGREGATES ARE SET AS ONE
-            #   PARAGRAPH, where the hindrances on page 137 took two. There
-            #   the announcement ปุนะ จะปะรัง… and the exposition กะถัญจะ…
-            #   were separately indented; here both sit in a single indented
-            #   block, so this is one verse and page 137's was two. The sheet
-            #   decides, not the formula — and the same question will arise at
-            #   each of the fourth foundation's remaining three subjects.
-            # ‼ CHECK [IMG_0408.PNG]: NO […] ON THIS VERSE, because the page
-            #   does NOT cut a line: it ends at a full stop after อิติ สัญญายะ
-            #   อัตถังคะโม. The aggregate list is only three of five — สังขารา
-            #   and วิญญาณัง are overleaf — so the chant continues, but the
-            #   sentence does not. Same treatment batch-112 gave the
-            #   Aggappasada, which also ended a page at a sentence boundary.
-            #   Page 139 should therefore open a NEW verse rather than
-            #   complete this one.
-            # ‼ CHECK [IMG_0408.PNG]: วิหะระติ. ปัญจะสุ อุปาทานักขันเธสุ. — A
-            #   FULL STOP BETWEEN THEM, where the same phrase two sentences
-            #   earlier reads วิหะระติ, ปัญจะสุ อุปาทานักขันเธสุ. with a
-            #   comma. One line apart, same words, different stop. Read at
-            #   2.7x and reproduced both ways.
             {
                 'number': 27,
                 'page': 138,
@@ -62500,21 +62095,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And again, monks, a monk dwells contemplating mind-objects in mind-objects as regards the five aggregates of clinging. And how does a monk dwell contemplating mind-objects in mind-objects as regards the five aggregates of clinging? Here, monks, a monk knows: 'such is form, such the arising of form, such the passing away of form; such is feeling, such the arising of feeling, such the passing away of feeling; such is perception, such the arising of perception, such the passing away of perception.'",
             },
-            # ‼ CHECK [IMG_0409.PNG]: NOT A COMPLETION — page 138 ended at a
-            #   full stop after อิติ สัญญายะ อัตถังคะโม, so this verse OPENS
-            #   rather than finishes one, and the batch carries no completion
-            #   row. The aggregate list runs across the turn as three
-            #   sentences on 138 and two here, and the fifth closes with the
-            #   quotative: อัตถังคะโมติ., which none of the four before it
-            #   has.
-            # ‼ CHECK [IMG_0409.PNG]: ‼ ขันธะปัพพัง. IS PRINTED WITH A FULL
-            #   STOP, where นีวะระณะปัพพัง on page 138 has none. Read at 3.2x.
-            #   Reproduced with the stop, and the two labels are otherwise the
-            #   same size — measured at true scale side by side, and by ink
-            #   band 67px against 61px, the difference being letter shapes
-            #   rather than size. ⚠️ It rides on the verse as `section_end`
-            #   and NOT as a page block, because verse 24 begins on this same
-            #   sheet — the first label since 135 where that is true.
             {
                 'number': 28,
                 'page': 139,
@@ -62525,24 +62105,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "'Such are formations, such the arising of formations, such the passing away of formations; such is consciousness, such the arising of consciousness, such the passing away of consciousness.' Thus he dwells contemplating mind-objects in mind-objects internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in mind-objects, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there are mind-objects' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating mind-objects in mind-objects, as regards the five aggregates of clinging.",
             },
-            # ‼ CHECK [IMG_0409.PNG]: ‼ สัญโญชะนัง WITH ญโญ, read at 6x — so
-            #   it romanises saññojanaṃ, NOT the saṃyojanaṃ most editions
-            #   print. Both spellings are canonical Pali. This is the word's
-            #   first appearance anywhere in the app, so this batch sets it;
-            #   it recurs four times on this sheet and will recur on every
-            #   remaining sense base. Worth one look at the book, because
-            #   getting it wrong now would propagate.
-            # ‼ CHECK [IMG_0409.PNG]: วิหะระติ, ฉะสุ THEN วิหะระติ ฉะสุ — the
-            #   first has a comma and the second, one line later, has NOTHING.
-            #   Read at 2.7x. Page 138 did the same thing at the aggregates
-            #   with a comma then a full stop, so the book varies this join
-            #   every time it prints it and never the same way twice.
-            # ‼ CHECK [IMG_0409.PNG]: ONE INDENTED PARAGRAPH PER SENSE, so one
-            #   verse per sense. The hindrances on 137-138 ran as a single
-            #   block of five and the aggregates as a single block of five;
-            #   the sense bases do not. The book decides the unit sheet by
-            #   sheet, and the two subjects still to come will have to be read
-            #   the same way rather than assumed.
             {
                 'number': 29,
                 'pali': 'ปุนะ จะปะรัง ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, ฉะสุ อัชฌัตติกะพาหิเรสุ อายะตะเนสุ. กะถัญจะ ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ ฉะสุ อัชฌัตติกะพาหิเรสุ อายะตะเนสุ. อิธะ ภิกขะเว ภิกขุ จักขุญจะ ปะชานาติ, รูเป จะ ปะชานาติ. ยัญจะ ตะทุภะยัง ปะฏิจจะ อุปปัชชะติ สัญโญชะนัง, ตัญจะ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ สัญโญชะนัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ สัญโญชะนัสสะ ปะหานัง โหติ, ตัญจะ ปะชานาติ, ยะถา จะ ปะหีนัสสะ สัญโญชะนัสสะ อายะติง อะนุปปาโท โหติ, ตัญจะ ปะชานาติ.',
@@ -62559,26 +62121,11 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'He knows the ear, and knows sounds, and knows the fetter that arises dependent on them both; and he knows how the unarisen fetter comes to arise, how the arisen fetter is abandoned, and how what has been abandoned does not arise again in future.',
             },
-            # ‼ CHECK [IMG_0409.PNG]: ‼ THE NOSE IS PUNCTUATED UNLIKE THE EYE
-            #   AND THE EAR, in two places. It reads ฆานัญจะ ปะชานาติ คันเธ —
-            #   NO comma, where จักขุญจะ ปะชานาติ, รูเป and โสตัญจะ ปะชานาติ,
-            #   สัทเท both have one; and it then reads ปะชานาติ, ยัญจะ with a
-            #   comma where both have a full stop. Its later clauses also take
-            #   full stops where the eye's and the ear's take commas. Three
-            #   departures in one block, all read at 2.7x, none harmonised.
-            # ‼ CHECK [IMG_0409.PNG]: THE PAGE FOOT CUTS THIS SENTENCE after
-            #   ยะถา จะ อุปปันนัสสะ สัญโญชะนัสสะ, before its ปะหานัง. Marked
-            #   […] and completed from page 140, where the tongue, the body
-            #   and the mind should also follow.
             # ‼ COMPLETED FROM p139: this line was cut by the page break and
             #   is now whole. Was: ฆานัญจะ ปะชานาติ คันเธ จะ ปะชานาติ, ยัญจะ
             #   ตะทุภะยัง ปะฏิจจะ อุปปัชชะติ สัญโญชะนัง, ตัญจะ ปะชานาติ. ยะถา
             #   จะ อะนุปปันนัสสะ สัญโญชะนัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ.
             #   ยะถา จะ อุปปันนัสสะ สัญโญชะนัสสะ […]
-            # ‼ CHECK [IMG_0410.PNG]: COMPLETES THE LINE PAGE 139 CUT. That
-            #   sheet ended …ยะถา จะ อุปปันนัสสะ สัญโญชะนัสสะ […] and this one
-            #   opens ปะหานัง โหติ,. The verse keeps page 139, and carries
-            #   `page: 139` explicitly.
             {
                 'number': 31,
                 'page': 139,
@@ -62588,12 +62135,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'He knows the nose, and knows odours, and knows the fetter that arises dependent on them both; and he knows how the unarisen fetter comes to arise, how the arisen fetter is abandoned, and how what has been abandoned does not arise again in future.',
             },
-            # ‼ CHECK [IMG_0410.PNG]: THE SIX SENSES ARE ALL PRESENT AND IN
-            #   ORDER across pages 139 and 140: จักขุ, โสตะ, ฆานะ, ชิวหา,
-            #   กายะ, มะโน, each with its own object — รูเป, สัทเท, คันเธ,
-            #   ระเส, โผฏฐัพเพ, ธัมเม. Counted on the sheets rather than
-            #   assumed, because a formula repeated six times with two words
-            #   changing is where a block goes missing without looking wrong.
             {
                 'number': 32,
                 'page': 140,
@@ -62611,18 +62152,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'He knows the body, and knows tangibles, and knows the fetter that arises dependent on them both; and he knows how the unarisen fetter comes to arise, how the arisen fetter is abandoned, and how what has been abandoned does not arise again in future.',
             },
-            # ‼ CHECK [IMG_0410.PNG]: ‼ THE REFRAIN BREAKS ITS OWN PATTERN
-            #   HERE: …พะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ.
-            #   อัชฌัตตะพะหิทธา… takes a FULL STOP, where every other run of
-            #   this refrain in the chant puts a comma between the second and
-            #   third members. Read at 2.6x. The three อัชฌัตตัง / พะหิทธา /
-            #   อัชฌัตตะพะหิทธา members are one sentence everywhere else.
-            # ‼ CHECK [IMG_0410.PNG]: อายะตะนะปัพพัง IS PRINTED WITHOUT A FULL
-            #   STOP, where ขันธะปัพพัง. on page 139 has one and
-            #   นีวะระณะปัพพัง on 138 does not. Two of the three subject
-            #   labels are bare and one is stopped. Minor size, ink band 50px.
-            #   It rides on verse 30 as a `section_end` because that verse is
-            #   on this sheet.
             {
                 'number': 34,
                 'section_end': 'อายะตะนะปัพพัง',
@@ -62632,25 +62161,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': "He knows the mind, and knows mind-objects, and knows the fetter that arises dependent on them both; and he knows how the unarisen fetter comes to arise, how the arisen fetter is abandoned, and how what has been abandoned does not arise again in future. Thus he dwells contemplating mind-objects in mind-objects internally, or externally. Or he dwells contemplating them both internally and externally. He dwells contemplating the nature of arising in mind-objects, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there are mind-objects' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating mind-objects in mind-objects, as regards the six internal and external sense bases.",
             },
-            # ‼ CHECK [IMG_0410.PNG]: ‼ วิหะระติ, สัตตะสุ TWICE, BOTH WITH A
-            #   COMMA — and that is a third answer to the same join. Page 138
-            #   gave the aggregates วิหะระติ, ปัญจะสุ then วิหะระติ. ปัญจะสุ;
-            #   page 139 gave the sense bases วิหะระติ, ฉะสุ then วิหะระติ
-            #   ฉะสุ with no mark at all; page 140 gives the factors of
-            #   awakening a comma both times. Three subjects, three different
-            #   treatments of the same repeated sentence.
-            # ‼ CHECK [IMG_0410.PNG]: THE PAGE FOOT CUTS THIS SENTENCE after
-            #   วิหะระติ, สัตตะสุ, before its โพชฌังเคสุ. Marked […] and
-            #   completed from page 141. The seven factors themselves are all
-            #   overleaf.
             # ‼ COMPLETED FROM p140: this line was cut by the page break and
             #   is now whole. Was: ปุนะ จะปะรัง ภิกขะเว ภิกขุ ธัมเมสุ
             #   ธัมมานุปัสสี วิหะระติ, สัตตะสุ โพชฌังเคสุ. กะถัญจะ ภิกขะเว
             #   ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, สัตตะสุ […]
-            # ‼ CHECK [IMG_0411.PNG]: COMPLETES THE LINE PAGE 140 CUT with a
-            #   single word: that sheet ended …วิหะระติ, สัตตะสุ […] and this
-            #   one opens โพชฌังเคสุ. on a line of its own. The verse keeps
-            #   page 140 and carries `page: 140` explicitly.
             {
                 'number': 35,
                 'page': 140,
@@ -62660,11 +62174,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And again, monks, a monk dwells contemplating mind-objects in mind-objects as regards the seven factors of awakening. And how does a monk dwell contemplating mind-objects in mind-objects as regards the seven factors of awakening?',
             },
-            # ‼ CHECK [IMG_0411.PNG]: ‼ THE MINDFULNESS BLOCK ENDS WITH NO
-            #   FULL STOP AT ALL — …ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ and
-            #   then the paragraph simply ends. Read at 2.7x. Every other
-            #   factor block on this sheet closes ปะชานาติ. with a stop.
-            #   Reproduced without one.
             {
                 'number': 36,
                 'page': 141,
@@ -62674,14 +62183,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "Here, monks, when the awakening factor of mindfulness is present in him, a monk knows 'the awakening factor of mindfulness is present in me'; when it is absent, he knows 'the awakening factor of mindfulness is absent in me'; and he knows how the unarisen awakening factor of mindfulness comes to arise, and how the arisen awakening factor of mindfulness comes to fulfilment by development.",
             },
-            # ‼ CHECK [IMG_0411.PNG]: ‼ อุปปาโท โหติ. ตัญจะ — A FULL STOP MID-
-            #   CLAUSE, in the investigation block and again in the
-            #   tranquillity block, where mindfulness, energy and rapture all
-            #   print โหติ, ตัญจะ with a comma. Read at 7x: a round dot on the
-            #   baseline with no tail, against a clear comma four words
-            #   earlier on the same line. It splits ตัญจะ ปะชานาติ from the
-            #   clause it answers, which is why it is worth recording rather
-            #   than smoothing.
             {
                 'number': 37,
                 'pali': 'สันตัง วา อัชฌัตตัง ธัมมะวิจะยะสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง ธัมมะวิจะยะสัมโพชฌังโคติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง ธัมมะวิจะยะสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง ธัมมะวิจะยะสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ ธัมมะวิจะยะสัมโพชฌังคัสสะ อุปปาโท โหติ. ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ ธัมมะวิจะยะสัมโพชฌังคัสสะ ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ.',
@@ -62690,11 +62191,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'When the awakening factor of investigation of states is present in him, he knows it is present; when it is absent, he knows it is absent; and he knows how the unarisen awakening factor of investigation comes to arise, and how the arisen awakening factor of investigation comes to fulfilment by development.',
             },
-            # ‼ CHECK [IMG_0411.PNG]: ‼ THE ENERGY BLOCK HAS NO COMMA after
-            #   its first ปะชานาติ — …วิริยะสัมโพชฌังโคติ ปะชานาติ อะสันตัง
-            #   วา… where mindfulness, investigation, rapture and tranquillity
-            #   all print ปะชานาติ, อะสันตัง. Read at 2.7x, and it is a plain
-            #   word space, not a faint mark.
             {
                 'number': 38,
                 'pali': 'สันตัง วา อัชฌัตตัง วิริยะสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง วิริยะสัมโพชฌังโคติ ปะชานาติ อะสันตัง วา อัชฌัตตัง วิริยะสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง วิริยะสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ วิริยะสัมโพชฌังคัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ วิริยะสัมโพชฌังคัสสะ ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ.',
@@ -62711,11 +62207,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'When the awakening factor of rapture is present in him, he knows it is present; when it is absent, he knows it is absent; and he knows how the unarisen awakening factor of rapture comes to arise, and how the arisen awakening factor of rapture comes to fulfilment by development.',
             },
-            # ‼ CHECK [IMG_0411.PNG]: THE PAGE FOOT CUTS THIS SENTENCE after
-            #   ยะถา จะ อุปปันนัสสะ, before its ปัสสัทธิสัมโพชฌังคัสสะ. Marked
-            #   […] and completed from page 142, where concentration and
-            #   equanimity — the sixth and seventh factors — should follow,
-            #   and then the subject's closing label.
             # ‼ COMPLETED FROM p141: this line was cut by the page break and
             #   is now whole. Was: สันตัง วา อัชฌัตตัง ปัสสัทธิสัมโพชฌังคัง
             #   อัตถิ เม อัชฌัตตัง ปัสสัทธิสัมโพชฌังโคติ ปะชานาติ, อะสันตัง วา
@@ -62723,11 +62214,6 @@ CHANTS = [
             #   ปัสสัทธิสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ
             #   ปัสสัทธิสัมโพชฌังคัสสะ อุปปาโท โหติ. ตัญจะ ปะชานาติ, ยะถา จะ
             #   อุปปันนัสสะ […]
-            # ‼ CHECK [IMG_0412.PNG]: COMPLETES THE LINE PAGE 141 CUT. That
-            #   sheet ended …ยะถา จะ อุปปันนัสสะ […] and this one opens
-            #   ปัสสัทธิสัมโพชฌังคัสสะ ภาวะนาปาริปูริ. The verse keeps page
-            #   141 and carries `page: 141` explicitly. Its mid-clause full
-            #   stop at อุปปาโท โหติ. is preserved from the 141 reading.
             {
                 'number': 40,
                 'page': 141,
@@ -62737,14 +62223,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'When the awakening factor of tranquillity is present in him, he knows it is present; when it is absent, he knows it is absent; and he knows how the unarisen awakening factor of tranquillity comes to arise, and how the arisen awakening factor of tranquillity comes to fulfilment by development.',
             },
-            # ‼ CHECK [IMG_0412.PNG]: CONCENTRATION AND EQUANIMITY BOTH PUT A
-            #   FULL STOP after their third clause — …อุปปาโท โหติ, ตัญจะ
-            #   ปะชานาติ. ยะถา จะ อุปปันนัสสะ… — where mindfulness, energy and
-            #   rapture on page 141 all use a comma there. So of the seven
-            #   factors, two of the four-clause blocks break at that point and
-            #   three do not, and two more (investigation, tranquillity) break
-            #   one word earlier instead. No two of the seven are punctuated
-            #   alike.
             {
                 'number': 41,
                 'page': 142,
@@ -62762,23 +62240,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'When the awakening factor of equanimity is present in him, he knows it is present; when it is absent, he knows it is absent; and he knows how the unarisen awakening factor of equanimity comes to arise, and how the arisen awakening factor of equanimity comes to fulfilment by development.',
             },
-            # ‼ CHECK [IMG_0412.PNG]: ‼‼ ONE CENTRED BOLD LINE CARRYING TWO
-            #   DIFFERENT THINGS: โพชฌังคะปัพพัง ปะฐะมะภาณะวาโร. — the section
-            #   label closing the seven factors, and then a RECITATION-PORTION
-            #   marker, the first bhāṇavāra, which is a division of the
-            #   chanting rather than of the teaching. New to this book. Read
-            #   at 3.2x, both halves the same size, with a full stop only at
-            #   the very end. ⚠️ Recorded as ONE `section_end` string because
-            #   the book prints them as one line and splitting them would put
-            #   two lines where the sheet has one. The next bhāṇavāra marker,
-            #   wherever it falls, should be handled the same way and flagged
-            #   again.
-            # ‼ CHECK [IMG_0412.PNG]: ‼ THE REFRAIN IS ITS OWN INDENTED
-            #   PARAGRAPH HERE, which no earlier subject did. The hindrances,
-            #   aggregates and sense bases all ran the refrain on from the
-            #   last item's paragraph; here อิติ อัชฌัตตัง วา… starts fresh
-            #   and indented. So it is its own verse and it carries the
-            #   closing label. Read off the indentation, not assumed.
             {
                 'number': 43,
                 'section_end': 'โพชฌังคะปัพพัง ปะฐะมะภาณะวาโร.',
@@ -62788,12 +62249,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "Thus he dwells contemplating mind-objects in mind-objects internally, or externally, or both internally and externally. He dwells contemplating the nature of arising in mind-objects, or the nature of passing away, or the nature of both arising and passing away. Or else mindfulness that 'there are mind-objects' is established in him just so far as is needed for knowledge and for remembrance. And he dwells independent, clinging to nothing in the world. Thus too, monks, does a monk dwell contemplating mind-objects in mind-objects, as regards the seven factors of awakening.",
             },
-            # ‼ CHECK [IMG_0412.PNG]: วิหะระติ, จะตูสุ TWICE, BOTH COMMAS —
-            #   matching the factors of awakening on page 140 and unlike the
-            #   aggregates on 138 (comma then full stop) or the sense bases on
-            #   139 (comma then no mark). Fourth subject, and the third
-            #   different answer to the same repeated join; the truths agree
-            #   with the factors.
             {
                 'number': 44,
                 'pali': 'ปุนะ จะปะรัง ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, จะตูสุ อะริยะสัจเจสุ. กะถัญจะ ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, จะตูสุ อะริยะสัจเจสุ. อิธะ ภิกขะเว ภิกขุ อิทัง ทุกขันติ ยะถาภูตัง ปะชานาติ, อะยัง ทุกขะสะมุทะโยติ ยะถาภูตัง ปะชานาติ, อะยัง ทุกขะนิโรโธติ ยะถาภูตัง ปะชานาติ, อะยัง ทุกขะนิโรธะคามินี ปะฏิปะทาติ ยะถาภูตัง ปะชานาติ.',
@@ -62802,26 +62257,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': "And again, monks, a monk dwells contemplating mind-objects in mind-objects as regards the four noble truths. And how does a monk dwell contemplating mind-objects in mind-objects as regards the four noble truths? Here, monks, a monk knows as it really is: 'this is suffering'; he knows as it really is: 'this is the arising of suffering'; he knows as it really is: 'this is the ceasing of suffering'; he knows as it really is: 'this is the way leading to the ceasing of suffering'.",
             },
-            # ‼ CHECK [IMG_0412.PNG]: THE PAGE FOOT CUTS THIS SENTENCE mid-
-            #   list after …ทุกขะโทมะนัสสุปายาสาปิ ทุกขา, อัปปิเยหิ, inside
-            #   the definition of dukkha. Marked […] and completed from page
-            #   143. The remaining items — union with the unloved, separation
-            #   from the loved, not getting what one wants, and the five
-            #   aggregates — are all overleaf.
-            # ‼ CHECK [IMG_0412.PNG]: ทุกขา / ทุกขัง — the gender follows its
-            #   subject and is NOT a slip: ชาติปิ ทุกขา and ชะราปิ ทุกขา are
-            #   feminine, มะระณัมปิ ทุกขัง is neuter, and โสกะ…สุปายาสาปิ
-            #   ทุกขา is feminine plural. Four items, three endings, all
-            #   correct Pali. Recorded because it looks like inconsistency in
-            #   a list that is otherwise word-for-word parallel.
             # ‼ COMPLETED FROM p142: this line was cut by the page break and
             #   is now whole. Was: กะตะมัญจะ ภิกขะเว ทุกขัง อะริยะสัจจัง.
             #   ชาติปิ ทุกขา, ชะราปิ ทุกขา, มะระณัมปิ ทุกขัง,
             #   โสกะปะริเทวะทุกขะโทมะนัสสุปายาสาปิ ทุกขา, อัปปิเยหิ […]
-            # ‼ CHECK [IMG_0413.PNG]: COMPLETES THE LINE PAGE 142 CUT. That
-            #   sheet ended …โสกะปะริเทวะทุกขะโทมะนัสสุปายาสาปิ ทุกขา,
-            #   อัปปิเยหิ […] and this one opens สัมปะโยโค ทุกโข,. The verse
-            #   keeps page 142 and carries `page: 142` explicitly.
             {
                 'number': 45,
                 'page': 142,
@@ -62831,13 +62270,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, is the noble truth of suffering? Birth is suffering, ageing is suffering, death is suffering; sorrow, lamentation, pain, grief and despair are suffering; union with what is disliked is suffering, separation from what is liked is suffering, not getting what one wants is suffering. In short, the five aggregates of clinging are suffering.',
             },
-            # ‼ CHECK [IMG_0413.PNG]: อะยัง / อิทัง FOLLOWS THE GENDER OF THE
-            #   TERM DEFINED and is not a slip: ชาติ, ชะรา, โสโก, ปะริเทโว and
-            #   อุปายาโส take อะยัง; มะระณัง, ทุกขัง and โทมะนัสสัง take
-            #   อิทัง. Eight definitions, two demonstratives, all correct.
-            #   Recorded because it reads as inconsistency in a set of
-            #   otherwise identical closing formulas — the same shape page
-            #   142's ทุกขา/ทุกขัง list raised.
             {
                 'number': 46,
                 'page': 143,
@@ -62855,36 +62287,14 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, is ageing? The ageing of beings in this or that order of beings, their growing old, brokenness of teeth, greyness of hair, wrinkling of skin, the dwindling of the life span, the wearing out of the faculties — this, monks, is called ageing.',
             },
-            # ‼ CHECK [IMG_0413.PNG]: ‼ กะเพวะรัสสะ WITH พ, WHERE THE CANON
-            #   HAS ฬ (kaḷevarassa). Read at 7x: the letter after เ has no
-            #   ascender, against the clear ascender on the ป of นิกเขโป four
-            #   words later on the same line. ⚠️ THIS IS THE THIRD TIME this
-            #   printer has set พ in a ฬ position — เขโพ and มูโตพี on page
-            #   131 were the first two, and both were settled the same way at
-            #   14x. Reproduced as printed and romanised kapevarassa. It is
-            #   now enough of a pattern to be worth telling Josh as one
-            #   question rather than three.
-            # ‼ CHECK [IMG_0413.PNG]: ตัมหา ตัมหา สัตตะนิกายา IN THE DEATH
-            #   DEFINITION, against ตัมหิ ตัมหิ สัตตะนิกาเย in birth and
-            #   ageing. Ablative for the passing OUT of an order of beings,
-            #   locative for birth and ageing WITHIN one. Correct Pali, and
-            #   reproduced; it is the kind of one-letter difference a later
-            #   pass would level.
             {
                 'number': 48,
-                'pali': 'กะตะมัญจะ ภิกขะเว มะระณัง. ยา เตสัง เตสัง สัตตานัง ตัมหา ตัมหา สัตตะนิกายา จุติ จะวะนะตา เภโท อันตะระธานัง, มัจจุ มะระณัง กาละกิริยา, ขันธานัง เภโท, กะเพวะรัสสะ นิกเขโป, ชีวิตินท๎ริยัสสะ อุปัจเฉโท, อิทัง วุจจะติ ภิกขะเว มะระณัง.',
-                'pali_roman': 'Katamañca bhikkhave maraṇaṃ. Yā tesaṃ tesaṃ sattānaṃ tamhā tamhā sattanikāyā cuti cavanatā bhedo antaradhānaṃ, maccu maraṇaṃ kālakiriyā, khandhānaṃ bhedo, kapevarassa nikkhepo, jīvitindriyassa upacchedo, idaṃ vuccati bhikkhave maraṇaṃ.',
+                'pali': 'กะตะมัญจะ ภิกขะเว มะระณัง. ยา เตสัง เตสัง สัตตานัง ตัมหา ตัมหา สัตตะนิกายา จุติ จะวะนะตา เภโท อันตะระธานัง, มัจจุ มะระณัง กาละกิริยา, ขันธานัง เภโท, กะเฬวะรัสสะ นิกเขโป, ชีวิตินท๎ริยัสสะ อุปัจเฉโท, อิทัง วุจจะติ ภิกขะเว มะระณัง.',
+                'pali_roman': 'Katamañca bhikkhave maraṇaṃ. Yā tesaṃ tesaṃ sattānaṃ tamhā tamhā sattanikāyā cuti cavanatā bhedo antaradhānaṃ, maccu maraṇaṃ kālakiriyā, khandhānaṃ bhedo, kaḷevarassa nikkhepo, jīvitindriyassa upacchedo, idaṃ vuccati bhikkhave maraṇaṃ.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'And what, monks, is death? The passing of beings out of this or that order of beings, their passing away, breaking up, disappearance, dying, death, completion of time, the breaking up of the aggregates, the laying down of the body, the cutting off of the life faculty — this, monks, is called death.',
             },
-            # ‼ CHECK [IMG_0413.PNG]: SORROW, LAMENTATION AND DESPAIR ALL USE
-            #   THE SAME OPENING FORMULA, word for word, and all three were
-            #   read separately rather than copied: อัญญะตะรัญญะตะเรนะ
-            #   พ๎ยะสะเนนะ สะมันนาคะตัสสะ อัญญะตะรัญญะตะเรนะ ทุกขะธัมเมนะ
-            #   ผุฏฐัสสะ. They agree exactly, which on this sheet is worth
-            #   saying — the last four pages have had no two repetitions
-            #   alike.
             {
                 'number': 49,
                 'pali': 'กะตะโม จะ ภิกขะเว โสโก. โย โข ภิกขะเว อัญญะตะรัญญะตะเรนะ พ๎ยะสะเนนะ สะมันนาคะตัสสะ อัญญะตะรัญญะตะเรนะ ทุกขะธัมเมนะ ผุฏฐัสสะ โสโก โสจะนา โสจิตัตตัง, อันโตโสโก อันโตปะริโสโก, อะยัง วุจจะติ ภิกขะเว โสโก.',
@@ -62901,13 +62311,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, is lamentation? The wailing and lamenting of one visited by some misfortune or other, touched by some painful state or other; the state of wailing, the state of lamenting — this, monks, is called lamentation.',
             },
-            # ‼ CHECK [IMG_0413.PNG]: ‼ PAIN AND GRIEF SHARE ONE PARAGRAPH,
-            #   where birth, ageing, death, sorrow, lamentation and despair
-            #   each get their own. So seven indented paragraphs define EIGHT
-            #   terms, and this is one verse carrying two definitions. Read
-            #   off the indentation. Its join is a COMMA too — …อิทัง วุจจะติ
-            #   ภิกขะเว ทุกขัง, กะตะมัญจะ ภิกขะเว โทมะนัสสัง, — where every
-            #   other definition opens after a full stop.
             {
                 'number': 51,
                 'pali': 'กะตะมัญจะ ภิกขะเว ทุกขัง. ยัง โข ภิกขะเว กายิกัง ทุกขัง กายิกัง อะสาตัง, กายะสัมผัสสะชัง ทุกขัง อะสาตัง เวทะยิตัง, อิทัง วุจจะติ ภิกขะเว ทุกขัง, กะตะมัญจะ ภิกขะเว โทมะนัสสัง, ยัง โข ภิกขะเว เจตะสิกัง ทุกขัง, เจตะสิกัง อะสาตัง, เจโตสัมผัสสะชัง ทุกขัง อะสาตัง เวทะยิตัง, อิทัง วุจจะติ ภิกขะเว โทมะนัสสัง.',
@@ -62916,11 +62319,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, is pain? Whatever bodily pain there is, whatever bodily unpleasantness, whatever painful or unpleasant feeling born of bodily contact — this, monks, is called pain. And what, monks, is grief? Whatever mental pain there is, whatever mental unpleasantness, whatever painful or unpleasant feeling born of mental contact — this, monks, is called grief.',
             },
-            # ‼ CHECK [IMG_0413.PNG]: THE PAGE ENDS AT A FULL STOP after อะยัง
-            #   วุจจะติ ภิกขะเว อุปายาโส., so NO […] is marked and page 144
-            #   should open a new verse rather than complete this one. Same
-            #   treatment page 138 had. The chant continues — the remaining
-            #   three truths are still to come.
             {
                 'number': 52,
                 'pali': 'กะตะโม จะ ภิกขะเว อุปายาโส. โย โข ภิกขะเว อัญญะตะรัญญะตะเรนะ พ๎ยะสะเนนะ สะมันนาคะตัสสะ อัญญะตะรัญญะตะเรนะ ทุกขะธัมเมนะ ผุฏฐัสสะ อายาโส อุปายาโส, อายาสิตัตตัง อุปายาสิตัตตัง, อะยัง วุจจะติ ภิกขะเว อุปายาโส.',
@@ -62929,16 +62327,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, is despair? The distress and despair of one visited by some misfortune or other, touched by some painful state or other; the state of distress, the state of despair — this, monks, is called despair.',
             },
-            # ‼ CHECK [IMG_0414.PNG]: NOT A COMPLETION — page 143 ended at a
-            #   full stop after อะยัง วุจจะติ ภิกขะเว อุปายาโส., so this verse
-            #   OPENS rather than finishes one and the batch carries no
-            #   completion row. Second time in this chant, after page 139.
-            # ‼ CHECK [IMG_0414.PNG]: THE NEGATED DEFINITION MIRRORS THE
-            #   POSITIVE ONE WORD FOR WORD — อะนิฏฐา อะกันตา อะมะนาปา against
-            #   อิฏฐา กันตา มะนาปา, and อะสังคะติ อะสะมาคะโม อะสะโมธานัง
-            #   อะมิสสีภาโว against สังคะติ สะมาคะโม สะโมธานัง มิสสีภาโว. Both
-            #   lists read separately rather than one derived from the other,
-            #   and they agree exactly apart from the อะ- prefixes.
             {
                 'number': 53,
                 'page': 144,
@@ -62948,20 +62336,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, is union with what is disliked being suffering? Here, monks, whoever has sights, sounds, odours, tastes and tangibles that are unwished for, unwanted, disagreeable; or whoever has those who desire his loss, his harm, his discomfort, his insecurity — the meeting, coming together, association and mingling with them: this, monks, is called union with what is disliked being suffering.',
             },
-            # ‼ CHECK [IMG_0414.PNG]: ‼ อะมัจฉา WITH ฉ, where the canon has
-            #   อะมัจจา (amaccā, companions). Read at 7x after several failed
-            #   crops: the fifth glyph is จ and the sixth carries the upper-
-            #   left flag of ฉ, plainly. Reproduced as printed and romanised
-            #   amacchā. ⚠️ Unlike the พ/ฬ cases this is not a lookalike pair
-            #   — จ and ฉ are easy to tell apart — so it reads as the book's
-            #   own slip rather than a house habit. Worth checking against the
-            #   physical page.
-            # ‼ CHECK [IMG_0414.PNG]: เต โหนติ. อัตถะกามา — A FULL STOP, where
-            #   verse 49's parallel line reads เต โหนติ อะนัตถะกามา with NO
-            #   mark at all. The two definitions are otherwise word-for-word
-            #   mirrors, one negated, so the stop is a difference in the
-            #   printing rather than in the sense. Verse 50 also opens ทุกโข,
-            #   with a comma where verse 49 opens ทุกโข. with a full stop.
             {
                 'number': 54,
                 'pali': 'กะตะโม จะ ภิกขะเว ปิเยหิ วิปปะโยโค ทุกโข, อิธะ ภิกขะเว ยัสสะ เต โหนติ อิฏฐา กันตา มะนาปา, รูปา สัททา คันธา ระสา โผฏฐัพพา, เย วา ปะนัสสะ เต โหนติ. อัตถะกามา หิตะกามา ผาสุกามา โยคักเขมะกามา, มาตา วา ปิตา วา, ภาตา วา ภะคินี วา, มิตตา วา อะมัจฉา วา ญาติสาโลหิตา วา, ยา เตหิ อะสังคะติ อะสะมาคะโม อะสะโมธานัง อะมิสสีภาโว, อะยัง วุจจะติ ภิกขะเว ปิเยหิ วิปปะโยโค ทุกโข.',
@@ -62970,13 +62344,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, is separation from what is liked being suffering? Here, monks, whoever has sights, sounds, odours, tastes and tangibles that are wished for, wanted, agreeable; or whoever has those who desire his good, his benefit, his comfort, his security — mother or father, brother or sister, friends, companions or kinsmen — the not meeting, not coming together, not associating and not mingling with them: this, monks, is called separation from what is liked being suffering.',
             },
-            # ‼ CHECK [IMG_0414.PNG]: ‼ FIVE SEPARATE INDENTED PARAGRAPHS FOR
-            #   ONE TERM. The fifth kind of suffering — not getting what one
-            #   wants — is not defined once but five times over, once for each
-            #   thing that cannot be wished away: birth, ageing, sickness,
-            #   death, and sorrow-and-the-rest. Each is indented, so each is
-            #   its own verse. Read off the indentation on a curved sheet, so
-            #   worth confirming.
             {
                 'number': 55,
                 'pali': 'กะตะมัญจะ ภิกขะเว ยัมปิจฉัง นะ ละภะติ ตัมปิ ทุกขัง, ชาติธัมมานัง ภิกขะเว สัตตานัง เอวัง อิจฉา อุปปัชชะติ. อะโห วะตะ มะยัง นะ ชาติธัมมา อัสสามะ, นะ จะ วะตะ โน ชาติ อาคัจเฉยยาติ, นะ โข ปะเนตัง อิจฉายะ ปัตตัพพัง, อิทัมปิ ยัมปิจฉัง นะ ละภะติ, ตัมปิ ทุกขัง.',
@@ -62993,13 +62360,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "In beings subject to ageing, monks, this wish arises: 'Oh that we were not subject to ageing, that ageing might not come to us!' But this is not to be got by wishing. This too is not getting what one wants, and that is suffering.",
             },
-            # ‼ CHECK [IMG_0414.PNG]: ‼ THE SICKNESS WISH TAKES A PLURAL VERB
-            #   where the other four take a singular: …โน พ๎ยาธี อาคัจเฉยยุนติ
-            #   against ชาติ / ชะรา / มะระณัง อาคัจเฉยยาติ. Read at 2.7x. It
-            #   is correct Pali — พ๎ยาธี is a plural nominative, sicknesses
-            #   rather than sickness — and the long ี is visible. Recorded
-            #   because one differing verb inside five otherwise identical
-            #   paragraphs is exactly what a later pass would regularise.
             {
                 'number': 57,
                 'pali': 'พ๎ยาธิธัมมานัง ภิกขะเว สัตตานัง เอวัง อิจฉา อุปปัชชะติ. อะโห วะตะ มะยัง นะ พ๎ยาธิธัมมา อัสสามะ, นะ จะ วะตะ โน พ๎ยาธี อาคัจเฉยยุนติ, นะ โข ปะเนตัง อิจฉายะ ปัตตัพพัง, อิทัมปิ ยัมปิจฉัง นะ ละภะติ, ตัมปิ ทุกขัง.',
@@ -63016,22 +62376,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': "In beings subject to death, monks, this wish arises: 'Oh that we were not subject to death, that death might not come to us!' But this is not to be got by wishing. This too is not getting what one wants, and that is suffering.",
             },
-            # ‼ CHECK [IMG_0414.PNG]: THE PAGE FOOT CUTS THIS SENTENCE after
-            #   นะ โสกะปะริเทวะทุกขะโทมะนัสสุปายาสะธัมมา, mid-compound and
-            #   before อัสสามะ. Marked […] and completed from page 145, where
-            #   the first noble truth should also close and the second open.
             # ‼ COMPLETED FROM p144: this line was cut by the page break and
             #   is now whole. Was: โสกะปะริเทวะทุกขะโทมะนัสสุปายาสะธัมมานัง
             #   ภิกขะเว สัตตานัง เอวัง อิจฉา อุปปัชชะติ. อะโห วะตะ มะยัง นะ
             #   โสกะปะริเทวะทุกขะโทมะนัสสุปายาสะธัมมา […]
-            # ‼ CHECK [IMG_0415.PNG]: COMPLETES THE LINE PAGE 144 CUT. That
-            #   sheet ended …นะ โสกะปะริเทวะทุกขะโทมะนัสสุปายาสะธัมมา […] and
-            #   this one opens อัสสามะ,. The verse keeps page 144 and carries
-            #   `page: 144` explicitly. ⚠️ It takes อาคัจเฉยยุนติ, the PLURAL
-            #   verb — so of the five wishes, sickness and this one take a
-            #   plural and birth, ageing and death take a singular. That
-            #   refines the check raised on page 144, which had only the
-            #   sickness one to go on.
             {
                 'number': 59,
                 'page': 144,
@@ -63041,11 +62389,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "In beings subject to sorrow, lamentation, pain, grief and despair, monks, this wish arises: 'Oh that we were not subject to sorrow, lamentation, pain, grief and despair, that they might not come to us!' But this is not to be got by wishing. This too is not getting what one wants, and that is suffering.",
             },
-            # ‼ CHECK [IMG_0415.PNG]: THE FIRST NOBLE TRUTH CLOSES HERE, with
-            #   อิทัง วุจจะติ ภิกขะเว ทุกขัง อะริยะสัจจัง., and the second
-            #   opens in the very next paragraph with no label, no heading and
-            #   no space between them. The four truths are one subject and
-            #   will close with one label when all four are given.
             {
                 'number': 60,
                 'page': 145,
@@ -63055,19 +62398,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, are the five aggregates of clinging that are suffering? They are these: the form aggregate of clinging, the feeling aggregate of clinging, the perception aggregate of clinging, the formations aggregate of clinging, the consciousness aggregate of clinging. These, monks, are called the five aggregates of clinging that are suffering. This, monks, is called the noble truth of suffering.',
             },
-            # ‼ CHECK [IMG_0415.PNG]: ‼ THE THREE CRAVINGS ARE PUNCTUATED ,
-            #   THEN . THEN . — กามะตัณหา, ภะวะตัณหา. วิภะวะตัณหา. Read at
-            #   2.7x. A comma between the first and second and a FULL STOP
-            #   between the second and third, in a three-item list the book
-            #   elsewhere runs on commas. Reproduced; the stop after ภะวะตัณหา
-            #   is not a sentence boundary in any grammatical sense.
-            # ‼ CHECK [IMG_0415.PNG]: อะริยะสัจจัง, ยายัง — A COMMA, where the
-            #   first truth's parallel opening on page 142 reads ทุกขัง
-            #   อะริยะสัจจัง. with a full stop before its definition. Same
-            #   formula, one truth apart, punctuated differently.
-            # ‼ CHECK [IMG_0415.PNG]: A LINE-END HYPHEN REJOINED at โปโนพ- /
-            #   ภะวิกา. The typesetter's, so the word is written whole as
-            #   โปโนพภะวิกา, per the run-on-passage rule.
             {
                 'number': 61,
                 'pali': 'กะตะมัญจะ ภิกขะเว ทุกขะสะมุทะโย อะริยะสัจจัง, ยายัง ตัณหา โปโนพภะวิกา นันทิราคะสะหะคะตา ตัต๎ระตัต๎ราภินันทินี เสยยะถีทัง. กามะตัณหา, ภะวะตัณหา. วิภะวะตัณหา.',
@@ -63084,14 +62414,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And where, monks, does this craving arise when it arises, and where does it settle when it settles? Wherever in the world there is what is dear and agreeable, there this craving arises when it arises, and there it settles when it settles. And what in the world is dear and agreeable?',
             },
-            # ‼ CHECK [IMG_0415.PNG]: ‼ SEVEN PARAGRAPHS, ONE FORMULA, AND ALL
-            #   SEVEN AGREE EXACTLY — จักขุง, โสตัง, ฆานัง, ชิวหา, กาโย, มะโน,
-            #   รูปา, each followed word for word and comma for comma by โลเก
-            #   ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ,
-            #   เอตถะ นิวีสะมานา นิวีสะติ. Every one read separately rather
-            #   than copied. On this book that agreement is the surprise, not
-            #   the rule — the six sense blocks on pages 139-140 were
-            #   punctuated six different ways.
             {
                 'number': 63,
                 'pali': 'จักขุง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63140,17 +62462,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The mind in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0415.PNG]: THE SEVENTH PARAGRAPH IS รูปา — FORMS,
-            #   NOT A SENSE. The six senses are followed immediately by their
-            #   first object, so the survey has moved from the internal bases
-            #   to the external ones without a break or a heading. Page 146
-            #   should continue with sounds, odours and the rest. Recorded
-            #   because a list of 'six' that runs to seven items looks like a
-            #   duplication.
-            # ‼ CHECK [IMG_0415.PNG]: THE PAGE ENDS AT A FULL STOP after เอตถะ
-            #   นิวีสะมานา นิวีสะติ., so NO […] is marked and page 146 should
-            #   open a new verse rather than complete this one. Third time in
-            #   this chant, after pages 138 and 143.
             {
                 'number': 69,
                 'pali': 'รูปา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63159,39 +62470,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Forms in the world are dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0416.PNG]: THE SURVEY CROSSES THREE SETS OF SIX ON
-            #   THIS ONE SHEET, with nothing printed to mark the joins. รูปา
-            #   opened the six EXTERNAL BASES at the foot of page 145, so
-            #   สัททา คันธา ระสา โผฏฐัพพา ธัมมา close that set here (verses
-            #   66-70); จักขุวิญญาณัง to มะโนวิญญาณัง are the six
-            #   CONSCIOUSNESSES (71-76); จักขุสัมผัสโส and โสตะสัมผัสโส open
-            #   the six CONTACTS (77-78) and the page runs out after two. No
-            #   heading, no label and no extra space anywhere between the
-            #   three groups — the paragraphs are indented identically down
-            #   the whole sheet.
-            # ‼ CHECK [IMG_0416.PNG]: ‼ HOW THIS PAGE'S THIRTEEN VERSES WERE
-            #   PRODUCED, recorded because it is a departure. The sheet prints
-            #   ONE formula thirteen times, changing only its opening word, so
-            #   the first session GENERATED the thirteen from a single verified
-            #   tail string rather than typing it out thirteen times. The tail
-            #   was read at 2.6x on the first, sixth and thirteenth paragraphs;
-            #   every opening word was read separately. The reason: nothing in
-            #   this workflow compares one verse against another, so a slip in
-            #   one of thirteen identical clauses would pass every check.
-            #   ✅ RESOLVED — a SECOND session read the same sheet independently
-            #   the same day and TYPED all thirteen out by hand, and the two
-            #   readings agree character for character, every comma included.
-            #   So this page has been transcribed twice, independently, and the
-            #   generated text is confirmed by a hand-typed one. No redo needed.
-            # ‼ CHECK [IMG_0416.PNG]: NOT A COMPLETION — page 145 ended at a
-            #   full stop, so verse 66 OPENS rather than finishes a line and
-            #   batch-146 carries no completion row. Third time in this chant,
-            #   after pages 139 and 144.
-            # ‼ CHECK [IMG_0416.PNG]: NOTHING ON THIS SHEET BUT BODY TEXT — the
-            #   page number, thirteen paragraphs, and blank paper. No title,
-            #   invitation, heading, section label, rubric, footnote or rule
-            #   anywhere, and the thumb in the left margin covers no text.
-            #   Recorded because 'nothing else on the page' is a finding.
             {
                 'number': 70,
                 'page': 146,
@@ -63217,10 +62495,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Tastes in the world are dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0416.PNG]: โผฏฐัพพา read at 4x — โ ผ ฏ ฐ ั พ พ า,
-            #   with ฏ's descender loop and ฐ's two-legged base both clear.
-            #   The most involved spelling on the sheet and the one most
-            #   likely to be misread at low magnification.
             {
                 'number': 73,
                 'pali': 'โผฏฐัพพา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63229,12 +62503,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Tangibles in the world are dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0416.PNG]: ธัมมา HERE IS THE SIXTH SENSE OBJECT,
-            #   not a section label. The word that names this whole foundation
-            #   (ธัมมานุปัสสะนา) appears as an ordinary paragraph opener
-            #   meaning mind-objects. Recorded because a lone ธัมมา at the
-            #   head of a paragraph is exactly what a section heading looks
-            #   like in this sutta, and reading it as one would lose a verse.
             {
                 'number': 74,
                 'pali': 'ธัมมา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63259,10 +62527,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Ear-consciousness in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0416.PNG]: ฆานะวิญญาณัง — the opening letter read
-            #   as ฆ (kho ra-khang) at 3x, not ฒ. Flagged only because the two
-            #   are close in this face at page scale and the word appears
-            #   nowhere else on the sheet to check it against.
             {
                 'number': 77,
                 'pali': 'ฆานะวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63303,11 +62567,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Eye-contact in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0416.PNG]: THE PAGE ENDS AT A FULL STOP after เอตถะ
-            #   นิวีสะมานา นิวีสะติ., with clear white paper below it, so NO
-            #   […] is marked and page 147 should open a new verse rather than
-            #   complete this one. Fourth time in this chant, after pages 138,
-            #   143 and 145. Expect 147 to carry on with ฆานะสัมผัสโส.
             {
                 'number': 82,
                 'pali': 'โสตะสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63316,39 +62575,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Ear-contact in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0417.PNG]: PAGE 147 — ‼ THIRTEEN PARAGRAPHS, ONE
-            #   TAIL, AND ALL THIRTEEN AGREE EXACTLY — โลเก ปิยะรูปัง
-            #   สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ
-            #   นิวีสะมานา นิวีสะติ., word for word and comma for comma under
-            #   every opening term. Every opening term read separately at
-            #   2.9x; the tail read at 2.6x on paragraphs 1, 5, 9 and 13 —
-            #   four points down the sheet rather than once at the top. That
-            #   is now the THIRD sheet running where a repeated formula agrees
-            #   with itself throughout, after 145's seven and 146's thirteen.
-            #   Worth Josh confirming at the book, because on this printing
-            #   agreement is the surprise: the six sense blocks on pages
-            #   139-140 were punctuated six different ways.
-            # ‼ CHECK [IMG_0417.PNG]: PAGE 147 — THREE SETS MEET ON THIS SHEET
-            #   WITH NO PRINTED JOIN. The six CONTACTS close here — the eye
-            #   and the ear were verses 77-78 on page 146, and the nose,
-            #   tongue, body and mind follow as 79-82. Then the six FEELINGS
-            #   born of contact (83-88), complete on this sheet. Then the
-            #   PERCEPTIONS open (89-91) and run onto 148. No heading, no
-            #   label and no extra space anywhere between the three groups;
-            #   the paragraph indents are identical down the whole sheet.
-            #   Recorded because a set of six split across a page turn reads
-            #   as a dropped line at one end and a duplication at the other.
-            # ‼ CHECK [IMG_0417.PNG]: PAGE 147 — NOTHING ON THIS SHEET BUT
-            #   BODY TEXT. No title, no invitation, no section heading, no
-            #   section_end label, no rubric, no footnote and no rule at the
-            #   foot. Walked top to bottom against the photograph: page number
-            #   147 at the top centre, thirteen paragraphs, blank paper. A
-            #   thumb appears twice at the right edge and covers no text.
-            # ‼ CHECK [IMG_0417.PNG]: NOT A COMPLETION — page 146 ended at a
-            #   full stop after เอตถะ นิวีสะมานา นิวีสะติ., so this verse
-            #   OPENS a paragraph rather than finishing one, and the batch
-            #   carries no completion row and no […]. Fourth time in this
-            #   chant, after pages 139, 144 and 146.
             {
                 'number': 83,
                 'page': 147,
@@ -63374,11 +62600,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Body-contact in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0417.PNG]: มะโนสัมผัสโส CLOSES THE SIX CONTACTS and
-            #   มะโนสัมผัสสะชา เวทะนา closes the six feelings six paragraphs
-            #   later. The two are one syllable apart at page scale and sit in
-            #   the same column position; both read at 2.9x and confirmed
-            #   distinct.
             {
                 'number': 86,
                 'pali': 'มะโนสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63387,12 +62608,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Mind-contact in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0417.PNG]: THE FEELING PARAGRAPHS TAKE A TWO-WORD
-            #   SUBJECT, จักขุสัมผัสสะชา เวทะนา, where every other paragraph
-            #   in this survey takes one. The space between สัมผัสสะชา and
-            #   เวทะนา is a real word space, not justification — read at 2.9x
-            #   on all six. The paragraph is still the unit and the tail is
-            #   unchanged, so the six are one verse each as before.
             {
                 'number': 87,
                 'pali': 'จักขุสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63401,12 +62616,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Feeling born of eye-contact in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0417.PNG]: THE GAP BEFORE นิวีสะติ LOOKS WIDER ON
-            #   THIS PARAGRAPH THAN THE OTHERS. Read at 2.6x: it is line
-            #   justification stretching the word spaces on a short last line,
-            #   not a double space or a mark. Reproduced with a single space
-            #   like the rest, and recorded because it is visible at page
-            #   scale and looks like something.
             {
                 'number': 88,
                 'pali': 'โสตะสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63463,12 +62672,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Perception of sounds in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0417.PNG]: THE PAGE ENDS AT A FULL STOP after เอตถะ
-            #   นิวีสะมานา นิวีสะติ., with clear white paper below it, so NO
-            #   […] is marked and page 148 should open a new verse rather than
-            #   complete this one. Fifth time in this chant, after pages 138,
-            #   143, 145 and 146. Expect 148 to carry on with ระสะสัญญา, the
-            #   perception of tastes.
             {
                 'number': 95,
                 'pali': 'คันธะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63477,38 +62680,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Perception of odours in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0418.PNG]: PAGE 148 — ‼ THIRTEEN PARAGRAPHS, ONE
-            #   TAIL, AND ALL THIRTEEN AGREE EXACTLY — โลเก ปิยะรูปัง
-            #   สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ
-            #   นิวีสะมานา นิวีสะติ., word for word and comma for comma under
-            #   every opening term. Every opening term read separately at
-            #   2.7x; the tail read at 2.6x on paragraphs 1, 7 and 13 rather
-            #   than once at the top. That is now the FOURTH sheet running
-            #   where this formula agrees with itself throughout, after 145
-            #   with seven, 146 with thirteen and 147 with thirteen. Worth
-            #   Josh confirming at the book, because on this printing
-            #   agreement is the surprise: the six sense blocks on pages
-            #   139-140 were punctuated six different ways.
-            # ‼ CHECK [IMG_0418.PNG]: PAGE 148 — THREE SETS MEET ON THIS SHEET
-            #   WITH NO PRINTED JOIN, the same shape as 146 and 147. The six
-            #   PERCEPTIONS close here — forms, sounds and odours were verses
-            #   89-91 on page 147, and tastes, tangibles and mind-objects
-            #   follow as 92-94. Then the six VOLITIONS (95-100), complete on
-            #   this sheet. Then the CRAVINGS open (101-104) and run onto 149.
-            #   No heading, no label and no extra space anywhere between the
-            #   three groups; the paragraph indents are identical down the
-            #   whole sheet.
-            # ‼ CHECK [IMG_0418.PNG]: PAGE 148 — NOTHING ON THIS SHEET BUT
-            #   BODY TEXT. No title, no invitation, no section heading, no
-            #   section_end label, no rubric, no footnote and no rule at the
-            #   foot. Walked top to bottom against the photograph: page number
-            #   148 at the top centre, thirteen paragraphs, blank paper. A
-            #   thumb appears twice at the left edge and covers no text.
-            # ‼ CHECK [IMG_0418.PNG]: NOT A COMPLETION — page 147 ended at a
-            #   full stop after เอตถะ นิวีสะมานา นิวีสะติ., so this verse
-            #   OPENS a paragraph rather than finishing one, and the batch
-            #   carries no completion row and no […]. Fifth time in this
-            #   chant, after pages 139, 144, 146 and 147.
             {
                 'number': 96,
                 'page': 148,
@@ -63566,13 +62737,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Volition regarding tastes in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0418.PNG]: โผฏฐัพพะสัญเจตะนา is the longest term on
-            #   the sheet and its paragraph wraps one word later than the
-            #   rest, so the second line opens อุปปัชชะมานา อุปปัชชะติ where
-            #   the others open อุปปัชชะติ. That is the measure, not the text
-            #   — the words and their order are identical to the other twelve.
-            #   Read at 2.7x. โผฏฐัพพะ keeps the ฏ and ฐ it has throughout
-            #   this chant.
             {
                 'number': 103,
                 'pali': 'โผฏฐัพพะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63589,13 +62753,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Volition regarding mind-objects in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0418.PNG]: ‼ ตัณหา NOW STANDS ON BOTH SIDES OF THE
-            #   SENTENCE. รูปะตัณหา โลเก … เอตเถสา ตัณหา อุปปัชชะมานา —
-            #   craving for forms is itself named as a place where craving
-            #   arises and settles. Read at 2.7x and reproduced as printed; it
-            #   is the construction the sutta uses, not a doubled word, but it
-            #   reads as a duplication and would be an easy thing for a later
-            #   pass to tidy away.
             {
                 'number': 105,
                 'pali': 'รูปะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63620,12 +62777,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Craving for odours in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0418.PNG]: THE PAGE ENDS AT A FULL STOP after เอตถะ
-            #   นิวีสะมานา นิวีสะติ., with clear white paper below it, so NO
-            #   […] is marked and page 149 should open a new verse rather than
-            #   complete this one. Sixth time in this chant. Two cravings
-            #   remain — โผฏฐัพพะตัณหา and ธัมมะตัณหา — so 149 should close
-            #   that set of six and move on.
             {
                 'number': 108,
                 'pali': 'ระสะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63634,38 +62785,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Craving for tastes in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0419.PNG]: PAGE 149 — ‼ THIRTEEN PARAGRAPHS, ONE
-            #   TAIL, AND ALL THIRTEEN AGREE EXACTLY — โลเก ปิยะรูปัง
-            #   สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ
-            #   นิวีสะมานา นิวีสะติ., word for word and comma for comma under
-            #   every opening term. Every opening term read separately at
-            #   2.6x; the tail read at 2.6x on paragraphs 1, 7 and 13 rather
-            #   than once at the top. That is now the FIFTH sheet running
-            #   where this formula agrees with itself throughout, after 145
-            #   with seven and 146, 147 and 148 with thirteen each. Worth Josh
-            #   confirming at the book, because on this printing agreement is
-            #   the surprise: the six sense blocks on pages 139-140 were
-            #   punctuated six different ways.
-            # ‼ CHECK [IMG_0419.PNG]: PAGE 149 — THREE SETS MEET ON THIS SHEET
-            #   WITH NO PRINTED JOIN, the same shape as 146, 147 and 148. The
-            #   six CRAVINGS close here — forms, sounds, odours and tastes
-            #   were verses 101-104 on page 148, and tangibles and mind-
-            #   objects follow as 105-106. Then the six THOUGHTS (107-112),
-            #   complete on this sheet. Then the EXAMINATIONS open (113-117)
-            #   and one remains for 150. No heading, no label and no extra
-            #   space anywhere between the three groups; the paragraph indents
-            #   are identical down the whole sheet.
-            # ‼ CHECK [IMG_0419.PNG]: PAGE 149 — NOTHING ON THIS SHEET BUT
-            #   BODY TEXT. No title, no invitation, no section heading, no
-            #   section_end label, no rubric, no footnote and no rule at the
-            #   foot. Walked top to bottom against the photograph: page number
-            #   149 at the top centre, thirteen paragraphs, blank paper. A
-            #   thumb appears twice at the right edge and covers no text.
-            # ‼ CHECK [IMG_0419.PNG]: NOT A COMPLETION — page 148 ended at a
-            #   full stop after เอตถะ นิวีสะมานา นิวีสะติ., so this verse
-            #   OPENS a paragraph rather than finishing one, and the batch
-            #   carries no completion row and no […]. Sixth time in this
-            #   chant, after pages 139, 144, 146, 147 and 148.
             {
                 'number': 109,
                 'page': 149,
@@ -63715,10 +62834,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Thought about tastes in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0419.PNG]: โผฏฐัพพะวิตักโก and โผฏฐัพพะวิจาโร are
-            #   the two longest terms on the sheet and both were read at 2.6x.
-            #   โผฏฐัพพะ keeps the ฏ and ฐ it has throughout this chant,
-            #   matching page 148 and page 140.
             {
                 'number': 115,
                 'pali': 'โผฏฐัพพะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63735,15 +62850,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Thought about mind-objects in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0419.PNG]: ‼ THE TENTH AND LAST SET OF SIX OPENS
-            #   HERE. Counting from page 145, this survey runs through ten
-            #   sets of six — the six internal bases, the six external,
-            #   consciousness, contact, feeling, perception, volition,
-            #   craving, thought, and now examination. Sixty items in all, of
-            #   which fifty-nine are in after this sheet. Recorded because it
-            #   says what page 150 should look like: one paragraph,
-            #   ธัมมะวิจาโร, and then the closing formula of the second noble
-            #   truth.
             {
                 'number': 117,
                 'pali': 'รูปะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63776,12 +62882,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Examination of tastes in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0419.PNG]: THE PAGE ENDS AT A FULL STOP after เอตถะ
-            #   นิวีสะมานา นิวีสะติ., with clear white paper below it, so NO
-            #   […] is marked and page 150 should open a new verse rather than
-            #   complete this one. Seventh time in this chant. One examination
-            #   remains, ธัมมะวิจาโร, so 150 should close the whole survey and
-            #   move on to what follows the second noble truth.
             {
                 'number': 121,
                 'pali': 'โผฏฐัพพะวิจาโร โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.',
@@ -63790,20 +62890,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Examination of tangibles in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0420.PNG]: PAGE 150 — NOTHING ON THIS SHEET BUT
-            #   BODY TEXT. No title, no invitation, no section heading, no
-            #   section_end label, no rubric, no footnote and no rule at the
-            #   foot — even though the second noble truth ends and the third
-            #   begins on this page. Walked top to bottom against the
-            #   photograph: page number 150 at the top centre, twelve
-            #   paragraphs, blank paper. Two thumbs appear at the foot, below
-            #   the last line, and cover no text.
-            # ‼ CHECK [IMG_0420.PNG]: NOT A COMPLETION — page 149 ended at a
-            #   full stop, so this verse OPENS a paragraph rather than
-            #   finishing one, and the batch carries no completion row and no
-            #   […]. Seventh time in this chant. This paragraph also CLOSES
-            #   the sixty-item survey of the second truth: ten sets of six,
-            #   begun at verse 59 on page 145 and ending here.
             {
                 'number': 122,
                 'page': 150,
@@ -63813,13 +62899,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Examination of mind-objects in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles.',
             },
-            # ‼ CHECK [IMG_0420.PNG]: A ONE-LINE PARAGRAPH closing the second
-            #   noble truth — อิทัง วุจจะติ ภิกขะเว ทุกขะสะมุทะโย
-            #   อะริยะสัจจัง. It is set as its own indented paragraph, so it
-            #   is its own verse, matching how verse 56 on page 145 closed the
-            #   FIRST truth with the same shape. No label, no heading and no
-            #   extra space marks the boundary between the truths anywhere on
-            #   this sheet.
             {
                 'number': 123,
                 'pali': 'อิทัง วุจจะติ ภิกขะเว ทุกขะสะมุทะโย อะริยะสัจจัง.',
@@ -63828,38 +62907,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'This, monks, is called the noble truth of the arising of suffering.',
             },
-            # ‼ CHECK [IMG_0420.PNG]: ‼ THE FORMULA CHANGES HERE AND THE WHOLE
-            #   SURVEY RESTARTS. From verse 121 the tail reads เอตเถสา ตัณหา
-            #   ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ. —
-            #   abandoned and ceases — where verses 59 to 118 read
-            #   อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ., arises
-            #   and settles. The same sixty items are about to be listed a
-            #   SECOND time under the third noble truth. ⚠️ This is the single
-            #   most likely place in the chant for a later pass to carry the
-            #   old tail forward by habit; the two must not be levelled to
-            #   each other, and the next four or five sheets all take the NEW
-            #   one.
-            # ‼ CHECK [IMG_0420.PNG]: ‼ NO PUNCTUATION AT ALL between
-            #   นิรุชฌะติ and กิญจะ, read at 3.4x — นิรุชฌะมานา นิรุชฌะติ
-            #   กิญจะ โลเก ปิยะรูปัง สาตะรูปัง. The parallel sentence in the
-            #   second truth, verse 58 on page 145, has a FULL STOP at that
-            #   point: เอตถะ นิวีสะมานา นิวีสะติ. กิญจะ โลเก. Same sentence,
-            #   same position, one truth apart, and the book marks one and not
-            #   the other. Reproduced as printed.
-            # ‼ CHECK [IMG_0420.PNG]: THE LINE ENDS OF THIS FIVE-LINE
-            #   PARAGRAPH were each read at 3.4x rather than at page scale,
-            #   because its internal punctuation carries the sense: full stop
-            #   after อะริยะสัจจัง and after อะนาละโย, then commas after
-            #   ปะหิยยะติ, after นิรุชฌะติ, after สาตะรูปัง and after the
-            #   second ปะหิยยะติ. The paragraph is kept whole as one verse
-            #   because the book sets it as one indented paragraph.
-            # ‼ CHECK [IMG_0420.PNG]: ปะหิยยะมานา / ปะหิยยะติ is spelt with
-            #   DOUBLE ย, read at 2.8x, so it transliterates pahiyyamānā /
-            #   pahiyyati. Many standard editions print pahīyati with a long ī
-            #   and a single y. The book is followed, per the rule that a
-            #   faithful transliteration beats the standard form, and this is
-            #   recorded because the word appears roughly sixty more times
-            #   before the third truth is done.
             {
                 'number': 124,
                 'pali': 'กะตะมัญจะ ภิกขะเว ทุกขะนิโรโธ อะริยะสัจจัง. โย ตัสสาเยวะ ตัณหายะ อะเสสะวิราคะนิโรโธ จาโค ปะฏินิสสัคโค มุตติ อะนาละโย. สา โข ปะเนสา ภิกขะเว ตัณหา กัตถะ ปะหิยยะมานา ปะหิยยะติ, กัตถะ นิรุชฌะมานา นิรุชฌะติ, ยัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ กิญจะ โลเก ปิยะรูปัง สาตะรูปัง.',
@@ -63900,13 +62947,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The tongue in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0420.PNG]: กาโย (125) and รูปา (127) are set with
-            #   noticeably tighter word spacing than their neighbours and fill
-            #   the measure to its right edge, where the other eight sense
-            #   paragraphs are loosely spaced. That is justification working
-            #   on a paragraph whose text happens to be a syllable shorter;
-            #   the words and punctuation are identical to the rest. Read at
-            #   2.5x.
             {
                 'number': 129,
                 'pali': 'กาโย โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
@@ -63939,12 +62979,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Sounds in the world are dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0420.PNG]: THE PAGE ENDS AT A FULL STOP after เอตถะ
-            #   นิรุชฌะมานา นิรุชฌะติ., with clear white paper below it, so NO
-            #   […] is marked and page 151 should open a new verse. Eighth
-            #   time in this chant. The second run of the survey is nine items
-            #   in, so 151 should carry on with ระสา, the fourth external
-            #   base.
             {
                 'number': 133,
                 'pali': 'คันธา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
@@ -63953,32 +62987,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Odours in the world are dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0421.PNG]: PAGE 151 — ‼ THE THIRD TRUTH TAIL
-            #   THROUGHOUT, and this is the first FULL sheet of it. Every one
-            #   of the thirteen paragraphs ends ปะหิยยะมานา ปะหิยยะติ, เอตถะ
-            #   นิรุชฌะมานา นิรุชฌะติ — abandoned and ceases — NOT the
-            #   อุปปัชชะมานา อุปปัชชะติ / นิวีสะมานา นิวีสะติ of pages 145 to
-            #   150. Twelve of the thirteen then take a full stop and one
-            #   takes a comma. The two runs give the same sixty items and must
-            #   never be levelled to each other.
-            # ‼ CHECK [IMG_0421.PNG]: PAGE 151 — THREE SETS MEET ON THIS SHEET
-            #   WITH NO PRINTED JOIN, as on 146 to 149. The six EXTERNAL BASES
-            #   close here — forms, sounds and odours were verses 127-129 on
-            #   page 150, and tastes, tangibles and mind-objects follow as
-            #   130-132. Then the six CONSCIOUSNESSES (133-138), complete on
-            #   this sheet. Then the CONTACTS open (139-142) and two remain
-            #   for 152. No heading, no label and no extra space anywhere
-            #   between the three groups.
-            # ‼ CHECK [IMG_0421.PNG]: PAGE 151 — NOTHING ON THIS SHEET BUT
-            #   BODY TEXT. No title, no invitation, no section heading, no
-            #   section_end label, no rubric, no footnote and no rule at the
-            #   foot. Walked top to bottom against the photograph: page number
-            #   151 at the top centre, thirteen paragraphs, blank paper. A
-            #   thumb appears twice at the right edge and covers no text.
-            # ‼ CHECK [IMG_0421.PNG]: NOT A COMPLETION — page 150 ended at a
-            #   full stop, so this verse OPENS a paragraph rather than
-            #   finishing one, and the batch carries no completion row and no
-            #   […]. Eighth time in this chant.
             {
                 'number': 134,
                 'page': 151,
@@ -64028,12 +63036,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Nose-consciousness in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0421.PNG]: The second line of this paragraph sets a
-            #   visibly wider gap before นิรุชฌะมานา than its neighbours do.
-            #   Read at 2.7x: it is line justification on a short last line,
-            #   not a double space or a mark. Reproduced with a single space
-            #   like the rest, and recorded because it is visible at page
-            #   scale.
             {
                 'number': 140,
                 'pali': 'ชิวหาวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
@@ -64050,18 +63052,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Body-consciousness in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0421.PNG]: ‼‼ THIS PARAGRAPH ENDS WITH A COMMA
-            #   WHERE THE OTHER TWELVE ON THE SHEET END WITH A FULL STOP.
-            #   มะโนวิญญาณัง closes นิรุชฌะมานา นิรุชฌะติ, — read at 3.2x, and
-            #   compared side by side at the same magnification with the
-            #   paragraph directly below it, which ends นิรุชฌะติ. The comma
-            #   has a tail hooking clearly below the baseline; the full stop
-            #   is a round dot sitting on it. Two plainly different marks in
-            #   the same face at the same size. Reproduced as printed, and it
-            #   is carried into pali_roman as well so the two chanted layers
-            #   agree. ⚠️ Compare against page 146 verse 76, the SAME word in
-            #   the same position in the first run of this survey, which ends
-            #   with a full stop — so the two runs disagree here.
             {
                 'number': 142,
                 'pali': 'มะโนวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ,',
@@ -64094,12 +63084,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Nose-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0421.PNG]: THE PAGE ENDS AT A FULL STOP after เอตถะ
-            #   นิรุชฌะมานา นิรุชฌะติ., with clear white paper below it, so NO
-            #   […] is marked and page 152 should open a new verse. Ninth time
-            #   in this chant. Two contacts remain — กายะสัมผัสโส and
-            #   มะโนสัมผัสโส — so 152 should close that set and move on to the
-            #   feelings.
             {
                 'number': 146,
                 'pali': 'ชิวหาสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
@@ -64108,34 +63092,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Tongue-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0422.PNG]: PAGE 152 — ‼ ALL THIRTEEN PARAGRAPHS
-            #   CLOSE WITH A FULL STOP — checked one by one at 2.9x rather
-            #   than assumed. This is worth recording as a POSITIVE finding,
-            #   not a routine one: page 151 punctuated its ninth paragraph
-            #   with a comma in exactly this position, so the closing mark is
-            #   now something this sutta has to be read for on every sheet.
-            #   Here the answer is uniform. Round dots on the baseline
-            #   throughout, no tails.
-            # ‼ CHECK [IMG_0422.PNG]: PAGE 152 — THREE SETS MEET ON THIS SHEET
-            #   WITH NO PRINTED JOIN, as on 146 to 151. The six CONTACTS close
-            #   here — the eye, ear, nose and tongue were verses 139-142 on
-            #   page 151, and the body and mind follow as 143-144. Then the
-            #   six FEELINGS born of contact (145-150), complete on this
-            #   sheet. Then the PERCEPTIONS open (151-155) and one remains for
-            #   153. No heading, no label and no extra space anywhere between
-            #   the three groups; the paragraph indents are identical down the
-            #   whole sheet.
-            # ‼ CHECK [IMG_0422.PNG]: PAGE 152 — NOTHING ON THIS SHEET BUT
-            #   BODY TEXT. No title, no invitation, no section heading, no
-            #   section_end label, no rubric, no footnote and no rule at the
-            #   foot. Walked top to bottom against the photograph: page number
-            #   152 at the top centre, thirteen paragraphs, blank paper. A
-            #   hand grips the left edge with three fingers visible, all
-            #   outside the text block.
-            # ‼ CHECK [IMG_0422.PNG]: NOT A COMPLETION — page 151 ended at a
-            #   full stop, so this verse OPENS a paragraph rather than
-            #   finishing one, and the batch carries no completion row and no
-            #   […]. Ninth time in this chant.
             {
                 'number': 147,
                 'page': 152,
@@ -64153,12 +63109,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Mind-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0422.PNG]: THE FEELING PARAGRAPHS TAKE A TWO-WORD
-            #   SUBJECT, จักขุสัมผัสสะชา เวทะนา, where every other paragraph
-            #   in this survey takes one. The space between สัมผัสสะชา and
-            #   เวทะนา is a real word space, not justification — read at 2.7x
-            #   on all six, the same reading page 147 made of the same six
-            #   paragraphs in the first run.
             {
                 'number': 149,
                 'pali': 'จักขุสัมผัสสะชา เวทะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
@@ -64239,11 +63189,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Perception of tastes in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0422.PNG]: THE PAGE ENDS AT A FULL STOP after เอตถะ
-            #   นิรุชฌะมานา นิรุชฌะติ., with clear white paper below it, so NO
-            #   […] is marked and page 153 should open a new verse. Tenth time
-            #   in this chant. One perception remains, ธัมมะสัญญา, so 153
-            #   should close that set and move on to the volitions.
             {
                 'number': 159,
                 'pali': 'โผฏฐัพพะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
@@ -64252,33 +63197,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Perception of tangibles in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0423.PNG]: PAGE 153 — ‼ ALL THIRTEEN PARAGRAPHS
-            #   CLOSE WITH A FULL STOP — checked one by one at 2.9x rather
-            #   than assumed, the same reading made of page 152. Recorded as a
-            #   POSITIVE finding: page 151 punctuated its ninth paragraph with
-            #   a comma in exactly this position, so the closing mark is now
-            #   something this sutta has to be read for on every sheet, and a
-            #   clean result is only worth anything if it was actually looked
-            #   at. Round dots on the baseline throughout, no tails.
-            # ‼ CHECK [IMG_0423.PNG]: PAGE 153 — ‼ THIS SHEET CLOSES THREE
-            #   SETS, which no earlier sheet in either run has done. The six
-            #   PERCEPTIONS finish at verse 156 — the other five were 151-155
-            #   on page 152. Then the six VOLITIONS run COMPLETE, 157 to 162.
-            #   Then the six CRAVINGS run COMPLETE, 163 to 168. Two whole sets
-            #   of six on one sheet is new; every sheet from 146 onward has
-            #   straddled its sets. Still no heading, no label and no extra
-            #   space anywhere between them.
-            # ‼ CHECK [IMG_0423.PNG]: PAGE 153 — NOTHING ON THIS SHEET BUT
-            #   BODY TEXT. No title, no invitation, no section heading, no
-            #   section_end label, no rubric, no footnote and no rule at the
-            #   foot. Walked top to bottom against the photograph: page number
-            #   153 at the top centre, thirteen paragraphs, blank paper. Two
-            #   fingers at the right edge and a thumb at the foot, all outside
-            #   the text block.
-            # ‼ CHECK [IMG_0423.PNG]: NOT A COMPLETION — page 152 ended at a
-            #   full stop, so this verse OPENS a paragraph rather than
-            #   finishing one, and the batch carries no completion row and no
-            #   […]. Tenth time in this chant.
             {
                 'number': 160,
                 'page': 153,
@@ -64320,12 +63238,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Volition regarding tastes in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0423.PNG]: โผฏฐัพพะสัญเจตะนา is the longest term on
-            #   the sheet and its paragraph wraps one word later than the
-            #   rest, so the second line opens ปะหิยยะมานา ปะหิยยะติ where the
-            #   others open ปะหิยยะติ. That is the measure, not the text — the
-            #   words and their order are identical to the other twelve. The
-            #   same thing happened to the same word at verse 99 on page 148.
             {
                 'number': 165,
                 'pali': 'โผฏฐัพพะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
@@ -64342,12 +63254,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Volition regarding mind-objects in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0423.PNG]: ‼ ตัณหา STANDS ON BOTH SIDES OF THE
-            #   SENTENCE AGAIN — รูปะตัณหา โลเก … เอตเถสา ตัณหา ปะหิยยะมานา.
-            #   Craving for forms is itself named as a place where craving is
-            #   abandoned and ceases. Read at 2.7x and reproduced as printed.
-            #   The same construction was flagged at verse 101 on page 148 in
-            #   the first run; it reads as a doubled word and is not one.
             {
                 'number': 167,
                 'pali': 'รูปะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
@@ -64388,12 +63294,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Craving for tangibles in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0423.PNG]: THE PAGE ENDS AT A FULL STOP after เอตถะ
-            #   นิรุชฌะมานา นิรุชฌะติ., with clear white paper below it, so NO
-            #   […] is marked and page 154 should open a new verse. Eleventh
-            #   time in this chant. Two sets remain in the cessation survey —
-            #   the six thoughts and the six examinations, twelve items — so
-            #   154 should carry them and then close the third truth.
             {
                 'number': 172,
                 'pali': 'ธัมมะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
@@ -64402,33 +63302,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Craving for mind-objects in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0424.PNG]: PAGE 154 — ‼ THE SIXTY-ITEM SURVEY OF
-            #   THE THIRD TRUTH CLOSES AT VERSE 180. Ten sets of six, begun at
-            #   verse 121 on page 150 and ending here — the same sixty items
-            #   the second truth ran through at verses 59 to 118. Both runs
-            #   are now complete and neither was levelled to the other: the
-            #   second asks where craving arises and settles, the third where
-            #   it is abandoned and ceases.
-            # ‼ CHECK [IMG_0424.PNG]: PAGE 154 — ‼ THREE DIFFERENT KINDS OF
-            #   PARAGRAPH ON ONE SHEET, where the last nine sheets have been
-            #   uniform. Twelve survey paragraphs of two lines each, then a
-            #   ONE-LINE paragraph closing the third truth, then the fourth
-            #   truth opening and running off the page. A reader scanning for
-            #   the familiar shape would take the last two for more of the
-            #   same; they are not, and the closing mark of each was read
-            #   separately.
-            # ‼ CHECK [IMG_0424.PNG]: PAGE 154 — ALL TWELVE SURVEY PARAGRAPHS
-            #   CLOSE WITH A FULL STOP — checked one by one at 2.9x, as on
-            #   pages 152 and 153, because page 151 turned up a comma in that
-            #   position. Round dots on the baseline throughout, no tails.
-            # ‼ CHECK [IMG_0424.PNG]: PAGE 154 — NOTHING ON THIS SHEET BUT
-            #   BODY TEXT, even though the third noble truth ends and the
-            #   fourth begins on it. No title, no invitation, no section
-            #   heading, no section_end label, no rubric, no footnote and no
-            #   rule at the foot. Walked top to bottom against the photograph:
-            #   page number 154 at the top centre, fourteen paragraphs, blank
-            #   paper below the cut line. A hand grips the left edge, outside
-            #   the text block.
             {
                 'number': 173,
                 'page': 154,
@@ -64462,9 +63335,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Thought about tastes in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0424.PNG]: โผฏฐัพพะวิตักโก and โผฏฐัพพะวิจาโร are
-            #   the two longest terms on the sheet and both were read at 2.7x.
-            #   โผฏฐัพพะ keeps the ฏ and ฐ it has throughout this chant.
             {
                 'number': 177,
                 'pali': 'โผฏฐัพพะวิตักโก โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.',
@@ -64529,12 +63399,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Examination of mind-objects in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases.',
             },
-            # ‼ CHECK [IMG_0424.PNG]: ‼ NO FULL STOP after อะริยะสัจจัง where
-            #   the parallel line closing the SECOND truth has one. Verse 119
-            #   on page 150 reads อิทัง วุจจะติ ภิกขะเว ทุกขะสะมุทะโย
-            #   อะริยะสัจจัง. — with a stop. This line ends with clear paper
-            #   after จัง and no mark at all, read at 3.4x. Same formula, one
-            #   truth apart, punctuated differently. Reproduced as printed.
             {
                 'number': 185,
                 'pali': 'อิทัง วุจจะติ ภิกขะเว ทุกขะนิโรโธ อะริยะสัจจัง',
@@ -64543,45 +63407,9 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'This, monks, is called the noble truth of the cessation of suffering.',
             },
-            # ‼ CHECK [IMG_0424.PNG]: ‼‼ THE PAGE IS CUT MID-SENTENCE AND THIS
-            #   VERSE IS INCOMPLETE. The last printed words are อะยะเมวะ, with
-            #   clear white paper below and the sheet simply ending — read at
-            #   3.4x and confirmed against a wider crop of the whole foot. […]
-            #   is marked in pali and pali_roman, and the english stops where
-            #   the Pali stops. Page 155 must COMPLETE this verse rather than
-            #   open a new one, which is the opposite of the last ten sheets.
-            #   Nothing after อะยะเมวะ has been written from memory of the
-            #   canon.
             # ‼ COMPLETED FROM p154: this line was cut by the page break and
             #   is now whole. Was: กะตะมัญจะ ภิกขะเว ทุกขะนิโรธะคามินี
             #   ปะฏิปะทา อะริยะสัจจัง. อะยะเมวะ […]
-            # ‼ CHECK [IMG_0425.PNG]: PAGE 155 — ‼ THE SHEET SHAPE CHANGES
-            #   COMPLETELY. Pages 145 to 154 were uniform two-line paragraphs
-            #   of one repeated formula; this sheet is continuous prose whose
-            #   paragraphs run from two lines to ten, with internal full stops
-            #   deciding where one limb of the path ends and the next begins.
-            #   It cannot be read at page scale and was not: every line was
-            #   read at 3.0x across both halves of the measure, and each
-            #   sentence boundary separately.
-            # ‼ CHECK [IMG_0425.PNG]: PAGE 155 — NOTHING ON THIS SHEET BUT
-            #   BODY TEXT. No title, no invitation, no section heading, no
-            #   section_end label, no rubric, no footnote and no rule at the
-            #   foot. Walked top to bottom against the photograph: page number
-            #   155 at the top centre, the completion, seven paragraphs, blank
-            #   paper below the cut line. Two fingers appear at the right
-            #   edge, outside the text block.
-            # ‼ CHECK [IMG_0425.PNG]: COMPLETES THE LINE PAGE 154 CUT. That
-            #   sheet ended …ปะฏิปะทา อะริยะสัจจัง. อะยะเมวะ […] and this one
-            #   opens อะริโย อัฏฐังคิโก มัคโค. The verse keeps page 154, where
-            #   its paragraph began, and carries no page key — verse 169 opens
-            #   that sheet, so carry-forward already places it. ⚠️ THE EIGHT
-            #   LIMBS ARE PUNCTUATED IN GROUPS OF TWO, THREE AND THREE:
-            #   สัมมาทิฏฐิ สัมมาสังกัปโป, then สัมมาวาจา สัมมากัมมันโต
-            #   สัมมาอาชีโว, then สัมมาวายาโม สัมมาสะติ สัมมาสะมาธิ. Commas
-            #   fall after the second and fifth limbs and nowhere else. Read
-            #   at 3.0x. That is not the wisdom/virtue/concentration division
-            #   the commentaries use, which would group 2-3-3 the other way
-            #   round, so it is recorded rather than explained.
             {
                 'number': 186,
                 'pali': 'กะตะมัญจะ ภิกขะเว ทุกขะนิโรธะคามินี ปะฏิปะทา อะริยะสัจจัง. อะยะเมวะ อะริโย อัฏฐังคิโก มัคโค. เสยยะถีทัง. สัมมาทิฏฐิ สัมมาสังกัปโป, สัมมาวาจา สัมมากัมมันโต สัมมาอาชีโว, สัมมาวายาโม สัมมาสะติ สัมมาสะมาธิ.',
@@ -64599,19 +63427,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, is right view? Knowledge of suffering, knowledge of the arising of suffering, knowledge of the cessation of suffering, knowledge of the way leading to the cessation of suffering — this, monks, is called right view.',
             },
-            # ‼ CHECK [IMG_0425.PNG]: ‼ NO FULL STOP after สัมมาสังกัปโป,
-            #   where the six other limbs on this sheet all take one after
-            #   their opening question. Verses 183, 185, 186, 187, 188 and 189
-            #   read สัมมาทิฏฐิ. / สัมมาวาจา. / สัมมากัมมันโต. / สัมมาอาชีโว.
-            #   / สัมมาวายาโม. / สัมมาสะติ. and this one runs straight on into
-            #   เนกขัมมะสังกัปโป with no mark at all. Read at 3.6x. Reproduced
-            #   as printed; it is the second time in three sheets this book
-            #   has dropped a stop from a formula it otherwise punctuates
-            #   consistently.
-            # ‼ CHECK [IMG_0425.PNG]: อัพ๎ยาปาทะสังกัปโป carries the CLUSTER
-            #   MARK on พ, read at 4.5x, and a consonant follows it — so it is
-            #   yamakkan ๎ and written อัพ๎ยาปาทะ, per the convention settled
-            #   across the whole book. Romanised abyāpāda-.
             {
                 'number': 188,
                 'pali': 'กะตะโม จะ ภิกขะเว สัมมาสังกัปโป เนกขัมมะสังกัปโป อัพ๎ยาปาทะสังกัปโป อะวิหิงสาสังกัปโป, อะยัง วุจจะติ ภิกขะเว สัมมาสังกัปโป.',
@@ -64628,14 +63443,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, is right speech? Refraining from false speech, refraining from malicious speech, refraining from harsh speech, refraining from idle chatter — this, monks, is called right speech.',
             },
-            # ‼ CHECK [IMG_0425.PNG]: ‼ RIGHT ACTION IS GIVEN IN ITS LAY FORM
-            #   HERE — กาเมสุ มิจฉาจารา, sexual misconduct. Page 109 of this
-            #   same book gives the MONASTIC form, อะพ๎รัห๎มะจะริยา,
-            #   unchastity, and was flagged there for having three abstentions
-            #   where a lay list has a different third. Both are printed in
-            #   this one book, in two different chants. Read at 3.0x.
-            #   Reproduced as printed and recorded because the two look like
-            #   an inconsistency and are two genuine formulations.
             {
                 'number': 190,
                 'pali': 'กะตะโม จะ ภิกขะเว สัมมากัมมันโต. ปาณาติปาตา เวระมะณี, อะทินนาทานา เวระมะณี, กาเมสุ มิจฉาจารา เวระมะณี, อะยัง วุจจะติ ภิกขะเว สัมมากัมมันโต.',
@@ -64652,14 +63459,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, is right livelihood? Here, monks, a noble disciple abandons wrong livelihood and makes his living by right livelihood — this, monks, is called right livelihood.',
             },
-            # ‼ CHECK [IMG_0425.PNG]: TEN PRINTED LINES IN ONE PARAGRAPH, and
-            #   the clause ฉันทัง ชะเนติ วายะมะติ วิริยัง อาระภะติ จิตตัง
-            #   ปัคคัณหาติ ปะทะหะติ. is printed FOUR times, word for word and
-            #   stop for stop. Each of the four was read separately rather
-            #   than copied forward, and all four agree. The fourth effort
-            #   alone takes a chain of six datives — ฐิติยา อะสัมโมสายะ
-            #   ภิยโยภาวายะ เวปุลลายะ ภาวะนายะ ปาริปูริยา — where the other
-            #   three take one, which is correct and not a run-on.
             {
                 'number': 192,
                 'pali': 'กะตะโม จะ ภิกขะเว สัมมาวายาโม. อิธะ ภิกขะเว ภิกขุ อะนุปปันนานัง ปาปะกานัง อะกุสะลานัง ธัมมานัง อะนุปปาทายะ, ฉันทัง ชะเนติ วายะมะติ วิริยัง อาระภะติ จิตตัง ปัคคัณหาติ ปะทะหะติ. อุปปันนานัง ปาปะกานัง อะกุสะลานัง ธัมมานัง ปะหานายะ, ฉันทัง ชะเนติ วายะมะติ วิริยัง อาระภะติ จิตตัง ปัคคัณหาติ ปะทะหะติ. อะนุปปันนานัง กุสะลานัง ธัมมานัง อุปปาทายะ, ฉันทัง ชะเนติ วายะมะติ วิริยัง อาระภะติ จิตตัง ปัคคัณหาติ ปะทะหะติ. อุปปันนานัง กุสะลานัง ธัมมานัง ฐิติยา อะสัมโมสายะ ภิยโยภาวายะ เวปุลลายะ ภาวะนายะ ปาริปูริยา, ฉันทัง ชะเนติ วายะมะติ วิริยัง อาระภะติ จิตตัง ปัคคัณหาติ ปะทะหะติ. อะยัง วุจจะติ ภิกขะเว สัมมาวายาโม.',
@@ -64668,51 +63467,11 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, is right effort? Here, monks, a monk generates desire for the non-arising of unarisen evil unwholesome states, and he makes an effort, rouses energy, applies his mind and strives. He generates desire for the abandoning of arisen evil unwholesome states, and he makes an effort, rouses energy, applies his mind and strives. He generates desire for the arising of unarisen wholesome states, and he makes an effort, rouses energy, applies his mind and strives. He generates desire for the continuance, non-confusion, increase, expansion, development and fulfilment of arisen wholesome states, and he makes an effort, rouses energy, applies his mind and strives. This, monks, is called right effort.',
             },
-            # ‼ CHECK [IMG_0425.PNG]: ‼‼ THE PAGE IS CUT MID-SENTENCE AGAIN.
-            #   The last printed words are วิเนยยะ โลเก, with clear white
-            #   paper below — read at 1.5x across the whole foot and
-            #   confirmed. […] is marked in pali and pali_roman and the
-            #   english stops with it. Page 156 must COMPLETE this verse. Two
-            #   sheets running now end mid-sentence, after ten that ended at a
-            #   full stop.
-            # ‼ CHECK [IMG_0425.PNG]: ‼ THE FOUR FOUNDATIONS REAPPEAR INSIDE
-            #   THE FOURTH TRUTH. Right mindfulness is defined by the same
-            #   กาเย กายานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ
-            #   โลเก อะภิชฌาโทมะนัสสัง formula this whole chant opened with at
-            #   its uddesa. So the sutta quotes itself, and page 156 should
-            #   carry the mind and the mind-objects to finish the set of four.
-            #   Recorded because it reads as a duplication of the chant's own
-            #   opening and is not one.
             # ‼ COMPLETED FROM p155: this line was cut by the page break and
             #   is now whole. Was: กะตะมา จะ ภิกขะเว สัมมาสะติ. อิธะ ภิกขะเว
             #   ภิกขุ กาเย กายานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา,
             #   วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง เวทะนาสุ เวทะนานุปัสสี
             #   วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก […]
-            # ‼ CHECK [IMG_0426.PNG]: PAGE 156 — ‼ THE FOURTH FOUNDATION IS
-            #   NOW NEARLY DONE. This sheet closes the fourth noble truth, and
-            #   with it the fifth and last subject of the contemplation of
-            #   mind-objects. The label closes the truths only; the FOUNDATION
-            #   should close with its own major label on 157, as the body did
-            #   on 135 and the feelings on 136. Recorded so the next sheet is
-            #   read expecting a label, and its size measured rather than
-            #   assumed.
-            # ‼ CHECK [IMG_0426.PNG]: PAGE 156 — NOTHING ELSE ON THIS SHEET.
-            #   No title, no invitation, no section heading, no rubric, no
-            #   footnote and no rule at the foot. Walked top to bottom against
-            #   the photograph: page number 156 at the top centre, the
-            #   completion, three paragraphs, the centred label, blank paper.
-            #   A hand grips the left edge with two fingers visible, outside
-            #   the text block.
-            # ‼ CHECK [IMG_0426.PNG]: COMPLETES THE LINE PAGE 155 CUT. That
-            #   sheet ended …สะติมา, วิเนยยะ โลเก […] and this one opens
-            #   อะภิชฌาโทมะนัสสัง, จิตเต. The verse keeps page 155, where its
-            #   paragraph began, and carries no page key. ⚠️ THE FOUR
-            #   FOUNDATIONS ARE JOINED DIFFERENTLY THE FIRST TIME THAN THE
-            #   OTHER THREE: …โลเก อะภิชฌาโทมะนัสสัง เวทะนาสุ has NO comma
-            #   before the next foundation, while …อะภิชฌาโทมะนัสสัง, จิตเต
-            #   and …อะภิชฌาโทมะนัสสัง, ธัมเมสุ and …อะภิชฌาโทมะนัสสัง, อะยัง
-            #   all take one. Read at 3.0x. Three commas and one bare join, in
-            #   one sentence.
             {
                 'number': 193,
                 'pali': 'กะตะมา จะ ภิกขะเว สัมมาสะติ. อิธะ ภิกขะเว ภิกขุ กาเย กายานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง เวทะนาสุ เวทะนานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง, จิตเต จิตตานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง, ธัมเมสุ ธัมมานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง, อะยัง วุจจะติ ภิกขะเว สัมมาสะติ.',
@@ -64721,21 +63480,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, is right mindfulness? Here, monks, a monk dwells contemplating the body in the body, ardent, clearly comprehending and mindful, having put away covetousness and grief for the world; he dwells contemplating feelings in feelings, ardent, clearly comprehending and mindful, having put away covetousness and grief for the world; he dwells contemplating mind in mind, ardent, clearly comprehending and mindful, having put away covetousness and grief for the world; he dwells contemplating mind-objects in mind-objects, ardent, clearly comprehending and mindful, having put away covetousness and grief for the world. This, monks, is called right mindfulness.',
             },
-            # ‼ CHECK [IMG_0426.PNG]: ‼ A COMMA CLOSES THE OPENING QUESTION
-            #   HERE, not a full stop — กะตะโม จะ ภิกขะเว สัมมาสะมาธิ, อิธะ
-            #   ภิกขะเว. That makes THREE different marks across the eight
-            #   limbs of the path: six take a full stop (verses 183, 185, 186,
-            #   187, 188, 189), verse 184 takes NOTHING, and this one takes a
-            #   comma. Read at 3.0x. Reproduced as printed; the eight are
-            #   otherwise set to one pattern, which is what makes the two
-            #   exceptions worth recording.
-            # ‼ CHECK [IMG_0426.PNG]: วิเวกะชัมปีติสุขัง and
-            #   สะมาธิชัมปีติสุขัง are printed as SINGLE WORDS with ชัม, where
-            #   most editions set vivekajaṃ pītisukhaṃ and samādhijaṃ
-            #   pītisukhaṃ as two. Read at 3.0x on both. Transliterated
-            #   faithfully as vivekajampītisukhaṃ and samādhijampītisukhaṃ
-            #   rather than silently split, per the rule that the printed form
-            #   wins over the standard one.
             {
                 'number': 194,
                 'page': 156,
@@ -64745,12 +63489,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what, monks, is right concentration? Here, monks, quite secluded from sensual pleasures, secluded from unwholesome states, a monk enters and dwells in the first jhāna, which is accompanied by thought and examination, with rapture and pleasure born of seclusion. With the stilling of thought and examination, he enters and dwells in the second jhāna, which has inner confidence and unification of mind, is without thought and without examination, and has rapture and pleasure born of concentration. With the fading away of rapture he dwells equanimous, mindful and clearly comprehending, and experiences pleasure with the body; he enters and dwells in the third jhāna, of which the noble ones declare: equanimous and mindful, he dwells pleasantly. With the abandoning of pleasure and the abandoning of pain, and with the earlier disappearance of gladness and grief, he enters and dwells in the fourth jhāna, which is neither painful nor pleasant and has purity of mindfulness through equanimity. This, monks, is called right concentration.',
             },
-            # ‼ CHECK [IMG_0426.PNG]: ‼ THIS CLOSING LINE HAS A FULL STOP, and
-            #   the THIRD truth's identical line on page 154 verse 181 does
-            #   NOT. The second truth's line, verse 119 on page 150, does. So
-            #   of the three truths closed so far the book punctuates two with
-            #   a stop and one without. Read at 3.0x. Neither was levelled to
-            #   the other.
             {
                 'number': 195,
                 'pali': 'อิทัง วุจจะติ ภิกขะเว ทุกขะนิโรธะคามินี ปะฏิปะทา อะริยะสัจจัง.',
@@ -64759,25 +63497,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'This, monks, is called the noble truth of the way leading to the cessation of suffering.',
             },
-            # ‼ CHECK [IMG_0426.PNG]: ‼ THE CENTRED LABEL จะตูสุ อะริยะสัจเจสุ
-            #   สัจจะปัพพัง. CLOSES THE TRUTHS and is recorded as section_end
-            #   on this verse, which began on this sheet — so the same-sheet
-            #   rule applies and no unanchored page block is needed. MEASURED
-            #   BEFORE BEING CLASSIFIED: it runs x 816-1344 with an optical
-            #   centre of 1080 against 1085 for the full-measure body lines,
-            #   so it is centred; and it stands 70px against 65px for body
-            #   text, a ratio of 1.08, so it is a MINOR label like
-            #   นีวะระณะปัพพัง and NOT the major kind page 135 used, which was
-            #   about half again as large. The foundation itself should still
-            #   close with a major label further on.
-            # ‼ CHECK [IMG_0426.PNG]: THE REFRAIN'S PUNCTUATION ON THIS SHEET,
-            #   read mark by mark at 3.0x because it cannot be carried between
-            #   verses: comma, comma, FULL STOP after the third วิหะระติ;
-            #   comma, comma, FULL STOP after the second group; then โหติ,
-            #   ยาวะเทวะ … ปะติสสะติมัตตายะ. with a full stop; then วิหะระติ,
-            #   … อุปาทิยะติ, … วิหะระติ. ปะติสสะติ is printed with ต, not the
-            #   ฏ of paṭissati in most editions, matching how this book has
-            #   set it throughout.
             {
                 'number': 196,
                 'section_end': 'จะตูสุ อะริยะสัจเจสุ สัจจะปัพพัง.',
@@ -64787,53 +63506,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'So he dwells contemplating mind-objects in mind-objects internally, or he dwells contemplating mind-objects in mind-objects externally, or he dwells contemplating mind-objects in mind-objects both internally and externally. He dwells contemplating the nature of arising in mind-objects, or he dwells contemplating the nature of passing away in mind-objects, or he dwells contemplating the nature of both arising and passing away in mind-objects. Or else mindfulness that there are mind-objects is established in him just to the extent necessary for knowledge and remembrance. And he dwells independent, not clinging to anything in the world. That too, monks, is how a monk dwells contemplating mind-objects in mind-objects.',
             },
-            # ‼ CHECK [IMG_0427.PNG]: PAGE 157 — ‼ THE CENTRED BOLD LABEL
-            #   ธัมมานุปัสสะนาสะติปัฏฐานัง AT THE TOP OF THIS SHEET CLOSES THE
-            #   FOURTH FOUNDATION, and it closes verse 192, which is on page
-            #   156 — so it is recorded as an UNANCHORED page block with
-            #   major: true, NOT as section_end. An unanchored block renders
-            #   above every chant entry on its page, which is exactly where
-            #   the book prints this one. Same treatment pages 136 and 137
-            #   gave เวทะนานุปัสสะนาสะติปัฏฐานัง and
-            #   จิตตานุปัสสะนาสะติปัฏฐานัง. ⚠️ CLASSIFIED BY PARALLEL, NOT BY
-            #   MEASUREMENT: it is the fourth in a set of four labels of
-            #   identical construction, three of which are already in the app
-            #   as major. Pixel measurement was attempted and was INCONCLUSIVE
-            #   — the label's band is 73px against 84-90px for body lines, but
-            #   body bands are inflated by ascenders and descenders this label
-            #   happens to lack, so the comparison does not settle anything.
-            #   The parallel does. Worth Josh confirming with the book open,
-            #   since a major label read as minor renders at the wrong size.
-            # ‼ CHECK [IMG_0427.PNG]: PAGE 157 — ‼ THE BOOK SETS THIS PASSAGE
-            #   AS CONTINUOUS JUSTIFIED PROSE, and the app will not. Only the
-            #   first line after the label is indented; the nine statements
-            #   run on without a break, wrapping wherever the measure ends.
-            #   They are recorded as NINE VERSES, one per duration, because
-            #   that is what the passage is a list of — but `layout` is a
-            #   CHANT-level key and the other 192 verses of this chant are set
-            #   as indented paragraphs, so it cannot be set to 'prose' without
-            #   reflowing all of them. The cost is real and is recorded here:
-            #   the app will set these nine as separate lines where the book
-            #   runs them together. ⚠️ Josh's call whether that matters enough
-            #   to want a per-verse or per-page prose flag.
-            # ‼ CHECK [IMG_0427.PNG]: PAGE 157 — THE NINE DURATIONS RUN 7, 6,
-            #   5, 4, 3, 2, 1 YEARS, THEN 7 AND 6 MONTHS, with none skipped.
-            #   Each duration word was read separately rather than inferred
-            #   from the sequence, because a descending list is exactly the
-            #   shape a reader completes from memory. Page 158 should carry on
-            #   with five months and downward.
-            # ‼ CHECK [IMG_0427.PNG]: PAGE 157 — NOTHING ELSE ON THIS SHEET.
-            #   No title, no invitation, no rubric, no footnote and no rule at
-            #   the foot — only the centred label at the top and the prose
-            #   below it. Walked top to bottom against the photograph: page
-            #   number 157 at the top centre, the label, thirty lines of
-            #   prose, blank paper below the cut. Three fingers appear at the
-            #   right edge, outside the text block.
-            # ‼ CHECK [IMG_0427.PNG]: ท๎วินนัง carries the CLUSTER MARK on ท
-            #   with ว following, so it is yamakkan ๎ and written ท๎วินนัง,
-            #   romanised dvinnaṃ. The same applies to ท๎เว at verse 198. Both
-            #   read at 3.0x, and both follow the convention settled across
-            #   the whole book.
             {
                 'number': 197,
                 'page': 157,
@@ -64883,10 +63555,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for two years, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone two years, monks.',
             },
-            # ‼ CHECK [IMG_0427.PNG]: THE ONE-YEAR BLOCK TAKES THE SINGULAR —
-            #   เอกัง วัสสัง, not วัสสานิ, in both places it appears. Correct
-            #   Pali, and recorded because eight blocks of วัสสานิ / มาสานิ
-            #   around it make the singular look like a slip. Read at 3.0x.
             {
                 'number': 203,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ เอกัง วัสสัง. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว เอกัง วัสสัง.',
@@ -64903,61 +63571,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for seven months, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone seven months, monks.',
             },
-            # ‼ CHECK [IMG_0427.PNG]: ‼‼ THE PAGE IS CUT MID-SENTENCE. The
-            #   last printed words are ปาฏิกังขัง, ทิฏเฐวะ, with clear white
-            #   paper below. […] is marked in pali and pali_roman and the
-            #   english stops with it. Page 158 must COMPLETE this verse.
-            #   Three of the last four sheets have now ended mid-sentence.
-            # ‼ CHECK [IMG_0427.PNG]: ‼ THE NINTH BLOCK TAKES A COMMA AFTER
-            #   ITS DURATION WHERE THE OTHER EIGHT TAKE A FULL STOP — ภาเวยยะ
-            #   ฉะ มาสานิ, ตัสสะ, against ภาเวยยะ สัตตะ วัสสานิ. ตัสสะ and the
-            #   seven like it. Read at 3.0x on the last line of the sheet.
-            #   Reproduced as printed. It is the same kind of single-mark
-            #   exception this book produced at verse 138 on page 151 and
-            #   verse 184 on page 155.
             # ‼ COMPLETED FROM p157: this line was cut by the page break and
             #   is now whole. Was: โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน
             #   เอวัง ภาเวยยะ ฉะ มาสานิ, ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง
             #   ผะลัง ปาฏิกังขัง, ทิฏเฐวะ […]
-            # ‼ CHECK [IMG_0428.PNG]: PAGE 158 — ‼‼ THE CHANT ENDS HERE and
-            #   its ‼ CONTINUES marker comes off. mahasatipatthana-sutta-patho
-            #   has run from page 128 to page 158 — thirty-one sheets and 209
-            #   verses — and this is its last. A centred bold colophon closes
-            #   it and a numbered footnote cites it. Nothing on this sheet is
-            #   left open.
-            # ‼ CHECK [IMG_0428.PNG]: PAGE 158 — ‼ THE DURATIONS ARE
-            #   PUNCTUATED WITHOUT ANY PATTERN. Reading the mark after each
-            #   duration in ภาเวยยะ <D>: six months COMMA (from page 157),
-            #   five months STOP, four months COMMA, three months STOP, two
-            #   months COMMA, one month COMMA, half a month STOP, seven days
-            #   COMMA. The alternation that looks like it is forming breaks at
-            #   two months / one month, which are both commas. Each was read
-            #   separately at 3.0x. Reproduced as printed; there is no rule to
-            #   carry forward.
-            # ‼ CHECK [IMG_0428.PNG]: PAGE 158 — THE COLOPHON
-            #   มะหาสะติปัฏฐานะสุตตะปาโฐ นิฏฐิโต is centred and bold with NO
-            #   full stop, and is recorded as the chant's `closing`. ⚠️
-            #   นิฏฐิโต is MASCULINE and agrees correctly with ปาโฐ — unlike
-            #   page 110, where นิฏฐิตา was printed against the neuter สุตตัง.
-            #   This book gets it right here.
-            # ‼ CHECK [IMG_0428.PNG]: PAGE 158 — THE FOOTNOTE IS A CANONICAL
-            #   CITATION and goes in `source_printed`: ที. มหา. 10/324, ม. มู.
-            #   12/303. It is numbered 1 in ARABIC digits, keyed to a
-            #   superscript ¹ after อะภินันทุนติ. at the end of verse 209, and
-            #   sits under a rule at the foot. ⚠️ IT CITES TWO PLACES, not one
-            #   — the Dīgha and the Majjhima — because this sutta stands in
-            #   both collections. Reproduced verbatim, abbreviations and all.
-            # ‼ CHECK [IMG_0428.PNG]: PAGE 158 — NOTHING ELSE ON THIS SHEET.
-            #   No title, no invitation, no section heading, no section_end
-            #   label and no rubric. Walked top to bottom against the
-            #   photograph: page number 158 at the top centre, the completion,
-            #   seven durations, the ekāyana paragraph, the centred colophon,
-            #   the rule, the footnote. A hand grips the left edge with three
-            #   fingers visible, outside the text block.
-            # ‼ CHECK [IMG_0428.PNG]: COMPLETES THE LINE PAGE 157 CUT. That
-            #   sheet ended …ปาฏิกังขัง, ทิฏเฐวะ […] and this one opens ธัมเม
-            #   อัญญา. The verse keeps page 157, where its statement began,
-            #   and carries no page key.
             {
                 'number': 205,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ ฉะ มาสานิ, ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว ฉะ มาสานิ.',
@@ -64999,16 +63616,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for two months, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone two months, monks.',
             },
-            # ‼ CHECK [IMG_0428.PNG]: ‼ THE SINGULAR DURATIONS TAKE A SINGULAR
-            #   VERB HERE — ติฏฐะตุ ภิกขะเว มาโส. and ติฏฐะตุ ภิกขะเว
-            #   อัฑฒะมาโส. at verse 207, where every plural duration takes
-            #   ติฏฐันตุ. Correct Pali. ⚠️ BUT PAGE 157 DOES NOT DO THIS: its
-            #   one-year block reads ติฏฐันตุ ภิกขะเว เอกัง วัสสัง. — a PLURAL
-            #   verb with a singular accusative — and that was re-checked at
-            #   3.6x on IMG_0427 after this sheet raised the question, rather
-            #   than corrected to match. So the book handles singular
-            #   durations two different ways, one page apart. Both stand as
-            #   printed.
             {
                 'number': 210,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ มาสัง, ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐะตุ ภิกขะเว มาโส.',
@@ -65025,12 +63632,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for half a month, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning. Let alone half a month, monks.',
             },
-            # ‼ CHECK [IMG_0428.PNG]: THE SEVEN-DAY BLOCK HAS NO ติฏฐันตุ
-            #   CLAUSE. Every other duration is followed by let-alone-that-
-            #   long; the shortest has nothing left to set aside, so the
-            #   sentence simply ends at อะนาคามิตา. and the ekāyana paragraph
-            #   begins. Read at 3.0x. Recorded because a missing closing
-            #   clause reads as a dropped line.
             {
                 'number': 212,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ สัตตาหัง, ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา.',
@@ -65039,14 +63640,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Whoever, monks, should develop these four foundations of mindfulness in this way for seven days, one of two fruits may be expected for him: final knowledge here and now, or, if there is a trace of clinging left, the state of non-returning.',
             },
-            # ‼ CHECK [IMG_0428.PNG]: ‼ อัฏฐังคะมายะ IS SPELT WITH RETROFLEX
-            #   ฏฐ HERE, and the same root at verse 190 on page 156 is spelt
-            #   with DENTAL ตถ — อัตถังคะมา. BOTH were read at 4.2x and
-            #   compared directly, with the ฏ and ฐ descender loops plainly
-            #   visible on this sheet and plainly absent on 156.
-            #   Transliterated aṭṭhaṅgamāya here and atthaṅgamā there. Neither
-            #   was harmonised, and page 156 was re-checked rather than
-            #   assumed to be the misreading.
             {
                 'number': 213,
                 'pali': 'เอกายะโน อะยัง ภิกขะเว มัคโค, สัตตานัง วิสุทธิยา, โสกะปะริเทวานัง สะมะติกกะมายะ, ทุกขะโทมะนัสสานัง อัฏฐังคะมายะ, ญายัสสะ อะธิคะมายะ, นิพพานัสสะ สัจฉิกิริยายะ, ยะทิทัง จัตตาโร สะติปัฏฐานาติ. อิติ ยันตัง วุตตัง อิทะเมตัง ปะฏิจจะ วุตตันติ. อิทะมะโวจะ ภะคะวา. อัตตะมะนา เต ภิกขู ภะคะวะโต ภาสิตัง อะภินันทุนติ.',
