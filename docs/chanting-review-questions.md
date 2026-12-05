@@ -65,8 +65,11 @@ Progress is kept at the bottom of this file.
 | 13 | ทุกะนิสสะระณัสเสวะ (a misreading) | ทุกขะนิสสะระณัสเสวะ, as printed |
 | 20 | a comma after วิราคะธัมเม ปะสันนา | removed, as printed |
 | 22 | เมตตานิสังสะสุตตัง, typed from a paste: กะทันเตติ, ตัตระ, สุปีนัง, ตุวะฎัง, พรห๎มะ, six words split by line-wraps, a stray quote | ภะทันเตติ, ตัต๎ระ, สุปินัง, ตุวะฏัง, พ๎รัห๎มะ, words whole, quote gone — all as printed |
+| 23 | เมตตานิสังสะคาถา had lost its printed number 4.; อัคคิยะถา | number 4 restored; อัคคิ ยะถา, two words as printed |
+| 24 | สัญญะเมนะ | สัญญเมนะ, as printed |
+| 26 | footnote marker ๒ on เทวะตาทิสสะ… | 2, the Arabic digit the page prints |
 
 ## Progress
 
-- Pages 1–22 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 1945.
+- Pages 1–26 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 1914.
