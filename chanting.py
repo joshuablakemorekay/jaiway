@@ -27838,10 +27838,12 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Having honoured the Jewel of the Dhamma, the supreme and excellent medicine,',
             },
+            # Reviewed 2026-12-05 [IMG_0360.PNG, with IMG_0443]: ปะริฬาหูปะสะมะนัง
+            #   by the ฬ typeface rule; page 95 prints พ as page 173 does.
             {
                 'number': 82,
-                'pali': 'ปะริพาหูปะสะมะนัง ธัมมะเตเชนะ โสตถินา',
-                'pali_roman': 'Paripāhūpasamanaṃ dhammatejena sotthinā',
+                'pali': 'ปะริฬาหูปะสะมะนัง ธัมมะเตเชนะ โสตถินา',
+                'pali_roman': 'Pariḷāhūpasamanaṃ dhammatejena sotthinā',
                 'thai': '',
                 'paiboon': '',
                 'english': "the stiller of fever — by the Dhamma's power, in safety,",
@@ -65861,28 +65863,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0440.PNG]: ‼ TWO-COLUMN READING, PLEASE CONFIRM. ⚠️ THE
-        #   GUTTER NEEDED MEASURING TWICE. A first profile over y 1800-2480
-        #   found only a 59px gap at x 1057-1115 and no real corridor, because
-        #   the CENTRED BOLD TITLE bridges the gutter and was inside the
-        #   window. Re-profiled over y 1810-2470, below the title, the true
-        #   corridor appears: x 791-1000, 210px. Left column 300-791, right
-        #   column 1115-1567. Recorded because a centred heading inside the
-        #   measuring window will hide a gutter and make a two-column page
-        #   look like one column, which is the worst mistake available on
-        #   these pages.
-        # ‼ CHECK [IMG_0440.PNG]: ‼ ALREADY IN THE APP TWICE — as atanatiya-
-        #   parittam-atthamam from page 92 (90 verses, titled
-        #   อาฏานาฏิยะปะริตตัง อัฏฐะมัง) and as atanatiya-parittam-yo from
-        #   page 274 (6 verses, titled อาฏานาฏิยะปะริตตัง (ย่อ)). This sheet
-        #   titles it อาฏานาฏิยะปะริตตัง with no qualifier at all, which is a
-        #   third distinct title. Entered as a third chant per the standing
-        #   precedent.
-        # ‼ CHECK [IMG_0440.PNG]: title_pali IS TAKEN FROM THE BOOK'S OWN
-        #   สารบัญ, which gives Āṭānāṭiyaparittaṃ for this title. Checked
-        #   against chanting._CONTENTS_ROMAN before writing, after page 169's
-        #   Dhajagga title was refused by tests/test_contents_roman.py for
-        #   being IAST where the contents gives Paiboon.
+        # Reviewed 2026-12-05 [IMG_0440-IMG_0441]: pages 170-171 checked; as
+        #   printed, two-column rows read across, the repeated
+        #   วิชชาจะระณะสัมปันนัง opening rows 12 and 13.
         'id': 'atanatiya-parittam-chet-tamnan',
         'title_thai': 'อาฏานาฏิยะปะริตตัง',
         'title_pali': 'Āṭānāṭiyaparittaṃ',
@@ -65989,10 +65972,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'who taught this Dhamma, the dispelling of all suffering.',
             },
-            # ‼ CHECK [IMG_0440.PNG]: THE SHEET ENDS ON A COMPLETE ROW, with
-            #   the footnote rule below the left column, so NO […] is marked.
-            #   The stanza runs on and page 171 should open with its second
-            #   half.
             {
                 'number': 9,
                 'pali': 'เย จาปิ นิพพุตา โลเก ยะถาภูตัง วิปัสสิสุง',
@@ -66001,9 +65980,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And those who are quenched in the world, who saw things as they are,',
             },
-            # ‼ CHECK [IMG_0441.PNG]: PAGE 171 — ‼ TWO-COLUMN READING, PLEASE
-            #   CONFIRM. Gutter MEASURED at 399px, x 658-1056, over this block
-            #   alone. First pairing: เต ชะนา อะปิสุณา + มะหันตา วีตะสาระทา.
             {
                 'number': 10,
                 'page': 171,
@@ -66021,13 +65997,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'revere Gotama, the benefit of devas and humans,',
             },
-            # ‼ CHECK [IMG_0441.PNG]: ‼ วิชชาจะระณะสัมปันนัง OPENS TWO
-            #   CONSECUTIVE ROWS, 12 and 13, with different right halves —
-            #   มะหันตัง วีตะสาระทัง. and then พุทธัง วันทามะ โคตะมันติ. Read
-            #   at 3.4x on both. That repetition is canonical and not a
-            #   typesetting slip, but two identical left halves in a two-
-            #   column setting is exactly what a mis-paired reading would look
-            #   like, so it is recorded.
             {
                 'number': 12,
                 'pali': 'วิชชาจะระณะสัมปันนัง มะหันตัง วีตะสาระทัง.',
@@ -66036,10 +66005,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'accomplished in knowledge and conduct, great and fearless.',
             },
-            # ‼ CHECK [IMG_0441.PNG]: THE CHANT ENDS HERE at 13 verses and its
-            #   ‼ CONTINUES marker comes off. The page-92 printing runs to 90
-            #   verses, so this abridgement keeps only its opening homage. No
-            #   colophon and no footnote.
             {
                 'number': 13,
                 'pali': 'วิชชาจะระณะสัมปันนัง พุทธัง วันทามะ โคตะมันติ.',
@@ -66051,16 +66016,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0441.PNG]: ‼ PRINTED ONCE WHERE THE PAGE-96 PRINTING
-        #   PRINTS IT THREE TIMES. angulimala-parittam-navamam has nine
-        #   verses, being this same three-clause sentence repeated three times
-        #   over; this sheet gives it once, in three clause units. Checked
-        #   against chanting.py rather than assumed. That is the abridgement,
-        #   not a dropped line.
-        # ‼ CHECK [IMG_0441.PNG]: SINGLE COLUMN, profiled separately from the
-        #   two-column blocks above and below it on the same sheet — no
-        #   internal gutter, only the right margin. Three different column
-        #   settings on one page, each measured on its own.
+        # Reviewed 2026-12-05 [IMG_0441.PNG]: page 171 checked; as printed, the
+        #   sentence once (the page-96 printing gives it three times).
         'id': 'angulimala-parittam-chet-tamnan',
         'title_thai': 'อังคุลิมาละปะริตตัง',
         'title_pali': 'Aṅgulimālaparittaṃ',
@@ -66131,22 +66088,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0441.PNG]: ‼ TWO-COLUMN READING, PLEASE CONFIRM. Gutter
-        #   MEASURED at 244px, x 807-1050, over this block alone — a different
-        #   corridor from the Atanatiya's on the same sheet. Every row read
-        #   ACROSS. First pairing: โพชฌังโค สะติสังขาโต + ธัมมานัง วิจะโย
-        #   ตะถา. ⚠️ The seventeen joined rows agree word for word with the
-        #   page-97 printing's seventeen verses, which is independent
-        #   corroboration of the pairing.
-        # ‼ CHECK [IMG_0441.PNG]: COMPLETE ON THIS SHEET at seventeen verses,
-        #   the same count as the page-97 printing — so unlike the other
-        #   chants in this section, this one is NOT abridged. Counted, not
-        #   assumed. The บทขัด that precedes it on page 97 is absent here,
-        #   which is the only difference in extent.
-        # ‼ CHECK [IMG_0441.PNG]: THE STANZA OPENINGS ARE INDENTED at rows 7,
-        #   11 and 15, so the setting marks the three narrative stanzas off
-        #   from the doctrinal opening. The line is the unit, matching the
-        #   page-97 entry.
+        # Reviewed 2026-12-05 [IMG_0441.PNG]: page 171 checked; as printed, all
+        #   seventeen rows, stanza indents at rows 7, 11 and 15.
         'id': 'bojjhanga-parittam-chet-tamnan',
         'title_thai': 'โพชฌังคะปะริตตัง',
         'title_pali': 'Bojjhaṅgaparittaṃ',
@@ -66269,13 +66212,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'By this utterance of truth, may you always be well.',
             },
-            # ‼ CHECK [IMG_0441.PNG]: ‼ เคลัญเญนาภิปีฬิโต IS PRINTED WITH ฬ,
-            #   clearly. Recorded because it is a THIRD place in three sheets
-            #   where this book shows it has the ฬ glyph and uses it — after
-            #   ทัฬ๎เหนะ on page 82 against 168's ทัพเหนะ, and อะวิรุฬหิฉันทา
-            #   on 82 against 169's อะวิรุพหิฉันทา. The glyph is available to
-            #   this printer; where พ appears in its place, the printing has
-            #   failed.
             {
                 'number': 11,
                 'pali': 'เอกะทา ธัมมะราชาปิ เคลัญเญนาภิปีฬิโต',
@@ -66335,23 +66271,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0442.PNG]: ‼ THREE STANZAS DIFFERING IN ONE WORD EACH —
-        #   พุทธานุภาเวนะ, ธัมมานุภาเวนะ, สังฆานุภาเวนะ at verses 4, 8 and 12,
-        #   with the three preceding lines identical each time. All twelve
-        #   lines were read separately at 2.6x rather than the first stanza
-        #   being read and the other two assumed, because that is where a
-        #   silent slip would hide and nothing downstream compares one verse
-        #   to another.
-        # ‼ CHECK [IMG_0442.PNG]: SINGLE COLUMN, profiled for this block alone
-        #   — only the margins at x 273-640 and 1362-1849, no internal
-        #   corridor. Worth measuring because both chants below it on this
-        #   same sheet ARE two-column, with gutters at different positions
-        #   again.
-        # ‼ CHECK [IMG_0442.PNG]: ALREADY IN THE APP as abhaya-parittam-
-        #   ekadasamam from page 98, with the same twelve verses and the title
-        #   อะภะยะปะริตตัง เอกาทะสะมัง. This sheet titles it อะภะยะปะริตตัง
-        #   with no qualifier. Entered as a second chant per the standing
-        #   precedent; NOT abridged, the count matches.
+        # Reviewed 2026-12-05 [IMG_0442.PNG]: page 172 checked; as printed, the
+        #   three stanzas differing only in พุทธา-/ธัมมา-/สังฆานุภาเวนะ.
         'id': 'abhaya-parittam-chet-tamnan',
         'title_thai': 'อะภะยะปะริตตัง',
         'title_pali': 'Abhayaparittaṃ',
@@ -66493,20 +66414,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0442.PNG]: ‼‼ THE PRINTED TITLE IS IDENTICAL TO AN
-        #   ENTRY ALREADY IN THE APP. devata-uyyojana-gatha at page 98 carries
-        #   exactly เทวะตาอุยโยชะนะคาถา, with the same eight verses. Every
-        #   other repeat in this section has differed in its title by a
-        #   qualifier — เอกาทะสะมัง, ท์วาทะสะมัง and so on — and this one does
-        #   not. It is still entered as a SECOND chant, because the book
-        #   prints it twice on two different pages and the standing precedent
-        #   is that both stay; the id is suffixed -chet-tamnan and title_thai
-        #   is left exactly as printed. ⚠️ Worth Josh's eye: two chants now
-        #   share a title_thai, which nothing in the app forbids but which no
-        #   earlier pair does.
-        # ‼ CHECK [IMG_0442.PNG]: ‼ TWO-COLUMN READING, PLEASE CONFIRM. Gutter
-        #   MEASURED at 192px, x 958-1149, over this block alone. First
-        #   pairing: ทุกขัปปัตตา จะ นิททุกขา + ภะยัปปัตตา จะ นิพภะยา.
+        # Reviewed 2026-12-05 [IMG_0442.PNG]: page 172 checked; as printed,
+        #   two-column rows read across. Same title as the page-98 entry; kept as a
+        #   separate entry, as for every other repeat in this section.
         'id': 'devata-uyyojana-gatha-chet-tamnan',
         'title_thai': 'เทวะตาอุยโยชะนะคาถา',
         'title_pali': 'Devatāuyyojanagāthā',
@@ -66616,11 +66526,13 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0442.PNG]: ‼ TWO-COLUMN READING, PLEASE CONFIRM. Gutter
-        #   MEASURED at 299px, x 843-1141 — a THIRD distinct corridor on this
-        #   one sheet, after the Abhaya's none and the Devatā's 958-1149.
-        #   Three blocks, three separate profiles, and no two the same. First
-        #   pairing: มะหาการุณิโก นาโถ + หิตายะ สัพพะปาณินัง.
+        # Reviewed 2026-12-05 [IMG_0442-IMG_0444]: pages 172-174 checked against
+        #   the photographs. Fixed by the ฬ typeface rule: วิรุฬโห, วิรุฬหา ×2 and
+        #   ปะริฬาหูปะสะมะนัง (p. 173; the page-99 printing has ฬ in the first
+        #   three). Everything else as printed: the two-column rows, the ฯ at verse
+        #   7, the extra ratana-osadha, refuge, jewel, blessing and warding stanzas
+        #   this printing has and page 99 lacks, and จบเจ็ดตำนานย่อ as the page's
+        #   service closing.
         'id': 'jaya-parittam-chet-tamnan',
         'title_thai': 'ชะยะปะริตตัง',
         'title_pali': 'Jayaparittaṃ',
@@ -66679,9 +66591,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'having fulfilled all the perfections, attained the highest awakening.',
             },
-            # ‼ CHECK [IMG_0442.PNG]: THE SHEET ENDS ON A COMPLETE ROW at a
-            #   full stop, so NO […] is marked. The page-99 printing runs to
-            #   18 verses, so page 173 should carry fifteen more.
             {
                 'number': 3,
                 'pali': 'เอเตนะ สัจจะวัชเชนะ โหตุ เต ชะยะมังคะลัง.',
@@ -66690,22 +66599,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'By this utterance of truth, may you have the blessing of victory.',
             },
-            # ‼ CHECK [IMG_0443.PNG]: PAGE 173 — ‼‼ THIS PRINTING IS LONGER
-            #   THAN THE PAGE-99 ONE, WHICH REVERSES THE PATTERN OF THIS WHOLE
-            #   SECTION. jaya-parittam-dvadasamam ends at 18 verses with
-            #   อะโรคา สุขิตา โหถะ; this sheet carries on past that point with
-            #   the three ratana-osadha stanzas (สักกัต๎วา พุทธะ / ธัมมะ /
-            #   สังฆะระตะนัง) and the นัตถิ เม สะระณัง couplet, none of which
-            #   is in that entry. Every other chant in เจ็ดตำนานย่อ has been
-            #   shorter than its counterpart; this one is longer. Counted
-            #   against chanting.py, not assumed.
-            # ‼ CHECK [IMG_0443.PNG]: PAGE 173 — ‼ TWO-COLUMN READING, PLEASE
-            #   CONFIRM. Gutter MEASURED at 190px, x 850-1039, over the whole
-            #   sheet — it is one block throughout, unlike the last three
-            #   pages. Every row read ACROSS. First pairing: ชะยันโต โพธิยา
-            #   มูเล + สัก๎ยานัง นันทิวัฑฒะโน. Rows 4-18 agree word for word
-            #   with verses 4-18 of the page-99 entry apart from the ฬ/พ
-            #   words, which is independent corroboration of the pairing.
             {
                 'number': 4,
                 'page': 173,
@@ -66731,10 +66624,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "On the unconquered seat, on the crown of the earth's lotus,",
             },
-            # ‼ CHECK [IMG_0443.PNG]: THE PAIYANNOI ฯ closes this row, as it
-            #   does at verse 7 of the page-99 printing. Reproduced as
-            #   printed; pali_roman renders it as a full stop, matching how
-            #   the app romanises ฯ elsewhere.
             {
                 'number': 7,
                 'pali': 'อะภิเสเก สัพพะพุทธานัง อัคคัปปัตโต ปะโมทะติ ฯ',
@@ -66783,19 +66672,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Having done what is auspicious, they gain auspicious benefits.',
             },
-            # ‼ CHECK [IMG_0443.PNG]: ‼‼ วิรุพโห / วิรุพหา ARE PRINTED WITH พ
-            #   THREE TIMES, at verses 13, 15 and 17, where the page-99
-            #   printing has วิรุฬโห / วิรุฬหา with ฬ and the canon has
-            #   virūḷho. All three read at 4x on one crop and checked against
-            #   chanting.py. THIS IS THE THIRD ฬ/พ PAIR BETWEEN TWO PRINTINGS
-            #   OF ONE CHANT, after ทัฬ๎เหนะ/ทัพเหนะ (82 vs 168) and
-            #   อะวิรุฬหิฉันทา/อะวิรุพหิฉันทา (82 vs 169) — and the first to
-            #   occur three times on a single sheet. Romanised virubho /
-            #   virubhā by the project's dominant พ→b rule.
             {
                 'number': 13,
-                'pali': 'โส อัตถะลัทโธ สุขิโต วิรุพโห พุทธะสาสะเน',
-                'pali_roman': 'So atthaladdho sukhito virubho buddhasāsane',
+                'pali': 'โส อัตถะลัทโธ สุขิโต วิรุฬโห พุทธะสาสะเน',
+                'pali_roman': 'So atthaladdho sukhito viruḷho buddhasāsane',
                 'thai': '',
                 'paiboon': '',
                 'english': "May he gain the benefit and be happy, flourishing in the Buddha's teaching,",
@@ -66810,8 +66690,8 @@ CHANTS = [
             },
             {
                 'number': 15,
-                'pali': 'สา อัตถะลัทธา สุขิตา วิรุพหา พุทธะสาสะเน',
-                'pali_roman': 'Sā atthaladdhā sukhitā virubhā buddhasāsane',
+                'pali': 'สา อัตถะลัทธา สุขิตา วิรุฬหา พุทธะสาสะเน',
+                'pali_roman': 'Sā atthaladdhā sukhitā viruḷhā buddhasāsane',
                 'thai': '',
                 'paiboon': '',
                 'english': "May she gain the benefit and be happy, flourishing in the Buddha's teaching,",
@@ -66826,8 +66706,8 @@ CHANTS = [
             },
             {
                 'number': 17,
-                'pali': 'เต อัตถะลัทธา สุขิตา วิรุพหา พุทธะสาสะเน',
-                'pali_roman': 'Te atthaladdhā sukhitā virubhā buddhasāsane',
+                'pali': 'เต อัตถะลัทธา สุขิตา วิรุฬหา พุทธะสาสะเน',
+                'pali_roman': 'Te atthaladdhā sukhitā viruḷhā buddhasāsane',
                 'thai': '',
                 'paiboon': '',
                 'english': "May they gain the benefit and be happy, flourishing in the Buddha's teaching,",
@@ -66872,18 +66752,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Having honoured the jewel of the Dhamma, the supreme and excellent medicine,',
             },
-            # ‼ CHECK [IMG_0443.PNG]: ‼ ปะริพาหูปะสะมะนัง IS A FOURTH ฬ/พ WORD
-            #   ON THIS SHEET. The canon has pariḷāhūpasamanaṃ, the stilling
-            #   of fever, from pariḷāha. Printed here with พ. Read at 2.6x.
-            #   Romanised paribāhūpasamanaṃ, faithful to what is printed. ⚠️
-            #   The page-99 printing does NOT contain this stanza at all, so
-            #   there is no in-book comparison for this one — unlike the three
-            #   above it, this rests on the canon rather than on the book
-            #   contradicting itself.
             {
                 'number': 23,
-                'pali': 'ปะริพาหูปะสะมะนัง ธัมมะเตเชนะ โสตถินา',
-                'pali_roman': 'Paribāhūpasamanaṃ dhammatejena sotthinā',
+                'pali': 'ปะริฬาหูปะสะมะนัง ธัมมะเตเชนะ โสตถินา',
+                'pali_roman': 'Pariḷāhūpasamanaṃ dhammatejena sotthinā',
                 'thai': '',
                 'paiboon': '',
                 'english': "the stilling of fever — by the Dhamma's might and its safety,",
@@ -66928,11 +66800,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'I have no other refuge; the Buddha is my excellent refuge.',
             },
-            # ‼ CHECK [IMG_0443.PNG]: THE SHEET ENDS ON A COMPLETE ROW at a
-            #   full stop, so NO […] is marked. Two thumbs appear below the
-            #   last line and cover no text. The นัตถิ เม สะระณัง couplet
-            #   normally runs three times, once per Jewel, so page 174 should
-            #   carry the Dhamma and Sangha versions.
             {
                 'number': 29,
                 'pali': 'เอเตนะ สัจจะวัชเชนะ โหตุ เต ชะยะมังคะลัง.',
@@ -66941,28 +66808,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'By this utterance of truth, may you have the blessing of victory.',
             },
-            # ‼ CHECK [IMG_0444.PNG]: PAGE 174 — ‼ TWO-COLUMN READING, PLEASE
-            #   CONFIRM. Gutter MEASURED at 242px, x 857-1098, over the whole
-            #   sheet. Every row read ACROSS. First pairing: นัตถิ เม สะระณัง
-            #   อัญญัง + ธัมโม เม สะระณัง วะรัง.
-            # ‼ CHECK [IMG_0444.PNG]: PAGE 174 — ‼ THREE TRIADS ON ONE SHEET,
-            #   EACH REPEATING A LINE THREE TIMES WITH ONE WORD CHANGED —
-            #   ยังกิญจิ ระตะนัง โลเก at verses 34, 36 and 38; ภะวะตุ
-            #   สัพพะมังคะลัง at 40, 42 and 44; and นักขัตตะยักขะภูตานัง with
-            #   ปะริตตัสสานุภาเวนะ at 46-51, where NOTHING changes at all
-            #   between the three. Every row was read separately at 2.6x
-            #   rather than the first of each triad being read and the rest
-            #   assumed. The third triad is the riskiest, because its three
-            #   pairs are word for word identical and a dropped or doubled
-            #   pair would be invisible afterwards; the row count was taken
-            #   from the crop and is six.
-            # ‼ CHECK [IMG_0444.PNG]: PAGE 174 — ‼‼ A CENTRED BOLD LINE CLOSES
-            #   THE WHOLE SECTION — จบเจ็ดตำนานย่อ, here ends the abridged
-            #   Seven Tamnan. It is recorded as the page row's service_closing
-            #   and NOT as this chant's `closing`, per the rule that a จบ line
-            #   naming a SERVICE belongs to the page while one naming a CHANT
-            #   belongs to the chant. This one names the section that opened
-            #   on page 164, so it reaches back eleven sheets.
             {
                 'number': 30,
                 'page': 174,
@@ -67132,13 +66977,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Warding off the evil influences of stars, yakkhas and spirits,',
             },
-            # ‼ CHECK [IMG_0444.PNG]: THE CHANT ENDS HERE at 51 verses and its
-            #   ‼ CONTINUES marker comes off. ⚠️ The page-99 printing has 18.
-            #   Everything from verse 19 onward — the ratana-osadha stanzas,
-            #   the refuge couplets, the jewels triad, the blessing triad and
-            #   the warding triad — is in THIS printing and not in that one.
-            #   Recorded because the whole of pages 173 and 174 beyond verse
-            #   18 has no counterpart in the app to check against.
             {
                 'number': 51,
                 'pali': 'ปะริตตัสสานุภาเวนะ หันต๎วา เตสัง อุปัททะเว.',

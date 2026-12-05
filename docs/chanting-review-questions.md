@@ -172,8 +172,9 @@ Progress is kept at the bottom of this file.
 | 164 | footnote ใช้แต่ในราชพิธีและรัฐพิธี (บทขัดชุมนุมเทวดา) not shown | at the foot of page 164 |
 | 166 | the rubric นะโมการะอัฏฐะกะคาถา ๔ คาถานี้ … showed above that chant's title | after its last line, where the book prints it |
 | 168–169 | ทัพเหนะ, อะวิรุพหิฉันทา in the abridged ระตะนะสุตตัง | ทัฬเหนะ, อะวิรุฬหิฉันทา by the ฬ rule (the book's page-82 printing has ฬ in both) |
+| 173 (and 95) | วิรุพโห, วิรุพหา ×2, ปะริพาหูปะสะมะนัง in ชะยะปะริตตัง; page 95's ปะริพาหู… had been missed in its review | ฬ in all, by the ฬ rule |
 
 ## Progress
 
-- Pages 1–170 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 683.
+- Pages 1–174 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 653.
