@@ -31,6 +31,16 @@ Progress is kept at the bottom of this file.
    before, but then says "จงสมาทานองค์ 5 ประการนั้นโดยเคารพ" — five. The
    book clearly prints 5. **Correct it to 8, or keep the book's wording?**
 
+4. **Footnote "วิ. มหา. 252-557" (page 17).** The pages either side print
+   "วิ. มหา 2/531-542" and "วิ. มหา 2/558-570", so this one was surely meant
+   to be "2/543-557". The book clearly prints 252-557. **Correct it, or keep
+   the book's wording?**
+
+5. **"อิทัมปิ สังเฆ" in the ยัมพุทธะเสฏโฐ verse (ปะริตตะกะระณะปาฐะ,
+   page 21).** This verse praises concentration, which is the Dhamma, and
+   the Ratana Sutta reads "อิทัมปิ ธัมเม" here. The book clearly prints
+   สังเฆ. **Correct it to ธัมเม, or keep the book's wording?**
+
 ## Still to sweep
 
 - **์ where the yamakkan (๎) probably belongs**, in about a dozen Pali words
@@ -53,8 +63,10 @@ Progress is kept at the bottom of this file.
 | 10–11 | two stray spaces in the instructions and คำแปล | removed, as printed |
 | 12 | instruction ended without its full stop | ดังนี้. as printed |
 | 13 | ทุกะนิสสะระณัสเสวะ (a misreading) | ทุกขะนิสสะระณัสเสวะ, as printed |
+| 20 | a comma after วิราคะธัมเม ปะสันนา | removed, as printed |
+| 22 | เมตตานิสังสะสุตตัง, typed from a paste: กะทันเตติ, ตัตระ, สุปีนัง, ตุวะฎัง, พรห๎มะ, six words split by line-wraps, a stray quote | ภะทันเตติ, ตัต๎ระ, สุปินัง, ตุวะฏัง, พ๎รัห๎มะ, words whole, quote gone — all as printed |
 
 ## Progress
 
-- Pages 1–13 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 2017.
+- Pages 1–22 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 1945.
