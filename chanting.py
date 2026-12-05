@@ -1300,6 +1300,155 @@ CHANTS = [
     },
 
     {
+        # Reviewed 2026-12-05 [IMG_0290.PNG]: added from the photograph of
+        #   page 28. Josh chose a separate entry for this printing, so the
+        #   older unpaged copy ('khemakhema-saranadipika', with its Thai
+        #   translation and invitation) is kept exactly as it was. Page 28
+        #   prints this chant Pali only, as ten two-column lines, under the
+        #   LONG title and number 10., with no invitation. Footnote 2 sits on
+        #   the title and footnote 3 on the last line; both are page
+        #   footnotes, kept in page 28's blocks. Page 215 prints it again
+        #   with a Thai translation ('khemakhema-saranadipika-plae').
+        'id': 'khemakhema-saranagamana-p28',
+        'title_thai': 'เขมาเขมะสะระณะคะมะนะปะริทีปิกาคาถา',
+        'title_pali': 'Khemākhemasaraṇagamanaparidīpikāgāthā',
+        'title_roman': '',
+        'title_english': 'Verses Showing the Secure and Insecure Refuge',
+        'source': 'Dhammapada 188–192',
+        'group': 'General chanting',
+        'book_number': 10,
+        'page_start': 28,
+        'english_unverified': True,
+
+        'summary': (
+            "Five verses contrasting the refuges people run to when "
+            "frightened — mountains, forests, shrines — with the only refuge "
+            "that actually ends suffering."
+        ),
+
+        'when_chanted': (
+            "Chanted among the suttas and verses set for the morning service."
+        ),
+
+        'background': [
+            "During the Buddha's lifetime, many people believed that "
+            "mountains, forests, sacred trees and shrines could protect them "
+            "from danger. The Buddha taught that although such places may "
+            "give temporary comfort, they cannot bring lasting freedom from "
+            "suffering.",
+
+            "The book prints these verses twice: here, in Pali only, and "
+            "again later with a Thai translation beside them.",
+        ],
+
+        'meaning': [
+            "The verses contrast ordinary refuges with the Triple Gem — the "
+            "Buddha, the Dhamma and the Sangha. Genuine refuge is found by "
+            "seeing the Four Noble Truths and following the Noble Eightfold "
+            "Path, which leads beyond suffering.",
+        ],
+
+        # Page 28 prints no invitation line.
+        'invitation': {
+            'pali': '',
+            'pali_roman': '',
+            'thai': '',
+            'paiboon': '',
+            'english': '',
+        },
+
+        'closing': {
+            'pali': 'เขมาเขมะสะระณะคะมะนะปะริทีปิกาคาถา นิฏฐิตา',
+            'pali_roman': 'khemākhemasaraṇagamanaparidīpikāgāthā niṭṭhitā',
+            'thai': '',
+            'paiboon': '',
+            'english': 'Here end the Verses Showing the Secure and Insecure Refuge.',
+        },
+
+        'verses': [
+            {
+                'number': 1,
+                'pali': 'พะหุง เว สะระณัง ยันติ ปัพพะตานิ วะนานิ จะ',
+                'pali_roman': 'bahuṃ ve saraṇaṃ yanti pabbatāni vanāni ca',
+                'thai': '',
+                'paiboon': '',
+                'english': 'Many go for refuge to mountains and to forests,',
+            },
+            {
+                'number': 2,
+                'pali': 'อารามะรุกขะเจต๎ยานิ มะนุสสา ภะยะตัชชิตา.',
+                'pali_roman': 'ārāmarukkhacetyāni manussā bhayatajjitā.',
+                'thai': '',
+                'paiboon': '',
+                'english': 'to parks, trees and shrines — people threatened by fear.',
+            },
+            {
+                'number': 3,
+                'pali': 'เนตัง โข สะระณัง เขมัง เนตัง สะระณะมุตตะมัง',
+                'pali_roman': 'netaṃ kho saraṇaṃ khemaṃ netaṃ saraṇamuttamaṃ',
+                'thai': '',
+                'paiboon': '',
+                'english': 'That is not a secure refuge, that is not the supreme refuge;',
+            },
+            {
+                'number': 4,
+                'pali': 'เนตัง สะระณะมาคัมมะ สัพพะทุกขา ปะมุจจะติ.',
+                'pali_roman': 'netaṃ saraṇamāgamma sabbadukkhā pamuccati.',
+                'thai': '',
+                'paiboon': '',
+                'english': 'having come to that refuge, one is not freed from all suffering.',
+            },
+            {
+                'number': 5,
+                'pali': 'โย จะ พุทธัญจะ ธัมมัญจะ สังฆัญจะ สะระณัง คะโต',
+                'pali_roman': 'yo ca buddhañca dhammañca saṅghañca saraṇaṃ gato',
+                'thai': '',
+                'paiboon': '',
+                'english': 'But whoever has gone for refuge to the Buddha, the Dhamma and the Sangha',
+            },
+            {
+                'number': 6,
+                'pali': 'จัตตาริ อะริยะสัจจานิ สัมมัปปัญญายะ ปัสสะติ',
+                'pali_roman': 'cattāri ariyasaccāni sammappaññāya passati',
+                'thai': '',
+                'paiboon': '',
+                'english': 'sees with right wisdom the Four Noble Truths:',
+            },
+            {
+                'number': 7,
+                'pali': 'ทุกขัง ทุกขะสะมุปปาทัง ทุกขัสสะ จะ อะติกกะมัง',
+                'pali_roman': 'dukkhaṃ dukkhasamuppādaṃ dukkhassa ca atikkamaṃ',
+                'thai': '',
+                'paiboon': '',
+                'english': 'suffering, the arising of suffering, the transcending of suffering,',
+            },
+            {
+                'number': 8,
+                'pali': 'อะริยัญจัฏฐังคิกัง มัคคัง ทุกขูปะสะมะคามินัง.',
+                'pali_roman': 'ariyañcaṭṭhaṅgikaṃ maggaṃ dukkhūpasamagāminaṃ.',
+                'thai': '',
+                'paiboon': '',
+                'english': 'and the Noble Eightfold Path leading to the stilling of suffering.',
+            },
+            {
+                'number': 9,
+                'pali': 'เอตัง โข สะระณัง เขมัง เอตัง สะระณะมุตตะมัง',
+                'pali_roman': 'etaṃ kho saraṇaṃ khemaṃ etaṃ saraṇamuttamaṃ',
+                'thai': '',
+                'paiboon': '',
+                'english': 'That is the secure refuge, that is the supreme refuge;',
+            },
+            {
+                'number': 10,
+                'pali': 'เอตัง สะระณะมาคัมมะ สัพพะทุกขา ปะมุจจะตีติ.',
+                'pali_roman': 'etaṃ saraṇamāgamma sabbadukkhā pamuccatīti.',
+                'thai': '',
+                'paiboon': '',
+                'english': 'having come to that refuge, one is freed from all suffering.',
+            },
+        ],
+    },
+    {
         # ‼ CHECK: No invitation line is present in what you pasted. I have not
         #          written one. Confirm the book prints none.
         # ‼ CHECK: The book prints no section headings. The three sections and
@@ -75077,6 +75226,83 @@ PAGE_BLOCKS = [
                 'thai': 'ที่กำหนดสวดในภาคเช้า',
                 'english': 'appointed for chanting in the morning',
                 'english_unverified': True,
+            },
+        ],
+    },
+    # ── Page 23 ─────────────────────────────────────────────────────────
+    # Added 2026-12-05: the book prints this footnote under a rule at the foot
+    # of the page. The chant keeps it in `source`, which the page view does not
+    # show, so until now the page appeared with no footnote at all.
+    {
+        'page': 23,
+        'after': 'mettanisamsa-gatha',
+        'blocks': [
+            {
+                'type': 'footnote',
+                'marker': '1',
+                'thai': 'ขุ.ชา. เตมิย. 401/154',
+                'english': '',
+            },
+        ],
+    },
+    # ── Page 26 ─────────────────────────────────────────────────────────
+    # Added 2026-12-05: the book prints this footnote under a rule at the foot
+    # of the page. The chant keeps it in `source`, which the page view does not
+    # show, so until now the page appeared with no footnote at all.
+    # Footnote 2 is the verse's `variants` entry and already shows.
+    {
+        'page': 26,
+        'after': 'devatadissa-dakkhinanumodana',
+        'blocks': [
+            {
+                'type': 'footnote',
+                'marker': '1',
+                'thai': 'วิ. มหา. 5/92 ที. มหา. 10/105',
+                'english': '',
+            },
+        ],
+    },
+    # ── Page 27 ─────────────────────────────────────────────────────────
+    # Added 2026-12-05: the book prints this footnote under a rule at the foot
+    # of the page; its marker is on เทวะตาภิสัมมันตะนะคาถา's last line. The
+    # chant keeps it in `source`, which the page view does not show.
+    {
+        'page': 27,
+        'after': 'tilakkhanadi-gatha',
+        'blocks': [
+            {
+                'type': 'footnote',
+                'marker': '1',
+                'thai': 'ขุ.ขุ. 25/89, ขุ.อุ. 25/221',
+                'english': '',
+            },
+        ],
+    },
+    # ── Page 28 ─────────────────────────────────────────────────────────
+    # Page 28's three footnotes, printed on one line: 1 is ติลักขะณาทิคาถา's,
+    # 2 sits on chant 10's title and 3 on its last line. The comma after
+    # 25/51 is printed. Added 2026-12-05.
+    {
+        'page': 28,
+        'after': 'khemakhema-saranagamana-p28',
+        'blocks': [
+            {
+                'type': 'footnote',
+                'marker': '1',
+                'thai': 'ขุ.ขุ. 25/51,',
+                'english': '',
+            },
+            {
+                'type': 'footnote',
+                'marker': '2',
+                'thai': 'ขุ.ธ. 25/26',
+                'english': '',
+            },
+            {
+                'type': 'footnote',
+                'marker': '3',
+                'thai': 'ขุ.ธ. 25/40',
+                'english': '',
             },
         ],
     },

@@ -41,17 +41,11 @@ Progress is kept at the bottom of this file.
    the Ratana Sutta reads "อิทัมปิ ธัมเม" here. The book clearly prints
    สังเฆ. **Correct it to ธัมเม, or keep the book's wording?**
 
-6. **Chant 10, เขมาเขมะสะระณะคะมะนะปะริทีปิกาคาถา (page 28), is missing
-   from page 28.** The app's only copy of it has no page, so the app and the
-   printed book put it in an "unplaced" section at the back. Page 28 prints
-   it Pali-only, under the long title, as ten two-column lines, with no
-   invitation. The app's copy has a Thai translation from elsewhere and a
-   หันทะ มะยัง invitation the page doesn't print. **Add a separate page-28
-   entry exactly as printed (keeping the old copy as-is), or reshape the old
-   copy to page 28 (dropping its Thai and invitation)?**
-
 ## Still to sweep
 
+- **Footnotes hidden in `source`.** A chant's `source` does not show on the
+  page view, so a printed footnote stored only there is invisible. Check
+  each page's footnotes render.
 - **์ where the yamakkan (๎) probably belongs**, in about a dozen Pali words
   (ตัส์มา, ภัท์รานิ, พ์ราห์มะณัสสะ, ท์วัตติงสาการะปาโฐ, …). Each is checked
   against its own photograph when the review reaches its page.
@@ -77,9 +71,11 @@ Progress is kept at the bottom of this file.
 | 23 | เมตตานิสังสะคาถา had lost its printed number 4.; อัคคิยะถา | number 4 restored; อัคคิ ยะถา, two words as printed |
 | 24 | สัญญะเมนะ | สัญญเมนะ, as printed |
 | 27 | เทวะตาภิสัมมันตะนะคาถา and ติลักขะณาทิคาถา had lost their printed numbers 8. and 9. | numbers restored |
+| 28 | chant 10, เขมาเขมะสะระณะคะมะนะปะริทีปิกาคาถา, was not on page 28 (only an unpaged copy existed) | added exactly as printed — Josh chose a separate entry, 2026-12-05; the old copy is untouched |
+| 23, 26–28 | footnotes kept only in a chant's `source` never showed on the page view | added as page footnotes, as printed |
 | 26 | footnote marker ๒ on เทวะตาทิสสะ… | 2, the Arabic digit the page prints |
 
 ## Progress
 
-- Pages 1–27 reviewed, page 28 waiting on question 6 (2026-12-05). CHECK notes: 2,100 at the start.
+- Pages 1–28 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
 - Remaining CHECK notes: 1899.
