@@ -1004,21 +1004,9 @@ CHANTS = [
     },
 
     {
-        # ‼ CHECK: No Thai translation layer exists anywhere in what you pasted
-        #          — Pali only. Every thai and paiboon field is empty. I have
-        #          not supplied a translation from memory. This is the third
-        #          consecutive chant in this state.
-        # ‼ CHECK: The English throughout is my own rendering of the Pali, not
-        #          a translation of anything the book prints. It carries no
-        #          authority from the source and should be treated as
-        #          provisional.
-        # ‼ CHECK: No invitation line is present. I have not written one.
-        #          Confirm the book prints none.
-        # ‼ CHECK: The book prints no section headings. All six sections and
-        #          their names are my grouping by subject, not the book's.
-        # ‼ CHECK: The heading is numbered 9. in the source, taken as the
-        #          book's chant number and left out of title_thai, as with
-        #          chants 7 and 8.
+        # Reviewed 2026-12-05 [IMG_0289/0290.PNG]: seventeen two-column lines
+        #   matching the pages word for word; printed chant number 9. was missing —
+        #   book_number added. Footnote 1 (ขุ.ขุ. 25/51) is its source. Pali only.
 
         'id': 'tilakkhanadi-gatha',
         'title_thai': 'ติลักขะณาทิคาถา',
@@ -1030,6 +1018,7 @@ CHANTS = [
         # Footnote 1 at the foot of page 28.
         'source': 'ขุ.ขุ. 25/51',
         'group': 'General chanting',
+        'book_number': 9,
         'page_start': 27,
 
         # The book prints Pali only for this chant — no Thai
@@ -1112,20 +1101,6 @@ CHANTS = [
         },
 
         'verses': [
-            # Verified against IMG_0289.PNG (page 27) and IMG_0290.PNG (page
-            # 28) on 2026-08-08. Two columns, two pādas to a printed line, read
-            # left column then right. Seventeen lines and the นิฏฐิตา formula.
-            #
-            # ‼ CORRECTED: the thirty-four pādas were entered one to a line;
-            #              the page prints seventeen lines of two. Only the line
-            #              division changed — no word or mark was altered.
-            # ‼ CORRECTED: source was ขุ.ขุ. 25/89, ขุ.อุ. 25/221 — that is page
-            #              27's footnote, whose marker sits on the last line of
-            #              the Devatābhisammantanagāthā above, not on this chant.
-            #              This chant's own marker is on its last line and points
-            #              to page 28's footnote 1, ขุ.ขุ. 25/51.
-            # ‼ RESOLVED: the six section headings previously here were my
-            #             grouping. Neither page prints any; they are removed.
             {
                 'number': 1,
                 'pali': 'สัพเพ สังขารา อะนิจจาติ ยะทา ปัญญายะ ปัสสะติ',
@@ -1774,26 +1749,11 @@ CHANTS = [
     },
 
     {
-        # ‼ CHECK: No Thai translation layer exists anywhere in what you pasted
-        #          — this chant is printed in Pali only. Every thai and paiboon
-        #          field is empty. I have not supplied a translation from
-        #          memory. Check whether the book prints one on a facing page;
-        #          if not, the entry stands at two layers, as with chant 7.
-        # ‼ CHECK: The English throughout is my own rendering of the Pali, not
-        #          a translation of anything the book prints. It has no
-        #          authority from the source and should be treated as
-        #          provisional.
-        # ‼ CHECK: No invitation line is present. I have not written one.
-        #          Confirm the book prints none.
-        # ‼ CHECK: source left empty. Chant 7 carried a footnote giving วิ.
-        #          มหา. and ที. มหา. references, but nothing comparable appears
-        #          here in what you pasted. Check the foot of the page for a
-        #          footnote that may not have been copied.
-        # ‼ CHECK: The book prints no section headings. All four sections and
-        #          their names are my grouping by subject, not the book's.
-        # ‼ CHECK: The heading is numbered 8. in the source. As with chant 7, I
-        #          have taken this as the book's chant number and left it out
-        #          of title_thai.
+        # Reviewed 2026-12-05 [IMG_0289.PNG]: single column, sixteen lines
+        #   matching the page word for word (สัพเพ วะ, ตัส๎มา ×2, no stop after verse
+        #   8, as printed). พาฬ๎หัง: this book's typeface draws ฬ like พ, so ฬ follows the canon (house rule).
+        #   Printed chant number 8. was missing — book_number added. Footnote 1 is
+        #   this chant's source. Pali only; no section headings printed.
 
         'id': 'devatabhisammantana',
         'title_thai': 'เทวะตาภิสัมมันตะนะคาถา',
@@ -1808,6 +1768,7 @@ CHANTS = [
         # chant's last line, อัปปะมัตตา.
         'source': 'ขุ.ขุ. 25/89, ขุ.อุ. 25/221',
         'group': 'General chanting',
+        'book_number': 8,
         'page_start': 27,
 
         # The book prints Pali only for this chant — no Thai
@@ -1878,13 +1839,6 @@ CHANTS = [
         },
 
         'verses': [
-            # Verified against IMG_0289.PNG (page 27) on 2026-08-08. Printed in
-            # a SINGLE column, one pāda to a line — unlike the Tilakkhaṇādi
-            # gāthā directly below it on the same page. The line division here
-            # was already right and is unchanged.
-            #
-            # ‼ RESOLVED: the five section headings previously here were my
-            #             grouping. The page prints none; they are removed.
             {
                 'number': 1,
                 'pali': 'ยานีธะ ภูตานิ สะมาคะตานิ',
@@ -1901,10 +1855,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'whether of the earth or those in the air,',
             },
-            # ‼ CHECK: สัพเพ วะ is printed as two words. Some editions set this
-            #          solid as สัพเพวะ (sabbeva). I kept the printed spacing
-            #          and transliterated it as printed rather than
-            #          substituting.
             {
                 'number': 3,
                 'pali': 'สัพเพ วะ ภูตา สุมะนา ภะวันตุ',
@@ -1945,20 +1895,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'an instruction in Dhamma for those who would follow it.',
             },
-            # ‼ CHECK: This line ends with no terminal punctuation, where
-            #          verses 4, 12 and 16 each close their stanza with a full
-            #          stop. Its sense also runs straight into verse 9, so the
-            #          second and third stanzas may be a single eight-line
-            #          stanza in the book. My section break here is an
-            #          inference; verify the stanza division.
-            # ‼ CORRECTED: pali  ตัสมา → ตัส์มา. The same word is spelled two
-            #              ways in one chant: ตัสมา here, ตัส์มา at verse 16.
-            #              The thanthakhat form matches the book's own
-            #              convention for a Pali consonant cluster (พาฬ์หัง in
-            #              verse 10, ยัส์มิง in the preceding chant), so verse
-            #              16 is taken as correct. Both already transliterate
-            #              identically as tasmā, so pali_roman is unchanged.
-            #              Verify against the printed page.
             {
                 'number': 8,
                 'pali': 'ตัส๎มา หิ ภูตานิ สะเมนตุ สัพเพ',
@@ -1975,9 +1911,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Show loving-kindness towards the race of men,',
             },
-            # ‼ CHECK: พาฬ์หัง carries thanthakhat over ฬ์. Transliterated
-            #          faithfully as bāḷhaṃ; confirm the mark placement, since
-            #          ฬ with thanthakhat is unusual.
             {
                 'number': 10,
                 'pali': 'ภูเตสุ พาฬ๎หัง กะตะภัตติกายะ',
@@ -1986,11 +1919,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'who bear strong devotion towards the beings,',
             },
-            # ‼ CHECK: This line runs to eleven syllables against the ten or
-            #          eleven of its neighbours, and เย sits between the verb
-            #          and its object. Reproduced as pasted; worth checking the
-            #          word order against the page in case a word has been
-            #          transposed.
             {
                 'number': 11,
                 'pali': 'ทิวา จะ รัตโต จะ หะรันติ เย พะลิง',
@@ -2031,12 +1959,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'unseen, though known to men.',
             },
-            # ‼ CORRECTED: pali  อัปปะมัตตา.' → อัปปะมัตตา.. Stray apostrophe
-            #              after the full stop removed (an OCR artefact); the
-            #              same artefact was removed from ติลักขะณาทิคาถา.
-            #              Verify against the printed page.
-            # ‼ CORRECTED: pali_roman  appamattā.' → appamattā.. Follows the
-            #              apostrophe removal. Verify against the printed page.
             {
                 'number': 16,
                 'pali': 'ตัส๎มา หิ เน รักขะถะ อัปปะมัตตา.',

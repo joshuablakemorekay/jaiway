@@ -41,6 +41,15 @@ Progress is kept at the bottom of this file.
    the Ratana Sutta reads "อิทัมปิ ธัมเม" here. The book clearly prints
    สังเฆ. **Correct it to ธัมเม, or keep the book's wording?**
 
+6. **Chant 10, เขมาเขมะสะระณะคะมะนะปะริทีปิกาคาถา (page 28), is missing
+   from page 28.** The app's only copy of it has no page, so the app and the
+   printed book put it in an "unplaced" section at the back. Page 28 prints
+   it Pali-only, under the long title, as ten two-column lines, with no
+   invitation. The app's copy has a Thai translation from elsewhere and a
+   หันทะ มะยัง invitation the page doesn't print. **Add a separate page-28
+   entry exactly as printed (keeping the old copy as-is), or reshape the old
+   copy to page 28 (dropping its Thai and invitation)?**
+
 ## Still to sweep
 
 - **์ where the yamakkan (๎) probably belongs**, in about a dozen Pali words
@@ -67,9 +76,10 @@ Progress is kept at the bottom of this file.
 | 22 | เมตตานิสังสะสุตตัง, typed from a paste: กะทันเตติ, ตัตระ, สุปีนัง, ตุวะฎัง, พรห๎มะ, six words split by line-wraps, a stray quote | ภะทันเตติ, ตัต๎ระ, สุปินัง, ตุวะฏัง, พ๎รัห๎มะ, words whole, quote gone — all as printed |
 | 23 | เมตตานิสังสะคาถา had lost its printed number 4.; อัคคิยะถา | number 4 restored; อัคคิ ยะถา, two words as printed |
 | 24 | สัญญะเมนะ | สัญญเมนะ, as printed |
+| 27 | เทวะตาภิสัมมันตะนะคาถา and ติลักขะณาทิคาถา had lost their printed numbers 8. and 9. | numbers restored |
 | 26 | footnote marker ๒ on เทวะตาทิสสะ… | 2, the Arabic digit the page prints |
 
 ## Progress
 
-- Pages 1–26 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 1914.
+- Pages 1–27 reviewed, page 28 waiting on question 6 (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 1899.
