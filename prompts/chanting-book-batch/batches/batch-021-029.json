@@ -23,7 +23,7 @@
       {"page": 26, "file": "IMG_0288.PNG", "script": "thai", "columns": "1 then 2", "chant": "dhammagaravadi-gatha", "verses": "15-30", "starts_here": false, "note": "The single-column setting carries over from page 25 for six more lines (verses 15-20), then reverts to two columns for the rest. Closing ธัมมะคาระวาทิคาถา นิฏฐิตา. centred in bold. THIS IS THE TWO-THIRDS OF PAGE 26 THE APP DOES NOT HAVE — the app currently shows only the chant at the foot of the page."},
       {"page": 26, "file": "IMG_0288.PNG", "script": "thai", "columns": 2, "chant": "devatadissa-dakkhinanumodana", "verses": "1-6", "starts_here": true, "note": "Titled 7. เทวะตาทิสสะทักขิณานุโมทะนาคาถา with a superscript 1 ON THE TITLE ITSELF, pointing at footnote 1 — which is the chant's canonical citation and is already the entry's `source`. Superscript 2 sits on the last word of verse 2 and points at footnote 2, a variant reading. Closing เทวะตาทิสสะทักขิณานุโมทะนาคาถา นิฏฐิตา. centred in bold; the app has no closing for this chant."},
       {"page": 29, "file": "IMG_0291.PNG", "script": "thai", "columns": 2, "chant": "viharadana-gatha", "verses": "1-11", "starts_here": true, "note": "Titled 11. วิหาระทานะคาถา. Two columns throughout, starts and finishes on this page. Closing วิหาระทานะคาถา นิฏฐิตา centred in bold, with NO full stop after it. Footnote 1 belongs to this chant — its marker is on the last word of verse 11."},
-      {"page": 29, "file": "IMG_0291.PNG", "script": "thai", "columns": "2 then 1 then 2", "chant": "saccapanavidhyanurupa-gatha", "verses": "1-10", "starts_here": true, "note": "Titled 12. สัจจะปานะวิธ์ยานุรูปะคาถา. Two columns for two lines, then FOUR centred single-column lines, then two columns again for four lines. The chant runs off the foot of the page and is not finished here."}
+      {"page": 29, "file": "IMG_0291.PNG", "script": "thai", "columns": "2 then 1 then 2", "chant": "saccapanavidhyanurupa-gatha", "verses": "1-10", "starts_here": true, "note": "Titled 12. สัจจะปานะวิธ๎ยานุรูปะคาถา. Two columns for two lines, then FOUR centred single-column lines, then two columns again for four lines. The chant runs off the foot of the page and is not finished here."}
     ]
   },
   "chants": [
@@ -357,7 +357,7 @@
 
     {
       "id": "saccapanavidhyanurupa-gatha",
-      "title_thai": "สัจจะปานะวิธ์ยานุรูปะคาถา",
+      "title_thai": "สัจจะปานะวิธ๎ยานุรูปะคาถา",
       "title_pali": "Saccapānavidhyānurūpagāthā",
       "title_roman": "",
       "title_english": "The Verses Befitting the Drinking of Truth",
@@ -378,7 +378,7 @@
         {"number": 3, "pali": "สัทธีธะ วิตตัง ปุริสัสสะ เสฏฐัง", "pali_roman": "saddhīdha vittaṃ purisassa seṭṭhaṃ", "thai": "", "paiboon": "", "english": "Faith is a man's best wealth here;"},
         {"number": 4, "pali": "ธัมโม สุจิณโณ สุขะมาวะหาติ", "pali_roman": "dhammo suciṇṇo sukhamāvahāti", "thai": "", "paiboon": "", "english": "Dhamma well practised brings happiness;"},
         {"number": 5, "pali": "สัจจัง หะเว สาธุตะรัง ระสานัง", "pali_roman": "saccaṃ have sādhutaraṃ rasānaṃ", "thai": "", "paiboon": "", "english": "truth is indeed the sweetest of flavours;"},
-        {"number": 6, "pali": "ปัญญาชีวีชีวิตะมาหุ เสฏฐัง.", "pali_roman": "paññājīvījīvitamāhu seṭṭhaṃ.", "thai": "", "paiboon": "", "english": "and the life of one living by wisdom they call the best."},
+        {"number": 6, "pali": "ปัญญาชิวีชีวิตะมาหุ เสฏฐัง.", "pali_roman": "paññājivījīvitamāhu seṭṭhaṃ.", "thai": "", "paiboon": "", "english": "and the life of one living by wisdom they call the best."},
         {"number": 7, "pali": "สัททะหาโน อะระหะตัง ธัมมัง นิพพานะปัตติยา", "pali_roman": "saddahāno arahataṃ dhammaṃ nibbānapattiyā", "thai": "", "paiboon": "", "english": "Having faith in the Dhamma of the arahants, for the attainment of Nibbāna,"},
         {"number": 8, "pali": "สุสสูสัง ละภะเต ปัญญัง อัปปะมัตโต วิจักขะโณ.", "pali_roman": "sussūsaṃ labhate paññaṃ appamatto vicakkhaṇo.", "thai": "", "paiboon": "", "english": "one who listens well gains wisdom — heedful and discerning."},
         {"number": 9, "pali": "ปะฏิรูปะการี ธุระวา อุฏฐาตา วินทะเต ธะนัง", "pali_roman": "paṭirūpakārī dhuravā uṭṭhātā vindate dhanaṃ", "thai": "", "paiboon": "", "english": "Doing what is fitting, bearing the burden, rising to the task, one finds wealth;"},
@@ -388,7 +388,7 @@
         {"verse": null, "file": "IMG_0291.PNG", "issue": "CONTINUES. The chant runs off the foot of page 29 and is NOT finished here. Verse 10 is the last complete line on the page. Do not write the rest."},
         {"verse": 3, "file": "IMG_0291.PNG", "issue": "THE SETTING CHANGES TWICE inside this chant: two columns for verses 1-2, then four CENTRED single-column lines (verses 3-6), then two columns again from verse 7. Followed as printed."},
         {"verse": 4, "file": "IMG_0291.PNG", "issue": "ธัมโม สุจิณโณ สุขะมาวะหาติ is printed here WITHOUT a full stop, where the same line closes Dhammagāravādigāthā on page 25 WITH one. Both reproduced as printed. The couplet at verses 3-4 here is the same couplet as verses 13-14 of that chant, quoted again."},
-        {"verse": null, "file": "IMG_0291.PNG", "issue": "The title สัจจะปานะวิธ์ยานุรูปะคาถา is unusual and its thanthakhat cluster วิธ์ยา is hard to parse. The สารบัญ prints the same form at page 29, so the two agree. title_pali is a straight transliteration and may not be the form a standard edition would use."}
+        {"verse": null, "file": "IMG_0291.PNG", "issue": "The title สัจจะปานะวิธ๎ยานุรูปะคาถา is unusual and its thanthakhat cluster วิธ๎ยา is hard to parse. The สารบัญ prints the same form at page 29, so the two agree. title_pali is a straight transliteration and may not be the form a standard edition would use."}
       ]
     }
   ],

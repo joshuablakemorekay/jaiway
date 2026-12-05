@@ -54,7 +54,7 @@
           {
             "type": "footnote",
             "marker": "2",
-            "thai": "ส.ส. 15/315-6",
+            "thai": "สํ.ส. 15/315-6",
             "english": ""
           }
         ]
@@ -82,7 +82,7 @@
           {
             "type": "footnote",
             "marker": "1",
-            "thai": "ส.ส. 15/148",
+            "thai": "สํ.ส. 15/148",
             "english": ""
           }
         ]
@@ -100,7 +100,7 @@
           {
             "type": "footnote",
             "marker": "2",
-            "thai": "อง. จตุกุก. 21/74 อง. ปัญจก. 22/59",
+            "thai": "องฺ. จตุกฺก. 21/74 องฺ. ปญฺจก. 22/59",
             "english": ""
           }
         ]
@@ -211,7 +211,7 @@
       "title_english": "The Verses of the Discourse on What is to be Taken Up",
       "book_number": 13,
       "page_start": 30,
-      "source_printed": "ส.ส. 15/315-6",
+      "source_printed": "สํ.ส. 15/315-6",
       "english_unverified": true,
       "closing": {
         "pali": "อาทิยะสุตตะคาถา นิฏฐิตา",
@@ -297,7 +297,7 @@
         {
           "verse": 7,
           "file": "IMG_0292.PNG",
-          "issue": "Superscript 2 on this last line points at the page's footnote ส.ส. 15/315-6, now source_printed."
+          "issue": "Superscript 2 on this last line points at the page's footnote สํ.ส. 15/315-6, now source_printed."
         }
       ]
     },
@@ -313,7 +313,7 @@
       },
       "book_number": 14,
       "page_start": 30,
-      "source_printed": "ส.ส. 15/148",
+      "source_printed": "สํ.ส. 15/148",
       "page_markers": {
         "7": 31
       },
@@ -398,7 +398,7 @@
         {
           "verse": null,
           "field": "source",
-          "from": "ขุ.สุ. 25/360-361, ส.ส. 15/315-6 — printed as footnotes 1 and 2 in the book, appearing mid-text in what you pasted. See checks.",
+          "from": "ขุ.สุ. 25/360-361, สํ.ส. 15/315-6 — printed as footnotes 1 and 2 in the book, appearing mid-text in what you pasted. See checks.",
           "to": "",
           "reason": "WRONG CHANT. Those two references are page 30 footnotes 1 and 2, and they belong to Saccapanavidhyanurupa and Adiyasutta, the two chants ABOVE this one. This chant own citation is footnote 1 of page 31, now in source_printed. Cleared rather than rewritten, because `source` may have been written for the app while source_printed is what the book says."
         }
@@ -437,7 +437,7 @@
         "pages": "IMG_0294.PNG, the middle of page 31. Thai script, two columns, complete on this page."
       },
       "page_start": 31,
-      "source_printed": "อง. จตุกุก. 21/74 อง. ปัญจก. 22/59",
+      "source_printed": "องฺ. จตุกฺก. 21/74 องฺ. ปญฺจก. 22/59",
       "closing": {
         "pali": "อะริยะธะนะคาถา นิฏฐิตา",
         "pali_roman": "ariyadhanagāthā niṭṭhitā",

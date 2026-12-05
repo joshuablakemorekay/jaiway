@@ -3770,22 +3770,10 @@ CHANTS = [
     },
 
     {
-        # ‼ CHECK: No Thai translation layer exists anywhere in what you pasted
-        #          — Pali only. Every thai and paiboon field is empty. I have
-        #          not supplied a translation from memory. This is the sixth
-        #          chant in the run in this state.
-        # ‼ CHECK: The English throughout is my own rendering of the Pali, not
-        #          a translation of anything the book prints. It carries no
-        #          authority from the source and should be treated as
-        #          provisional.
-        # ‼ CHECK: No invitation line is present. I have not written one.
-        # ‼ CHECK: The book prints no section headings. All three sections and
-        #          their names are my grouping by subject, not the book's.
-        # ‼ CHECK: These verses were first entered one Pali pāda to a line.
-        #          They are now paired two pādas to a line, which is how the
-        #          book sets the Ariyadhanagāthā and the Pattidānagāthā. Only
-        #          the line division changed — not a word, mark or space of
-        #          the text itself. Confirm the pairing against the page.
+        # Reviewed 2026-12-05 [IMG_0292/0294.PNG]: eleven two-column lines,
+        #   read across the row, match the pages. Added the full stop after
+        #   ปุกกุเส the book prints. Footnote 1 is สํ.ส. 15/148, shown once.
+        #   Closing without a full stop as printed. Section labels are ours (q.1).
 
         'id': 'pabbatopama-gatha',
         'title_thai': 'ปัพพะโตปะมะคาถา',
@@ -3794,11 +3782,10 @@ CHANTS = [
         # stays empty and the template falls back to `title_pali`.
         'title_roman': '',
         'title_english': 'The Verses on the Simile of the Mountain',
-        'source': '',
+        'source': 'สํ.ส. 15/148',
         'group': 'General chanting',
         'book_number': 14,
         'page_start': 30,
-        'source_printed': 'ส.ส. 15/148',
 
         # The book prints Pali only for this chant — no Thai
         # translation layer exists. The English below was written for
@@ -3874,9 +3861,6 @@ CHANTS = [
         },
 
         'verses': [
-            # ‼ CHECK: ยะถาปี has a long ี where standard editions read ยะถาปิ
-            #          (yathāpi). Transliterated faithfully as yathāpī rather
-            #          than substituted.
             {
                 'number': 1,
                 'section': 'เสลา วิปุลา: The Simile of the Mountains',
@@ -3888,11 +3872,6 @@ CHANTS = [
                     "Just as vast rocks, mountains reaching to the sky,"
                 ),
             },
-            # ‼ CHECK: จะตุททิสา transliterated as catuddisā. Standard editions
-            #          agree; flagged only because the preceding word
-            #          นิปโปเถนตา is spelled variously across editions
-            #          (nippothentā / nipphothentā) and the pair should be
-            #          checked together.
             {
                 'number': 2,
                 'pali': 'สะมันตา อะนุปะริเยยยุง นิปโปเถนตา จะตุททิสา.',
@@ -3915,16 +3894,10 @@ CHANTS = [
                     "just so do ageing and death roll over living beings:"
                 ),
             },
-            # ‼ CHECK: พ์ราห์มะเณ carries thanthakhat over พ์ and ห์. Chant 4
-            #          gave พ์รัห์มะจาริโน and the Mettānisaṃsasuttaṃ gave
-            #          พรห์มะโลกูปะโค — three spellings of the same element
-            #          across the book. Transliterated as brāhma- throughout.
-            # ‼ CHECK: This line ends with no punctuation, where stanzas 1 and
-            #          3 close with a full stop. Reproduced as pasted.
             {
                 'number': 4,
-                'pali': 'ขัตติเย พ๎ราห๎มะเณ เวสเส สุทเท จัณฑาละปุกกุเส',
-                'pali_roman': 'khattiye brāhmaṇe vesse sudde caṇḍālapukkuse',
+                'pali': 'ขัตติเย พ๎ราห๎มะเณ เวสเส สุทเท จัณฑาละปุกกุเส.',
+                'pali_roman': 'khattiye brāhmaṇe vesse sudde caṇḍālapukkuse.',
                 'thai': '',
                 'paiboon': '',
                 'english': (
@@ -3942,18 +3915,6 @@ CHANTS = [
                     "They spare nothing whatever, they crush down all alike."
                 ),
             },
-            # ‼ CHECK: หัตถี่นัง carries mai ek, again impossible in Pali; the
-            #          word is หัตถีนัง (hatthīnaṃ). Reproduced as pasted. The
-            #          same fault as verse 7 and as ป่าทะตะลา in the
-            #          Dvattiṃsākāra — mai ek intruding into Pali is now a
-            #          recurring fault in this source.
-            # ‼ CHECK: The footnote line 1. ขุ.สุ. 25/360-361 2. ส.ส. 15/315-6
-            #          is printed between this verse and the next, as a page-
-            #          foot footnote falling where the page broke. I kept it
-            #          out of the verses and put both references in the source
-            #          field. Two markers are given but I cannot tell from the
-            #          paste which lines carry them; check whether both belong
-            #          to this chant.
             {
                 'number': 6,
                 'pali': 'นะ ตัตถะ หัตถีนัง ภูมิ นะ ระถานัง นะ ปัตติยา.',
@@ -3965,22 +3926,6 @@ CHANTS = [
                     "chariots, none for infantry."
                 ),
             },
-            # ‼ CHECK: Verses 13 to 22 are not in the order you pasted. Your
-            #          paste gave five lines and then five more: นะ จาปิ /
-            #          ตัสมา หิ / พุทเธ ธัมเม / โย ธัมมะจาริ / อิเธวะ นัง, then
-            #          สักกา เชตุง / สัมปัสสัง / ธีโร สัทธัง / วาจายะ / เปจจะ
-            #          สัคเค. I have interleaved them one from each run. The
-            #          reason is that the second run cannot stand as
-            #          consecutive lines — สักกา เชตุง ธะเนนะ ว่า completes the
-            #          line before it rather than opening anything — and the
-            #          pattern is what a two-column page gives when read down
-            #          one column then the other. This is the single thing to
-            #          check first: if the book sets these ten lines in one
-            #          column, my order is wrong and yours is right.
-            # ‼ CHECK: ว่า carries mai ek, which does not occur in Pali written
-            #          in Thai script; the word is วา (vā). Transliterated
-            #          faithfully as vàa with the tone mark shown rather than
-            #          substituted. Clear mistyping.
             {
                 'number': 7,
                 'page': 31,
@@ -3993,14 +3938,6 @@ CHANTS = [
                     "conquered."
                 ),
             },
-            # ‼ CHECK: ตัสมา is written without thanthakhat. Chant 8 printed
-            #          the same word both with and without the mark.
-            #          Transliterated as tasmā either way.
-            # ‼ CHECK: A full stop falls here, mid-stanza in the interleaved
-            #          reading, after สัมปัสสัง อัตถะมัตตะโน. If the book
-            #          punctuates by couplet rather than by stanza this is
-            #          expected; if not, it may indicate my ordering is wrong.
-            #          Worth checking alongside the ordering question.
             {
                 'number': 8,
                 'section': 'สัทธัง นิเวสะเย: Where Faith Is Placed',
@@ -4024,9 +3961,6 @@ CHANTS = [
                     "steadfast one settle his faith."
                 ),
             },
-            # ‼ CHECK: ธัมมะจาริ has a short final ิ where standard editions
-            #          read ธัมมะจารี (dhammacārī). Transliterated faithfully
-            #          as dhammacāri.
             {
                 'number': 10,
                 'pali': 'โย ธัมมะจารี กาเยนะ วาจายะ อุทะ เจตะสา',
@@ -4037,11 +3971,6 @@ CHANTS = [
                     "Whoever lives by Dhamma in body, in speech, or in mind,"
                 ),
             },
-            # ‼ CHECK: A stray apostrophe follows the full stop: ปะโมทะติ.'.
-            #          The same artefact has now appeared at the close of
-            #          chants 8, 9, the Mettānisaṃsasuttaṃ and the
-            #          Mettānisaṃsagāthā. Five occurrences; reproduced as
-            #          pasted rather than tidied.
             {
                 'number': 11,
                 'pali': 'อิเธวะ นัง ปะสังสันติ เปจจะ สัคเค ปะโมทะติ.',
@@ -4053,9 +3982,6 @@ CHANTS = [
                     "he rejoices in heaven."
                 ),
             },
-            # ‼ CHECK: The closing formula ends with no full stop, where every
-            #          other นิฏฐิตา line in the book has one. Reproduced as
-            #          pasted.,
         ],
         'closing': {
             'pali': 'ปัพพะโตปะมะคาถา นิฏฐิตา',
@@ -4067,30 +3993,9 @@ CHANTS = [
     },
 
     {
-        # ‼ CHECK: Layers 1 and 3 in this entry are my transcription from your
-        #          photograph, not text you pasted. A misread character looks
-        #          identical to a faithful one and I cannot flag it, so the
-        #          whole entry needs reading against the book rather than spot-
-        #          checking.
-        # ‼ CHECK: No Thai translation layer exists on this page — both columns
-        #          are Pali. Every thai and paiboon field is empty. I have not
-        #          supplied a translation from memory.
-        # ‼ CHECK: The English throughout is my own rendering of the Pali, not
-        #          a translation of anything the book prints. It carries no
-        #          authority from the source and should be treated as
-        #          provisional.
-        # ‼ CHECK: Each verse here is a full printed row, joining the left and
-        #          right halves of the page with a single space. That is a
-        #          layout judgement: the halves are two pādas of one line. If
-        #          you want each pāda as its own verse the chant becomes twelve
-        #          verses rather than six.
-        # ‼ CHECK: The image is a crop. Nothing above the title or below the
-        #          นิฏฐิตา line is visible, so I cannot tell whether the book
-        #          gives this chant a number, as it did for 14 ปัพพะโตปะมะคาถา,
-        #          or prints anything else on the page.
-        # ‼ CHECK: No invitation line is present. I have not written one.
-        # ‼ CHECK: The book prints no section headings. The three sections and
-        #          their names are my grouping by subject, not the book's.
+        # Reviewed 2026-12-05 [IMG_0294.PNG]: six two-column lines match the
+        #   page; the book prints no chant number. Footnote 2 corrected to
+        #   องฺ. จตุกฺก. 21/74 องฺ. ปญฺจก. 22/59, shown once. Section labels are ours.
 
         'id': 'ariyadhana-gatha',
         'title_thai': 'อะริยะธะนะคาถา',
@@ -4103,10 +4008,9 @@ CHANTS = [
         # but the footnote itself falls below the crop, so no
         # attribution has been supplied from memory. See the CHECK
         # on the verse carrying the marker.
-        'source': '',
+        'source': 'องฺ. จตุกฺก. 21/74 องฺ. ปญฺจก. 22/59',
         'group': 'General chanting',
         'page_start': 31,
-        'source_printed': 'อง. จตุกุก. 21/74 อง. ปัญจก. 22/59',
 
         # The book prints Pali only for this chant — no Thai
         # translation layer exists. The English below was written for
@@ -4176,10 +4080,6 @@ CHANTS = [
         },
 
         'verses': [
-            # ‼ CHECK: The first line begins indented on the page, further in
-            #          than the lines below it. Reproduced as ordinary text;
-            #          noted in case the indent carries meaning in the book's
-            #          typography.
             {
                 'number': 1,
                 'section': 'อะริยะธะนะ: The Noble Wealth',
@@ -4192,12 +4092,6 @@ CHANTS = [
                     "established,"
                 ),
             },
-            # ‼ CHECK: กัล์ยาณัง carries thanthakhat over ล์. Transliterated
-            #          faithfully as kalyāṇaṃ.
-            # ‼ CHECK: This line ends with a comma where verses 4 and 6 end
-            #          with a full stop and verses 1, 3 and 5 end with nothing.
-            #          The punctuation is irregular across the six lines;
-            #          reproduced exactly as printed rather than regularised.
             {
                 'number': 2,
                 'pali': 'สีลัญจะ ยัสสะ กัล๎ยาณัง อะริยะกันตัง ปะสังสิตัง,',
@@ -4209,8 +4103,6 @@ CHANTS = [
                     "praised,"
                 ),
             },
-            # ‼ CHECK: ยัสสัตถิ is printed solid, a sandhi of ยัสสะ อัตถิ.
-            #          Transliterated as yassatthi, following the printed form.
             {
                 'number': 3,
                 'pali': 'สังเฆ ปะสาโท ยัสสัตถิ อุชุภูตัญจะ ทัสสะนัง',
@@ -4222,9 +4114,6 @@ CHANTS = [
                     "upright —"
                 ),
             },
-            # ‼ CHECK: อะโมฆันตัสสะ is printed solid, a sandhi of อะโมฆัง
-            #          ตัสสะ. Transliterated as amoghantassa, following the
-            #          printed form.
             {
                 'number': 4,
                 'pali': 'อะทะลิทโทติ ตัง อาหุ อะโมฆันตัสสะ ชีวิตัง.',
@@ -4235,10 +4124,6 @@ CHANTS = [
                     "him they call not poor, and his life is not in vain."
                 ),
             },
-            # ‼ CHECK: ตัส์มา carries thanthakhat over ส์ here. Chant 8 printed
-            #          the same word both with and without the mark and chant
-            #          14 printed it without. Three settings of one word across
-            #          the book; transliterated as tasmā in all cases.
             {
                 'number': 5,
                 'section': 'อะนุยุญเชถะ: The Exhortation',
@@ -4251,16 +4136,6 @@ CHANTS = [
                     "Dhamma —"
                 ),
             },
-            # ‼ CHECK: A superscript 2 follows the full stop after สาสะนันติ,
-            #          marking a footnote. The footnote text itself is below
-            #          the crop and is not in this entry, so the source field
-            #          is empty even though the book evidently gives a
-            #          reference. This is worth retrieving — it is the one
-            #          thing on the page I know exists and cannot see.
-            # ‼ CHECK: พุทธานะ transliterated as buddhāna. Standard editions
-            #          read buddhāna in this metre; flagged only because the
-            #          expected genitive plural buddhānaṃ differs by a final ṃ
-            #          that would be easy to lose at this print size.
             {
                 'number': 6,
                 'pali': 'อะนุยุญเชถะ เมธาวี สะรัง พุทธานะ สาสะนันติ.',
@@ -4272,8 +4147,6 @@ CHANTS = [
                     "the Buddhas."
                 ),
             },
-            # ‼ CHECK: The closing formula ends with no full stop, as did the
-            #          นิฏฐิตา line of chant 14. Reproduced as transcribed.,
         ],
         'closing': {
             'pali': 'อะริยะธะนะคาถา นิฏฐิตา',
@@ -4285,33 +4158,10 @@ CHANTS = [
     },
 
     {
-        # ‼ CHECK: No Thai translation layer exists anywhere in what you pasted
-        #          — Pali only. Every thai and paiboon field is empty. I have
-        #          not supplied a translation from memory.
-        # ‼ CHECK: The English throughout is my own rendering of the Pali, not
-        #          a translation of anything the book prints. It carries no
-        #          authority from the source.
-        # ‼ CHECK: This chant is prose and the source prints it as continuous
-        #          text. My division into 24 units follows the book's own
-        #          commas, but the choice of where a unit ends is mine, not a
-        #          line break in the book.
-        # ‼ CHECK: Three footnote lines fall between the two vāras and are
-        #          printed in the order 1, 3, 2 — ส.ส. 15/148, then ขุ.อุ.
-        #          25/73-4 วิ. มหา. 4/1, then อง. จตุกก. 21/74 อง. ปญฺจก.
-        #          22/59. I kept them out of the verses and recorded all three
-        #          in the source field in numerical order. Which marker
-        #          attaches to which line is not recoverable from the paste.
-        # ‼ CHECK: The paste continues past this chant into พุทธะอุทานะคาถา, a
-        #          complete chant with its own title, three stanzas, a นิฏฐิตา
-        #          line and two footnote lines of its own. I have held all of
-        #          it back. Re-send it and I will do it as its own entry — no
-        #          need to re-type, the text you sent is complete.
-        # ‼ CHECK: The two footnote lines at the very end of the paste belong
-        #          to พุทธะอุทานะคาถา, not to this chant, and are duplicates of
-        #          each other numbered 1 and 4 with slightly different
-        #          punctuation. Held back with that chant; worth checking why
-        #          one reference carries two numbers.
-        # ‼ CHECK: No invitation line is present. I have not written one.
+        # Reviewed 2026-12-05 [IMG_0294/0295.PNG]: matches the pages word for
+        #   word; สมุทะยะวาระ and นิโรธะวาระ are printed headings. สะฬายะตะนัง:
+        #   this book's typeface draws ฬ like พ, so ฬ follows the canon (house rule).
+        #   Page 31's footnotes now sit at the foot, after this chant, as printed.
 
         'id': 'paticcasamuppada-patho',
         'title_thai': 'ปะฏิจจะสะมุปปาทะปาโฐ',
@@ -4320,12 +4170,11 @@ CHANTS = [
         # stays empty and the template falls back to `title_pali`.
         'title_roman': '',
         'title_english': 'The Passage on Dependent Origination',
-        'source': '',
+        'source': 'ขุ.อุ. 25/74-5-6, วิ. มหา. 4/2-3-4',
         'group': 'General chanting',
         'book_number': 15,
         'page_start': 31,
         'layout': 'prose',
-        'source_printed': 'ขุ.อุ. 25/74-5-6, วิ. มหา. 4/2-3-4',
 
         # The book prints Pali only for this chant — no Thai
         # translation layer exists. The English below was written for
@@ -4398,9 +4247,6 @@ CHANTS = [
         },
 
         'verses': [
-            # ‼ CHECK: The chant is numbered 15. in the source, following 14
-            #          ปัพพะโตปะมะคาถา. Taken as the book's chant number and
-            #          left out of title_thai.
             {
                 'number': 1,
                 'section': 'สมุทะยะวาระ: The Section on Origination',
@@ -4493,9 +4339,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'with becoming as condition, birth;',
             },
-            # ‼ CHECK: สัมภะวันตี has a long ี where standard editions read
-            #          สัมภะวันติ (sambhavanti). Transliterated faithfully with
-            #          the long vowel.
             {
                 'number': 11,
                 'pali': 'ชาติปัจจะยา ชะรามะระณัง โสกะปะริเทวะทุกขะโทมะนัสสุปายาสา สัมภะวันติ,',
@@ -4507,10 +4350,6 @@ CHANTS = [
                     "lamentation, pain, grief and despair come to be."
                 ),
             },
-            # ‼ CHECK: A stray double quotation mark follows the full stop, and
-            #          the same appears at verse 24. The artefact has now
-            #          occurred at the close of six chants in this run.
-            #          Reproduced as pasted rather than tidied.
             {
                 'number': 12,
                 'pali': 'เอวะเมตัสสะ เกวะลัสสะ ทุกขักขันธัสสะ สะมุทะโย โหติ.',
@@ -4521,17 +4360,6 @@ CHANTS = [
                     "Thus is the arising of this entire mass of suffering."
                 ),
             },
-            # ‼ CHECK: อะวิชชายะเต็ววะ carries mai taikhu (◌็), which does not
-            #          occur in Pali written in Thai script. The expected form
-            #          is อะวิชชายะเต๎ววะ with yamakkan, giving avijjāyatveva.
-            #          Transliterated as avijjāyatevva, following the letters
-            #          as printed. The same class of fault as the intrusive mai
-            #          ek in ว่า and ป่าทะตะลา earlier in the run.
-            # ‼ CHECK: The section headings สมุทะยะวาระ and นิโรธะวาระ are the
-            #          book's own, not my grouping. This is the first chant in
-            #          the run where the source supplies them; the section
-            #          values pair each with an English rendering per your
-            #          convention.
             {
                 'number': 13,
                 'section': 'นิโรธะวาระ: The Section on Cessation',
@@ -4591,20 +4419,6 @@ CHANTS = [
                     "of contact;"
                 ),
             },
-            # ‼ CHECK: เวทะนานิโรโฮ ends in ฮ where every parallel form ends in
-            #          ธ; the word is เวทะนานิโรโธ (vedanānirodho).
-            #          Transliterated faithfully. The same ธ/ฮ confusion
-            #          produced อะโฮ for อะโธ in the Dvattiṃsākāra, so it is a
-            #          recurring fault in this source.
-            # ‼ CORRECTED: pali_roman  vedanāniroh[U+043E] → vedanāniroho.
-            #              The final letter was a CYRILLIC small o (U+043E), not
-            #              a Latin o — visually identical, but it breaks search,
-            #              sorting and any audio generation keyed on this string.
-            #              Not a reading from the book: it entered through the
-            #              stage-1 JSON, was found during verification, and is
-            #              pipeline corruption rather than evidence. The roh/rodh
-            #              fault noted above is UNAFFECTED and still stands for
-            #              checking against the printed page.
             {
                 'number': 18,
                 'pali': 'ผัสสะนิโรธา เวทะนานิโรโธ,',
@@ -4656,11 +4470,6 @@ CHANTS = [
                     "from the cessation of becoming, the cessation of birth;"
                 ),
             },
-            # ‼ CHECK: นิรุชมันติ should read นิรุชฌันติ (nirujjhanti), they
-            #          cease. ฌ has been misread as ม. Transliterated
-            #          faithfully as nirujamanti. Without this word the line
-            #          has no verb, so the reading is not in doubt — only the
-            #          printed form.
             {
                 'number': 23,
                 'pali': 'ชาตินิโรธา ชะรามะระณัง โสกะปะริเทวะทุกขะโทมะนัสสุปายาสา นิรุชฌันติ,',
@@ -4686,40 +4495,10 @@ CHANTS = [
     },
 
     {
-        # ‼ CHECK: PROVENANCE — READ THIS FIRST. This entry did not come from
-        #          stage 1. The Thai-script Pali is yours, taken from the block
-        #          you pasted with the Paṭiccasamuppādapāṭho, and it has been
-        #          copied character for character. But the romanised Pali, the
-        #          English, the section headings, the summary, the background,
-        #          the meaning and these checks are all Claude's own work, done
-        #          in the absence of a stage-1 pass. Nothing here carries the
-        #          authority the other entries' layers carry. If you later run
-        #          this chant through stage 1, the two versions should be
-        #          diffed before either is trusted.
-        # ‼ CHECK: No Thai translation layer exists in what you pasted — Pali
-        #          only. Every thai and paiboon field is empty; nothing has
-        #          been supplied from memory.
-        # ‼ CHECK: VERSE DIVISION IS A JUDGEMENT. I have set one pāda per
-        #          verse, giving twelve lines plus the closing formula. The
-        #          Ariyadhanagāthā was set the other way, two pādas joined per
-        #          verse, on the evidence that the book prints gāthā in two
-        #          columns. If this page is set in two columns the same way,
-        #          this chant should be six verses plus the closing formula,
-        #          not thirteen. I had no image of the page, so I followed your
-        #          structure rule that short verses stay short. Say the word
-        #          and I will re-split it.
-        # ‼ CHECK: The three section headings are mine, not the book's, and
-        #          their Thai is taken from words inside the verses themselves
-        #          rather than from any heading printed on the page.
-        # ‼ CHECK: No invitation line is present in what you pasted. I have not
-        #          written one.
-        # ‼ CHECK: The book prints two footnote lines for this chant and they
-        #          are near-duplicates of each other, numbered 1 and 4: 'ขุ.อุ.
-        #          25/74-5-6, วิ. มหา. 4/2-3-4' and 'ขุ. อุ. 25/74-5-6. วิ.
-        #          มหา.4/2-3-4', differing only in spacing and in comma versus
-        #          full stop. I have put the first in the source field and left
-        #          the second out. Worth checking why one reference carries two
-        #          footnote numbers.
+        # Reviewed 2026-12-05 [IMG_0295.PNG]: twelve single-column lines match
+        #   the page, repeats printed in full, ending สูโรวะ … ขันติ. with a stop.
+        #   Footnote '4' (marker printed as 2) reproduced as printed, in its own
+        #   spacing. Section labels are ours (question 1). Pali only.
 
         'id': 'buddhaudana-gatha',
         'title_thai': 'พุทธะอุทานะคาถา',
@@ -4804,11 +4583,6 @@ CHANTS = [
         },
 
         'verses': [
-            # ‼ CHECK: The title พุทธะอุทานะคาถา has been transliterated as
-            #          Buddhaudānagāthā, following the printed letters.
-            #          Standard editions would contract this to
-            #          Buddhudānagāthā. Following the book rather than the
-            #          standard, as with cetiyāni elsewhere in this collection.
             {
                 'number': 1,
                 'section': 'สะเหตุธัมมัง: Things Together With Their Causes',
@@ -4818,10 +4592,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'When indeed things become manifest',
             },
-            # ‼ CHECK: พ์ราห์มะณัสสะ carries thanthakhat over พ์ and ห์, the
-            #          same spelling as the Pabbatopamagāthā's พ์ราห์มะเณ. It
-            #          recurs identically at verses 6 and 10. Transliterated as
-            #          brāhma- throughout, consistent with the earlier chants.
             {
                 'number': 2,
                 'pali': 'อาตาปิโน ฌายะโต พ๎ราห๎มะณัสสะ',
@@ -4830,9 +4600,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'to the ardent, meditating brahmin,',
             },
-            # ‼ CHECK: อะถัสสะ is printed solid, a sandhi of อะถะ and อัสสะ.
-            #          Transliterated as athassa, following the printed form.
-            #          It recurs at verse 7.
             {
                 'number': 3,
                 'pali': 'อะถัสสะ กังขา วะปะยันติ สัพพา',
@@ -4849,12 +4616,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'since he knows things together with their causes.',
             },
-            # ‼ CHECK: Stanzas 2 and 3 repeat the opening lines of stanza 1 in
-            #          full rather than abbreviating them, and I have
-            #          reproduced every repetition in full. Check that the book
-            #          does not in fact abbreviate the repeats — if it does,
-            #          verses 5, 6, 9 and 10 are not printed as they stand
-            #          here.
             {
                 'number': 5,
                 'section': 'ขะยัง ปัจจะยานัง: The Destruction of Conditions',
@@ -4905,9 +4666,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'to the ardent, meditating brahmin,',
             },
-            # ‼ CHECK: วิธูปะยัง transliterated as vidhūpayaṃ. Standard
-            #          editions agree, but the word is uncommon and worth a
-            #          second look at this print size.
             {
                 'number': 11,
                 'pali': 'วิธูปะยัง ติฏฐะติ มาระเสนัง',
@@ -4916,18 +4674,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'he stands scattering the host of Māra,',
             },
-            # ‼ CHECK: This line ends with a QUESTION MARK in what you pasted,
-            #          where the sense is plainly a statement. It is most
-            #          likely an artefact standing in for ฯ or for a full stop,
-            #          as the parallel stanzas 1 and 2 both close with a full
-            #          stop. Reproduced exactly as pasted rather than
-            #          regularised — but this is the single most likely thing
-            #          on the page to be a transcription artefact rather than
-            #          the book's own printing.
-            # ‼ CHECK: โอภาสะยะมันตะลิกขันติ is printed solid, a sandhi of
-            #          โอภาสะยะมัง, อันตะลิกขัง and ติ. Transliterated as
-            #          obhāsayamantalikkhanti, following the printed form
-            #          rather than splitting it.
             {
                 'number': 12,
                 'pali': 'สูโรวะ โอภาสะยะมันตะลิกขันติ.',
@@ -4936,9 +4682,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'like the sun illuminating the sky.',
             },
-            # ‼ CHECK: The closing formula ends with no full stop, matching the
-            #          นิฏฐิตา lines of the Pabbatopamagāthā and the
-            #          Ariyadhanagāthā. Reproduced as pasted.,
         ],
         'closing': {
             'pali': 'พุทธะอุทานะคาถา นิฏฐิตา',
@@ -10653,11 +10396,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0291.PNG]: The closing วิหาระทานะคาถา นิฏฐิตา is
-        #   printed with NO full stop, where every other closing in this batch
-        #   ends in one. Reproduced as printed rather than regularised.
-        # ‼ CHECK [IMG_0291.PNG]: Two columns throughout. First pairing: สีตัง
-        #   อุณ์หัง ปะฏิหันติ (left) + ตะโต วาฬะมิคานิ จะ (right) = verse 1.
+        # Reviewed 2026-12-05 [IMG_0291.PNG]: eleven two-column lines match the
+        #   page; closing without a full stop and footnote วิ.จู. 7/87-88-121-2 as
+        #   printed. วาฬะมิคานิ: this book's typeface draws ฬ like พ, so ฬ follows the canon (house rule).
         'id': 'viharadana-gatha',
         'title_thai': 'วิหาระทานะคาถา',
         'title_pali': 'Vihāradānagāthā',
@@ -10730,11 +10471,6 @@ CHANTS = [
             'english': 'Here end the Verses on the Gift of a Dwelling.',
         },
         'verses': [
-            # ‼ CHECK [IMG_0291.PNG]: ‼ READING HAZARD, third instance in this
-            #   batch. The photograph shows วาพะมิคานิ with what looks like พ;
-            #   written here as วาฬะมิคานิ with ฬ, on the same evidence as the
-            #   other two. PLEASE CONFIRM AT THE BOOK — this is a chanted line
-            #   and one character decides it.
             {
                 'number': 1,
                 'pali': 'สีตัง อุณ๎หัง ปะฏิหันติ ตะโต วาฬะมิคานิ จะ',
@@ -10815,13 +10551,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'They teach him the Dhamma that dispels all suffering;',
             },
-            # ‼ CHECK [IMG_0291.PNG]: The superscript 1 sits on the last word
-            #   of this chant and the footnote reads วิ.จู. 7/87-88-121-2,
-            #   with the numerals underlined. Recorded as source_printed; the
-            #   underline is typography and is not reproduced. The reference
-            #   has an unusual shape — four numbers rather than the
-            #   volume/page pair the other footnotes use — and is reproduced
-            #   exactly rather than reformatted.
             {
                 'number': 11,
                 'pali': 'ยัง โส ธัมมะมิธัญญายะ ปะรินิพพาต๎ยะนาสะโวติ.',
@@ -10833,25 +10562,20 @@ CHANTS = [
         ],
     },
     {
-        # ‼ COMPLETED [IMG_0291.PNG]: this chant once ran off the foot of
-        #   page 29 with verse 10 as the last complete line. Page 30 is in.
-        #   The chant now runs 1-14 with no gap and the colophon
-        #   สัจจะปานะวิธ๎ยานุรูปะคาถา นิฏฐิตา is stored as its
-        #   closing. It no longer continues.
-        # ‼ CHECK [IMG_0291.PNG]: The title สัจจะปานะวิธ์ยานุรูปะคาถา is
-        #   unusual and its thanthakhat cluster วิธ์ยา is hard to parse. The
-        #   สารบัญ prints the same form at page 29, so the two agree.
-        #   title_pali is a straight transliteration and may not be the form a
-        #   standard edition would use.
+        # Reviewed 2026-12-05 [IMG_0291/0292.PNG]: matches the pages. Fixed:
+        #   ปัญญาชิวีชีวิตะมาหุ as printed, and the title's mark is the yamakkan
+        #   (วิธ๎ยา, followed by ย), now one spelling everywhere. The '6 คาถา' note
+        #   now follows the closing, as printed; footnote 1 shows once (moved to
+        #   `source`, which the page view does not print twice).
         'id': 'saccapanavidhyanurupa-gatha',
-        'title_thai': 'สัจจะปานะวิธ์ยานุรูปะคาถา',
+        'title_thai': 'สัจจะปานะวิธ๎ยานุรูปะคาถา',
         'title_pali': 'Saccapānavidhyānurūpagāthā',
         'title_roman': '',
         'title_english': 'The Verses Befitting the Drinking of Truth',
         # Left empty on purpose: the book prints its own reference for these
         # verses and it is kept verbatim in source_printed. Nothing has been
         # attributed on top of it.
-        'source': '',
+        'source': 'ขุ.สุ. 25/360-361',
         'book_number': 12,
         'page_start': 29,
         'group': 'General chanting',
@@ -10911,7 +10635,6 @@ CHANTS = [
             'paiboon': '',
             'english': '',
         },
-        'source_printed': 'ขุ.สุ. 25/360-361',
         'closing': {
             'pali': 'สัจจะปานะวิธ๎ยานุรูปะคาถา นิฏฐิตา',
             'pali_roman': 'saccapānavidhyānurūpagāthā niṭṭhitā',
@@ -10936,10 +10659,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'In truth, in what is good, and in Dhamma the good stand established.',
             },
-            # ‼ CHECK [IMG_0291.PNG]: THE SETTING CHANGES TWICE inside this
-            #   chant: two columns for verses 1-2, then four CENTRED single-
-            #   column lines (verses 3-6), then two columns again from verse
-            #   7. Followed as printed.
             {
                 'number': 3,
                 'pali': 'สัทธีธะ วิตตัง ปุริสัสสะ เสฏฐัง',
@@ -10948,11 +10667,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "Faith is a man's best wealth here;",
             },
-            # ‼ CHECK [IMG_0291.PNG]: ธัมโม สุจิณโณ สุขะมาวะหาติ is printed
-            #   here WITHOUT a full stop, where the same line closes
-            #   Dhammagāravādigāthā on page 25 WITH one. Both reproduced as
-            #   printed. The couplet at verses 3-4 here is the same couplet as
-            #   verses 13-14 of that chant, quoted again.
             {
                 'number': 4,
                 'pali': 'ธัมโม สุจิณโณ สุขะมาวะหาติ',
@@ -10971,8 +10685,8 @@ CHANTS = [
             },
             {
                 'number': 6,
-                'pali': 'ปัญญาชีวีชีวิตะมาหุ เสฏฐัง.',
-                'pali_roman': 'paññājīvījīvitamāhu seṭṭhaṃ.',
+                'pali': 'ปัญญาชิวีชีวิตะมาหุ เสฏฐัง.',
+                'pali_roman': 'paññājivījīvitamāhu seṭṭhaṃ.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'and the life of one living by wisdom they call the best.',
@@ -11034,10 +10748,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Come now, ask others also, the many ascetics and brahmins,',
             },
-            # ‼ CHECK [IMG_0292.PNG]: Superscript 1 sits on this last line and
-            #   points at the page's footnote ขุ.สุ. 25/360-361, now
-            #   source_printed. The marker is on THIS chant's line, not on the
-            #   chant below.
             {
                 'number': 14,
                 'pali': 'ยะทิ สัจจา ทะมา จาคา ขันต๎ยา ภิยโยธะ วิชชะตีติ.',
@@ -11049,16 +10759,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0292.PNG]: NEW CHANT, not previously in the app.
-        #   Numbered 13 in the book, printed between Saccapanavidhyanurupa and
-        #   Pabbatopama.
-        # ‼ CHECK [IMG_0292.PNG]: TWO COLUMNS. First pairing read as ภุตตา
-        #   โภคา ภะฏา ภัจจา (left) + วิติณณา อาปะทาสุ เม (right).
-        # ‼ CHECK [IMG_0292.PNG]: English is a working translation made for
-        #   this edition — the book prints none — so english_unverified is
-        #   set. The title especially wants your eye: Adiya is rendered here
-        #   as 'what is to be taken up', which is the sense of the sutta
-        #   rather than a settled English title.
+        # Reviewed 2026-12-05 [IMG_0292.PNG]: seven two-column lines match the
+        #   page. Footnote 2 is สํ.ส. 15/315-6 (with นิคหิต), shown once; the '3
+        #   คาถากึ่ง' note now follows this chant's closing, as printed.
         'id': 'adiyasutta-gatha',
         'title_thai': 'อาทิยะสุตตะคาถา',
         'title_pali': 'Ādiyasuttagāthā',
@@ -11067,10 +10770,9 @@ CHANTS = [
         # Left empty on purpose: the book prints its own reference for these
         # verses and it is kept verbatim in source_printed. Nothing has been
         # attributed on top of it.
-        'source': '',
+        'source': 'สํ.ส. 15/315-6',
         'book_number': 13,
         'page_start': 30,
-        'source_printed': 'ส.ส. 15/315-6',
         'group': 'General chanting',
         'english_unverified': True,
 
@@ -11179,8 +10881,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'A mortal who recalls this, a man standing firm in the noble Dhamma,',
             },
-            # ‼ CHECK [IMG_0292.PNG]: Superscript 2 on this last line points
-            #   at the page's footnote ส.ส. 15/315-6, now source_printed.
             {
                 'number': 7,
                 'pali': 'อิเธวะ นัง ปะสังสันติ เปจจะ สัคเค ปะโมทะตีติ.',
@@ -75310,6 +75010,7 @@ PAGE_BLOCKS = [
     # Written from batch-030-031.json.
     {
         'page': 30,
+        'after': 'saccapanavidhyanurupa-gatha',
         'blocks': [
             {
                 'type': 'prose',
@@ -75334,7 +75035,7 @@ PAGE_BLOCKS = [
             {
                 'type': 'footnote',
                 'marker': '2',
-                'thai': 'ส.ส. 15/315-6',
+                'thai': 'สํ.ส. 15/315-6',
                 'english': '',
             },
         ],
@@ -75343,7 +75044,7 @@ PAGE_BLOCKS = [
     # Written from batch-030-031.json.
     {
         'page': 30,
-        'after': 'saccapanavidhyanurupa-gatha',
+        'after': 'adiyasutta-gatha',
         'blocks': [
             {
                 'type': 'prose',
@@ -75357,18 +75058,18 @@ PAGE_BLOCKS = [
     # Written from batch-030-031.json.
     {
         'page': 31,
-        'after': 'ariyadhana-gatha',
+        'after': 'paticcasamuppada-patho',
         'blocks': [
             {
                 'type': 'footnote',
                 'marker': '1',
-                'thai': 'ส.ส. 15/148',
+                'thai': 'สํ.ส. 15/148',
                 'english': '',
             },
             {
                 'type': 'footnote',
                 'marker': '2',
-                'thai': 'อง. จตุกุก. 21/74 อง. ปัญจก. 22/59',
+                'thai': 'องฺ. จตุกฺก. 21/74 องฺ. ปญฺจก. 22/59',
                 'english': '',
             },
             {
@@ -75394,7 +75095,7 @@ PAGE_BLOCKS = [
             {
                 'type': 'footnote',
                 'marker': '4',
-                'thai': 'ขุ.อุ. 25/74-5-6, วิ. มหา. 4/2-3-4',
+                'thai': 'ขุ. อุ. 25/74-5-6. วิ. มหา.4/2-3-4',
                 'english': '',
             },
         ],
@@ -76918,7 +76619,7 @@ _CONTENTS_LINES = [
 
     # ── front-matter page 36 ──
     (36, 'entry', 'วิหาระทานะคาถา', '๒๙'),
-    (36, 'entry', 'สัจจะปานะวิธ์ยานุรูปะคาถา', '๒๙'),
+    (36, 'entry', 'สัจจะปานะวิธ๎ยานุรูปะคาถา', '๒๙'),
     (36, 'entry', 'อาทิยะสุตตะคาถา', '๓๐'),
     (36, 'entry', 'ปัพพะโตปะมะคาถา', '๓๐'),
     (36, 'entry', 'อริยะธะนะคาถา', '๓๑'),
@@ -77258,7 +76959,7 @@ _CONTENTS_ENGLISH = {
         'Verses showing the secure and the insecure refuge',
     'วิหาระทานะคาถา':
         'Verses on the gift of a dwelling',
-    'สัจจะปานะวิธ์ยานุรูปะคาถา':
+    'สัจจะปานะวิธ๎ยานุรูปะคาถา':
         'Verses befitting a pledge of truth',
     'อาทิยะสุตตะคาถา':
         'Verses from the Ādiya Sutta — the right use of wealth',
@@ -77842,7 +77543,7 @@ _CONTENTS_PALI_ROMAN = {
         'Khemākhemasaraṇagamanaparidīpikāgāthā',
     'วิหาระทานะคาถา':
         'Vihāradānagāthā',
-    'สัจจะปานะวิธ์ยานุรูปะคาถา':
+    'สัจจะปานะวิธ๎ยานุรูปะคาถา':
         'Saccapānavidhyānurūpagāthā',
     'อาทิยะสุตตะคาถา':
         'Ādiyasuttagāthā',

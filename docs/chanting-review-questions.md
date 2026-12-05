@@ -43,6 +43,9 @@ Progress is kept at the bottom of this file.
 
 ## Still to sweep
 
+- **Blocks in the wrong place, footnotes twice.** `check_render` passes
+  even when a page's notes are out of order or a footnote prints twice
+  (block + `source_printed`), so render each page and read it.
 - **Footnotes hidden in `source`.** A chant's `source` does not show on the
   page view, so a printed footnote stored only there is invisible. Check
   each page's footnotes render.
@@ -73,9 +76,14 @@ Progress is kept at the bottom of this file.
 | 27 | เทวะตาภิสัมมันตะนะคาถา and ติลักขะณาทิคาถา had lost their printed numbers 8. and 9. | numbers restored |
 | 28 | chant 10, เขมาเขมะสะระณะคะมะนะปะริทีปิกาคาถา, was not on page 28 (only an unpaged copy existed) | added exactly as printed — Josh chose a separate entry, 2026-12-05; the old copy is untouched |
 | 23, 26–28 | footnotes kept only in a chant's `source` never showed on the page view | added as page footnotes, as printed |
+| 29 | ปัญญาชีวีชีวิตะมาหุ; title spelled วิธ์ยา in some places, วิธ๎ยา in others | ปัญญาชิวีชีวิตะมาหุ as printed; วิธ๎ยา (yamakkan) everywhere |
+| 30 | two editorial notes shown in the wrong place; footnotes shown twice; ส.ส. | each note after its chant's closing; footnotes once; สํ.ส. as printed |
+| 30 | no full stop after ปุกกุเส | added, as printed |
+| 31 | footnotes shown mid-page and twice; ส.ส., อง. จตุกุก., ปัญจก. | at the foot, once; สํ.ส., องฺ. จตุกฺก., ปญฺจก. as printed |
+| 32 | footnote 4 copied from footnote 1; footnote shown twice | its own printed wording; once |
 | 26 | footnote marker ๒ on เทวะตาทิสสะ… | 2, the Arabic digit the page prints |
 
 ## Progress
 
-- Pages 1–28 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 1899.
+- Pages 1–32 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 1825.
