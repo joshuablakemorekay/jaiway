@@ -74,6 +74,23 @@ Progress is kept at the bottom of this file.
     full entry (Pali, roman, Thai, Paiboon+, English, commentary), so it is
     bigger than a review fix. **Add them before the print build?**
 
+11. **Page 242: a line the photograph doesn't show.** In the Thai-script
+    ยอดพระกัณฑ์ไตรปิฎก, verse 28 (อิติปิ โส ภะคะวา.) was added on 2026-08-28
+    after a check of the physical book, to match the roman copy on page
+    313. But photo IMG_0512 shows page 242 going straight from พุทธัง
+    สิระสา นะมามิ. to ๓. with no such line. **Could you look at page 242
+    once more?** If it isn't there, verse 28 comes out (the page then
+    has 85 units to the roman copy's 86, which the book is allowed).
+
+12. **The print edition leaves out page blocks and verse rubrics.**
+    The print templates (`chanting_book_print.html`, `chant_body.html`)
+    render neither, so printed subtitles, (กราบ) lines and notes such as
+    the one on page 252 don't appear in the PDF. A design choice or a gap?
+
+13. **สังขาระ contemplation (page 222): the source line.** The app gives
+    "Dhammapada 277–279, 41", marked UNVERIFIED; the page prints no
+    source. Keep it, verify it, or drop it?
+
 ## Still to sweep
 
 - **Blocks in the wrong place, footnotes twice.** `check_render` passes
@@ -115,6 +132,16 @@ Progress is kept at the bottom of this file.
   Page 166's rubric was anchored one chant early; `check_pages` and
   `check_render` both passed. Only rendering the page and reading it
   catches this, so keep doing that.
+
+- **Printed stanza numbers in Thai digits.** The app shows every
+  `printed_number` as 1., 2. …, but pages 241–245 print ๑., ๒. … (page
+  237 prints Arabic). A small template change could follow each page.
+
+- **Pali words quoted inside Thai prose keep ์.** The yamakkan fix
+  (501547f) changed only `pali`, `word` and `reading` values, so Pali
+  cited in Thai rubrics and notes still has ์ where the book prints the
+  yamakkan: อายัส์มันเตหิปิ (254), ผะริต์วานะ, หันต์วา, สักกัต์วา (256–260),
+  page 111 and others. Extend the rule to Pali words inside `thai` fields?
 
 - **One printed Thai block split across two verses.** On page 220 the
   book prints one Thai paragraph under stanza 1 of
@@ -214,8 +241,18 @@ Progress is kept at the bottom of this file.
 | 217, 218, 220 | three invitations stored without the brackets the page prints | (หันทะ มะยัง … เส.), on the Pali and roman lines |
 | 218 | เขโพ / khepo (ฬ-as-พ typeface) | เขโฬ / kheḷo, by the ฬ rule |
 | 218 | the closing Thai read อย่าง นี้แล, split at the line wrap, no full stop | อย่างนี้แล., as printed |
+| 222 | the rubric (ทุกเวลาทำวัตรเช้าและเข้านอน) shown after verse 1 | above it (`rubric_before`); closing commas restored; ทนได้ยาก เพราะ spaced as printed |
+| 223 | heading ธรรมที่ควรพิจารณาเนืองๆ shown below verse 1; อย่าง นี้แล split at the wrap | above it (`rubric_before`); อย่างนี้แล. |
+| 225 | the translated homage showed a Thai title the page doesn't print | `title_thai` empty, as on page 194 |
+| 225–239 | eleven more invitations stored without their printed brackets | (หันทะ มะยัง … เส.), Pali and roman |
+| 237 | อุณ์หิสสะวิชะยะคาถา, with ์ (also in the contents) | อุณ๎หิสสะวิชะยะคาถา, the yamakkan |
+| 239 | อุททิสะนาธิฏฐานะคาถา, one ส (title, invitation, roman) | อุททิสสะนาธิฏฐานะคาถา, two ส: the earlier note misread the page |
+| 243 | ธาตุ สะมาธิญาณะ on the สะกิทาคามิผะละ line | ธาตุสะมาธิญาณะ, printed solid (the roman too) |
+| 250 | สัตตาปะระชักขะชาติกา, in both requests | สัตตาปปะระชักขะชาติกา, two ป as printed |
+| 251 | การุญญะตะโมกะมันตะโต | การุญญะตะโมกกะมันตะโต, two ก as printed |
+| 255 | ปะริวัณณะยี, the canonical form | ปะริวัณณะนี, as printed; teacher item 27 |
 
 ## Progress
 
-- Pages 1–221 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 377.
+- Pages 1–260 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 259.

@@ -172,7 +172,7 @@
   },
   {
    "id": "kham-namatsakan-phra-ratanattaya-yen-plae",
-   "title_thai": "คำนมัสการพระรัตนตรัย",
+   "title_thai": "",
    "title_pali": "",
    "title_roman": "kam ná-mát-sà-gaan prá-rát-dtà-ná-dtrai",
    "title_english": "The Words of Homage to the Triple Gem",
@@ -296,8 +296,8 @@
    "layout": "lines",
    "english_unverified": true,
    "invitation": {
-    "pali": "หันทะ มะยัง พุทธัสสะ ภะคะวะโต ปุพพะภาคะนะมะการัง กะโรมะ เส.",
-    "pali_roman": "Handa mayaṃ buddhassa bhagavato pubbabhāganamakāraṃ karoma se.",
+    "pali": "(หันทะ มะยัง พุทธัสสะ ภะคะวะโต ปุพพะภาคะนะมะการัง กะโรมะ เส.)",
+    "pali_roman": "(Handa mayaṃ buddhassa bhagavato pubbabhāganamakāraṃ karoma se.)",
     "thai": "",
     "paiboon": "",
     "english": "Now let us make the preliminary homage to the Buddha, the Blessed One."

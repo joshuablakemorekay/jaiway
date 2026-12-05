@@ -127,3 +127,13 @@ Josh decides those (see `chanting-review-questions.md`).
 25. Page 199, the Thai of อิจเจวะเมกันตะภิปูชะเนยยะกัง … — the book prints
     "ได้กระทำแล้วเป็นอย่างยิ่ง **เช่นนี้นี้**", with นี้ twice. Is the
     doubled นี้ a misprint for เช่นนี้?
+
+## Ceremonies and requests — ภาคปกิณกะ
+
+26. Page 250, คำอาราธนาแสดงธรรม (both the short and the full form) — the
+    book prints **กัตอัญชะลี**. The usual reading is กะตัญชะลี (katañjalī,
+    "with joined palms"). Is กัตอัญชะลี intended?
+27. Page 255, คาถาดับเทียนชัย, the verse ยัมพุทธะเสฏโฐ … — the book prints
+    **ปะริวัณณะนี** สุจิง. The Ratana Sutta, and the book's own printings on
+    pages 20, 82 and 168, read ปะริวัณณะยี (parivaṇṇayī, "praised"). Should
+    it be ยี?

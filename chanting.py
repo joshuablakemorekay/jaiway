@@ -429,26 +429,27 @@ CHANTS = [
             {
                 'number': 1,
                 'section': 'Reflection on impermanence',
+                'rubric_before': '(ทุกเวลาทำวัตรเช้าและเข้านอน)',
                 'pali': 'สัพเพ สังขารา อะนิจจา,',
                 'pali_roman': 'Sabbe saṅkhārā aniccā',
-                'thai': 'สังขารคือร่างกายจิตใจ, และรูปธรรมนามธรรม ทั้งหมดทั้งสิ้น, มันไม่เที่ยง, เกิดขึ้นแล้วดับไป มีแล้ว หายไป',
-                'paiboon': 'sǎŋ-kǎan kʉʉ râaŋ-gaai jìt-jai, lɛ́ rûup-bpà-tam naam-má-tam táŋ-mòt táŋ-sîn, man mâi tîaŋ, gə̀ət-kʉ̂n lɛ́ɛo dàp bpai mii lɛ́ɛo hǎai bpai',
+                'thai': 'สังขารคือร่างกายจิตใจ, และรูปธรรมนามธรรม ทั้งหมดทั้งสิ้น, มันไม่เที่ยง, เกิดขึ้นแล้วดับไป มีแล้ว หายไป,',
+                'paiboon': 'sǎŋ-kǎan kʉʉ râaŋ-gaai jìt-jai, lɛ́ rûup-bpà-tam naam-má-tam táŋ-mòt táŋ-sîn, man mâi tîaŋ, gə̀ət-kʉ̂n lɛ́ɛo dàp bpai mii lɛ́ɛo hǎai bpai,',
                 'english': 'All conditioned things — body and mind, and all material and mental phenomena without exception — are impermanent. Having arisen they cease; having been, they vanish.',
             },
             {
                 'number': 2,
                 'pali': 'สัพเพ สังขารา ทุกขา,',
                 'pali_roman': 'Sabbe saṅkhārā dukkhā',
-                'thai': 'สังขารคือร่างกายจิตใจ, และรูปธรรมนามธรรม ทั้งหมดทั้งสิ้น, มันเป็นทุกข์ทนได้ยากเพราะเกิดขึ้นแล้ว, แก่ เจ็บ ตายไป',
-                'paiboon': 'sǎŋ-kǎan kʉʉ râaŋ-gaai jìt-jai, lɛ́ rûup-bpà-tam naam-má-tam táŋ-mòt táŋ-sîn, man bpen túk ton dâai yâak prɔ́ gə̀ət-kʉ̂n lɛ́ɛo, gɛ̀ɛ jèp dtaai bpai',
+                'thai': 'สังขารคือร่างกายจิตใจ, และรูปธรรมนามธรรม ทั้งหมดทั้งสิ้น, มันเป็นทุกข์ทนได้ยาก เพราะเกิดขึ้นแล้ว, แก่ เจ็บ ตายไป,',
+                'paiboon': 'sǎŋ-kǎan kʉʉ râaŋ-gaai jìt-jai, lɛ́ rûup-bpà-tam naam-má-tam táŋ-mòt táŋ-sîn, man bpen túk ton dâai yâak prɔ́ gə̀ət-kʉ̂n lɛ́ɛo, gɛ̀ɛ jèp dtaai bpai,',
                 'english': 'All conditioned things — body and mind, and all material and mental phenomena without exception — are suffering, hard to bear, because having arisen they age, sicken and die.',
             },
             {
                 'number': 3,
                 'pali': 'สัพเพ ธัมมา อะนัตตา,',
                 'pali_roman': 'Sabbe dhammā anattā',
-                'thai': 'สิ่งทั้งหลายทั้งปวง, ทั้งที่เป็นสังขารและมิใช่สังขาร ทั้งหมดทั้งสิ้น, ไม่ใช่ตัวไม่ใช่ตน, ไม่ควรถือว่าเรา ว่า ของเรา ว่าตัวว่าตนของเรา',
-                'paiboon': 'sìŋ táŋ-lǎai táŋ-bpuaŋ, táŋ tîi bpen sǎŋ-kǎan lɛ́ mí-châi sǎŋ-kǎan táŋ-mòt táŋ-sîn, mâi-châi dtua mâi-châi dton, mâi kuan tʉ̌ʉ wâa rao wâa kɔ̌ɔŋ rao wâa dtua wâa dton kɔ̌ɔŋ rao',
+                'thai': 'สิ่งทั้งหลายทั้งปวง, ทั้งที่เป็นสังขารและมิใช่สังขาร ทั้งหมดทั้งสิ้น, ไม่ใช่ตัวไม่ใช่ตน, ไม่ควรถือว่าเรา ว่า ของเรา ว่าตัวว่าตนของเรา.',
+                'paiboon': 'sìŋ táŋ-lǎai táŋ-bpuaŋ, táŋ tîi bpen sǎŋ-kǎan lɛ́ mí-châi sǎŋ-kǎan táŋ-mòt táŋ-sîn, mâi-châi dtua mâi-châi dton, mâi kuan tʉ̌ʉ wâa rao wâa kɔ̌ɔŋ rao wâa dtua wâa dton kɔ̌ɔŋ rao.',
                 'english': 'All things whatsoever, conditioned and unconditioned alike, are not self. They should not be held to as "I", as "mine", or as "my self".',
             },
             {
@@ -456,24 +457,24 @@ CHANTS = [
                 'section': 'Reflection on life and death',
                 'pali': 'อะธุวัง ชีวิตัง,',
                 'pali_roman': 'Adhuvaṃ jīvitaṃ',
-                'thai': 'ชีวิตเป็นของไม่ยั่งยืน',
-                'paiboon': 'chii-wít bpen kɔ̌ɔŋ mâi yâŋ-yʉʉn',
+                'thai': 'ชีวิตเป็นของไม่ยั่งยืน,',
+                'paiboon': 'chii-wít bpen kɔ̌ɔŋ mâi yâŋ-yʉʉn,',
                 'english': 'Life is not enduring.',
             },
             {
                 'number': 5,
                 'pali': 'ธุวัง มะระณัง,',
                 'pali_roman': 'Dhuvaṃ maraṇaṃ',
-                'thai': 'ความตายเป็นของยั่งยืน',
-                'paiboon': 'kwaam-dtaai bpen kɔ̌ɔŋ yâŋ-yʉʉn',
+                'thai': 'ความตายเป็นของยั่งยืน,',
+                'paiboon': 'kwaam-dtaai bpen kɔ̌ɔŋ yâŋ-yʉʉn,',
                 'english': 'Death is enduring.',
             },
             {
                 'number': 6,
                 'pali': 'อะวัสสัง มะยา มะริตัพพัง,',
                 'pali_roman': 'Avassaṃ mayā maritabbaṃ',
-                'thai': 'อันเราจะพึงตายเป็นแน่',
-                'paiboon': 'an rao jà pʉŋ dtaai bpen nɛ̂ɛ',
+                'thai': 'อันเราจะพึงตายเป็นแน่,',
+                'paiboon': 'an rao jà pʉŋ dtaai bpen nɛ̂ɛ,',
                 'english': 'It is certain that I must die.',
             },
             {
@@ -488,16 +489,16 @@ CHANTS = [
                 'number': 8,
                 'pali': 'ชีวิตัง เม อะนิยะตัง,',
                 'pali_roman': 'Jīvitaṃ me aniyataṃ',
-                'thai': 'ชีวิตของเรา เป็นของไม่เที่ยง',
-                'paiboon': 'chii-wít kɔ̌ɔŋ rao bpen kɔ̌ɔŋ mâi tîaŋ',
+                'thai': 'ชีวิตของเรา เป็นของไม่เที่ยง,',
+                'paiboon': 'chii-wít kɔ̌ɔŋ rao bpen kɔ̌ɔŋ mâi tîaŋ,',
                 'english': 'My life is uncertain.',
             },
             {
                 'number': 9,
                 'pali': 'มะระณัง เม นิยะตัง,',
                 'pali_roman': 'Maraṇaṃ me niyataṃ',
-                'thai': 'ความตายของเรา เป็นของเที่ยง',
-                'paiboon': 'kwaam-dtaai kɔ̌ɔŋ rao bpen kɔ̌ɔŋ tîaŋ',
+                'thai': 'ความตายของเรา เป็นของเที่ยง,',
+                'paiboon': 'kwaam-dtaai kɔ̌ɔŋ rao bpen kɔ̌ɔŋ tîaŋ,',
                 'english': 'My death is certain.',
             },
             {
@@ -513,8 +514,8 @@ CHANTS = [
                 'number': 11,
                 'pali': 'ปะฐะวิง อะธิเสสสะติ,',
                 'pali_roman': 'Paṭhaviṃ adhisessati',
-                'thai': 'จักนอนทับบนแผ่นดิน',
-                'paiboon': 'jàk nɔɔn táp bon pɛ̀n-din',
+                'thai': 'จักนอนทับบนแผ่นดิน,',
+                'paiboon': 'jàk nɔɔn táp bon pɛ̀n-din,',
                 'english': 'It will lie upon the earth.',
             },
             {
@@ -1551,6 +1552,7 @@ CHANTS = [
             {
                 'number': 1,
                 'section': 'อะภิณหะปัจจะเวกขะณะ: The Five Recollections',
+                'rubric_before': 'ธรรมที่ควรพิจารณาเนืองๆ',
                 'pali': 'ชะราธัมโมมหิ,',
                 'pali_roman': 'jarādhammomhi,',
                 'thai': 'เรามีความแก่เป็นธรรมดา',
@@ -1708,7 +1710,7 @@ CHANTS = [
                 'section': 'เอวัง: The Closing Exhortation',
                 'pali': 'เอวัง อัมเหหิ อะภิณหัง ปัจจะเวกขิตัพพัง.',
                 'pali_roman': 'evaṃ amhehi abhiṇhaṃ paccavekkhitabbaṃ.',
-                'thai': 'เราทั้งหลาย พึงพิจารณาเนืองๆ อย่างนี้ แล.',
+                'thai': 'เราทั้งหลาย พึงพิจารณาเนืองๆ อย่างนี้แล.',
                 'paiboon': 'rao táŋ-lǎai pʉŋ pí-jaa-rá-naa nʉaŋ nʉaŋ yàaŋ níi lɛɛ.',
                 'english': 'Thus should we reflect, frequently and in this way.',
             },
@@ -45845,28 +45847,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0528.PNG]: ⚠ A FOURTH ENUMERATION SYSTEM. Item 5's sub-
-        #   list is lettered ก. ข. ค. ง. — Thai LETTERS — where the rest of
-        #   the book uses Arabic digits and, elsewhere, Thai numerals.
-        #   printed_number holds only integers, so the letters are kept in the
-        #   `thai` text where the page prints them and no printed_number is
-        #   set on those four verses.
-        # ‼ CHECK [IMG_0527.PNG]: ⚠ THIS IS THE FULL FORM THE OTHER TWO
-        #   ABBREVIATE, AND IT CONFIRMS THEY DIFFER BY STARTING POINT. Here
-        #   the Karaṇīyametta begins กะระณียะมัตถะกุสะเลนะ ยันตัง สันตัง ปะทัง
-        #   — the sutta's true opening — where the short form on page 262
-        #   begins เมตตัญจะ สัพพะโลกัส์มิง, well into it. The Khandha Paritta
-        #   likewise begins วิรูปักเขหิ here and อัปปะมาโณ in the short form.
-        #   The three orders are not one text with progressively more elided.
-        # ‼ CHECK [IMG_0528.PNG]: THE CHANT CLOSES WITH A BARE 'จบ' — 'ended'
-        #   — centred at the foot of page 260, with no ceremony named. It is
-        #   carried as the page's service_closing, which is what that field is
-        #   for.
-        # ‼ CHECK [IMG_0527.PNG]: THE LIST ABOVE THIS CHANT USES A THAI
-        #   NUMERAL AND THE '.-' MARK — 'มนต์เจ็ดตำนานมีนิยมใช้อยู่ ๓ แบบ' and
-        #   'มีระเบียบสวดตามลำดับดังนี้.-'. That belongs to
-        #   ระเบียบสวดมนต์งานพิธีมงคลอื่น ๆ at ๒๕๘ and is left for that page,
-        #   but both marks are recorded where they were seen.
+        # Reviewed 2026-12-05 [IMG_0527-IMG_0528]: pages 259-260 checked; as printed,
+        #   including the ก.-ง. sub-list and the closing จบ.
         'id': 'rabiap-suat-chet-tamnan-yang-tem-thi',
         'title_thai': 'ระเบียบสวดเจ็ดตำนานอย่างเต็มที่',
         'title_pali': '',
@@ -46321,22 +46303,10 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0526.PNG]: ⚠ CORRECTED ON JOSH'S RULING AT THE BOOK,
-        #   2026-08-28. Item 6 on pages 258 and 260 PRINTS สีรีมะโต, with a
-        #   LONG ี in the first syllable, where the Āṭānāṭiya Paritta set out
-        #   in full on page 92 prints สิรีมะโต with a short one. All three
-        #   were read at magnification. Josh checked the physical pages and
-        #   ruled that all three should read สิรีมะโต, so 258 and 260 now do.
-        #   The printed reading is recorded here so nothing is lost.
-        # ‼ CHECK [IMG_0525.PNG]: THE NUMBERED LIST RESTARTS AT 1 TWICE inside
-        #   one chant — items 1-4 under ต้นตำนาน, then 1-7 for the Seven
-        #   Tamnan themselves, then 1-5 for the closing. Three separate
-        #   printed lists, entered as printed.
-        # ‼ CHECK [IMG_0525.PNG]: A PAGE BREAK FALLS BETWEEN TWO WORDS OF ONE
-        #   PHRASE: page 257 ends its item 2 at เย and page 258 opens
-        #   สุปปะยุตตา. The paragraph continues across the turn, so the verse
-        #   beginning 258 carries para_layout and NO para_start, by the
-        #   page-75 rule.
+        # Reviewed 2026-12-05 [IMG_0524-IMG_0526]: pages 256-258 checked; as printed,
+        #   including the restarting numbered lists and the word cut by the page
+        #   turn. Its ์ spellings (ผะริต์วานะ, หันต์วา …) are Pali inside Thai prose,
+        #   outside the yamakkan rule's reach (see the review-questions doc).
         'id': 'rabiap-suat-mon-ngan-phithi-mongkhon',
         'title_thai': 'ระเบียบสวดมนต์งานพิธีมงคล',
         'title_pali': '',
@@ -46642,19 +46612,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0526.PNG]: THIS CHANT IS THE HINGE OF THE WHOLE
-        #   SECTION. It names the three forms of the Seven Tamnan in order,
-        #   and the next three numbered chants — 3. on page 259, and the two
-        #   already entered on 261-264 — are those three forms, set out one
-        #   after another.
-        # ‼ CHECK [IMG_0526.PNG]: THE PAGE BREAK CUTS A WORD IN HALF. Page 258
-        #   ends การสวด and page 259 opens มนต์เจ็ดตำนาน, making
-        #   การสวดมนต์เจ็ดตำนาน. The second verse carries para_layout and NO
-        #   para_start.
-        # ‼ CHECK [IMG_0527.PNG]: THE COUNT ๓ IS A THAI NUMERAL WHILE THE LIST
-        #   IT INTRODUCES USES ARABIC 1. 2. 3. — both entered as printed. The
-        #   closing line ends with the .- mark this section uses before a
-        #   list, as page 256 does too.
+        # Reviewed 2026-12-05 [IMG_0526-IMG_0527]: pages 258-259 checked; as printed,
+        #   including the Thai numeral ๓ beside the Arabic list numbers.
         'id': 'rabiap-suat-mon-nai-ngan-phithi-mongkhon-uen',
         'title_thai': 'ระเบียบสวดมนต์ในงานพิธีมงคลอื่น ๆ',
         'title_pali': '',
@@ -46837,12 +46796,9 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The junior monks reply khamāma bhante.',
             },
-            # ‼ CHECK [IMG_0522.PNG]: THE FINAL PARAGRAPH IS A RUBRIC ABOUT
-            #   THE CHANT ITSELF, telling the reader which words to swap for
-            #   one monk instead of several, and which form suits an elder of
-            #   ten rains or more. It is printed as running text under the
-            #   same heading, so it is entered as a verse of the chant rather
-            #   than as a page block.
+            # Reviewed 2026-12-05 [IMG_0522]: page 254 checked; as printed, the closing
+            #   rubric included. Its อายัส์ม- spellings sit in Thai prose, outside the
+            #   yamakkan rule's reach (see the review-questions doc).
             {
                 'number': 4,
                 'para_start': True,
@@ -46856,9 +46812,7 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0522.PNG]: NO ENGLISH IS WRITTEN FOR THESE VERSES. The
-        #   book prints none, and this batch is DATA-ONLY, so the `english`
-        #   layer is left empty rather than invented.
+        # Reviewed 2026-12-05 [IMG_0522]: page 254 checked; as printed.
         'id': 'gatha-jut-thian-chai',
         'title_thai': 'คาถาจุดเทียนชัย',
         'title_pali': '',
@@ -46937,22 +46891,10 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0523.PNG]: ⚠ THE BOOK PRINTS THIS SAME VERSE THREE WAYS
-        #   AND ALL THREE ARE KEPT. Page 20 has เย ปุคคะลา อัฏฐะสะตัง ปะสัฏฐา
-        #   as one word with ฏ; page 82 and this page have อัฏฐะ สะตัง ปะสัตถา
-        #   as two words with ต. Page 82 also writes ทัฬ์เหนะ with the mark
-        #   over the ฬ where this page writes ทัฬเหนะ without it. None has
-        #   been normalised to any other. Worth checking against the physical
-        #   book.
-        # ‼ CHECK [IMG_0523.PNG]: THE FULL STOPS VARY LINE BY LINE and are
-        #   entered exactly as printed. อิทัมปิ ธัมเม ระตะนัง ปะณีตัง appears
-        #   twice on page 255, once WITHOUT a stop and once WITH one; the same
-        #   is true of อิทัมปิ สังเฆ ระตะนัง ปะณีตัง. They have not been made
-        #   consistent.
-        # ‼ CHECK [IMG_0524.PNG]: THE COLUMN COUNT CHANGES INSIDE THE CHANT.
-        #   It opens in two columns on 254, drops to one centred column for
-        #   the whole of 255, and returns to two for its last two lines on
-        #   256. The page rows record the count each sheet actually uses.
+        # Reviewed 2026-12-05 [IMG_0522-IMG_0524]: pages 254-256 checked; as printed,
+        #   including the three printings of the Ratana verse, the varying full stops
+        #   and the column changes. Fixed: ปะริวัณณะนี is what page 255 prints (the app
+        #   had the canonical ปะริวัณณะยี); restored and sent to the teachers.
         'id': 'gatha-dap-thian-chai',
         'title_thai': 'คาถาดับเทียนชัย',
         'title_pali': '',
@@ -47127,8 +47069,8 @@ CHANTS = [
             },
             {
                 'number': 17,
-                'pali': 'ยัมพุทธะเสฏโฐ ปะริวัณณะยี สุจิง',
-                'pali_roman': 'Yambuddhaseṭṭho parivaṇṇayī suciṃ',
+                'pali': 'ยัมพุทธะเสฏโฐ ปะริวัณณะนี สุจิง',
+                'pali_roman': 'Yambuddhaseṭṭho parivaṇṇanī suciṃ',
                 'thai': '',
                 'paiboon': '',
                 'english': 'That purity which the supreme Buddha praised,',
@@ -47542,13 +47484,8 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Venerable sir, a transgression has overcome us,',
             },
-            # ‼ CHECK [IMG_0521.PNG]: ⚠ ยะถามุฬเห IS WRITTEN WITH ฬ ON
-            #   PURPOSE, AGAINST THE PHOTOGRAPH. The sheet shows what looks
-            #   like พ, but this typeface photographs ฬ as พ — the finding
-            #   settled at the book on 2026-08-25 after fourteen places were
-            #   wrong — and the canon has ḷ here, yathāmūḷhe. The same word
-            #   appears in the second chant and is written the same way. NOT
-            #   read off the photograph.
+            # Reviewed 2026-12-05 [IMG_0521]: page 253 checked; as printed, including
+            #   ยะถามุฬเห and วิรุฬหิง (ฬ rule) and the closing note.
             {
                 'number': 2,
                 'pali': 'ยะถาพาเล ยะถามุฬเห ยะถาอะกุสะเล,',
@@ -47683,8 +47620,8 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Indeed, friends, a transgression has overcome you,',
             },
-            # ‼ CHECK [IMG_0521.PNG]: ยะถามุฬเห, as in the first chant,
-            #   written with ฬ against the photograph for the same reason.
+            # Reviewed 2026-12-05 [IMG_0521]: page 253 checked; as printed, including
+            #   ยะถามุฬเห and วิรุฬหิง (ฬ rule) and the closing note.
             {
                 'number': 2,
                 'pali': 'ยะถาพาเล ยะถามุฬเห ยะถาอะกุสะเล,',
@@ -47733,10 +47670,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'by body, by speech, or by mind,',
             },
-            # ‼ CHECK [IMG_0521.PNG]: THE ELDER'S REPLY ENDS ITS EIGHTH CLAUSE
-            #   WITH A FULL STOP where the asking has a comma, and the
-            #   sentence then restarts at ยะโต จะ โข. Entered exactly as
-            #   printed.
             {
                 'number': 8,
                 'pali': 'สัมมุขาปิ ปะรัมมุขาปิ,',
@@ -47895,11 +47828,8 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'For a long time, for a long span, in this Dhamma and discipline made known by the Tathāgata,',
             },
-            # ‼ CHECK [IMG_0521.PNG]: ⚠ วิรุฬหิง IS WRITTEN WITH ฬ ON PURPOSE,
-            #   AGAINST THE PHOTOGRAPH, for the same reason as ยะถามุฬเห
-            #   above: the canon has virūḷhiṃ. Page 256 prints the related
-            #   อะวิรุฬหิฉันทา where the ฬ IS legible in the photograph, which
-            #   is the corroboration.
+            # Reviewed 2026-12-05 [IMG_0521]: page 253 checked; as printed, including
+            #   ยะถามุฬเห and วิรุฬหิง (ฬ rule) and the closing note.
             {
                 'number': 7,
                 'pali': 'วุฑฒิง วิรุฬหิง เวปุลลัง อาปัชชันตุ.',
@@ -48203,15 +48133,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0520.PNG]: TWO SUB-HEADINGS SIT INSIDE ONE CHANT.
-        #   แบบมหานิกาย and แบบธรรมยุต are printed under a single bold
-        #   heading, คำบังสุกุลศพหรืออัฐิ, so this is one chant and they are
-        #   entered as Thai verses. A block cannot anchor inside a chant,
-        #   which is the same reason ต้นเจ็ดตำนาน is a verse on page 259.
-        # ‼ CHECK [IMG_0520.PNG]: THE TWO FORMS SHARE THEIR FIRST TWO LINES
-        #   WORD FOR WORD and the Dhammayut form then adds two more. Both are
-        #   printed in full and both are entered in full; the repetition is
-        #   the book's, not a duplication.
+        # Reviewed 2026-12-05 [IMG_0520]: page 252 checked; as printed, both
+        #   sub-headings included.
         'id': 'kham-bangsukun-sop-rue-atthi',
         'title_thai': 'คำบังสุกุลศพหรืออัฐิ',
         'title_pali': '',
@@ -48435,9 +48358,8 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Venerable sirs, a transgression has overcome us,',
             },
-            # ‼ CHECK [IMG_0520.PNG]: ⚠ ยะถามุฬเห IS WRITTEN WITH ฬ AGAINST
-            #   THE PHOTOGRAPH, as on page 253: this typeface photographs ฬ as
-            #   พ, and the canon has ḷ, yathāmūḷhe. NOT read off the sheet.
+            # Reviewed 2026-12-05 [IMG_0520]: page 252 checked; as printed, including
+            #   ยะถามุฬเห (ฬ rule), เตสัง โน ภันเต, and the closing comma.
             {
                 'number': 2,
                 'pali': 'ยะถาพาเล ยะถามุฬเห ยะถาอะกุสะเล,',
@@ -48486,10 +48408,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'whether face to face or out of sight —',
             },
-            # ‼ CHECK [IMG_0520.PNG]: เตสัง โน ภันเต, HAS NO ADDRESSEE HERE
-            #   where the page 253 version has เตสัง โน ภันเต มะหาเถโร. That
-            #   follows from the sense — there is no elder to accept it — and
-            #   is entered as printed.
             {
                 'number': 8,
                 'pali': 'เตสัง โน ภันเต,',
@@ -48498,12 +48416,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'of these, venerable sirs,',
             },
-            # ‼ CHECK [IMG_0520.PNG]: ⚠ THE CHANT ENDS WITH A COMMA. The last
-            #   line printed is อายะติง สังวะรายะ, and the rest of the page is
-            #   white space; page 253 opens with a different chant's heading,
-            #   so nothing completes it. The parallel chant on page 253 ends
-            #   the same formula with a FULL STOP. Entered exactly as printed,
-            #   comma and all — worth checking against the physical book.
             {
                 'number': 9,
                 'pali': 'อัจจะยัง อัจจะยะโต ปะฏิคคัณหาตุ อายะติง สังวะรายะ,',
@@ -48585,10 +48497,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0518.PNG]: THE FIRST HALF-LINE IS PRINTED THREE TIMES,
-        #   unchanged, and only the second half-line changes — ทุกขะ, then
-        #   ภะยะ, then โรคะ. All three are entered in full; the repetition is
-        #   the book's.
+        # Reviewed 2026-12-05 [IMG_0518]: page 250 checked; as printed, the repeated
+        #   first half-line included.
         'id': 'kham-aradhana-suat-phra-paritta',
         'title_thai': 'คำอาราธนาสวดพระปริตร',
         'title_pali': '',
@@ -48734,10 +48644,9 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Brahmā Sahampati, lord of the world,',
             },
-            # ‼ CHECK [IMG_0518.PNG]: THE BOOK PRINTS กัตอัญชะลี, not
-            #   กัตวัญชะลี. Checked at magnification. Entered as printed and
-            #   not corrected towards the more usual spelling — worth checking
-            #   against the physical book.
+            # Reviewed 2026-12-05 [IMG_0518]: page 250 checked; กัตอัญชะลี as printed
+            #   (teacher item). Fixed: สัตตาปปะระชักขะชาติกา is printed with two ป; the app
+            #   had one (roman sattāpparajakkha- too).
             {
                 'number': 2,
                 'pali': 'กัตอัญชะลี อันธิวะรัง อะยาจะถะ',
@@ -48748,8 +48657,8 @@ CHANTS = [
             },
             {
                 'number': 3,
-                'pali': 'สันตีธะ สัตตาปะระชักขะชาติกา',
-                'pali_roman': 'Santīdha sattāparajakkhajātikā',
+                'pali': 'สันตีธะ สัตตาปปะระชักขะชาติกา',
+                'pali_roman': 'Santīdha sattāpparajakkhajātikā',
                 'thai': '',
                 'paiboon': '',
                 'english': 'there are beings here with little dust in their eyes;',
@@ -48765,16 +48674,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0519.PNG]: THE COLUMN COUNT CHANGES INSIDE THE CHANT.
-        #   Nineteen lines on page 251 are set in one centred column and the
-        #   last six in two columns. The row records 1, which is what most of
-        #   the sheet uses; the two-column block is the six lines from
-        #   จาตุททะสี ปัณณะระสี onwards.
-        # ‼ CHECK [IMG_0520.PNG]: ⚠ THE CLOSING NOTE'S ปัณณะระสี IS REJOINED.
-        #   The book breaks it across a line end WITH A HYPHEN, ปัณณะ-ระสี,
-        #   and prints it unhyphenated two words later in the same sentence —
-        #   so the hyphen is a line-break artefact, not part of the word, and
-        #   the word is written whole.
+        # Reviewed 2026-12-05 [IMG_0518-IMG_0520]: pages 250-252 checked; as printed,
+        #   including the column change and the closing note. Fixed: สัตตาปปะระ- (two ป)
+        #   and การุญญะตะโมกกะมันตะโต (two ก), as printed; the roman too.
         'id': 'kham-aradhana-sadaeng-tham-phisadan',
         'title_thai': 'คำอาราธนาแสดงธรรมอย่างพิสดาร',
         'title_pali': '',
@@ -48826,9 +48728,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Brahmā Sahampati, lord of the world,',
             },
-            # ‼ CHECK [IMG_0518.PNG]: กัตอัญชะลี as in the shorter form above
-            #   — the elaborate form opens with the same four lines word for
-            #   word, then carries on.
             {
                 'number': 2,
                 'pali': 'กัตอัญชะลี อันธิวะรัง อะยาจะถะ',
@@ -48839,8 +48738,8 @@ CHANTS = [
             },
             {
                 'number': 3,
-                'pali': 'สันตีธะ สัตตาปะระชักขะชาติกา',
-                'pali_roman': 'Santīdha sattāparajakkhajātikā',
+                'pali': 'สันตีธะ สัตตาปปะระชักขะชาติกา',
+                'pali_roman': 'Santīdha sattāpparajakkhajātikā',
                 'thai': '',
                 'paiboon': '',
                 'english': 'there are beings here with little dust in their eyes;',
@@ -48872,8 +48771,8 @@ CHANTS = [
             },
             {
                 'number': 7,
-                'pali': 'สัตเตสุ การุญญะตะโมกะมันตะโต',
-                'pali_roman': 'Sattesu kāruññatamokamantato',
+                'pali': 'สัตเตสุ การุญญะตะโมกกะมันตะโต',
+                'pali_roman': 'Sattesu kāruññatamokkamantato',
                 'thai': '',
                 'paiboon': '',
                 'english': 'and out of compassion, entering into pity for beings,',
@@ -49116,12 +49015,8 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Venerable sir, we ask for the five precepts, together with the three refuges, to keep each one separately.',
             },
-            # ‼ CHECK [IMG_0517.PNG]: ⚠ THE SECOND UNIT ENDS WITH A COMMA
-            #   where the first and third end with a FULL STOP — ปัญจะ สีลานิ
-            #   ยาจามะ, against ยาจามะ. Checked at magnification. Entered as
-            #   printed and not made consistent; this is the second place in
-            #   the 250s where the book ends a formula with a comma, the other
-            #   being page 252's คำขอขมาโทษพระรัตนตรัย.
+            # Reviewed 2026-12-05 [IMG_0517]: page 249 checked; as printed, including the
+            #   comma that ends the second request.
             {
                 'number': 2,
                 'pali': 'ทุติยัมปิ มะยัง ภันเต, วิสุง วิสุง รักขะณัตถายะ, ติสะระเณนะ สะหะ, ปัญจะ สีลานิ ยาจามะ,',
@@ -49141,11 +49036,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0517.PNG]: THIS REQUEST DROPS วิสุง วิสุง รักขะณัตถายะ,
-        #   which both the chants either side of it keep. That is the
-        #   difference between asking for precepts to keep SEPARATELY and
-        #   asking for the constant precepts as one undertaking, so the
-        #   omission is the point rather than a slip.
+        # Reviewed 2026-12-05 [IMG_0517]: page 249 checked; as printed (no วิสุง วิสุง
+        #   รักขะณัตถายะ in this request).
         'id': 'kham-aradhana-sin-5-phiset',
         'title_thai': 'คำอาราธนาศีล 5 พิเศษ คือนิจศีล',
         'title_pali': '',
@@ -49216,11 +49108,7 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0517.PNG]: THIS IS THE ORDINARY EIGHT, and the uposatha
-        #   eight on page 250 is a DIFFERENT CHANT — that one asks
-        #   อัฏฐังคะสะมันนาคะตัง อุโปสะถัง, the observance complete in eight
-        #   factors, where this asks อัฏฐะ สีลานิ, eight precepts kept
-        #   separately. Both are entered.
+        # Reviewed 2026-12-05 [IMG_0517]: page 249 checked; as printed.
         'id': 'kham-aradhana-sin-8-prokati',
         'title_thai': 'คำอาราธนาศีล 8 ปรกติ',
         'title_pali': '',
@@ -49550,25 +49438,14 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0511.PNG]: ⚠ THIS CHANT IS IN THE BOOK TWICE, IN TWO
-        #   SCRIPTS. It is ยอดพระกัณฑ์ไตรปิฎก here at 241-245 in Thai script
-        #   and `yod-phrakantraipidok` at 312-316 in roman. Mahāsamaya is the
-        #   only other chant known to be doubled this way. The Thai one is
-        #   entered under a `-thai` id and neither has been merged into the
-        #   other; the book prints both, so the app carries both.
-        # ‼ CHECK [IMG_0512.PNG]: ⚠ THE THAI PRINTING HAS 85 UNITS WHERE THE
-        #   ROMAN HAS 86. After พุทธัง สิระสา นะมามิ. the roman prints a bare
-        #   `itipi so bhagavā.` and the Thai does NOT. Both sheets were
-        #   checked at magnification — page 313 really prints four lines there
-        #   and page 242 really prints three. Neither has been made to match
-        #   the other.
-        # ‼ CHECK [IMG_0513.PNG]: ⚠ ITEM ๙ IS THE HEART-SYLLABLE MATERIAL, and
-        #   it is the reason this find matters. โสโสสะสะ and อะอะอะอะนิ are
-        #   the same abbreviations as the roman `sosososasa` and `a-a-a-a-ni`
-        #   on page 314, which the notes recorded as impossible to check by
-        #   sense. THE TWO PRINTINGS NOW CHECK EACH OTHER. Every difference
-        #   found between them is listed in this batch's notes rather than
-        #   smoothed away.
+        # Reviewed 2026-12-05 [IMG_0511-IMG_0515]: pages 241-245 checked; as printed,
+        #   including ปาระมี/ปาระมิ, จักกะวาฬะ (ฬ rule), อุอุ, มิตติ and the twin
+        #   differences, which are the book's own. Fixed: ธาตุสะมาธิญาณะ on the
+        #   สะกิทาคามิผะละ line is printed solid (roman joined too). OPEN for Josh:
+        #   verse 28 (อิติปิ โส ภะคะวา.) was added on 2026-08-28 after a check of the
+        #   physical book, but photo IMG_0512 shows page 242 with no such line under
+        #   พุทธัง สิระสา นะมามิ. See the review-questions doc. The page prints Thai
+        #   stanza numerals (๑.) where the app shows 1. (book-wide sweep item).
         'id': 'yod-phrakantraipidok-thai',
         'title_thai': 'ยอดพระกัณฑ์ไตรปิฎก',
         'title_pali': '',
@@ -49629,11 +49506,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Such is the Blessed One: fully enlightened indeed is that Blessed One.',
             },
-            # ‼ CHECK [IMG_0511.PNG]: THE TWO PRINTINGS DIFFER HERE. This
-            #   sheet romanises to `itipi so bhagavā vijjācaraṇasampanno vata
-            #   so bhagavā.`; the roman twin prints `itipi so bhagavā
-            #   vijjācaraṇasampanno vata so bhagavā`. Both are entered as
-            #   their own page prints them.
             {
                 'number': 3,
                 'pali': 'อิติปิ โส ภะคะวา วิชชาจะระณะสัมปันโน วะตะ โส ภะคะวา.',
@@ -49844,11 +49716,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Such is the Blessed One.',
             },
-            # ‼ CHECK [IMG_0511.PNG]: THE TWO PRINTINGS DIFFER HERE. This
-            #   sheet romanises to `itipi so bhagavā rūpakhandho
-            #   aniccalakkhaṇapāramī ca sampanno.`; the roman twin prints
-            #   `itipi so bhagavā rūpakhandho aniccalakkhaṇapārami ca
-            #   sampanno.`. Both are entered as their own page prints them.
             {
                 'number': 29,
                 'printed_number': 3,
@@ -49858,11 +49725,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Such is the Blessed One: the aggregate of form, perfect in the mark of impermanence and in the perfections.',
             },
-            # ‼ CHECK [IMG_0511.PNG]: THE TWO PRINTINGS DIFFER HERE. This
-            #   sheet romanises to `itipi so bhagavā vedanākhandho
-            #   aniccalakkhaṇapāramī ca sampanno.`; the roman twin prints
-            #   `itipi so bhagavā vedanākhandho aniccalakkhaṇapārami ca
-            #   sampanno.`. Both are entered as their own page prints them.
             {
                 'number': 30,
                 'pali': 'อิติปิ โส ภะคะวา เวทะนาขันโธ อะนิจจะลักขะณะปาระมี จะ สัมปันโน.',
@@ -49871,11 +49733,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Such is the Blessed One: the aggregate of feeling, perfect in the mark of impermanence and in the perfections.',
             },
-            # ‼ CHECK [IMG_0511.PNG]: THE TWO PRINTINGS DIFFER HERE. This
-            #   sheet romanises to `itipi so bhagavā saññākhandho
-            #   aniccalakkhaṇapāramī ca sampanno.`; the roman twin prints
-            #   `itipi so bhagavā saññākhandho aniccalakkhaṇapārami ca
-            #   sampanno.`. Both are entered as their own page prints them.
             {
                 'number': 31,
                 'pali': 'อิติปิ โส ภะคะวา สัญญาขันโธ อะนิจจะลักขะณะปาระมี จะ สัมปันโน.',
@@ -49884,11 +49741,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Such is the Blessed One: the aggregate of perception, perfect in the mark of impermanence and in the perfections.',
             },
-            # ‼ CHECK [IMG_0511.PNG]: THE TWO PRINTINGS DIFFER HERE. This
-            #   sheet romanises to `itipi so bhagavā saṅkhārakhandho
-            #   aniccalakkhaṇapāramī ca sampanno.`; the roman twin prints
-            #   `itipi so bhagavā saṅkhārakhandho aniccalakkhaṇapārami ca
-            #   sampanno.`. Both are entered as their own page prints them.
             {
                 'number': 32,
                 'pali': 'อิติปิ โส ภะคะวา สังขาระขันโธ อะนิจจะลักขะณะปาระมี จะ สัมปันโน.',
@@ -49897,11 +49749,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Such is the Blessed One: the aggregate of formations, perfect in the mark of impermanence and in the perfections.',
             },
-            # ‼ CHECK [IMG_0512.PNG]: ⚠ THE BOOK VARIES ITS OWN SPELLING
-            #   INSIDE ONE ITEM. Item ๓ prints ปาระมี with a LONG ี on its
-            #   first four lines and ปาระมิ with a SHORT ิ on the fifth.
-            #   Checked at magnification. Entered as printed; the roman twin
-            #   uses the short vowel on all five.
             {
                 'number': 33,
                 'pali': 'อิติปิ โส ภะคะวา วิญญาณะขันโธ อะนิจจะลักขะณะปาระมิ จะ สัมปันโน.',
@@ -49951,11 +49798,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Such is the Blessed One: perfect in the knowledge of concentration on the space element.',
             },
-            # ‼ CHECK [IMG_0511.PNG]: THE TWO PRINTINGS DIFFER HERE. This
-            #   sheet romanises to `itipi so bhagavā viññāṇa dhātu samādhiñāṇa
-            #   sampanno.`; the roman twin prints `itipi so bhagavā viññāna
-            #   dhātu samādhiñāṇasampanno.`. Both are entered as their own
-            #   page prints them.
             {
                 'number': 39,
                 'pali': 'อิติปิ โส ภะคะวา วิญญาณะ ธาตุ สะมาธิญาณะ สัมปันโน.',
@@ -49964,10 +49806,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Such is the Blessed One: perfect in the knowledge of concentration on the consciousness element.',
             },
-            # ‼ CHECK [IMG_0512.PNG]: จักกะวาฬะ IS WRITTEN WITH ฬ AGAINST THE
-            #   PHOTOGRAPH, which shows พ — this typeface photographs ฬ as พ,
-            #   and the roman twin reads `cakkavāḷa`, which settles it
-            #   independently of the canon.
             {
                 'number': 40,
                 'pali': 'อิติปิ โส ภะคะวา จักกะวาฬะ ธาตุ สะมาธิญาณะ สัมปันโน.',
@@ -50108,11 +49946,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Such is the Blessed One: perfect in the knowledge of concentration on the element of the base of infinite space.',
             },
-            # ‼ CHECK [IMG_0511.PNG]: THE TWO PRINTINGS DIFFER HERE. This
-            #   sheet romanises to `itipi so bhagavā viññāṇañcāyatana dhātu
-            #   samādhiñāṇa sampanno.`; the roman twin prints `itipi so
-            #   bhagavā viññānañcāyatana dhātu samādhiñāṇasampanno.`. Both are
-            #   entered as their own page prints them.
             {
                 'number': 57,
                 'pali': 'อิติปิ โส ภะคะวา วิญญาณัญจายะตะนะ ธาตุ สะมาธิญาณะ สัมปันโน.',
@@ -50180,8 +50013,8 @@ CHANTS = [
             },
             {
                 'number': 65,
-                'pali': 'อิติปิ โส ภะคะวา สะกิทาคามิผะละ ธาตุ สะมาธิญาณะ สัมปันโน.',
-                'pali_roman': 'itipi so bhagavā sakidāgāmiphala dhātu samādhiñāṇa sampanno.',
+                'pali': 'อิติปิ โส ภะคะวา สะกิทาคามิผะละ ธาตุสะมาธิญาณะ สัมปันโน.',
+                'pali_roman': 'itipi so bhagavā sakidāgāmiphala dhātusamādhiñāṇa sampanno.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'Such is the Blessed One: perfect in the knowledge of concentration on the element of the fruit of once-returning.',
@@ -50202,13 +50035,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Such is the Blessed One: perfect in the knowledge of concentration on the element of the fruit of arahantship.',
             },
-            # ‼ CHECK [IMG_0511.PNG]: THE TWO PRINTINGS DIFFER HERE. This
-            #   sheet romanises to `kusalā dhammā itipi so bhagavā aā
-            #   yāvajīvaṃ buddhaṃ saraṇaṃ gacchāmi. jambūdīpañca issaro kusalā
-            #   dhammā namo b`; the roman twin prints `kusalādhammā itipi so
-            #   bhagavā a-ā yāvajīvaṃ buddhaṃ saraṇaṃ gacchāmi jambhūdīpañca
-            #   issaro kusalādhammā namobud`. Both are entered as their own
-            #   page prints them.
             {
                 'number': 68,
                 'printed_number': 9,
@@ -50218,13 +50044,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Wholesome states. Such is the Blessed One. For as long as life lasts I go to the Buddha for refuge. Lord of the Jambū continent, wholesome states. Homage to the Buddha, homage to the Dhamma, homage to the Saṅgha. I revere the five Buddhas — followed by the heart-syllable formulas.',
             },
-            # ‼ CHECK [IMG_0511.PNG]: THE TWO PRINTINGS DIFFER HERE. This
-            #   sheet romanises to `sososasa aaaani tejasunemabhūcanāvive
-            #   asaṃvisulopusabubha isavāsu susavāi kusalā dhammā citti
-            #   viatthi.`; the roman twin prints `sososasa a-a-a-a-ni tejasu
-            #   nemabhūcanāvive asaṃvisulopusabubha iśvāsu, susvā-i,
-            #   kusalādhammā citti vi-atthi.`. Both are entered as their own
-            #   page prints them.
             {
                 'number': 69,
                 'pali': 'โสโสสะสะ อะอะอะอะนิ เตชะสุเนมะภูจะนาวิเว อะสังวิสุโลปุสะพุภะ อิสะวาสุ สุสะวาอิ กุสะลา ธัมมา จิตติ วิอัตถิ.',
@@ -50233,13 +50052,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Heart-syllable formulas, each letter standing for a whole phrase; then: wholesome states, the mind, and what is present.',
             },
-            # ‼ CHECK [IMG_0511.PNG]: THE TWO PRINTINGS DIFFER HERE. This
-            #   sheet romanises to `itipi so bhagavā arahaṃ aā yāvajīvaṃ
-            #   buddhaṃ saraṇaṃ gacchāmi sā bodhi pañca issaro dhammā kusalā
-            #   dhammā.`; the roman twin prints `itipi so bhagavā arahaṃ a-ā
-            #   yāvajīvaṃ buddhaṃ saraṇaṃ gacchāmi sābodhipañca issaro dhammā.
-            #   kusalā dhammā`. Both are entered as their own page prints
-            #   them.
             {
                 'number': 70,
                 'pali': 'อิติปิ โส ภะคะวา อะระหัง อะอา ยาวะชีวัง พุทธัง สะระณัง คัจฉามิ สา โพธิ ปัญจะ อิสสะโร ธัมมา กุสะลา ธัมมา.',
@@ -50256,9 +50068,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Nandavivaṅka: thus the Fully Enlightened One, the well-gone. For as long as life lasts I go to the Buddha for refuge.',
             },
-            # ‼ CHECK [IMG_0514.PNG]: The Thai prints อุอุ, two SHORT vowels;
-            #   the roman prints `u-ū`, short then long. Entered as printed on
-            #   each side.
             {
                 'number': 72,
                 'page': 244,
@@ -50285,13 +50094,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Lord of the Yāma heaven, wholesome states; Brahmā, sound, the five and seven, the seven perfections, the unsurpassed — yamakakha — for as long as life lasts I go to the Buddha for refuge.',
             },
-            # ‼ CHECK [IMG_0514.PNG]: ⚠ THIS IS THE THAI TWIN of `yod-
-            #   phrakantraipidok` at 312-316. The two printings are compared
-            #   verse by verse and every difference is recorded rather than
-            #   smoothed away. Here the Thai prints ปุกะยะปะ where the roman
-            #   prints `puyapaka` — the same syllables in a different order.
-            #   Checked at magnification. Neither has been changed to match
-            #   the other.
             {
                 'number': 75,
                 'pali': 'ตุสิตา อิสสะโร กุสะลา ธัมมา ปุกะยะปะ ปุริสะทัมมะสาระถิ ยาวะชีวัง พุทธัง สะระณัง คัจฉามิ.',
@@ -50316,10 +50118,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Lord of the Paranimmitavasavattī heaven, wholesome states; the aggregate of formations — suffering, impermanent, not-self — the aggregate of form, buddhapapha — for as long as life lasts I go to the Buddha for refuge.',
             },
-            # ‼ CHECK [IMG_0514.PNG]: The Thai prints สังขารักขันโธ and
-            #   รูปักขันโธ where the roman prints `saṅkhārakhandho` and
-            #   `rūpakhandho`. Both sheets checked at magnification; entered
-            #   as printed.
             {
                 'number': 78,
                 'pali': 'พ๎รัห๎มา อิสสะโร กุสะลา ธัมมา นัตถิปัจจะยา วินะปัญจะ ภะคะวะตา ยาวะนิพพานัง สะระณัง คัจฉามิ.',
@@ -50337,11 +50135,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Homage to the Buddha, homage to the Dhamma, homage to the Saṅgha; the gain of awakening. By this truth may there be well-being — hulū hulū hulū savāhāya.',
             },
-            # ‼ CHECK [IMG_0514.PNG]: The Thai prints มิตติ three times in
-            #   full; the roman prints `mitti mitti mitt`, the third cut
-            #   short. The roman sheet was re-read at magnification to be sure
-            #   the app had not mistyped it — the book really does print
-            #   `mitt`.
             {
                 'number': 80,
                 'pali': 'นะโม พุทธัสสะ นะโม ธัมมัสสะ นะโม สังฆัสสะ วิตติ วิตติ วิตติ มิตติ มิตติ มิตติ จิตติ จิตติ วัตติ วัตติ มะยะสุ สุวัตถิ โหนตุ หุลู หุลู หุลู สะวาหายะ.',
@@ -50358,13 +50151,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "The power of Inda and of great Inda, of Brahmā and great Brahmā, of the wheel-turning king and the great wheel-turner, of devas and great devas, of seers and great seers, of sages and great sages, of good people and great good people, of Buddhas, of Paccekabuddhas, of arahantship, of all attainment and knowledge held, and of all the world's conduct. By this truth may there be well-being.",
             },
-            # ‼ CHECK [IMG_0514.PNG]: ⚠ THE THAI HAS A WORD THE ROMAN DOES
-            #   NOT. This sheet prints สาวัง คุณัง วิชชา วะชะ พะลัง; the roman
-            #   twin prints `sāvaṃ guṇaṃ vaja balaṃ` with no วิชชา at all. The
-            #   Thai also prints วิริยัง where the roman has `viriaṃ`, and
-            #   สิทธิกัมมัง as one word where the roman sets `siddhi kammaṃ`
-            #   as two. Entered as printed on this side; the roman is left as
-            #   printed on its own.
             {
                 'number': 82,
                 'pali': 'สาวัง คุณัง วิชชา วะชะ พะลัง เตชัง วิริยัง สิทธิกัมมัง ธัมมัง สัจจัง นิพพานัง โมกขัง คุยหะกัง ทานัง สีลัง ปัญญานิกขัง ปุญญัง ภาคะยัง ตะปัง ยะสัง สุขัง สิริรูปัง จะตุวีสะติเทสะนัง เอเตนะ สัจเจนะ สุวัตถิ โหนตุ หุลู หุลู หุลู สะวาหายะ.',
@@ -50382,17 +50168,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Homage to the Buddha. Suffering, impermanent, not-self: the aggregates of form, feeling, perception, formations and consciousness. Homage — such is the Blessed One.',
             },
-            # ‼ CHECK [IMG_0514.PNG]: INCOMPLETE LINE. Verse 83 is the last
-            #   thing printed on page 244 and its sentence runs onto 245, so
-            #   it is recorded ending […] and completed by batch-245-245 under
-            #   the same verse number.
             # ‼ COMPLETED FROM p245: this line was cut by the page break and
             #   is now whole. Was: นะโม ธัมมัสสะ ทุกขัง อะนิจจัง อะนัตตา
             #   รูปะขันโธ เวทะนาขันโธ สัญญาขันโธ สังขาระขันโธ วิญญาณะขันโธ
             #   นะโม […]
-            # ‼ CHECK [IMG_0515.PNG]: COMPLETES THE LINE CUT BY THE PAGE TURN.
-            #   Page 244 ended at นะโม and this sheet opens ส์วากขาโต ภะคะวะตา
-            #   ธัมโม. The verse belongs to 244, where it starts.
             {
                 'number': 84,
                 'pali': 'นะโม ธัมมัสสะ ทุกขัง อะนิจจัง อะนัตตา รูปะขันโธ เวทะนาขันโธ สัญญาขันโธ สังขาระขันโธ วิญญาณะขันโธ นะโม ส๎วากขาโต ภะคะวะตา ธัมโม.',
@@ -50410,13 +50189,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "Homage to the Saṅgha. Suffering, impermanent, not-self: the aggregates of form, feeling, perception, formations and consciousness. Homage — of good practice is the Blessed One's community of disciples. The protective recitation.",
             },
-            # ‼ CHECK [IMG_0515.PNG]: ⚠ THIS IS THE THAI TWIN of `yod-
-            #   phrakantraipidok` at 312-316. The two printings are compared
-            #   verse by verse and every difference is recorded rather than
-            #   smoothed away. This is the line that identified the twin:
-            #   มะอะอุ here is the roman `ma-a-u` on page 316, and อุอะมะ is
-            #   `u-a-ma`. The heart-syllable material the roman pass recorded
-            #   as uncheckable now has a second witness.
             {
                 'number': 86,
                 'pali': 'นะโม พุทธายะ มะอะอุ ทุกขัง อะนิจจัง อะนัตตา ยาวะ ตัสสะ หาโย โมนะ อุอะมะ ทุกขัง อะนิจจัง อะนัตตา อุอะมะอะ วันทา นะโม พุทธายะ นะอะ กะติ นิสะระณะ อาระปะขุทธัง มะอะอุ ทุกขัง อะนิจจัง อะนัตตา.',
@@ -50798,21 +50570,16 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0509.PNG]: ⚠ THE HEADING IS SPELT DIFFERENTLY FROM THE
-        #   FIRST PRINTING. This page prints อุททิสะนาธิฏฐานะคาถา with ONE ส;
-        #   page 62 prints อุททิสสะนาธิฏฐานะคาถา with two. Checked at
-        #   magnification, and the invitation on this page uses the one-ส form
-        #   too. Entered as printed; neither has been changed to match the
-        #   other.
-        # ‼ CHECK [IMG_0509.PNG]: THE VERSE SEGMENTATION DIFFERS FROM PAGE 62
-        #   BY DESIGN. There the Pali is set two half-lines to a line, so the
-        #   chant has 16 verses; here each half-line has its own row so that
-        #   its Thai translation can sit beside it, giving 34. Same words,
-        #   different setting, and each follows its own page.
+        # Reviewed 2026-12-05 [IMG_0509-IMG_0510]: pages 239-240 checked. Fixed: the
+        #   heading and invitation print อุททิสสะนาธิฏฐานะคาถา with TWO ส (clear at
+        #   magnification), not one as the earlier note said; title, invitation and
+        #   roman now follow the page, and so match page 62. The contents' อุทิสสะ-
+        #   (one ท) stays as the contents print it. Fixed: the invitation's printed
+        #   brackets restored. The rest, including the wrapped Thai rows, is as printed.
         'id': 'uddissanadhitthana-gatha-plae',
-        'title_thai': 'อุททิสะนาธิฏฐานะคาถา',
+        'title_thai': 'อุททิสสะนาธิฏฐานะคาถา',
         'title_pali': '',
-        'title_roman': 'Uddisanādhiṭṭhānagāthā',
+        'title_roman': 'Uddissanādhiṭṭhānagāthā',
         'title_english': 'The Verses of Dedication and Resolve',
         # Left empty on purpose: the book prints no attribution for this
         # chant and none has been supplied from memory.
@@ -50844,8 +50611,8 @@ CHANTS = [
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
-            'pali': 'หันทะ มะยัง อุททิสะนาธิฏฐานะคาถาโย ภะณามะ เส.',
-            'pali_roman': 'Handa mayaṃ uddisanādhiṭṭhānagāthāyo bhaṇāma se.',
+            'pali': '(หันทะ มะยัง อุททิสสะนาธิฏฐานะคาถาโย ภะณามะ เส.)',
+            'pali_roman': '(Handa mayaṃ uddissanādhiṭṭhānagāthāyo bhaṇāma se.)',
             'thai': '',
             'paiboon': '',
             'english': 'Now let us recite the verses of dedication and resolve.',
@@ -50932,11 +50699,6 @@ CHANTS = [
                 'paiboon': 'pûu bpen glaaŋ pûu jɔɔŋ plǎan',
                 'english': 'to the indifferent and to those who bear enmity —',
             },
-            # ‼ CHECK [IMG_0509.PNG]: THE THAI COLUMN HAS MORE LINES THAN THE
-            #   PALI in three places — rows 11, 24 and 26 — because the verse
-            #   translation wraps. Baselines were measured off the sheet to be
-            #   sure the extra line belongs to the row above it and is not a
-            #   unit of its own.
             {
                 'number': 11,
                 'pali': 'สัพเพ สัตตา สุขี โหนตุ',
@@ -51082,12 +50844,6 @@ CHANTS = [
                 'paiboon': 'prá-tam tîi-pʉ̂ŋ ù-dom',
                 'english': 'the Dhamma, the supreme refuge;',
             },
-            # ‼ CHECK [IMG_0510.PNG]: A THAI WORD IS SPLIT ACROSS TWO ROWS
-            #   WITH A HYPHEN. Row 29's translation ends พระปัจเจกพุทธสม- and
-            #   row 30 opens ทบพระสงฆ์, making สมทบ. The two halves belong to
-            #   DIFFERENT rows, each paired with its own Pali line, so they
-            #   CANNOT be rejoined the way page 252's ปัณณะ-ระสี was. The
-            #   hyphen is kept where the book prints it.
             {
                 'number': 29,
                 'pali': 'นาโถ ปัจเจกะพุทโธ จะ',
@@ -51541,11 +51297,11 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0507.PNG]: THIS CHANT IS NOT ANYWHERE ELSE IN THE APP.
-        #   It has no first printing to be read against, so unlike its
-        #   neighbour it has only one witness.
+        # Reviewed 2026-12-05 [IMG_0507]: page 237 checked; as printed, including the
+        #   closing ฯ. Fixed: the title used ์ where the book's cluster mark is the
+        #   yamakkan (as on page 217); now อุณ๎หิสสะวิชะยะคาถา, in the contents too.
         'id': 'unhissavijaya-gatha',
-        'title_thai': 'อุณ์หิสสะวิชะยะคาถา',
+        'title_thai': 'อุณ๎หิสสะวิชะยะคาถา',
         'title_pali': '',
         'title_roman': 'Uṇhissavijayagāthā',
         'title_english': 'The Uṇhissavijaya Verses',
@@ -51659,10 +51415,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Writing it, reflecting on it, honouring it, bearing it in mind, reciting it with reverence,',
             },
-            # ‼ CHECK [IMG_0507.PNG]: THE CHANT CLOSES WITH THE MARK ฯ, which
-            #   is kept in the printed Pali line and dropped from pali_roman —
-            #   it is a Thai mark with no roman form, and that field must hold
-            #   Latin only.
             {
                 'number': 10,
                 'pali': 'ปะเรสัง เทสะนัง สุต๎วา ตัสสะ อายุ ปะวัฑฒะติ ฯ',
@@ -51674,17 +51426,10 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0507.PNG]: ⚠ A THIRD DOUBLED CHANT. The Jinapañjara is
-        #   printed here at 237-238 in Thai script and at 310-311 in roman,
-        #   where the app already holds it as `gathajinabanjara`. That makes
-        #   three: Mahāsamaya, ยอดพระกัณฑ์ไตรปิฎก, and this. The roman copy's
-        #   34 verses map onto these stanzas exactly, so the two printings
-        #   check each other.
-        # ‼ CHECK [IMG_0508.PNG]: THE THAI PRINTING SETS NO FULL STOP at the
-        #   end of a stanza where the roman copy does — 12 lines differ in
-        #   that alone (verses 7, 9, 11, 13, 17, 22, 24, 26, 28, 30, 32, 37).
-        #   Recorded here once rather than as a check apiece, and neither side
-        #   has been repunctuated.
+        # Reviewed 2026-12-05 [IMG_0507-IMG_0508]: pages 237-238 checked; as printed,
+        #   including the two solid opening lines, the (แล้วจึงเจริญภาวนา) rubric, the
+        #   missing stanza full stops and the closing ฯ. Its differences from the
+        #   roman copy on pages 310-311 are the book's own.
         'id': 'gathajinabanjara-thai',
         'title_thai': 'พระคาถาชินบัญชร',
         'title_pali': '',
@@ -51727,12 +51472,6 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0507.PNG]: ⚠ THE THAI PRINTING HAS TWO OPENING
-            #   LINES THE ROMAN DOES NOT. ปุตตะกาโมละเภปุตตัง and
-            #   อัตถิกาเยกายะญายะ are printed above the rubric here; the roman
-            #   copy at 310 begins straight at ชะยาสะนาคะตา. They are also set
-            #   as SOLID strings with no word spaces, unlike every other line
-            #   in the chant, and are entered that way.
             {
                 'number': 1,
                 'page': 237,
@@ -51750,11 +51489,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "Having heard this in the body by the body's own way, one becomes dear to the devas.",
             },
-            # ‼ CHECK [IMG_0507.PNG]: THE RUBRIC (แล้วจึงเจริญภาวนา) IS
-            #   ENTERED AS A VERSE. It is printed centred between the two
-            #   opening lines and stanza 1, INSIDE the chant, and a page block
-            #   cannot anchor inside a chant — the same reason ต้นเจ็ดตำนาน is
-            #   a verse on page 259. Its brackets are kept as printed.
             {
                 'number': 3,
                 'pali': '',
@@ -51763,10 +51497,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': '(then develop the meditation)',
             },
-            # ‼ CHECK [IMG_0507.PNG]: THE TWO PRINTINGS DIFFER. This sheet
-            #   romanises to `jayāsanāgatā buddhā jetvā māraṃ savāhanaṃ`; the
-            #   roman copy prints `jayāsanāgatā buddhā jetavā māraṃ
-            #   savāhanaṃ`. Each is entered as its own page sets it.
             {
                 'number': 4,
                 'printed_number': 1,
@@ -51776,10 +51506,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The Buddhas, having come to the seat of victory, having conquered Māra with his mount,',
             },
-            # ‼ CHECK [IMG_0507.PNG]: THE TWO PRINTINGS DIFFER. This sheet
-            #   romanises to `catusaccāsabhaṃ rasaṃ ye piviṃsu narāsabhā`; the
-            #   roman copy prints `catusaccāsabhaṃ rasaṃ ye pivimsu
-            #   narāsabhā.`. Each is entered as its own page sets it.
             {
                 'number': 5,
                 'pali': 'จะตุสัจจาสะภัง ระสัง เย ปิวิงสุ นะราสะภา',
@@ -51805,10 +51531,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'all those lords of sages are established upon my head.',
             },
-            # ‼ CHECK [IMG_0507.PNG]: THE TWO PRINTINGS DIFFER. This sheet
-            #   romanises to `sīse patiṭṭhito mayhaṃ buddho dhammo dvilocane`;
-            #   the roman copy prints `sīse patiṭṭhito mayhaṃ buddho dhammo
-            #   davilocane`. Each is entered as its own page sets it.
             {
                 'number': 8,
                 'printed_number': 3,
@@ -51861,10 +51583,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'and Kassapa and Mahānāma are both in my left ear.',
             },
-            # ‼ CHECK [IMG_0507.PNG]: THE TWO PRINTINGS DIFFER. This sheet
-            #   romanises to `kesato piṭṭhibhāgasmiṃ suriyova pabhaṅkaro`; the
-            #   roman copy prints `kesanto piṭṭhibhāgasmiṃ suriyo va
-            #   pabhaṅkaro`. Each is entered as its own page sets it.
             {
                 'number': 14,
                 'printed_number': 6,
@@ -51874,10 +51592,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'At the end of my hair behind, like the radiant sun,',
             },
-            # ‼ CHECK [IMG_0507.PNG]: THE TWO PRINTINGS DIFFER. This sheet
-            #   romanises to `nisinno sirisampanno sobhīto munipuṅgavo`; the
-            #   roman copy prints `nisinno sirisampanno sobhito munipuṅgavo.`.
-            #   Each is entered as its own page sets it.
             {
                 'number': 15,
                 'pali': 'นิสินโน สิริสัมปันโน โสภีโต มุนิปุงคะโว',
@@ -51979,10 +51693,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'are a canopy in the sky; the rest stand as a rampart.',
             },
-            # ‼ CHECK [IMG_0507.PNG]: THE TWO PRINTINGS DIFFER. This sheet
-            #   romanises to `jināṇā varasaṃyuttā sattappākāralaṅkatā`; the
-            #   roman copy prints `jinanānā varasaṃyuttā sattapākāralaṅkatā`.
-            #   Each is entered as its own page sets it.
             {
                 'number': 27,
                 'printed_number': 12,
@@ -52043,10 +51753,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Thus well guarded, well protected,',
             },
-            # ‼ CHECK [IMG_0507.PNG]: THE TWO PRINTINGS DIFFER. This sheet
-            #   romanises to `jinānubhāvena jitūpaddavo`; the roman copy
-            #   prints `jinānubhāvena jitupaddavo`. Each is entered as its own
-            #   page sets it.
             {
                 'number': 34,
                 'pali': 'ชินานุภาเวนะ ชิตูปัททะโว',
@@ -52055,10 +51761,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'by the power of the Victor troubles are conquered,',
             },
-            # ‼ CHECK [IMG_0507.PNG]: THE TWO PRINTINGS DIFFER. This sheet
-            #   romanises to `dhammānubhāvena jitārisaṅgo`; the roman copy
-            #   prints `dhammānubhāvena jitārisaṅgho`. Each is entered as its
-            #   own page sets it.
             {
                 'number': 35,
                 'pali': 'ธัมมานุภาเวนะ ชิตาริสังโค',
@@ -52953,17 +52655,10 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0504.PNG]: ⚠ THE TRANSLATED PRINTING SPLITS UNITS THE
-        #   FIRST PRINTING RUNS TOGETHER. Page 60 sets 20 units; this copy
-        #   sets 25, because each needs its own line to carry a Thai
-        #   translation beneath it. Page 60's 'โส เนวะ ท์วายะ นะ มะทายะ นะ
-        #   มัณฑะนายะ นะ วิภูสะนายะ' is four units here, and its 'ยาวะเทวะ
-        #   อิมัสสะ กายัสสะ ฐิติยา ยาปะนายะ' is two. Same words, different
-        #   setting; each follows its own page.
-        # ‼ CHECK [IMG_0504.PNG]: THE FOUR BRACKETED SUB-HEADINGS ARE ENTERED
-        #   AS VERSES. They sit INSIDE the chant, and a page block cannot
-        #   anchor inside a chant — the same reason ต้นเจ็ดตำนาน is a verse on
-        #   page 259. Their brackets are kept as printed.
+        # Reviewed 2026-12-05 [IMG_0504-IMG_0506]: pages 234-236 checked; as printed,
+        #   including the four bracketed sub-headings (kept as verses), the solid
+        #   and spaced ปะสัมผัสสานัง(ปะฏิฆาตายะ) and the full stop/comma pairing.
+        #   Fixed: the invitation's printed brackets restored.
         'id': 'atita-paccavekkhana-patha-plae',
         'title_thai': 'อะตีตะปัจจะเวกขะณะปาโฐ',
         'title_pali': '',
@@ -52999,8 +52694,8 @@ CHANTS = [
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
-            'pali': 'หันทะ มะยัง อะตีตะปัจจะเวกขะณะปาฐัง ภะณามะ เส.',
-            'pali_roman': 'Handa mayaṃ atītapaccavekkhaṇapāṭhaṃ bhaṇāma se.',
+            'pali': '(หันทะ มะยัง อะตีตะปัจจะเวกขะณะปาฐัง ภะณามะ เส.)',
+            'pali_roman': '(Handa mayaṃ atītapaccavekkhaṇapāṭhaṃ bhaṇāma se.)',
             'thai': '',
             'paiboon': '',
             'english': 'Now let us recite the passage of reflection after the fact.',
@@ -53039,10 +52734,6 @@ CHANTS = [
                 'paiboon': 'pʉ̂a bam-bàt kwaam-rɔ́ɔn,',
                 'english': 'for warding off heat,',
             },
-            # ‼ CHECK [IMG_0504.PNG]: THE ROBE REFLECTION RUNS
-            #   ปะสัมผัสสานังปะฏิฆาตายะ TOGETHER WITH NO SPACE where the
-            #   lodging reflection on 235 sets ปะสัมผัสสานัง ปะฏิฆาตายะ with
-            #   one, and page 60 spaces both. Entered as each line prints it.
             {
                 'number': 5,
                 'pali': 'ฑังสะมะกะสะวาตาตะปะสิริงสะปะสัมผัสสานังปะฏิฆาตายะ,',
@@ -53051,10 +52742,6 @@ CHANTS = [
                 'paiboon': 'pʉ̂a bam-bàt sǎm-pàt an gə̀ət jàak lʉ̀ap yuŋ lom dɛ̀ɛt lɛ́ sàt lʉ́ay-klaan táŋ-lǎai,',
                 'english': 'for warding off the touch of gadflies, mosquitoes, wind, sun and creeping things,',
             },
-            # ‼ CHECK [IMG_0504.PNG]: THE PALI ENDS WITH A FULL STOP AND ITS
-            #   THAI WITH A COMMA — หิริโกปีนะปะฏิจฉาทะนัตถัง. against
-            #   ความละอาย, — although this is the last unit of the robe
-            #   reflection. Entered as printed on both lines.
             {
                 'number': 6,
                 'pali': 'ยาวะเทวะ หิริโกปีนะปะฏิจฉาทะนัตถัง.',
@@ -53252,21 +52939,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0506.PNG]: ⚠ THE HEADING AND THE INVITATION NAME THE
-        #   CHANT DIFFERENTLY. The heading is นมัสการพระอรหันต์ 8 ทิศ, homage
-        #   to the arahants of the eight directions; the invitation beneath
-        #   calls for พุทธะมังคะละคาถาโย, and page 55 titles the same chant
-        #   พุทธะมังคะละคาถา. Both are kept as printed and the title follows
-        #   the heading on THIS page.
-        # ‼ CHECK [IMG_0506.PNG]: PAGE 55 CLOSES ITS LINES WITH A COMMA OR
-        #   FULL STOP AND PAGE 236 DOES NOT — 10 of the twelve differ in that
-        #   alone (verses 1, 3, 4, 6, 7, 8, 9, 10, 11, 12). Recorded once
-        #   rather than as a check apiece; neither side has been repunctuated.
-        # ‼ CHECK [IMG_0506.PNG]: ⚠ TWO REAL LETTER DIFFERENCES, both checked
-        #   at magnification on page 236 and both holding: v2 prints
-        #   `อาคะเนยเย` here against `อาคะเณยเย` on page 55; v5 prints
-        #   `อิสาเณปิ` here against `อีสาเนปิ` on page 55. Each is entered as
-        #   its own page sets it.
+        # Reviewed 2026-12-05 [IMG_0506]: page 236 checked; as printed, including
+        #   the heading/invitation names, the unpunctuated lines, อาคะเนยเย and
+        #   อิสาเณปิ. Fixed: the invitation's printed brackets restored.
         'id': 'buddhamangala-gatha-plae',
         'title_thai': 'นมัสการพระอรหันต์ 8 ทิศ',
         'title_pali': '',
@@ -53302,8 +52977,8 @@ CHANTS = [
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
-            'pali': 'หันทะ มะยัง สะระภัญเญนะ พุทธะมังคะละคาถาโย ภะณามะ เส.',
-            'pali_roman': 'Handa mayaṃ sarabhaññena buddhamaṅgalagāthāyo bhaṇāma se.',
+            'pali': '(หันทะ มะยัง สะระภัญเญนะ พุทธะมังคะละคาถาโย ภะณามะ เส.)',
+            'pali_roman': '(Handa mayaṃ sarabhaññena buddhamaṅgalagāthāyo bhaṇāma se.)',
             'thai': '',
             'paiboon': '',
             'english': "Now let us recite, in the chanting tone, the verses of the Buddha's blessing.",
@@ -53536,17 +53211,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0503.PNG]: THE PAGE CLOSES WITH (จบคำทำวัตรเย็น) — 'end
-        #   of the words of the evening service' — centred under the last
-        #   line. It is carried as the page's service_closing, which is what
-        #   that field is for, and it marks the end of the whole translated
-        #   evening service, not of this chant alone.
-        # ‼ CHECK [IMG_0502.PNG]: PAGE 54 AND THIS COPY PUNCTUATE DIFFERENTLY
-        #   — 11 line(s) differ in a comma or full stop alone (verses 1, 2, 3,
-        #   4, 5, 6, 8, 9, 11, 12, 18). Page 54 closes each couplet with a
-        #   stop; this copy commas its way through and stops only at the end
-        #   of a reflection. Recorded once; neither side has been
-        #   repunctuated.
+        # Reviewed 2026-12-05 [IMG_0502-IMG_0503]: pages 232-233 checked; as printed,
+        #   including the bracketed alternatives, the rubric and the closing
+        #   (จบคำทำวัตรเย็น). Fixed: the invitation's printed brackets restored.
         'id': 'sanghabhigiti-plae',
         'title_thai': 'สังฆาภิคีติ',
         'title_pali': '',
@@ -53582,8 +53249,8 @@ CHANTS = [
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
-            'pali': 'หันทะ มะยัง สังฆาภิคีติง กะโรมะ เส.',
-            'pali_roman': 'Handa mayaṃ saṅghābhigītiṃ karoma se.',
+            'pali': '(หันทะ มะยัง สังฆาภิคีติง กะโรมะ เส.)',
+            'pali_roman': '(Handa mayaṃ saṅghābhigītiṃ karoma se.)',
             'thai': '',
             'paiboon': '',
             'english': 'Now let us make the chant in praise of the Sangha.',
@@ -53638,20 +53305,6 @@ CHANTS = [
                 'paiboon': 'kâa-pá-jâo wâi prá-sǒŋ mùu nán an bpen tîi-dtâŋ hɛ̀ŋ kwaam rá-lʉ́k oŋ tîi sǎam dûay sǐan-glâo,',
                 'english': 'the third of the objects of recollection — it I revere with my head.',
             },
-            # ‼ CHECK [IMG_0502.PNG]: ⚠ THREE BRACKETED ALTERNATIVES ARE
-            #   PRINTED INSIDE THE PALI and page 54 has none of them: ทาโส
-            #   (ทาสี) at verse 7, วันทันโตหัง (ตีหัง) at 10, and วันทะมาเนนะ
-            #   (มานายะ) at 13. They are the forms a woman says. Kept in the
-            #   Pali line where the book sets them, brackets and all, and
-            #   romanised with the brackets left standing.
-            # ‼ CHECK [IMG_0502.PNG]: ⚠ A REAL DIFFERENCE FROM THE FIRST
-            #   PRINTING. This page sets `สังฆัสสาหัส์มิ ทาโส (ทาสี) วะ สังโฆ
-            #   เม สามิกิสสะโร,`; page 54 sets `สังฆัสสาหัสมิ ทาโส วะ สังโฆ เม
-            #   สามิกิสสะโร`. Each is entered as its own page prints it. Two
-            #   things differ on this line, not one: the bracketed feminine,
-            #   and สังฆัสสาหัส์มิ HERE WITH THE ์ OVER ส where page 54 prints
-            #   สังฆัสสาหัสมิ without it. Checked at magnification on page
-            #   232; the mark is plainly there.
             {
                 'number': 7,
                 'pali': 'สังฆัสสาหัส๎มิ ทาโส (ทาสี) วะ สังโฆ เม สามิกิสสะโร,',
@@ -53676,11 +53329,6 @@ CHANTS = [
                 'paiboon': 'kâa-pá-jâo mɔ̂ɔp gaai tà-wǎai chii-wít níi dɛ̀ɛ prá-sǒŋ,',
                 'english': 'To the Sangha I surrender this body and this life,',
             },
-            # ‼ CHECK [IMG_0502.PNG]: ⚠ A REAL DIFFERENCE FROM THE FIRST
-            #   PRINTING. This page sets `วันทันโตหัง (ตีหัง) จะริสสามิ
-            #   สังฆัสโสปะฏิปันนะตัง,`; page 54 sets `วันทันโตหัง จะริสสามิ
-            #   สังฆัสโสปะฏิปันนะตัง.`. Each is entered as its own page prints
-            #   it.
             {
                 'number': 10,
                 'pali': 'วันทันโตหัง (ตีหัง) จะริสสามิ สังฆัสโสปะฏิปันนะตัง,',
@@ -53706,11 +53354,6 @@ CHANTS = [
                 'paiboon': 'dûay gaan glàao kam sàt níi kâa-pá-jâo pʉŋ jà-rəən nai prá-sàat-sà-nǎa kɔ̌ɔŋ prá-sàat-sà-daa,',
                 'english': "By the speaking of this truth, may I grow in the Teacher's dispensation.",
             },
-            # ‼ CHECK [IMG_0502.PNG]: ⚠ A REAL DIFFERENCE FROM THE FIRST
-            #   PRINTING. This page sets `สังฆัง เม วันทะมาเนนะ (มานายะ) ยัง
-            #   ปุญญัง ปะสุตัง อิธะ,`; page 54 sets `สังฆัง เม วันทะมาเนนะ ยัง
-            #   ปุญญัง ปะสุตัง อิธะ`. Each is entered as its own page prints
-            #   it.
             {
                 'number': 13,
                 'pali': 'สังฆัง เม วันทะมาเนนะ (มานายะ) ยัง ปุญญัง ปะสุตัง อิธะ,',
@@ -53727,11 +53370,6 @@ CHANTS = [
                 'paiboon': 'an-dtà-raai táŋ-bpuaŋ yàa dâai mii gɛ̀ɛ kâa-pá-jâo dûay dèet hɛ̀ŋ bun nán.',
                 'english': 'by the power of it, may all obstacles for me come to nothing.',
             },
-            # ‼ CHECK [IMG_0503.PNG]: THE RUBRIC (กราบพร้อมกับหมอบลงว่า) IS
-            #   ENTERED AS A VERSE. It sits INSIDE the chant, between the
-            #   truth-verse and the asking of pardon, and a page block cannot
-            #   anchor inside a chant. It is why this copy has 19 units where
-            #   page 54 has 18: the first printing does not carry it.
             {
                 'number': 15,
                 'pali': '',
@@ -54048,20 +53686,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0501.PNG]: ⚠ THREE FORMS OF THIS CHANT'S NAME ON ONE
-        #   PAGE AND IN THE CONTENTS. The heading reads สังฆานุสสติ, the
-        #   invitation beneath it reads สังฆานุสสะตินะยัง, and the สารบัญ
-        #   prints สังฆานุสสะติ. Checked at magnification. The title follows
-        #   THIS PAGE'S HEADING, as it does on 236; none has been made to
-        #   match another. This is the second title in the translated section
-        #   to be spelt three ways, after the dedication chant on 239.
-        # ‼ CHECK [IMG_0501.PNG]: ⚠ THE FIRST PRINTING IS UNDER A DIFFERENT
-        #   NAME. Page 54 gives this same text as พระสังฆคุณ, `phra-
-        #   sangkhakhun`, in 8 units where this copy has 12 — page 54 runs
-        #   ยะทิทัง together with จัตตาริ, and runs อาหุเนยโย ปาหุเนยโย
-        #   ทักขิเณยโย อัญชะลีกะระณีโย as one line. The translated copy splits
-        #   them so each can carry its own Thai, which is the same reason the
-        #   reflection passage is 25 units on 234-236 against 20 on page 60.
+        # Reviewed 2026-12-05 [IMG_0501]: page 231 checked; as printed, including the
+        #   heading without ะ, the :- mark and the closing full stop. Fixed: the
+        #   invitation's printed brackets restored.
         'id': 'sanghanussati-plae',
         'title_thai': 'สังฆานุสสติ',
         'title_pali': '',
@@ -54097,8 +53724,8 @@ CHANTS = [
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
-            'pali': 'หันทะ มะยัง สังฆานุสสะตินะยัง กะโรมะ เส.',
-            'pali_roman': 'Handa mayaṃ saṅghānussatinayaṃ karoma se.',
+            'pali': '(หันทะ มะยัง สังฆานุสสะตินะยัง กะโรมะ เส.)',
+            'pali_roman': '(Handa mayaṃ saṅghānussatinayaṃ karoma se.)',
             'thai': '',
             'paiboon': '',
             'english': 'Now let us make the recollection of the Sangha.',
@@ -54137,10 +53764,6 @@ CHANTS = [
                 'paiboon': 'sǒŋ sǎa-wók kɔ̌ɔŋ prá-pûu-mii-prá-pâak-jâo mùu dai, bpà-dtì-bàt sǒm-kuan lɛ́ɛo,',
                 'english': "the Sangha of the Blessed One's disciples has practised fittingly,",
             },
-            # ‼ CHECK [IMG_0501.PNG]: THE THAI ENDS WITH THE MARK :- —
-            #   'ได้แก่บุคคลเหล่านี้ คือ :-' — introducing the list that
-            #   follows. The same mark, written .-, closes the introductions
-            #   on pages 256 and 259. Kept as printed.
             {
                 'number': 5,
                 'pali': 'ยะทิทัง,',
@@ -54197,11 +53820,6 @@ CHANTS = [
                 'paiboon': 'bpen pûu tîi bùk-kon tûa-bpai kuan tam an-chá-lii,',
                 'english': 'worthy of reverent salutation by anyone,',
             },
-            # ‼ CHECK [IMG_0501.PNG]: THE LAST LINE ENDS โลกัสสาติ. WITH THE
-            #   -ติ CLOSING, as page 54 does; สังฆาภิถุติ at 197 ends its
-            #   corresponding line โลกัสสะ, and carries on for two more units.
-            #   The two chants are different lengths and neither has been made
-            #   to match the other.
             {
                 'number': 12,
                 'pali': 'อะนุตตะรัง ปุญญักเขตตัง โลกัสสาติ.',
@@ -54213,10 +53831,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0499.PNG]: PAGE 53 AND THIS COPY PUNCTUATE DIFFERENTLY
-        #   — 11 line(s) differ in a comma or full stop alone (verses 1, 2, 3,
-        #   4, 5, 6, 8, 9, 11, 12, 19). Recorded once; neither side has been
-        #   repunctuated.
+        # Reviewed 2026-12-05 [IMG_0499-IMG_0500]: pages 229-230 checked; as printed,
+        #   including the bracketed alternatives, the unpunctuated verse-17 Thai and
+        #   the closing comma. Fixed: the invitation's printed brackets restored.
         'id': 'dhammabhigiti-plae',
         'title_thai': 'ธัมมาภิคีติ',
         'title_pali': '',
@@ -54252,8 +53869,8 @@ CHANTS = [
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
-            'pali': 'หันทะ มะยัง ธัมมาภิคีติง กะโรมะ เส.',
-            'pali_roman': 'Handa mayaṃ dhammābhigītiṃ karoma se.',
+            'pali': '(หันทะ มะยัง ธัมมาภิคีติง กะโรมะ เส.)',
+            'pali_roman': '(Handa mayaṃ dhammābhigītiṃ karoma se.)',
             'thai': '',
             'paiboon': '',
             'english': 'Now let us make the chant in praise of the Dhamma.',
@@ -54308,16 +53925,6 @@ CHANTS = [
                 'paiboon': 'kâa-pá-jâo wâi prá-tam nán an bpen tîi-dtâŋ hɛ̀ŋ kwaam rá-lʉ́k oŋ tîi sɔ̌ɔŋ dûay sǐan-glâo,',
                 'english': 'the second of the objects of recollection — it I revere with my head.',
             },
-            # ‼ CHECK [IMG_0499.PNG]: ⚠ THREE BRACKETED ALTERNATIVES INSIDE
-            #   THE PALI that page 53 does not print: ทาโส (ทาสี) at 7,
-            #   วันทันโตหัง (ตีหัง) at 10, and วันทะมาเนนะ (มานายะ) at 13 —
-            #   the forms a woman says. The same three, in the same three
-            #   places, as สังฆาภิคีติ on 232-233. Kept where the book sets
-            #   them.
-            # ‼ CHECK [IMG_0499.PNG]: ⚠ A REAL DIFFERENCE FROM THE FIRST
-            #   PRINTING. This page sets `ธัมมัสสาหัส์มิ ทาโส (ทาสี) วะ ธัมโม
-            #   เม สามิกิสสะโร,`; page 53 sets `ธัมมัสสาหัส์มิ ทาโส วะ ธัมโม
-            #   เม สามิกิสสะโร`. Each is entered as its own page prints it.
             {
                 'number': 7,
                 'pali': 'ธัมมัสสาหัส๎มิ ทาโส (ทาสี) วะ ธัมโม เม สามิกิสสะโร,',
@@ -54342,11 +53949,6 @@ CHANTS = [
                 'paiboon': 'kâa-pá-jâo mɔ̂ɔp gaai tà-wǎai chii-wít níi dɛ̀ɛ prá-tam,',
                 'english': 'To the Dhamma I surrender this body and this life,',
             },
-            # ‼ CHECK [IMG_0499.PNG]: ⚠ A REAL DIFFERENCE FROM THE FIRST
-            #   PRINTING. This page sets `วันทันโตหัง (ตีหัง) จะริสสามิ
-            #   ธัมมัสเสวะ สุธัมมะตัง,`; page 53 sets `วันทันโตหัง จะริสสามิ
-            #   ธัมมัสเสวะ สุธัมมะตัง`. Each is entered as its own page prints
-            #   it.
             {
                 'number': 10,
                 'pali': 'วันทันโตหัง (ตีหัง) จะริสสามิ ธัมมัสเสวะ สุธัมมะตัง,',
@@ -54372,11 +53974,6 @@ CHANTS = [
                 'paiboon': 'dûay gaan glàao kam sàt níi kâa-pá-jâo pʉŋ jà-rəən nai prá-sàat-sà-nǎa kɔ̌ɔŋ prá-sàat-sà-daa,',
                 'english': "By the speaking of this truth, may I grow in the Teacher's dispensation.",
             },
-            # ‼ CHECK [IMG_0499.PNG]: ⚠ A REAL DIFFERENCE FROM THE FIRST
-            #   PRINTING. This page sets `ธัมมัง เม วันทะมาเนนะ (มานายะ) ยัง
-            #   ปุญญัง ปะสุตัง อิธะ,`; page 53 sets `ธัมมัง เม วันทะมาเนนะ ยัง
-            #   ปุญญัง ปะสุตัง อิธะ`. Each is entered as its own page prints
-            #   it.
             {
                 'number': 13,
                 'pali': 'ธัมมัง เม วันทะมาเนนะ (มานายะ) ยัง ปุญญัง ปะสุตัง อิธะ,',
@@ -54393,10 +53990,6 @@ CHANTS = [
                 'paiboon': 'an-dtà-raai táŋ-bpuaŋ yàa dâai mii gɛ̀ɛ kâa-pá-jâo dûay dèet hɛ̀ŋ bun nán.',
                 'english': 'by the power of it, may all obstacles for me come to nothing.',
             },
-            # ‼ CHECK [IMG_0500.PNG]: THE RUBRIC (กราบพร้อมกับหมอบลงว่า) IS
-            #   ENTERED AS A VERSE, as in สังฆาภิคีติ on 232-233. It sits
-            #   inside the chant and a page block cannot anchor there. It is
-            #   why this copy has 19 units where page 53 has 18.
             {
                 'number': 15,
                 'pali': '',
@@ -54413,10 +54006,6 @@ CHANTS = [
                 'paiboon': 'dûay gaai gɔ̂ dii dûay waa-jaa gɔ̂ dii dûay jai gɔ̂ dii,',
                 'english': 'By body, by speech, or by mind,',
             },
-            # ‼ CHECK [IMG_0500.PNG]: THE THAI OF VERSE 17 ENDS WITH NO MARK
-            #   AT ALL — 'ในพระธรรม' — where every other Thai line in the
-            #   chant ends in a comma or a full stop. The parallel line on 233
-            #   ends 'ในพระสงฆ์,' with a comma. Entered as printed.
             {
                 'number': 17,
                 'pali': 'ธัมเม กุกัมมัง ปะกะตัง มะยา ยัง,',
@@ -54433,13 +54022,6 @@ CHANTS = [
                 'paiboon': 'kɔ̌ɔ prá-tam joŋ ŋót sʉ̂ŋ tôot lûaŋ-gəən an nán,',
                 'english': 'may the Dhamma accept that transgression,',
             },
-            # ‼ CHECK [IMG_0500.PNG]: ⚠ THE CHANT'S LAST LINE ENDS ON A COMMA
-            #   — กาลันตะเร สังวะริตุง วะ ธัมเม, — where page 53 ends it วะ
-            #   ธัมเม. with a full stop and สังฆาภิคีติ on 233 ends its
-            #   parallel line วะ สังเฆ. with one too. Checked at
-            #   magnification. Entered as printed; Josh ruled on 2026-08-28
-            #   that the comma endings in this stretch do not matter and stay
-            #   as the page sets them.
             {
                 'number': 19,
                 'pali': 'กาลันตะเร สังวะริตุง วะ ธัมเม,',
@@ -54823,20 +54405,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0496.PNG]: ⚠ THE HEADING DROPS A ะ THAT THE สารบัญ
-        #   PRINTS, and it does so for ALL THREE of the -anussati chants: the
-        #   pages head them พุทธานุสสติ, ธัมมานุสสติ and สังฆานุสสติ while the
-        #   contents lists พุทธานุสสะติ, ธัมมานุสสะติ and สังฆานุสสะติ, and
-        #   each chant's own invitation uses the contents' form. Three chants
-        #   doing the same thing makes it the section's habit, not a slip. The
-        #   title follows THIS PAGE'S HEADING in every case and nothing has
-        #   been normalised.
-        # ‼ CHECK [IMG_0496.PNG]: ⚠ THE TRANSLATED COPY SPLITS WHAT THE FIRST
-        #   PRINTING RUNS TOGETHER, so the unit counts do not match and that
-        #   is not a fault. Page 52 sets the Buddha's epithets as four units;
-        #   this page sets eleven, one per line, so each can carry its own
-        #   Thai. The same thing happens to the Dhamma's on 228 — three units
-        #   on page 53, six here — and to the reflection passage on 234-236.
+        # Reviewed 2026-12-05 [IMG_0496]: page 226 checked; as printed, including the
+        #   heading without ะ and the :- mark. Fixed: the invitation's printed
+        #   brackets restored on both lines.
         'id': 'buddhanussati-plae',
         'title_thai': 'พุทธานุสสติ',
         'title_pali': '',
@@ -54872,15 +54443,13 @@ CHANTS = [
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
-            'pali': 'หันทะ มะยัง พุทธานุสสะตินะยัง กะโรมะ เส.',
-            'pali_roman': 'Handa mayaṃ buddhānussatinayaṃ karoma se.',
+            'pali': '(หันทะ มะยัง พุทธานุสสะตินะยัง กะโรมะ เส.)',
+            'pali_roman': '(Handa mayaṃ buddhānussatinayaṃ karoma se.)',
             'thai': '',
             'paiboon': '',
             'english': 'Now let us make the recollection of the Buddha.',
         },
         'verses': [
-            # ‼ CHECK [IMG_0496.PNG]: THE THAI ENDS WITH THE MARK :-
-            #   introducing the list of epithets, as ยะทิทัง does on 231.
             {
                 'number': 1,
                 'page': 226,
@@ -54973,10 +54542,10 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0497.PNG]: PAGE 52 AND THIS COPY PUNCTUATE DIFFERENTLY
-        #   — 9 line(s) differ in a comma or full stop alone (verses 4, 5, 6,
-        #   8, 9, 10, 11, 12, 19). Recorded once; neither side has been
-        #   repunctuated.
+        # Reviewed 2026-12-05 [IMG_0496-IMG_0498]: pages 226-228 checked; as printed,
+        #   including the bracketed feminine forms, the (กราบพร้อมกับหมอบลงว่า) rubric
+        #   and the closing comma. Its differences from the page-52 printing are the
+        #   book's own. Fixed: the invitation's printed brackets restored.
         'id': 'buddhabhigiti-plae',
         'title_thai': 'พุทธาภิคีติ',
         'title_pali': '',
@@ -55012,8 +54581,8 @@ CHANTS = [
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
-            'pali': 'หันทะ มะยัง พุทธาภิคีติง กะโรมะ เส.',
-            'pali_roman': 'Handa mayaṃ buddhābhigītiṃ karoma se.',
+            'pali': '(หันทะ มะยัง พุทธาภิคีติง กะโรมะ เส.)',
+            'pali_roman': '(Handa mayaṃ buddhābhigītiṃ karoma se.)',
             'thai': '',
             'paiboon': '',
             'english': 'Now let us make the chant in praise of the Buddha.',
@@ -55069,18 +54638,6 @@ CHANTS = [
                 'paiboon': 'kâa-pá-jâo wâi prá-pút-tá-jâo prá-oŋ nán, an bpen tîi-dtâŋ hɛ̀ŋ kwaam rá-lʉ́k oŋ tîi nʉ̀ŋ, dûay sǐan-glâo,',
                 'english': 'the first of the objects of recollection — him I revere with my head.',
             },
-            # ‼ CHECK [IMG_0497.PNG]: ⚠ AND HERE THE FIRST PRINTING IS NOT
-            #   UNIFORM. Page 52 already prints วันทันโตหัง (ตีหัง) at its
-            #   verse 10, so ONE of the three bracketed feminine forms is in
-            #   the first printing after all — but ทาโส (ทาสี) at 7 and
-            #   วันทะมาเนนะ (มานายะ) at 13 are not. Pages 53 and 54 print none
-            #   of the three. The earlier batches said the first printings
-            #   carry none; that holds for the Dhamma and Sangha chants but
-            #   NOT for the Buddha one.
-            # ‼ CHECK [IMG_0497.PNG]: ⚠ A REAL DIFFERENCE FROM THE FIRST
-            #   PRINTING. This page sets `พุทธัสสาหัส์มิ ทาโส (ทาสี) วะ พุทโธ
-            #   เม สามิกิสสะโร,`; page 52 sets `พุทธัสสาหัส์มิ ทาโส วะ พุทโธ
-            #   เม สามิกิสสะโร`.
             {
                 'number': 7,
                 'pali': 'พุทธัสสาหัส๎มิ ทาโส (ทาสี) วะ พุทโธ เม สามิกิสสะโร,',
@@ -55129,10 +54686,6 @@ CHANTS = [
                 'paiboon': 'dûay gaan glàao kam sàt níi kâa-pá-jâo pʉŋ jà-rəən nai prá-sàat-sà-nǎa kɔ̌ɔŋ prá-sàat-sà-daa,',
                 'english': "By the speaking of this truth, may I grow in the Teacher's dispensation.",
             },
-            # ‼ CHECK [IMG_0497.PNG]: ⚠ A REAL DIFFERENCE FROM THE FIRST
-            #   PRINTING. This page sets `พุทธัง เม วันทะมาเนนะ (มานายะ) ยัง
-            #   ปุญญัง ปะสุตัง อิธะ,`; page 52 sets `พุทธัง เม วันทะมาเนนะ ยัง
-            #   ปุญญัง ปะสุตัง อิธะ`.
             {
                 'number': 13,
                 'pali': 'พุทธัง เม วันทะมาเนนะ (มานายะ) ยัง ปุญญัง ปะสุตัง อิธะ,',
@@ -55149,10 +54702,6 @@ CHANTS = [
                 'paiboon': 'an-dtà-raai táŋ-bpuaŋ yàa dâai mii gɛ̀ɛ kâa-pá-jâo dûay dèet hɛ̀ŋ bun nán.',
                 'english': 'by the power of it, may all obstacles for me come to nothing.',
             },
-            # ‼ CHECK [IMG_0498.PNG]: THE RUBRIC (กราบพร้อมกับหมอบลงว่า) IS
-            #   ENTERED AS A VERSE, as in ธัมมาภิคีติ on 229-230 and
-            #   สังฆาภิคีติ on 232-233. All three abhigīti copies are built to
-            #   the same 19-unit pattern.
             {
                 'number': 15,
                 'page': 228,
@@ -55186,13 +54735,6 @@ CHANTS = [
                 'paiboon': 'kɔ̌ɔ prá-pút-tá-jâo joŋ ŋót sʉ̂ŋ tôot lûaŋ-gəən an nán,',
                 'english': 'may the Buddha accept that transgression,',
             },
-            # ‼ CHECK [IMG_0498.PNG]: ⚠ THE LAST LINE ENDS ON A COMMA — วะ
-            #   พุทเธ, — as ธัมมาภิคีติ does on 230, while สังฆาภิคีติ on 233
-            #   ends its parallel line with a full stop and page 52 ends this
-            #   one with a stop too. Checked at magnification. Two of the
-            #   three copies comma and one stops; all are entered as printed,
-            #   under Josh's ruling of 2026-08-28 that these endings do not
-            #   matter.
             {
                 'number': 19,
                 'pali': 'กาลันตะเร สังวะริตุง วะ พุทเธ,',
@@ -55204,20 +54746,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0498.PNG]: ⚠ THE HEADING DROPS A ะ THAT THE สารบัญ
-        #   PRINTS, and it does so for ALL THREE of the -anussati chants: the
-        #   pages head them พุทธานุสสติ, ธัมมานุสสติ and สังฆานุสสติ while the
-        #   contents lists พุทธานุสสะติ, ธัมมานุสสะติ and สังฆานุสสะติ, and
-        #   each chant's own invitation uses the contents' form. Three chants
-        #   doing the same thing makes it the section's habit, not a slip. The
-        #   title follows THIS PAGE'S HEADING in every case and nothing has
-        #   been normalised.
-        # ‼ CHECK [IMG_0498.PNG]: ⚠ THE TRANSLATED COPY SPLITS WHAT THE FIRST
-        #   PRINTING RUNS TOGETHER, so the unit counts do not match and that
-        #   is not a fault. Page 52 sets the Buddha's epithets as four units;
-        #   this page sets eleven, one per line, so each can carry its own
-        #   Thai. The same thing happens to the Dhamma's on 228 — three units
-        #   on page 53, six here — and to the reflection passage on 234-236.
+        # Reviewed 2026-12-05 [IMG_0498]: page 228 checked; as printed, including the
+        #   heading without ะ. Fixed: the invitation's printed brackets restored.
         'id': 'dhammanussati-plae',
         'title_thai': 'ธัมมานุสสติ',
         'title_pali': '',
@@ -55253,8 +54783,8 @@ CHANTS = [
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
-            'pali': 'หันทะ มะยัง ธัมมานุสสะตินะยัง กะโรมะ เส.',
-            'pali_roman': 'Handa mayaṃ dhammānussatinayaṃ karoma se.',
+            'pali': '(หันทะ มะยัง ธัมมานุสสะตินะยัง กะโรมะ เส.)',
+            'pali_roman': '(Handa mayaṃ dhammānussatinayaṃ karoma se.)',
             'thai': '',
             'paiboon': '',
             'english': 'Now let us make the recollection of the Dhamma.',
@@ -55312,32 +54842,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0494.PNG]: ⚠ A ONE-CHARACTER CONFLICT RUNNING THROUGH
-        #   THE WHOLE BOOK, AND IT NEEDS JOSH AT THE PAGE. Thai-script Pali
-        #   marks a consonant cluster with either YAMAKKAN ๎ (U+0E4E) or
-        #   THANTHAKHAT ์ (U+0E4C), and the two are nearly identical at
-        #   photograph resolution. The app is currently SPLIT: 84 yamakkan
-        #   against 1054 thanthakhat, and the split is not random — the
-        #   earliest pages 2-20 and the forward pass's translated-section work
-        #   at 193-207 use ๎, and everything else, including all of this
-        #   backward pass, uses ์. So this very section is inconsistent with
-        #   itself: page 194 has ส๎วากขาโต and page 225 here has ส์วากขาโต for
-        #   the same word. NOTHING HAS BEEN CHANGED EITHER WAY. This entry
-        #   follows the house majority. Magnifying page 224 shows a mark
-        #   shaped like a small loop with a rising tail, which matches the
-        #   thanthakhat over ฆ in พระสงฆ์ in the Thai text on 225 — but that
-        #   is the same 'it looks like a known X' argument the ฬ/พ rule was
-        #   settled against as circular, so it is offered as evidence and not
-        #   acted on.
-        # ‼ CHECK [IMG_0494.PNG]: THE SHEET PRINTS NO PAGE NUMBER. It is 224
-        #   by position: 223 and 225 both print theirs. Section openers in
-        #   this book are numberless — 193 does the same for the morning
-        #   service, and the two DIVIDERS at 247 and 277 are numberless too,
-        #   though those are blank otherwise and this one is not.
-        # ‼ CHECK [IMG_0494.PNG]: THE MORNING AND EVENING OFFERINGS ARE THE
-        #   SAME EIGHT UNITS WORD FOR WORD as far as the app can tell; the two
-        #   are entered as separate chants because the book prints them
-        #   separately, under their own headings, in their own services.
+        # Reviewed 2026-12-05 [IMG_0494-IMG_0495]: pages 224-225 checked; as printed.
+        #   The cluster-mark question was settled by the yamakkan fix (501547f): the
+        #   app writes ส๎วากขาโต here, as on page 194.
         'id': 'kham-bucha-phra-ratanattaya-yen-plae',
         'title_thai': 'คำบูชาพระรัตนตรัย',
         'title_pali': '',
@@ -55449,32 +54956,11 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0495.PNG]: ⚠ A ONE-CHARACTER CONFLICT RUNNING THROUGH
-        #   THE WHOLE BOOK, AND IT NEEDS JOSH AT THE PAGE. Thai-script Pali
-        #   marks a consonant cluster with either YAMAKKAN ๎ (U+0E4E) or
-        #   THANTHAKHAT ์ (U+0E4C), and the two are nearly identical at
-        #   photograph resolution. The app is currently SPLIT: 84 yamakkan
-        #   against 1054 thanthakhat, and the split is not random — the
-        #   earliest pages 2-20 and the forward pass's translated-section work
-        #   at 193-207 use ๎, and everything else, including all of this
-        #   backward pass, uses ์. So this very section is inconsistent with
-        #   itself: page 194 has ส๎วากขาโต and page 225 here has ส์วากขาโต for
-        #   the same word. NOTHING HAS BEEN CHANGED EITHER WAY. This entry
-        #   follows the house majority. Magnifying page 224 shows a mark
-        #   shaped like a small loop with a rising tail, which matches the
-        #   thanthakhat over ฆ in พระสงฆ์ in the Thai text on 225 — but that
-        #   is the same 'it looks like a known X' argument the ฬ/พ rule was
-        #   settled against as circular, so it is offered as evidence and not
-        #   acted on.
-        # ‼ CHECK [IMG_0495.PNG]: ⚠ NO HEADING IS PRINTED. The chant follows
-        #   the offering with nothing between them, and the สารบัญ does not
-        #   list it at 225 either. It is entered as its own chant because the
-        #   book treats it as one everywhere else — page 51 in the first
-        #   printing and page 194 in the morning translated copy, both under
-        #   this heading. The title is therefore borrowed, not read off this
-        #   page.
+        # Reviewed 2026-12-05 [IMG_0495]: page 225 checked. The page prints no
+        #   title, so title_thai is now empty, as on page 194. The three (กราบ)
+        #   lines and the text are as printed.
         'id': 'kham-namatsakan-phra-ratanattaya-yen-plae',
-        'title_thai': 'คำนมัสการพระรัตนตรัย',
+        'title_thai': '',
         'title_pali': '',
         'title_roman': 'kam ná-mát-sà-gaan prá-rát-dtà-ná-dtrai',
         'title_english': 'The Words of Homage to the Triple Gem',
@@ -55532,11 +55018,6 @@ CHANTS = [
                 'paiboon': 'kâa-pá-jâo à-pí-wâat prá-pûu-mii-prá-pâak-jâo, pûu-rúu pûu-dtʉ̀ʉn pûu-bə̀ək-baan.',
                 'english': 'I bow low to the Blessed One, the one who knows, who is awake, who has blossomed.',
             },
-            # ‼ CHECK [IMG_0495.PNG]: ⚠ THE THREE (กราบ) MARKERS ARE ENTERED
-            #   AS VERSES, and the morning copy at 194 HAS NONE — it holds six
-            #   units where this holds nine. Whether page 194 prints them and
-            #   they were dropped, or the morning page genuinely lacks them,
-            #   is worth a look; they are plainly printed here.
             {
                 'number': 3,
                 'pali': '',
@@ -55596,9 +55077,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0495.PNG]: THE FORMULA IS SPLIT INTO THREE PHRASES so
-        #   each can carry its Thai, where page 77 sets it as one unbroken
-        #   line. The same splitting as the epithets on 226 and 228.
+        # Reviewed 2026-12-05 [IMG_0495]: page 225 checked; as printed. Fixed: the
+        #   invitation's printed brackets restored on both lines.
         'id': 'pubbabhaga-namakara-yen-plae',
         'title_thai': 'ปุพพะภาคะนะมะการ',
         'title_pali': '',
@@ -55634,8 +55114,8 @@ CHANTS = [
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
-            'pali': 'หันทะ มะยัง พุทธัสสะ ภะคะวะโต ปุพพะภาคะนะมะการัง กะโรมะ เส.',
-            'pali_roman': 'Handa mayaṃ buddhassa bhagavato pubbabhāganamakāraṃ karoma se.',
+            'pali': '(หันทะ มะยัง พุทธัสสะ ภะคะวะโต ปุพพะภาคะนะมะการัง กะโรมะ เส.)',
+            'pali_roman': '(Handa mayaṃ buddhassa bhagavato pubbabhāganamakāraṃ karoma se.)',
             'thai': '',
             'paiboon': '',
             'english': 'Now let us make the preliminary homage to the Buddha, the Blessed One.',
@@ -55666,13 +55146,6 @@ CHANTS = [
                 'paiboon': 'dtràt-rúu chɔ̂ɔp dâai dooy prá-oŋ-eeŋ.',
                 'english': 'perfectly enlightened by himself.',
             },
-            # ‼ CHECK [IMG_0495.PNG]: ⚠ THE REPEAT IS A MARKER HERE, NOT A
-            #   REPETITION. The page prints the formula ONCE and puts (๓
-            #   ครั้ง) beneath it in Thai numerals; page 77 prints the line
-            #   three times over as three verses. The marker is entered as a
-            #   verse because a page block cannot anchor inside a chant, and
-            #   the line is NOT repeated three times in the data — that would
-            #   be printing something the page does not.
             {
                 'number': 4,
                 'pali': '',
@@ -68844,7 +68317,7 @@ _CONTENTS_LINES = [
     # ── front-matter page 42 ──
     (42, 'entry', 'อะตีตะปัจจะเวกขะณะปาโฐ', '๒๓๔'),
     (42, 'entry', 'นมัสการพระอรหันต์ ๘ ทิศ', '๒๓๖'),
-    (42, 'entry', 'อุณ์หิสสะวิชะยะคาถา', '๒๓๗'),
+    (42, 'entry', 'อุณ๎หิสสะวิชะยะคาถา', '๒๓๗'),
     (42, 'entry', 'พระคาถาชินบัญชร', '๒๓๗'),
     (42, 'entry', 'อุทิสสะนาธิฏฐานะคาถา', '๒๓๙'),
     (42, 'entry', 'ยอดพระกัณฑ์ไตรปิฎก', '๒๔๑'),
@@ -69311,7 +68784,7 @@ _CONTENTS_ENGLISH = {
         'The chant in praise of the Sangha',
     'นมัสการพระอรหันต์ ๘ ทิศ':
         'Homage to the arahants of the eight directions',
-    'อุณ์หิสสะวิชะยะคาถา':
+    'อุณ๎หิสสะวิชะยะคาถา':
         'The Uṇhissavijaya verses',
     'พระคาถาชินบัญชร':
         'The Jinapañjara — the Victor’s Armour',
@@ -69751,7 +69224,7 @@ _CONTENTS_PALI_ROMAN = {
         'Saṅghānussati',
     'สังฆาภิคีติ':
         'Saṅghābhigīti',
-    'อุณ์หิสสะวิชะยะคาถา':
+    'อุณ๎หิสสะวิชะยะคาถา':
         'Uṇhissavijayagāthā',
     'อัคคัปปะสาทะสุตตะคาถา':
         'Aggappasādasuttagāthā',

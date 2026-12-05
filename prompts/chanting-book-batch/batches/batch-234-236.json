@@ -62,8 +62,8 @@
    "layout": "prose",
    "english_unverified": true,
    "invitation": {
-    "pali": "หันทะ มะยัง อะตีตะปัจจะเวกขะณะปาฐัง ภะณามะ เส.",
-    "pali_roman": "Handa mayaṃ atītapaccavekkhaṇapāṭhaṃ bhaṇāma se.",
+    "pali": "(หันทะ มะยัง อะตีตะปัจจะเวกขะณะปาฐัง ภะณามะ เส.)",
+    "pali_roman": "(Handa mayaṃ atītapaccavekkhaṇapāṭhaṃ bhaṇāma se.)",
     "thai": "",
     "paiboon": "",
     "english": "Now let us recite the passage of reflection after the fact."
@@ -352,8 +352,8 @@
    "layout": "lines",
    "english_unverified": true,
    "invitation": {
-    "pali": "หันทะ มะยัง สะระภัญเญนะ พุทธะมังคะละคาถาโย ภะณามะ เส.",
-    "pali_roman": "Handa mayaṃ sarabhaññena buddhamaṅgalagāthāyo bhaṇāma se.",
+    "pali": "(หันทะ มะยัง สะระภัญเญนะ พุทธะมังคะละคาถาโย ภะณามะ เส.)",
+    "pali_roman": "(Handa mayaṃ sarabhaññena buddhamaṅgalagāthāyo bhaṇāma se.)",
     "thai": "",
     "paiboon": "",
     "english": "Now let us recite, in the chanting tone, the verses of the Buddha's blessing."
@@ -361,7 +361,7 @@
    "working_notes": {
     "invitation": "printed in brackets under the heading.",
     "units": "12 — eight lines in two columns read across, then four centred lines.",
-    "ordering": "Pure Pali. No Thai translation is printed, as with คาถาจุดเทียนชัย on 193 and อุณ์หิสสะวิชะยะคาถา on 237.",
+    "ordering": "Pure Pali. No Thai translation is printed, as with คาถาจุดเทียนชัย on 193 and อุณ๎หิสสะวิชะยะคาถา on 237.",
     "conventions": "The id takes a -plae suffix: the app holds this chant from page 55 as `buddhamangala-gatha`. English is taken from that copy verse for verse, the units being 1:1.",
     "pages": "IMG_0506, page 236. Offset 270."
    },
