@@ -274,7 +274,7 @@ It is chanted daily rather than studied because its work is not to establish any
 *pages 6–7 · English is a working translation*  
 `tangkhanika-paccavekkhana-patho`
 
-**Source (printed in the book):** นัย ม. มู ๑๒/๑๓-๘
+**Source (printed in the book):** นัย ม. มู ๑๒/๑๗-๘
 
 **What it is.** Four reflections on the four requisites — robe, almsfood, lodging and medicine — each stating the proper reason for using it.
 
@@ -282,7 +282,7 @@ It is chanted daily rather than studied because its work is not to establish any
 
 **Historical background**
 
-Unlike the chants around it, this one carries a reference printed in the book itself — นัย ม. มู ๑๒/๑๓-๘ — so its source is the book's own, and nothing has been attributed on top of it.
+Unlike the chants around it, this one carries a reference printed in the book itself — นัย ม. มู ๑๒/๑๗-๘ — so its source is the book's own, and nothing has been attributed on top of it.
 
 ตังขะณิกะ means at that moment, and the title is doing real work. This is not a reflection on requisites in general but one made at the instant of use: while putting on the robe, before eating, on entering the lodging, when taking medicine. Chanting it in the morning rehearses a form meant to be used again during the day.
 

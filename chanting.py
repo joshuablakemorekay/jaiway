@@ -6377,11 +6377,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'I revere that Buddha with devotion.',
             },
-            # ‼ CHECK [IMG_0267.PNG]: This entry CONTINUES the chant begun on
-            #   page 3 in batch-001-003. Verse numbering resumes at 5, so the
-            #   joined chant should run 1-16 with no gap and no repeat. Stage
-            #   2 must append these to the existing dict, not create a second
-            #   one.
             {
                 'number': 5,
                 'page': 4,
@@ -6392,9 +6387,8 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The Dhamma, like a lamp of that Teacher,',
             },
-            # ‼ CHECK [IMG_0267.PNG]: มัคคะปากามะตะเภทะภินนะโก is printed as
-            #   one unbroken word. Reproduced as one; please confirm there is
-            #   no space in it.
+            # Reviewed 2026-12-05 [IMG_0267.PNG]: มัคคะปากามะตะเภทะภินนะโก is
+            #   one unbroken word, as entered.
             {
                 'number': 6,
                 'pali': 'โย มัคคะปากามะตะเภทะภินนะโก,',
@@ -6419,9 +6413,8 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'I revere that Dhamma with devotion.',
             },
-            # ‼ CHECK [IMG_0267.PNG]: สุเขตตาภ๎ยะติเขตตะสัญญิโต is a long
-            #   compound with the ๎ mark over the ภ. Please check my reading
-            #   letter by letter — this is the least certain line on the page.
+            # Reviewed 2026-12-05 [IMG_0267.PNG]: สุเขตตาภ๎ยะติเขตตะสัญญิโต,
+            #   yamakkan over ภ, read letter by letter; correct.
             {
                 'number': 9,
                 'section': 'สังโฆ: Salutation to the Sangha',
@@ -6495,20 +6488,11 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0267.PNG]: The title is printed, centred and bold. The
-        #   chant shares its invitation with ratanattayappanamagatha — one
-        #   invitation on page 3 covers both — so invitation is left empty
-        #   here rather than duplicated.
-        # ‼ CHECK [IMG_0268.PNG]: Two fingers appear at the foot of
-        #   IMG_0268.PNG. They do not cover text.
-        # ‼ CHECK [IMG_0268.PNG]: Below this chant, page 5 carries about half
-        #   a page of Thai instruction and three leader's invitations for the
-        #   เสขิยวัตร — ฉัพพีสะติ สารุปปาสิกขาโย, สะมะติงสะ
-        #   โภชะนะปะฏิสังยุตตาสิกขาโย, and โสฬะสะ
-        #   ธัมมะเทสะนาปะฏิสังยุตตาสิกขาโย เจวะ ติสโส ปะกิณณะกาสิกขาโย. The
-        #   เสขิยวัตร themselves are NOT printed here; the instruction says
-        #   they are set out after the morning service. Recorded in the page
-        #   note; no chant entered for them.
+        # Reviewed 2026-12-05 [IMG_0267.PNG]: the one invitation on page 3
+        #   covers this chant and the one before, so invitation stays empty.
+        # Reviewed 2026-12-05 [IMG_0268.PNG]: verses 31-40 match the page;
+        #   the instructions and three เสขิยวัตร invitations below it are page
+        #   blocks and match too.
         'id': 'samvega-parikittana-patha',
         'title_thai': 'สังเวคะปะริกิตตะนะปาฐะ',
         'title_pali': 'Saṃvegaparikittanapāṭha',
@@ -6608,11 +6592,7 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'and a Dhamma has been taught that leads out, brings peace, leads to final Nibbāna and to awakening, made known by the Well-Gone One.',
             },
-            # ‼ CHECK [IMG_0267.PNG]: สุต๎วา carries the ๎ mark over the ต.
-            #   Same convention appears in verses 31, 36, 37 and 39
-            #   (โอติณณาม๎หะ, อะคารัส๎มา, ตัส๎มิง, พ๎รัห๎มะจะริยัง).
-            #   Reproduced as printed throughout; please confirm the mark is ๎
-            #   and not ์.
+            # Reviewed 2026-12-05 [IMG_0267.PNG]: yamakkan in สุต๎วา.
             {
                 'number': 3,
                 'pali': 'มะยันตัง ธัมมัง สุต๎วา เอวัง ชานามะ,',
@@ -6725,12 +6705,11 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'often instructed his disciples in this way,',
             },
-            # ‼ CHECK [IMG_0267.PNG]: I read a comma between อะนุสาสะนี and
-            #   พะหุลา, and a space in พะหุลา ปะวัตตะติ. The line sits close
-            #   to the gutter and I am not certain of either. Please check.
+            # Reviewed 2026-12-05 [IMG_0267.PNG]: the comma after อะนุสาสะนี is
+            #   printed; พะหุลาปะวัตตะติ is printed as ONE word (corrected).
             {
                 'number': 17,
-                'pali': 'เอวัง ภาคา จะ ปะนัสสะ ภะคะวะโต สาวะเกสุ อะนุสาสะนี, พะหุลา ปะวัตตะติ,',
+                'pali': 'เอวัง ภาคา จะ ปะนัสสะ ภะคะวะโต สาวะเกสุ อะนุสาสะนี, พะหุลาปะวัตตะติ,',
                 'pali_roman': 'Evaṃ bhāgā ca panassa bhagavato sāvakesu anusāsanī, bahulā pavattati,',
                 'thai': '',
                 'paiboon': '',
@@ -6824,11 +6803,8 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'all formations are impermanent,',
             },
-            # ‼ CHECK [IMG_0267.PNG]: Note the asymmetry the book prints and I
-            #   have kept: verse 28 says สัพเพ สังขารา อะนิจจา (all formations
-            #   impermanent) but there is no matching สัพเพ สังขารา ทุกขา line
-            #   before verse 29. If the book prints one and I missed it, this
-            #   is where it would be.
+            # Reviewed 2026-12-05 [IMG_0267.PNG]: confirmed, the book goes
+            #   straight from สัพเพ สังขารา อะนิจจา to สัพเพ ธัมมา อะนัตตาติ.
             {
                 'number': 29,
                 'pali': 'สัพเพ ธัมมา อะนัตตาติ,',
@@ -6935,9 +6911,10 @@ CHANTS = [
         #   now runs 1-18 with no gap, verse 14 is finished, and all four
         #   sections are present: robe, almsfood, lodging, medicine. It no
         #   longer continues.
-        # ‼ CHECK [IMG_0269.PNG]: The section labels on verses 1, 6 and 11 are
-        #   MINE. The book separates the reflections by a blank line only,
-        #   with no printed headings.
+        # Reviewed 2026-12-05 [IMG_0269.PNG]: the book prints อุณหัสสะ
+        #   WITHOUT the yamakkan here (verses 3 and 13; corrected). The
+        #   section labels are ours — see question 1 in
+        #   docs/chanting-review-questions.md.
         
 'id': 'tangkhanika-paccavekkhana-patho',
         'title_thai': 'ตังขะณิกะปัจจะเวกขะณะปาโฐ',
@@ -6948,7 +6925,7 @@ CHANTS = [
         # view renders. Nothing has been attributed on top of it.
         'source': '',
         'page_start': 6,
-        'source_printed': 'นัย ม. มู ๑๒/๑๓-๘',
+        'source_printed': 'นัย ม. มู ๑๒/๑๗-๘',
         'layout': 'prose',
         'group': 'General chanting',
         'english_unverified': True,
@@ -6966,7 +6943,7 @@ CHANTS = [
 
         'background': [
             "Unlike the chants around it, this one carries a reference "
-            "printed in the book itself — นัย ม. มู ๑๒/๑๓-๘ — so its "
+            "printed in the book itself — นัย ม. มู ๑๒/๑๗-๘ — so its "
             "source is the book's own, and nothing has been attributed on "
             "top of it.",
 
@@ -7032,7 +7009,7 @@ CHANTS = [
             },
             {
                 'number': 3,
-                'pali': 'อุณ๎หัสสะ ปะฏิฆาตายะ,',
+                'pali': 'อุณหัสสะ ปะฏิฆาตายะ,',
                 'pali_roman': 'Uṇhassa paṭighātāya,',
                 'thai': '',
                 'paiboon': '',
@@ -7046,10 +7023,8 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'to ward off the touch of gadflies, mosquitoes, wind, sun and creeping things,',
             },
-            # ‼ CHECK [IMG_0269.PNG]: Verse 5 appears to end with no full stop
-            #   and no comma, unlike the other reflections which close with
-            #   จาติ. Reproduced as printed rather than tidied. Please
-            #   confirm.
+            # Reviewed 2026-12-05 [IMG_0269.PNG]: confirmed, verse 5 ends
+            #   with no punctuation.
             {
                 'number': 5,
                 'pali': 'ยาวะเทวะ หิริโกปินะปะฏิจฉาทะนัตถัง',
@@ -7067,9 +7042,7 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Reflecting wisely, I use the almsfood:',
             },
-            # ‼ CHECK [IMG_0269.PNG]: Read as ท๎วายะ. Standard editions have
-            #   davāya; the Thai script here could also be read ท๎ะวายะ at
-            #   this resolution. Please check.
+            # Reviewed 2026-12-05 [IMG_0269.PNG]: ท๎วายะ, yamakkan over ท.
             {
                 'number': 7,
                 'pali': 'เนวะ ท๎วายะ นะ มะทายะ นะ มัณฑะนายะ นะ วิภูสะนายะ,',
@@ -7121,27 +7094,14 @@ CHANTS = [
             },
             {
                 'number': 13,
-                'pali': 'อุณ๎หัสสะ ปะฏิฆาตายะ,',
+                'pali': 'อุณหัสสะ ปะฏิฆาตายะ,',
                 'pali_roman': 'Uṇhassa paṭighātāya,',
                 'thai': '',
                 'paiboon': '',
                 'english': 'to ward off heat,',
             },
-            # ‼ CHECK [IMG_0269.PNG]: INCOMPLETE LINE. Verse 14 is the last
-            #   thing printed on page 6 and its sentence runs over onto page
-            #   7, which was not in this batch. What is on page 6 has been
-            #   reproduced and the gap marked […]. The verse belongs to the
-            #   page it starts on, per the page rules. It must be completed
-            #   from page 7 rather than left as it stands.
             # ‼ COMPLETED FROM p7: this line was cut by the page break and is
             #   now whole. Was: ฑังสะมะกะสะวาตาตะปะสิริงสะปะสัมผัสสานัง […]
-            # ‼ CHECK [IMG_0270.PNG]: VERSE 14 IS A CORRECTION, NOT AN
-            #   ADDITION. The app currently holds this verse as
-            #   'ฑังสะมะกะสะวาตาตะปะสิริงสะปะสัมผัสสานัง […]' because it was
-            #   cut off at the foot of page 6. Page 7 shows the sentence
-            #   finishing with ปะฏิฆาตายะ, so the whole verse should REPLACE
-            #   what is there. This is the one place in this batch where the
-            #   incoming text must win over the file.
             # ‼ CORRECTED 2026-08-10: this verse carried 'page': 7, which put a
             #   line the book STARTS on page 6 onto page 7 — so app page 6
             #   ended a line earlier than printed page 6. The page marker has
@@ -7158,9 +7118,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'to ward off the touch of gadflies, mosquitoes, wind, sun and creeping things,',
             },
-            # ‼ CHECK [IMG_0270.PNG]: This completes the chant. It should no
-            #   longer carry a CONTINUES marker once verses 14-18 are in — the
-            #   joined chant runs 1-18.
             {
                 'number': 15,
                 'page': 7,
@@ -7187,12 +7144,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'only to ward off painful feelings that have arisen,',
             },
-            # ‼ CHECK [IMG_0270.PNG]: A superscript footnote marker appears
-            #   after ปะระมะตายาติ. The footnote at the foot of page 7 is
-            #   printed in THAI numerals: ๑. นัย ม. มู ๑๒/๑๓-๘. That is a
-            #   canonical reference (Majjhima, Mūlapaṇṇāsa) with its volume
-            #   and page in Thai numerals. Recorded as source_printed exactly
-            #   as printed, unconverted.
+            # Reviewed 2026-12-05 [IMG_0270.PNG]: the footnote after
+            #   ปะระมะตายาติ reads ๑. นัย ม. มู ๑๒/๑๗-๘ — page ๑๗, not ๑๓ as
+            #   first entered (corrected here, in the batch and the review
+            #   doc). Kept as source_printed, in Thai numerals.
             {
                 'number': 18,
                 'pali': 'อัพ๎ยาปัชฌะปะระมะตายาติ ฯ',
@@ -7204,10 +7159,6 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0271.PNG]: Below verse 21 the book prints
-        #   จบพิธีทำวัตรเช้า, centred and bold — the end of the whole morning
-        #   service, not of this chant. It has no field and is recorded in the
-        #   page note.
         'id': 'pattidana-gatha',
         'title_thai': 'ปัตติทานะคาถา',
         'title_pali': 'Pattidānagāthā',
@@ -7379,14 +7330,8 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'may they all bring about the ending of suffering.',
             },
-            # ‼ CHECK [IMG_0270.PNG]: TWO-COLUMN LAYOUT, in the Thai-script
-            #   part of the book. From verse 13 the page is set in two columns
-            #   and one printed ROW is one verse, split across the gutter —
-            #   ฐาตุ จิรัง สะตัง ธัมโม on the left, ธัมมัทธะรา จะ ปุคคะลา on
-            #   the right. I have read ACROSS each row and joined the halves
-            #   with a single space. Please confirm the pairings, because
-            #   reading down a column instead would give fluent and completely
-            #   wrong Pali.
+            # Reviewed 2026-12-05 [IMG_0270.PNG]: the two-column rows are
+            #   paired across the gutter correctly (verses 13-15 on page 7).
             # ‼ CHECK [IMG_0270.PNG]: The book prints no heading where the
             #   two-column section begins, and no blank line either — the
             #   change of layout is the only signal that something new starts.
@@ -7451,8 +7396,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'and bring the earth to plenty for the growth of beings.',
             },
-            # ‼ CHECK [IMG_0270.PNG]: อัต๎ระชัง carries the ๎ mark over the ต.
-            #   Reproduced as printed.
             {
                 'number': 20,
                 'pali': 'มาตาปิตา จะ อัต๎ระชัง นิจจัง รักขันติ ปุตตะกัง',
@@ -7472,18 +7415,12 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0271.PNG]: THIS IS A VARIANT, NOT A NEW CHANT. It is
-        #   the closing of สังเวคะปะริกิตตะนะปาฐะ rewritten for lay chanters,
-        #   printed inside the explanatory section คำอธิบายประกอบทำวัตรเช้า.
-        #   The monastic version is already in the app as samvega-parikittana-
-        #   patha, verses 35-40. Decide whether you want it as a chant of its
-        #   own, folded into the parent as an alternative reading, or left out
-        #   of the app entirely — I have entered it rather than dropping
-        #   printed Pali, but the id and English title are mine.
-        # ‼ CHECK [IMG_0271.PNG]: The rest of page 8 is ordinary Thai
-        #   instruction: numbered notes about which words lay chanters
-        #   substitute in สังเวคะปะริกิตตะนะปาฐะ. Not chant text; recorded in
-        #   the page note.
+        # Reviewed 2026-12-05 [IMG_0271.PNG]: the lay chanters' wording of
+        #   the close of สังเวคะปะริกิตตะนะปาฐะ, printed on page 8 inside
+        #   คำอธิบายประกอบทำวัตรเช้า. Kept as its own entry because the page
+        #   prints it as Pali to chant; it matches the page word for word.
+        #   The numbered notes around it are page blocks. In note 1 the book
+        #   prints โอติณณาม๎หะ with the yamakkan (corrected from ์).
         'id': 'samvega-parikittana-patha-lay-variant',
         'title_thai': '',
         'title_pali': '',
@@ -7554,13 +7491,8 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0271.PNG]: A superscript 1 follows คะโต. The
-            #   footnote is in ARABIC numerals and is NOT a canonical citation
-            #   but an editorial note: '1. คะโต สำหรับอุบาสก ถ้าอุบาสิกา ใช้
-            #   คะตา' — use คะโต if you are a layman, คะตา if a laywoman.
-            #   Recorded here rather than in source_printed, because
-            #   source_printed is for the book citing its canon and this is
-            #   the book instructing the reader.
+            # Reviewed 2026-12-05 [IMG_0271.PNG]: the footnote 1 after คะโต
+            #   is the book's note for laywomen (คะตา), kept as a page block.
             {
                 'number': 1,
                 'pali': 'จิระปะรินิพพุตัมปิ ตัง ภะคะวันตัง สะระณัง คะโต,',
@@ -75172,7 +75104,7 @@ PAGE_BLOCKS = [
 
     # ── Page 7 ──────────────────────────────────────────────────────────
     # Printed between the end of ตังขะณิกะปัจจะเวกขะณะปาโฐ and the title of
-    # ปัตติทานะคาถา. The page's footnote (๑. นัย ม. มู ๑๒/๑๓-๘) is NOT repeated
+    # ปัตติทานะคาถา. The page's footnote (๑. นัย ม. มู ๑๒/๑๗-๘) is NOT repeated
     # here — it is already on the chant as `source_printed` and renders in the
     # page's citation footnotes.
     {
@@ -75260,7 +75192,7 @@ PAGE_BLOCKS = [
                 'number': 1,
                 'thai': (
                     'ในบท สังเวคะปะริกิตตะนะปาฐะ คำว่า เต ในประโยคว่า เต มะยัง '
-                    'โอติณณาม์หะ ชาติยา ชะรามะระเณนะ สำหรับภิกษุสามเณรและอุบาสก ถ้าอุบาสิกา'
+                    'โอติณณาม๎หะ ชาติยา ชะรามะระเณนะ สำหรับภิกษุสามเณรและอุบาสก ถ้าอุบาสิกา'
                     'สวด ให้เปลี่ยนเป็น ตา เข้าประโยคว่า ตา มะยัง'
                 ),
                 'english': (

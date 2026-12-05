@@ -83,7 +83,7 @@
         {"number": 14, "pali": "เยสัง ปะริญญายะ,", "pali_roman": "Yesaṃ pariññāya,", "thai": "", "paiboon": "", "english": "For the full understanding of these,"},
         {"number": 15, "pali": "ธะระมาโน โส ภะคะวา,", "pali_roman": "Dharamāno so bhagavā,", "thai": "", "paiboon": "", "english": "the Blessed One, while still living,"},
         {"number": 16, "pali": "เอวัง พะหุลัง สาวะเก วิเนติ,", "pali_roman": "Evaṃ bahulaṃ sāvake vineti,", "thai": "", "paiboon": "", "english": "often instructed his disciples in this way,"},
-        {"number": 17, "pali": "เอวัง ภาคา จะ ปะนัสสะ ภะคะวะโต สาวะเกสุ อะนุสาสะนี, พะหุลา ปะวัตตะติ,", "pali_roman": "Evaṃ bhāgā ca panassa bhagavato sāvakesu anusāsanī, bahulā pavattati,", "thai": "", "paiboon": "", "english": "and this was the greater part of his teaching among his disciples:"},
+        {"number": 17, "pali": "เอวัง ภาคา จะ ปะนัสสะ ภะคะวะโต สาวะเกสุ อะนุสาสะนี, พะหุลาปะวัตตะติ,", "pali_roman": "Evaṃ bhāgā ca panassa bhagavato sāvakesu anusāsanī, bahulā pavattati,", "thai": "", "paiboon": "", "english": "and this was the greater part of his teaching among his disciples:"},
         {"number": 18, "pali": "รูปัง อะนิจจัง,", "pali_roman": "Rūpaṃ aniccaṃ,", "thai": "", "paiboon": "", "english": "form is impermanent,"},
         {"number": 19, "pali": "เวทะนา อะนิจจา,", "pali_roman": "Vedanā aniccā,", "thai": "", "paiboon": "", "english": "feeling is impermanent,"},
         {"number": 20, "pali": "สัญญา อะนิจจา,", "pali_roman": "Saññā aniccā,", "thai": "", "paiboon": "", "english": "perception is impermanent,"},
@@ -144,7 +144,7 @@
       "verses": [
         {"number": 1, "section": "จีวะรัง: The Robe", "pali": "ปะฏิสังขา โยนิโส จีวะรัง ปะฏิเสวามิ,", "pali_roman": "Paṭisaṅkhā yoniso cīvaraṃ paṭisevāmi,", "thai": "", "paiboon": "", "english": "Reflecting wisely, I use the robe:"},
         {"number": 2, "pali": "ยาวะเทวะ สีตัสสะ ปะฏิฆาตายะ,", "pali_roman": "Yāvadeva sītassa paṭighātāya,", "thai": "", "paiboon": "", "english": "only to ward off cold,"},
-        {"number": 3, "pali": "อุณ๎หัสสะ ปะฏิฆาตายะ,", "pali_roman": "Uṇhassa paṭighātāya,", "thai": "", "paiboon": "", "english": "to ward off heat,"},
+        {"number": 3, "pali": "อุณหัสสะ ปะฏิฆาตายะ,", "pali_roman": "Uṇhassa paṭighātāya,", "thai": "", "paiboon": "", "english": "to ward off heat,"},
         {"number": 4, "pali": "ฑังสะมะกะสะวาตาตะปะสิริงสะปะสัมผัสสานัง ปะฏิฆาตายะ,", "pali_roman": "Ḍaṃsa-makasa-vātātapa-siriṃsapa-samphassānaṃ paṭighātāya,", "thai": "", "paiboon": "", "english": "to ward off the touch of gadflies, mosquitoes, wind, sun and creeping things,"},
         {"number": 5, "pali": "ยาวะเทวะ หิริโกปินะปะฏิจฉาทะนัตถัง", "pali_roman": "Yāvadeva hirikopina-paṭicchādanatthaṃ", "thai": "", "paiboon": "", "english": "and only for the sake of modesty."},
         {"number": 6, "section": "ปิณฑะปาตัง: The Almsfood", "pali": "ปะฏิสังขา โยนิโส ปิณฑะปาตัง ปะฏิเสวามิ,", "pali_roman": "Paṭisaṅkhā yoniso piṇḍapātaṃ paṭisevāmi,", "thai": "", "paiboon": "", "english": "Reflecting wisely, I use the almsfood:"},
@@ -154,7 +154,7 @@
         {"number": 10, "pali": "ยาต๎รา จะ เม ภะวิสสะติ อะนะวัชชะตา จะ ผาสุวิหาโร จาติ.", "pali_roman": "Yātrā ca me bhavissati anavajjatā ca phāsuvihāro cāti.", "thai": "", "paiboon": "", "english": "and I shall have sustenance, blamelessness and a comfortable abiding."},
         {"number": 11, "section": "เสนาสะนัง: The Lodging", "pali": "ปะฏิสังขา โยนิโส เสนาสะนัง ปะฏิเสวามิ,", "pali_roman": "Paṭisaṅkhā yoniso senāsanaṃ paṭisevāmi,", "thai": "", "paiboon": "", "english": "Reflecting wisely, I use the lodging:"},
         {"number": 12, "pali": "ยาวะเทวะ สีตัสสะ ปะฏิฆาตายะ,", "pali_roman": "Yāvadeva sītassa paṭighātāya,", "thai": "", "paiboon": "", "english": "only to ward off cold,"},
-        {"number": 13, "pali": "อุณ๎หัสสะ ปะฏิฆาตายะ,", "pali_roman": "Uṇhassa paṭighātāya,", "thai": "", "paiboon": "", "english": "to ward off heat,"},
+        {"number": 13, "pali": "อุณหัสสะ ปะฏิฆาตายะ,", "pali_roman": "Uṇhassa paṭighātāya,", "thai": "", "paiboon": "", "english": "to ward off heat,"},
         {"number": 14, "pali": "ฑังสะมะกะสะวาตาตะปะสิริงสะปะสัมผัสสานัง […]", "pali_roman": "Ḍaṃsa-makasa-vātātapa-siriṃsapa-samphassānaṃ […]", "thai": "", "paiboon": "", "english": "to ward off the touch of gadflies, mosquitoes, wind, sun and creeping things […]"}
       ],
       "checks": [
