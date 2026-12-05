@@ -5318,10 +5318,9 @@ CHANTS = [
         },
     },
     {
-        # ‼ CHECK [IMG_0264.PNG]: This page carries NO printed page number.
-        #   From the file sequence it precedes page 2 (IMG_0265.PNG), but that
-        #   is inference, so page_start has been left off entirely. Please
-        #   confirm whether the book prints a number here.
+        # Reviewed 2026-12-05 [IMG_0264.PNG]: the page number is barely
+        #   printed, but IMG_0264 is body page 1 in the photo map and comes
+        #   just before page 2, so page_start 1 stands.
         # ‼ CHECK [IMG_0264.PNG]: The book prints three headings above this
         #   chant — ระเบียบ, ทำวัตร - สวดมนต์, ทำวัตรเช้า — which are section
         #   titles for the whole morning service, not titles of this chant.
@@ -5425,13 +5424,11 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'That Blessed One, the Worthy One, perfectly enlightened by himself,',
             },
-            # ‼ CHECK [IMG_0264.PNG]: Read as สวากขาโต. The printed form
-            #   appeared to carry a mark above the ส that I could not resolve
-            #   at this resolution — please check the exact spelling against
-            #   the book.
+            # Reviewed 2026-12-05 [IMG_0264.PNG]: the mark over ส is the
+            #   yamakkan (๎); the book prints ส๎วากขาโต.
             {
                 'number': 2,
-                'pali': 'สวากขาโต เยนะ ภะคะวะตา ธัมโม,',
+                'pali': 'ส๎วากขาโต เยนะ ภะคะวะตา ธัมโม,',
                 'pali_roman': 'Svākkhāto yena bhagavatā dhammo,',
                 'thai': '',
                 'paiboon': '',
@@ -5496,14 +5493,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0264.PNG]: Each of the three lines is followed by the
-        #   printed rubric (กราบพร้อมกัน) — 'bow together' — on its own
-        #   centred line. It is an instruction to the chanters rather than
-        #   chanted text, so it is recorded here and in the page note rather
-        #   than inside a verse. Tell me if you would rather see it on the
-        #   page.
-        # ‼ CHECK [IMG_0264.PNG]: No printed page number on this page;
-        #   page_start omitted. Same page as the previous chant.
+        # Reviewed 2026-12-05 [IMG_0264.PNG]: each line ends with a comma
+        #   and is followed by (กราบพร้อมกัน), shown through each verse's
+        #   'rubric'. Same page as the chant above, page 1.
         'id': 'kham-namatsakan-phra-ratanattaya',
         'page_start': 1,
         'title_thai': 'คำนมัสการพระรัตนตรัย',
@@ -5576,27 +5568,27 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'pali': 'อะระหัง สัมมาสัมพุทโธ ภะคะวา, พุทธัง ภะคะวันตัง อะภิวาเทมิ.',
+                'pali': 'อะระหัง สัมมาสัมพุทโธ ภะคะวา, พุทธัง ภะคะวันตัง อะภิวาเทมิ,',
                 'rubric': '(กราบพร้อมกัน)',
-                'pali_roman': 'Arahaṃ sammāsambuddho bhagavā, buddhaṃ bhagavantaṃ abhivādemi.',
+                'pali_roman': 'Arahaṃ sammāsambuddho bhagavā, buddhaṃ bhagavantaṃ abhivādemi,',
                 'thai': '',
                 'paiboon': '',
                 'english': 'The Blessed One is Worthy and perfectly enlightened by himself; I bow to the Buddha, the Blessed One.',
             },
             {
                 'number': 2,
-                'pali': 'สวากขาโต ภะคะวะตา ธัมโม, ธัมมัง นะมัสสามิ.',
+                'pali': 'ส๎วากขาโต ภะคะวะตา ธัมโม, ธัมมัง นะมัสสามิ,',
                 'rubric': '(กราบพร้อมกัน)',
-                'pali_roman': 'Svākkhāto bhagavatā dhammo, dhammaṃ namassāmi.',
+                'pali_roman': 'Svākkhāto bhagavatā dhammo, dhammaṃ namassāmi,',
                 'thai': '',
                 'paiboon': '',
                 'english': 'The Dhamma is well proclaimed by the Blessed One; I pay homage to the Dhamma.',
             },
             {
                 'number': 3,
-                'pali': 'สุปะฏิปันโน ภะคะวะโต สาวะกะสังโฆ, สังฆัง นะมามิ.',
+                'pali': 'สุปะฏิปันโน ภะคะวะโต สาวะกะสังโฆ, สังฆัง นะมามิ,',
                 'rubric': '(กราบพร้อมกัน)',
-                'pali_roman': 'Supaṭipanno bhagavato sāvakasaṅgho, saṅghaṃ namāmi.',
+                'pali_roman': 'Supaṭipanno bhagavato sāvakasaṅgho, saṅghaṃ namāmi,',
                 'thai': '',
                 'paiboon': '',
                 'english': "The Sangha of the Blessed One's disciples has practised well; I bow to the Sangha.",
@@ -5691,11 +5683,8 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'That Blessed One to whom we have gone for refuge, for whose sake we have gone forth,',
             },
-            # ‼ CHECK [IMG_0265.PNG]: The book writes ยัส์มิง and
-            #   พ์รัห์มะจะริยัง with the mark ์ inside the word, marking a
-            #   consonant cluster. Reproduced exactly as printed rather than
-            #   normalised to ยัสมิง / พรัหมะจะริยัง. Please confirm the marks
-            #   are where I have put them.
+            # Reviewed 2026-12-05 [IMG_0265.PNG]: the marks in ยัส๎มิง and
+            #   พ๎รัห๎มะจะริยัง are the yamakkan (๎), placed as printed.
             {
                 'number': 2,
                 'pali': 'โย โน ภะคะวา สัตถา, ยัส๎มิง ภะคะวะติ พ๎รัห๎มะจะริยัง จะรามะ,',
@@ -5712,8 +5701,7 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'to that Blessed One, with his Dhamma and his Sangha,',
             },
-            # ‼ CHECK [IMG_0265.PNG]: Same convention in อะภิปูชะยิต์วา.
-            #   Reproduced as printed.
+            # Reviewed 2026-12-05 [IMG_0265.PNG]: yamakkan in อะภิปูชะยิต๎วา.
             {
                 'number': 4,
                 'pali': 'อิเมหิ สักกาเรหิ ยะถาระหัง อาโรปิเตหิ อะภิปูชะยิต๎วา',
@@ -5749,14 +5737,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0265.PNG]: The book prints NO title for this chant. The
-        #   id and English title are mine, taken from the phrase
-        #   ปุพพะภาคะนะมะการัง in the invitation above it. title_thai and
-        #   title_pali are left empty rather than invented.
-        # ‼ CHECK [IMG_0265.PNG]: The line is printed three times in full
-        #   rather than marked as a repeat, so it is entered three times.
-        #   Preceded by the instruction that the deputy leader begins and the
-        #   others join, three times, pausing for one breath after each.
+        # Reviewed 2026-12-05 [IMG_0265.PNG]: the book prints no title here;
+        #   the English title comes from ปุพพะภาคะนะมะการัง in the invitation.
+        #   The line is printed three times in full, and is entered so.
         'id': 'pubbabhaga-namakara',
         'title_thai': '',
         'title_pali': '',
@@ -5856,20 +5839,11 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0265.PNG]: RESOLVED: the page map claimed verses 1-12
-        #   while this entry had 9. Stage 2 refused to write on that
-        #   disagreement. Re-read from the photograph confirms nine clauses,
-        #   so the map was corrected to match the page — not to match the
-        #   entry. Please still confirm the count against the physical book.
-        # ‼ CHECK [IMG_0265.PNG]: The book prints no title for this chant. The
-        #   name is taken from the word พุทธาภิถุติง in its own invitation
-        #   line; title_thai and title_pali are left empty rather than
-        #   invented.
-        # ‼ CHECK [IMG_0265.PNG]: The chant is followed by the printed rubric
-        #   (กราบพร้อมกัน). Not entered as a verse.
-        # ‼ CHECK [IMG_0265.PNG]: Two fingers appear at the bottom edge of
-        #   this photograph. They do not cover any text, but the last line
-        #   sits close to them — worth a glance.
+        # Reviewed 2026-12-05 [IMG_0265.PNG]: nine clauses, split at the
+        #   book's commas; no printed title (named from พุทธาภิถุติง in the
+        #   invitation); the (กราบพร้อมกัน) after it is a page block. The
+        #   fingers in the photo hide no text. The book prints NO comma after
+        #   อะภิปูชะยามิ (verse 8), so none is shown.
         'id': 'buddhabhithuti',
         'title_thai': '',
         'title_pali': '',
@@ -5989,9 +5963,7 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'this generation with its contemplatives and priests, its rulers and common people, having realised it himself through direct knowledge;',
             },
-            # ‼ CHECK [IMG_0265.PNG]: อาทิกัล๎ยาณัง and its two companions
-            #   carry the ๎ mark over the ล. Reproduced as printed; please
-            #   confirm the character is ๎ (yamakkan) rather than ์.
+            # Reviewed 2026-12-05 [IMG_0265.PNG]: yamakkan (๎) over each ล.
             {
                 'number': 6,
                 'pali': 'โย ธัมมัง เทเสสิ อาทิกัล๎ยาณัง มัชเฌกัล๎ยาณัง ปะริโยสานะกัล๎ยาณัง,',
@@ -6010,8 +5982,8 @@ CHANTS = [
             },
             {
                 'number': 8,
-                'pali': 'ตะมะหัง ภะคะวันตัง อะภิปูชะยามิ,',
-                'pali_roman': 'Tamahaṃ bhagavantaṃ abhipūjayāmi,',
+                'pali': 'ตะมะหัง ภะคะวันตัง อะภิปูชะยามิ',
+                'pali_roman': 'Tamahaṃ bhagavantaṃ abhipūjayāmi',
                 'thai': '',
                 'paiboon': '',
                 'english': 'to that Blessed One I make offering,',
@@ -6027,10 +5999,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0265.PNG]: The book prints no title. The name is taken
-        #   from ธัมมาภิถุติง in the invitation.
-        # ‼ CHECK [IMG_0266.PNG]: Followed by the printed rubric
-        #   (กราบพร้อมกัน). Not entered as a verse.
+        # Reviewed 2026-12-05 [IMG_0265/0266.PNG]: no printed title (named
+        #   from ธัมมาภิถุติง); the (กราบพร้อมกัน) after it is a page block.
         'id': 'dhammabhithuti',
         'title_thai': '',
         'title_pali': '',
@@ -6106,11 +6076,8 @@ CHANTS = [
             'english': 'Now let us give praise to the Dhamma.',
         },
         'verses': [
-            # ‼ CHECK [IMG_0266.PNG]: Read as ส๎วากขาโต with the ๎ mark over
-            #   the ส. This is the same word I read WITHOUT that mark on the
-            #   unnumbered first page (verse 2 of kham-bucha-phra-
-            #   ratanattaya). One of the two readings is wrong, or the book
-            #   genuinely prints it both ways — please compare the two pages.
+            # Reviewed 2026-12-05 [IMG_0266.PNG]: ส๎วากขาโต, with the
+            #   yamakkan, as on page 1 (page 1 now corrected to match).
             {
                 'number': 1,
                 'page': 3,
@@ -6139,11 +6106,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0266.PNG]: The book prints no title. The name is taken
-        #   from สังฆาภิถุติง in the invitation.
-        # ‼ CHECK [IMG_0266.PNG]: Followed by the rubric (กราบพร้อมกัน
-        #   แล้วนั่งพับเพียบทั้งหมด) — bow together, then all sit in the side-
-        #   resting posture. Not entered as a verse.
+        # Reviewed 2026-12-05 [IMG_0266.PNG]: no printed title (named from
+        #   สังฆาภิถุติง); the rubric after it is a page block.
         'id': 'sanghabhithuti',
         'title_thai': '',
         'title_pali': '',
@@ -6281,14 +6245,12 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'the unexcelled field of merit for the world;',
             },
-            # ‼ CHECK [IMG_0266.PNG]: The book appears to print no comma
-            #   between อะภิปูชะยามิ and ตะมะหัง here, where the two preceding
-            #   chants both have one. Reproduced without it as printed rather
-            #   than tidied — please confirm.
+            # Reviewed 2026-12-05 [IMG_0266.PNG]: confirmed, no comma after
+            #   อะภิปูชะยามิ.
             {
                 'number': 9,
                 'pali': 'ตะมะหัง สังฆัง อะภิปูชะยามิ ตะมะหัง สังฆัง สิระสา นะมามิ.',
-                'pali_roman': 'Tamahaṃ saṅghaṃ abhipūjayāmi, tamahaṃ saṅghaṃ sirasā namāmi.',
+                'pali_roman': 'Tamahaṃ saṅghaṃ abhipūjayāmi tamahaṃ saṅghaṃ sirasā namāmi.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'to that Sangha I make offering; to that Sangha I bow my head.',
@@ -6300,9 +6262,6 @@ CHANTS = [
         #   batch-001-003 (page 3, IMG_0266.PNG) and verses 5-16 from
         #   batch-004-006 (page 4, IMG_0267.PNG). Joined and verified to run
         #   1-16 with no gap and no repeat. It no longer continues.
-        # ‼ CHECK [IMG_0266.PNG]: This is the first chant in the batch whose
-        #   title the book actually prints, centred and in bold:
-        #   ระตะนัตตะยัปปะณามะคาถา.
         # ‼ CHECK [IMG_0266.PNG]: The section label on verse 1 is MINE, not
         #   the book's — the book prints no heading inside this chant. Say if
         #   you would rather it were dropped.
@@ -6392,9 +6351,8 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The Buddha, utterly pure, a great ocean of compassion,',
             },
-            # ‼ CHECK [IMG_0266.PNG]: โยจจันตะสุทธัพพะระญาณะโลจะโน is printed
-            #   as one unbroken word and is long; please check my reading of
-            #   it letter by letter, particularly ทธัพพะระ.
+            # Reviewed 2026-12-05 [IMG_0266.PNG]: โยจจันตะสุทธัพพะระญาณะโลจะโน
+            #   read letter by letter at full size; correct.
             {
                 'number': 2,
                 'pali': 'โยจจันตะสุทธัพพะระญาณะโลจะโน,',
@@ -74794,10 +74752,8 @@ PAGE_BLOCKS = [
     # The book opens here. Three headings stacked above the first chant: the
     # book's own running head, then the section, then the service.
     #
-    # ‼ CHECK [IMG_0264.PNG]: page 1 prints NO page number at all — the top of
-    #   the page is blank, as books do on a page carrying a major heading. Its
-    #   number comes from the สารบัญ, which lists คำบูชาพระรัตนตรัย at ๑, and
-    #   from the sequence. Worth confirming against the physical book.
+    # Reviewed 2026-12-05 [IMG_0264.PNG]: the page number is all but
+    #   invisible; the สารบัญ lists คำบูชาพระรัตนตรัย at ๑, so this is page 1.
     {
         'page': 1,
         'blocks': [
