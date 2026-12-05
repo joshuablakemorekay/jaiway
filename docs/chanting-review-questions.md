@@ -60,6 +60,9 @@ Progress is kept at the bottom of this file.
    The Aṭṭhamī one prints สัพพะ**คัมธานัง** (gandhānaṃ, usually คันธานัง).
    All clearly printed and kept. **Correct them, or keep the book's wording?**
 
+9. **Thai teachers.** Questions about the Thai and Pali wording are also
+   collected, by chant name, in `chanting-teacher-checks.md`, ready to send.
+
 ## Still to sweep
 
 - **Blocks in the wrong place, footnotes twice.** `check_render` passes
@@ -123,8 +126,10 @@ Progress is kept at the bottom of this file.
 | 64 | สัมมะเทวะ โลเก; โอพารกา โอพาริเกนะ | สัมมะเทวะโลเก, one word as printed; โอฬาริกา โอฬาริเกนะ (ิ as printed, ฬ by the typeface rule) |
 | 66 | อัฏฐะมี in the instructions | อัฏฐมี, as printed |
 | 67 | อะโธปิ in the Visākha สะระภัญญะคาถา | อะโถปิ — the page clearly prints ถ |
+| 72 | สุปัญเญณะ in the Māgha สะระภัญญะคาถา | สุปัญเญนะ — the page prints น |
+| 76 | footnote shown as "another reading", without its condition | the footnote as printed, ถ้ามีพระพุทธรูปเป็นประธานใช้ … |
 
 ## Progress
 
-- Pages 1–71 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 1507.
+- Pages 1–76 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 1455.

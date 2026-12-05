@@ -1,0 +1,57 @@
+# Chanting book — questions for the Thai teachers
+
+Each item names the chant and quotes the words, so it can be found in any
+printing of the book (the Lulu copy's page numbers may differ). In every case
+the app currently shows exactly what the book prints. The question is whether
+the book is right.
+
+For each one, please say: **keep as printed**, or **change to …**
+
+Items are added as the review pass goes through the book, front to back.
+Questions that are only about layout or footnote references are not here —
+Josh decides those (see `chanting-review-questions.md`).
+
+---
+
+## Morning chanting (ทำวัตรเช้า)
+
+1. **The long invitation (คำเชิญบูชาพระรัตนตรัยโดยพิสดาร)** — the book prints
+   **สัพพะทุกขูกะสะมะ** (with ก). The Pali word is *upasama*, normally
+   written สัพพะทุกขู**ปะ**สะมะ (with ป). Misprint, or how the temple chants it?
+
+2. **คำประกาศอุโบสถ, its Thai translation (คำแปล)** — the translation lists all
+   eight precepts and twice says "องค์ 8 ประการ", but then says
+   "จงสมาทาน**องค์ 5 ประการ**นั้นโดยเคารพ". Should this be องค์ 8?
+
+3. **ปะริตตะกะระณะปาฐะ, the verse ยัมพุทธะเสฏโฐ ปะริวัณณะยี สุจิง** — the
+   verse praises concentration, which is the Dhamma, and the Ratana Sutta
+   reads **อิทัมปิ ธัมเม** ระตะนัง ปะณีตัง. The book prints
+   **อิทัมปิ สังเฆ**. Should it be ธัมเม?
+
+## Evening chanting and the novices' chants
+
+4. **บทขัดสิกขาบท 10** — the book prints มะหาการุณิโก **มุน**. The word is
+   มุนี (the Sage). Should it be มุนี?
+
+5. **บทขัดนาสะนังคะ** — the book prints สัก๎ยะปุตโต **ปะนันทะสะ** and
+   กัณฏะกิง ภิกขุนิง **ทุสิ**. The Vinaya reads สัก๎ยะปุตตัสสะ
+   **อุปะนันทัสสะ** … **ทูเสสิ**. Correct both, or keep?
+
+## Festival days (วันวิสาขบูชา, อัฏฐมีบูชา, มาฆบูชา, อาสาฬหบูชา)
+
+6. **สะระภัญญะคาถา สำหรับสวดในวันวิสาขบูชา** — the book prints
+   ปะสันนาการัง **กะโรนาตา** and สะมาหะริต๎วา **เอกัตตะ**. The same lines
+   in the Aṭṭhamī version print **กะโรนตา** and **เอกัตถะ**, the usual
+   forms. Should the Visākha version match?
+
+7. **สะระภัญญะคาถา สำหรับสวดในวันอัฏฐมีบูชา** — the book prints มัลเลหิ
+   สัพพะ**คัมธานัง** (gandhānaṃ, "of all perfumes"), usually written
+   คันธานัง. Correct, or keep?
+
+8. **สะระภัญญะคาถา สำหรับสวดในวันมาฆบูชา** — the book prints วิหะรันโต
+   ราชะคะเห **มาฆะทานัง** คิริพภะเย. The usual line is **มาคะธานัง**
+   ("of the Magadhans"). Correct, or keep?
+
+9. **โอวาทะปาติโมกขาทิปาฐะ** (Māgha day), the first jhāna — the book prints
+   ปะฐะมัง ฌานัง อุปะสัมปัชชะ **วิหะระต**, with no ิ. Everywhere else it is
+   วิหะระติ. Correct, or keep?
