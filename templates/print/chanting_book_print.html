@@ -323,6 +323,17 @@
     .photo-page img { display: block; height: 188mm; max-width: 100%; margin: 35mm auto 0; object-fit: contain; }
     .photo-caption { font-size: 10.5pt; font-style: italic; margin: 4mm 0 0; }
 
+    /* The collage pages: each picture IS the whole page, its own cream
+       margins included, so these pages have no margins and no number. */
+    @page collage { margin: 0; @bottom-center { content: none; } }
+    @page collage:left  { margin: 0; }
+    @page collage:right { margin: 0; }
+    .collage-page { page: collage; break-before: page; position: relative; height: 296mm; overflow: hidden; }
+    .collage-page img { display: block; width: 210mm; height: 296mm; object-fit: cover; object-position: top; }
+    /* Not at the very corner: there its letters are clipped and the build
+       cannot read it to find the page. */
+    .collage-loc { position: absolute; top: 4mm; left: 30mm; z-index: 1; }
+
     /* ── Volumes, guides and indexes (2026-11-12) ─────────────────── */
     .title-page .t-volume { font-family: 'Cormorant Garamond', 'Noto Serif', serif; font-size: 16pt; font-weight: 600; margin-top: 12mm; letter-spacing: 0.04em; }
     .title-page .t-volume-name { display: block; font-size: 24pt; font-weight: 600; margin-top: 2mm; letter-spacing: 0; }
@@ -410,7 +421,7 @@
     {# Two-colour printing has only black and red ink, so a colour photo
        cannot print: it goes grey, as it would on the press anyway. #}
     {% if colour == 'two' %}
-    .photo-page img { filter: grayscale(1); }
+    .photo-page img, .collage-page img { filter: grayscale(1); }
     {% endif %}
 </style>
 </head>
@@ -992,6 +1003,18 @@
     {% if chant.continues %}<p class="am-continues">This chant continues beyond what is printed here, and the rest is still to be added to this edition.</p>{% endif %}
 </article>
 {% endfor %}
+
+{% endif %}
+
+{# ── The photo collage, straight after the last chant (Josh, 2026-12-05):
+   the end of the one-volume book, or of Volume 3 in the three volumes.
+   Two whole pages made by scripts/build_chanting_collage.py, printed as a
+   facing pair: the left one must fall on an even page, so the build adds a
+   blank page before it when it would not. #}
+{% if collage %}
+{% if collage_blank %}<section class="blank-page"></section>{% endif %}
+<section class="collage-page"><span class="locator collage-loc">{{ locator('collage') }}</span><img src="{{ collage.left }}" alt=""></section>
+<section class="collage-page"><img src="{{ collage.right }}" alt=""></section>
 {% endif %}
 
 {# ── Indexes ── Pra Kru Bob asked for an index of every chant in each

@@ -253,10 +253,21 @@ PRINT_TITLE = {
 # A full-page photograph before the Morning Service (Josh, 2026-11-12).
 # Kept OUTSIDE the repository, in the chanting book's OneDrive folder, like
 # the cover emblem; with no file the book prints without the page.
-PHOTO = os.path.join(os.path.expanduser('~'), 'OneDrive', 'Documents', 'Documents', 'SMOALD',
-                     'Jaiway', 'Digital Chanting Book', 'Photos',
-                     'Parivasa at Wat Buddhapadipa 2026-07-10.png')
+# It sits in the folder itself, NOT in Photos: since 2026-12-05 Photos holds
+# exactly the collage's photos, and build_chanting_collage.py uses them all.
+BOOK_FOLDER = os.path.join(os.path.expanduser('~'), 'OneDrive', 'Documents', 'Documents', 'SMOALD',
+                           'Jaiway', 'Digital Chanting Book')
+PHOTO = os.path.join(BOOK_FOLDER, 'Parivasa at Wat Buddhapadipa 2026-07-10.png')
 PHOTO_CAPTION = 'Parivāsa at Wat Buddhapadipa, Wimbledon, 10 July 2026'
+
+# The two-page photo collage straight after the last chant (Josh, 2026-12-05),
+# made by build_chanting_collage.py. With no files the book prints without it.
+COLLAGE = {side: os.path.join(BOOK_FOLDER, 'Collage', f'collage-{side}.jpg')
+           for side in ('left', 'right')}
+
+
+def file_url(path):
+    return 'file:///' + path.replace(os.sep, '/')
 
 # Locators for the guide sections, so the contents can give their pages.
 GUIDE_IDS = ('guide-occasions', 'guide-days', 'index-chants', 'index-first-lines')
@@ -403,7 +414,8 @@ def app_colours():
     }
 
 
-def render_html(template, book, books, pages, proof, pad_blank=False, colour='mono'):
+def render_html(template, book, books, pages, proof, pad_blank=False, colour='mono',
+                collage_blank=False):
     """`pages` maps (book key, id) -> PDF page; empty on the first pass,
     when every number prints as a same-width placeholder."""
     home = {i: b for b in books for i in book_ids(b)}
@@ -449,7 +461,12 @@ def render_html(template, book, books, pages, proof, pad_blank=False, colour='mo
         reflections_part_title=REFLECTIONS_PART_TITLE,
         reflections_part=book['reflections_part'],
         occasions=OCCASIONS,
-        photo_url=('file:///' + PHOTO.replace(os.sep, '/')) if os.path.exists(PHOTO) else None,
+        photo_url=file_url(PHOTO) if os.path.exists(PHOTO) else None,
+        # Only at the very back of the edition: the one book, or Volume 3.
+        collage=({s: file_url(p) for s, p in COLLAGE.items()}
+                 if book is books[-1] and all(os.path.exists(p) for p in COLLAGE.values())
+                 else None),
+        collage_blank=collage_blank,
         photo_caption=PHOTO_CAPTION,
         day_chants=DAY_CHANTS,
         daily_order=DAILY_ORDER,
@@ -568,6 +585,9 @@ def main():
     # (2026-11-22: the OneDrive folder was renamed and this went unnoticed.)
     if not os.path.exists(PHOTO):
         print(f'WARNING: photo not found, printing without it: {PHOTO}', flush=True)
+    if not all(os.path.exists(p) for p in COLLAGE.values()):
+        print(f"WARNING: collage not found, printing without it (run "
+              f"scripts/build_chanting_collage.py): {COLLAGE['left']}", flush=True)
 
     chrome = find_chrome()
     env = Environment(loader=FileSystemLoader(os.path.join(ROOT, 'templates')),
@@ -597,11 +617,23 @@ def main():
     # give pages in the others. Then every book is laid out again with the
     # real numbers, and must come out paginated exactly as before.
     with tempfile.TemporaryDirectory() as workdir:
-        pages, totals = {}, {}
+        pages, totals, collage_blank = {}, {}, {}
         print('Pass 1: laying out...', flush=True)
         for book in books:
             first = os.path.join(workdir, f"{book['key']}-pass1.pdf")
+            collage_blank[book['key']] = False
             print_pdf(chrome, render_html(template, book, books, {}, proof, colour=args.colour), first, workdir)
+            # The collage is a facing pair, so its left page must be an even
+            # (left-hand) page. If it is not, lay the book out again with a
+            # blank page before it; that moves only what comes after it.
+            at, _ = find_pages(first, ['collage'])
+            if at.get('collage', 0) % 2:
+                collage_blank[book['key']] = True
+                print_pdf(chrome, render_html(template, book, books, {}, proof, colour=args.colour,
+                                              collage_blank=True), first, workdir)
+                at, _ = find_pages(first, ['collage'])
+                if at.get('collage', 0) % 2:
+                    sys.exit(f"{book['key']}: the collage would not land on a left-hand page.")
             found, totals[book['key']] = find_pages(first, book_ids(book))
             check_fonts_and_scale(first)
             missing = [i for i in book_ids(book) if i not in found]
@@ -616,7 +648,8 @@ def main():
             # blank page before the credit page, which keeps the credit on
             # the last page and moves no chant, so the numbers still hold.
             pad = bool(totals[book['key']] % 2)
-            print_pdf(chrome, render_html(template, book, books, pages, proof, pad, args.colour),
+            print_pdf(chrome, render_html(template, book, books, pages, proof, pad, args.colour,
+                                          collage_blank[book['key']]),
                       book['out'], workdir)
             check, total2 = find_pages(book['out'], book_ids(book))
             if any(check.get(i) != pages[(book['key'], i)] for i in book_ids(book)) \
