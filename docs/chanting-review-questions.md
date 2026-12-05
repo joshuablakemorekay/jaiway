@@ -41,6 +41,13 @@ Progress is kept at the bottom of this file.
    the Ratana Sutta reads "อิทัมปิ ธัมเม" here. The book clearly prints
    สังเฆ. **Correct it to ธัมเม, or keep the book's wording?**
 
+6. **Footnotes 1 and 2 on page 41 (พระกะถาวัตถุ and พระยะมะกะ).** In the
+   Thai Tipiṭaka the Kathāvatthu is volume 37, the Yamaka 38–39 and the
+   Paṭṭhāna 40 onwards. The book gives the Kathāvatthu "อภิ.ยม. 38/1" (a
+   Yamaka reference) and the Yamaka "อภิ.ป. 40/1" (a Paṭṭhāna reference, the
+   same as footnote 3), so the references look shifted by one. **Correct them
+   (probably อภิ.ก. 37/1 and อภิ.ยม. 38/1), or keep the book's wording?**
+
 ## Still to sweep
 
 - **Blocks in the wrong place, footnotes twice.** `check_render` passes
@@ -81,9 +88,11 @@ Progress is kept at the bottom of this file.
 | 30 | no full stop after ปุกกุเส | added, as printed |
 | 31 | footnotes shown mid-page and twice; ส.ส., อง. จตุกุก., ปัญจก. | at the foot, once; สํ.ส., องฺ. จตุกฺก., ปญฺจก. as printed |
 | 32 | footnote 4 copied from footnote 1; footnote shown twice | its own printed wording; once |
+| 33 | full stop after โน อะภิกกะโมติ in มะหากัสสะปะโพชฌังคะสุตตัง | removed — the book prints none |
+| 33–43 | eleven footnotes shown twice on the page view | each shown once, at the page foot |
 | 26 | footnote marker ๒ on เทวะตาทิสสะ… | 2, the Arabic digit the page prints |
 
 ## Progress
 
-- Pages 1–32 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 1825.
+- Pages 1–43 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 1741.
