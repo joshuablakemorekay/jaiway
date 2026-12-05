@@ -131,8 +131,11 @@ Progress is kept at the bottom of this file.
 | 88 | อุณณะนาภี in ขันธะปะริตตัง | อุณณานาภี — the page prints า |
 | 93 | footnote 1 not shown; footnote 2 shown as "another reading" (โกฏฺิโย, with dots the page doesn't print) | both as numbered page footnotes: ที.ปา 11/209 and โกฏิโย อยํ หิ อิตถีลิงคํ |
 | 96 | full stops after the Āṭānāṭiya and Aṅgulimāla colophons | removed — the page prints none |
+| 97 | full stop after the Bojjhaṅga colophon | removed — the page prints none |
+| 99 | title ชะยะปะริตตัง ท์วาทะสะมัง | ท๎วาทะสะมัง, the yamakkan its verses use |
+| 104 | a comma after the second สุตะสันนิจจะโย in ทะสะนาถะกะระณะธัมมะสุตตัง | a full stop, as printed |
 
 ## Progress
 
-- Pages 1–96 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 1249.
+- Pages 1–105 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 1168.

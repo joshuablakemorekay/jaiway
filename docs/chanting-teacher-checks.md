@@ -61,3 +61,9 @@ Josh decides those (see `chanting-review-questions.md`).
 
 10. **สัมพุทเธ** — the title is printed **สัมพัทเธ**, while every verse
     begins สัมพุทเธ. Should the title be สัมพุทเธ?
+
+## สวดมนต์ประจำวัน — the suttas after สิบสองตำนาน
+
+11. **ทะสะนาถะกะระณะธัมมะสุตตัง**, item 6 — the book prints ภิกขุ ธัมมะกาโม
+    **โหต**, with no ิ. The repeat in the same item prints โหติ. Should it be
+    โหติ?
