@@ -71,3 +71,20 @@ Josh decides those (see `chanting-review-questions.md`).
 12. **ภิกขุอะปะริหานิยะธัมมะสุตตัง**, items 1 and 4 — the book prints
     **วุฑติเยวะ** (ฑ + ติ). Items 2, 3 and 5–7 print วุฑฒิเยวะ (vuḍḍhi). Should
     items 1 and 4 be วุฑฒิเยวะ?
+
+## Observance-day evening chants — เจ็ดตำนานย่อ
+
+13. **ระตะนะสุตตัง (เจ็ดตำนานย่อ)**, the verse ยัมพุทธะเสฏโฐ ปะริวัณณะยี
+    สุจิง — the book prints สะมาธินา เตนะ **นะโม** นะ วิชชะติ. The Ratana
+    Sutta reads **สะโม** ("there is nothing equal to that concentration"),
+    and the book's own earlier printing of this chant prints สะโม. Should it
+    be สะโม?
+
+14. **ธะชัคคะปะริตตัง (แบบย่อ)**, the paragraph after อิติปิ โส (the Buddha) —
+    the book prints มะมัง หิ โว ภิกขะเว อะนุสสะระตัง … โน เจ **ธัมมัง**
+    อะนุสสะเรยยาถะ อะถะ **สังฆัง** อะนุสสะเรยยาถะ. The Dhajagga Sutta, and
+    the book's own full printing of this chant, read โน เจ **มัง**
+    อะนุสสะเรยยาถะ, อะถะ **ธัมมัง** อะนุสสะเรยยาถะ ("if you do not
+    recollect me, then recollect the Dhamma"). The printed words belong to
+    the Dhamma paragraph that follows. Should the Buddha paragraph read
+    มัง … ธัมมัง?

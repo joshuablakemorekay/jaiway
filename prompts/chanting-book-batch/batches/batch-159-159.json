@@ -48,6 +48,20 @@
         "chant": "dhammacakkappavattana-suttam",
         "verses": "1-3",
         "starts_here": true,
+        "blocks": [
+          {
+            "type": "footnote",
+            "marker": "1",
+            "thai": "วิ. มหา. 4/17-23"
+          },
+          {
+            "type": "footnote",
+            "marker": "2",
+            "thai": "สพฺพตฺถ “กตเม เท๎ว” ติปทท๎วยํ ทิสฺสติ.",
+            "english": "Everywhere [else] the two words \"katame dve\" (\"which two?\") are found.",
+            "english_unverified": true
+          }
+        ],
         "note": "The sutta itself begins below the บทขัด, set as ordinary single-column prose in three indented paragraphs, and runs on to page 160. Two numbered footnotes sit under a rule at the foot: the first a canonical citation, the second an editorial note about a variant reading."
       }
     ]
@@ -188,7 +202,6 @@
       "title_roman": "",
       "title_english": "The Discourse on Setting the Wheel of Dhamma Rolling",
       "page_start": 159,
-      "source_printed": "วิ. มหา. 4/17-23",
       "english_unverified": true,
       "working_notes": {
         "invitation": "Absent. The บทขัด above it does that work, ending ภะณามะ เส.",
@@ -277,7 +290,8 @@
           "file": "IMG_0429.PNG",
           "issue": "english_unverified is set on both chants. The book prints Pali only on this sheet, with no Thai translation anywhere, so thai and paiboon are \"\" throughout and the English is a working translation made for this edition."
         }
-      ]
+      ],
+      "source": "วิ. มหา. 4/17-23"
     }
   ],
   "batch_status": {

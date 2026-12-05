@@ -93,6 +93,11 @@ Progress is kept at the bottom of this file.
   verse 27 of มะหาสะติปัฏฐานะสุตตะปาโฐ over the page turn (อิติ สังขารา…
   starts flush left), and the app shows that run-on as its own verse.
 
+- **A page block anchored to the wrong chant passes every check.**
+  Page 166's rubric was anchored one chant early; `check_pages` and
+  `check_render` both passed. Only rendering the page and reading it
+  catches this, so keep doing that.
+
 - **Run-on prose set as a list.** On pages 157–158 the book prints the
   "seven years … seven days" passage of มะหาสะติปัฏฐานะสุตตะปาโฐ as one
   continuous paragraph. The app shows it as sixteen verses, one per
@@ -161,8 +166,14 @@ Progress is kept at the bottom of this file.
 | 131 | เขโพ, มูโตพี in มะหาสะติปัฏฐานะ (the book's type makes ฬ look like พ) | เขโฬ, มูโตฬี — ฬ by the typeface rule, like โอฬาริกา on page 64 |
 | 137–138 | the five-hindrance passage shown as one block, though the book prints five indented paragraphs | five verses, as printed; later verses renumbered; นีวะระณะปัพพัง now shows after the fifth |
 | 143 | กะเพวะรัสสะ in มะหาสะติปัฏฐานะ (the ฬ-as-พ typeface) | กะเฬวะรัสสะ (kaḷevarassa), by the ฬ rule |
+| 159 | ธัมมะจักกัปปะวัตตะนะสุตตัง's two footnotes: no. 1 showed on page 163, no. 2 nowhere | both at the foot of page 159, as printed; page 163's own repeat of no. 1 added there |
+| 160 | ปัญจุปปาทานักขันธา (the earlier note read a doubled ป) | ปัญจุปาทานักขันธา — the photo shows one ป |
+| 163 | โอพาโร (ฬ-as-พ typeface) | โอฬาโร / oḷāro, by the ฬ rule |
+| 164 | footnote ใช้แต่ในราชพิธีและรัฐพิธี (บทขัดชุมนุมเทวดา) not shown | at the foot of page 164 |
+| 166 | the rubric นะโมการะอัฏฐะกะคาถา ๔ คาถานี้ … showed above that chant's title | after its last line, where the book prints it |
+| 168–169 | ทัพเหนะ, อะวิรุพหิฉันทา in the abridged ระตะนะสุตตัง | ทัฬเหนะ, อะวิรุฬหิฉันทา by the ฬ rule (the book's page-82 printing has ฬ in both) |
 
 ## Progress
 
-- Pages 1–158 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 788.
+- Pages 1–170 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 683.
