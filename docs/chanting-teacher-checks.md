@@ -88,3 +88,26 @@ Josh decides those (see `chanting-review-questions.md`).
     recollect me, then recollect the Dhamma"). The printed words belong to
     the Dhamma paragraph that follows. Should the Buddha paragraph read
     มัง … ธัมมัง?
+
+## Observance-day evening chants — the 14th-day sutta
+
+15. **มะหาสะมะยะสุตตัง**, the opening prose — the book prints … สัมมิญชิตัง
+    วา พาหัง ปะสาเรยยะ, **ปาสาริตัง** วา พาหัง สัมมิญเชยยะ. The usual
+    reading is **ปะสาริตัง** (pasāritaṃ, "stretched out"), matching
+    ปะสาเรยยะ just before it. Should it be ปะสาริตัง?
+16. **มะหาสะมะยะสุตตัง**, page 179 — the refrain ภิกขูนัง สะมิติง วะนัง is
+    printed **สะมิตัง** once (… ภิกขูนัง สะมิตัง วะนัง, after the
+    gandhabba kings). Everywhere else it is **สะมิติง**. Should it be สะมิติง?
+17. **มะหาสะมะยะสุตตัง**, page 179 — **สัญหาหิ** วาจาหิ อุปะว๎หะยันตา. The
+    usual reading is saṇhāhi ("with gentle words"), which would be
+    **สัณ๎หาหิ**. Should it be?
+18. **มะหาสะมะยะสุตตัง**, page 179 — **วิฏู จะ วิฏุโต** สะหะ. The book's
+    roman copy (page 317 onward) reads viṭuca viṭuṭo. Which spelling is
+    right?
+19. **มะหาสะมะยะสุตตัง**, page 181 — **นิมมานะระติโน** with plain น. The
+    usual spelling is **นิมมาณะระติโน** with ณ (nimmāṇarati). Should it be ณ?
+20. **มะหาสะมะยะสุตตัง**, page 182 — **สันนังกุมาโร** ติสโส จะ. The Brahmā's
+    name is usually **สะนังกุมาโร** (Sanaṅkumāra, one น). Should it be?
+21. **มะหาสะมะยะสุตตัง**, page 182 — **อุปปันโน** ชุติมันโต. The usual
+    reading is **อุปะปันโน** (upapanno, "reborn"). อุปปันโน (uppanno) means
+    "arisen", a different word. Should it be อุปะปันโน?

@@ -93,6 +93,11 @@ Progress is kept at the bottom of this file.
   verse 27 of มะหาสะติปัฏฐานะสุตตะปาโฐ over the page turn (อิติ สังขารา…
   starts flush left), and the app shows that run-on as its own verse.
 
+- **The cluster mark ์ is still in two chants.** `girimananda-suttam` (35)
+  and `kham-athitthan-pha-kathin` (1) write the cluster mark as ์. The book
+  draws the yamakkan that way, so when the review reaches them they
+  should become ๎, as the Mahāsamaya's did.
+
 - **A page block anchored to the wrong chant passes every check.**
   Page 166's rubric was anchored one chant early; `check_pages` and
   `check_render` both passed. Only rendering the page and reading it
@@ -173,8 +178,12 @@ Progress is kept at the bottom of this file.
 | 166 | the rubric นะโมการะอัฏฐะกะคาถา ๔ คาถานี้ … showed above that chant's title | after its last line, where the book prints it |
 | 168–169 | ทัพเหนะ, อะวิรุพหิฉันทา in the abridged ระตะนะสุตตัง | ทัฬเหนะ, อะวิรุฬหิฉันทา by the ฬ rule (the book's page-82 printing has ฬ in both) |
 | 173 (and 95) | วิรุพโห, วิรุพหา ×2, ปะริพาหูปะสะมะนัง in ชะยะปะริตตัง; page 95's ปะริพาหู… had been missed in its review | ฬ in all, by the ฬ rule |
+| 175–182 | มะหาสะมะยะสุตตัง: the cluster mark entered as ์ in 33 places | ๎, the yamakkan — the book draws it like ์ everywhere, and the app writes ๎ |
+| 175 | ปะสาริตัง (the app had corrected the book) | ปาสาริตัง as printed; on the teacher list |
+| 179 | วิรุพหะโก, นะโพราชา | วิรุฬหะโก, นะโฬราชา by the ฬ rule |
+| 182 | the reference ที. มหา. 10/287 showed only as a source line | footnote 1 at the foot, as printed, and the chant's source |
 
 ## Progress
 
-- Pages 1–174 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 653.
+- Pages 1–182 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 580.

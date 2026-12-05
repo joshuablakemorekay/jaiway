@@ -59157,21 +59157,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0445.PNG]: ⚠ PAGE 175 IS ENTERED IN PART, ON PURPOSE.
-        #   มะหาสะมะยะสุตตัง begins below this chant and runs to 182 — EIGHT
-        #   sheets of two-column verse, the largest single chant left. It is
-        #   left for its own batches. Unlike the last two suttas it HAS A
-        #   TWIN: the same text in roman at 317-325 as `mahasamayasutta-
-        #   roman`, 192 verses, which gives the verse count, order and
-        #   English.
-        # ‼ CHECK [IMG_0445.PNG]: THE SECTION HEADING USES ARABIC 14 where the
-        #   สารบัญ prints Thai ๑๔ — the same disagreement as the headings on
-        #   183 and 187. The block follows the page.
-        # ‼ CHECK [IMG_0445.PNG]: THE HEADING AND THE สารบัญ NAME THIS CHANT
-        #   DIFFERENTLY: the page heads it บทขัด มะหาสะมะยะสุตตัง with a
-        #   space, the contents lists บทขัดมะหาสะมะยะสุตตัง joined. The title
-        #   follows the page; title_roman follows the contents, which is what
-        #   the title test compares.
+        # Reviewed 2026-12-05 [IMG_0445.PNG]: page 175 checked; as printed,
+        #   two-column rows read across. The book's cluster mark (drawn like ์) is
+        #   the yamakkan, entered ๎ as everywhere else in the app.
         'id': 'bot-khat-mahasamaya-suttam',
         'title_thai': 'บทขัด มะหาสะมะยะสุตตัง',
         'title_pali': '',
@@ -59225,7 +59213,7 @@ CHANTS = [
             },
             {
                 'number': 2,
-                'pali': 'โลกัมหิ อันธะภูตัส์มิง ทุลละภุปปาทะสัตถุโน.',
+                'pali': 'โลกัมหิ อันธะภูตัส๎มิง ทุลละภุปปาทะสัตถุโน.',
                 'pali_roman': 'Lokamhi andhabhūtasmiṃ dullabhuppādasatthuno.',
                 'thai': '',
                 'paiboon': '',
@@ -59233,7 +59221,7 @@ CHANTS = [
             },
             {
                 'number': 3,
-                'pali': 'สักเกสุ กะปิละวัตถุส์มิง วิหะรันตัง มะหาวะเน',
+                'pali': 'สักเกสุ กะปิละวัตถุส๎มิง วิหะรันตัง มะหาวะเน',
                 'pali_roman': 'Sakkesu kapilavatthusmiṃ viharantaṃ mahāvane',
                 'thai': '',
                 'paiboon': '',
@@ -59290,23 +59278,22 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0445.PNG]: ⚠ THIS CHANT HAS A TWIN AT 317-325, BUT ITS
-        #   UNIT DIVISION DOES NOT TRANSFER. `mahasamayasutta-roman` sets the
-        #   opening prose as ELEVEN short units — `Evaṃ me sutaṃ:` alone is
-        #   its verse 1 — where this Thai printing sets the same words as ONE
-        #   running paragraph. Same words, different setting, so the verse
-        #   numbers will NOT line up and that is not a fault. Use the twin to
-        #   check the TEXT; never to number the units. The units come from
-        #   this page's own layout.
+        # Reviewed 2026-12-05 [IMG_0445, IMG_0446-IMG_0449, IMG_0451-IMG_0453]:
+        #   pages 175-182 checked. Fixed: the cluster mark is the yamakkan ๎ (33
+        #   places; the book draws it like ์ throughout); ปาสาริตัง (p. 175) as
+        #   printed; วิรุฬหะโก and นะโฬราชา by the ฬ typeface rule (p. 179); the
+        #   page-182 reference ที. มหา. 10/287 is now a footnote at the foot and the
+        #   chant's source. Kept as printed, on the teacher list (items 15-21):
+        #   ปาสาริตัง, สะมิตัง, สัญหาหิ, วิฏู จะ วิฏุโต, นิมมานะระติโน, สันนังกุมาโร,
+        #   อุปปันโน. Everything else as printed, including the punctuation and
+        #   word-division differences from the roman twin at 317-325.
         'id': 'mahasamaya-suttam',
         'title_thai': 'มะหาสะมะยะสุตตัง',
         'title_pali': '',
         'title_roman': 'Mahāsamayasuttaṃ',
         'title_english': 'The Discourse on the Great Gathering',
-        # Left empty on purpose: the book prints its own reference and it is
-        # kept verbatim in source_printed. Nothing has been attributed on top
-        # of it.
-        'source': '',
+        # The book's own reference, from its footnote 1 on page 182.
+        'source': 'ที. มหา. 10/287',
 
         'summary': (
             "The great gathering: deities from ten world-systems assembling to see the Buddha and five hundred arahants, named host by host."
@@ -59340,7 +59327,6 @@ CHANTS = [
             'paiboon': '',
             'english': '',
         },
-        'source_printed': 'ที. มหา. 10/287',
         'closing': {
             'pali': 'มะหาสะมะยะสุตตัง นิฏฐิตัง.',
             'pali_roman': 'Mahāsamayasuttaṃ niṭṭhitaṃ.',
@@ -59352,24 +59338,20 @@ CHANTS = [
             {
                 'number': 1,
                 'page': 175,
-                'pali': 'เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา สักเกสุ วิหะระติ กะปิละวัตถุส์มิง มะหาวะเน มะหะตา ภิกขุสังเฆนะ สัทธิง ปัญจะมัตเตหิ ภิกขุสะเตหิ สัพเพเหวะ อะระหันเตหิ. ทะสะหิ จะ โลกะธาตูหิ เทวะตา เยภุยเยนะ สันนิปะติตา โหนติ ภะคะวันตัง ทัสสะนายะ ภิกขุสังฆัญจะ. อะถะโข จะตุนนัง สุทธาวาสะกายิกานัง เทวานัง เอตะทะโหสิ. อะยัง โข ภะคะวา สักเกสุ วิหะระติ กะปิละวัตถุส์มิง มะหาวะเน มะหะตา ภิกขุสังเฆนะ สัทธิง ปัญจะมัตเตหิ ภิกขุสะเตหิ สัพเพเหวะ อะระหันเตหิ, ทะสะหิ จะ โลกะธาตูหิ เทวะตา เยภุยเยนะ สันนิปะติตา โหนติ ภะคะวันตัง ทัสสะนายะ ภิกขุสังฆัญจะ, ยันนูนะ มะยัมปิ, เยนะ ภะคะวา, เตนุปะสังกะเมยยามะ, อุปะสังกะมิต์วา ภะคะวะโต สันติเก ปัจเจกะคาถา ภาเสยยามาติ.',
+                'pali': 'เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา สักเกสุ วิหะระติ กะปิละวัตถุส๎มิง มะหาวะเน มะหะตา ภิกขุสังเฆนะ สัทธิง ปัญจะมัตเตหิ ภิกขุสะเตหิ สัพเพเหวะ อะระหันเตหิ. ทะสะหิ จะ โลกะธาตูหิ เทวะตา เยภุยเยนะ สันนิปะติตา โหนติ ภะคะวันตัง ทัสสะนายะ ภิกขุสังฆัญจะ. อะถะโข จะตุนนัง สุทธาวาสะกายิกานัง เทวานัง เอตะทะโหสิ. อะยัง โข ภะคะวา สักเกสุ วิหะระติ กะปิละวัตถุส๎มิง มะหาวะเน มะหะตา ภิกขุสังเฆนะ สัทธิง ปัญจะมัตเตหิ ภิกขุสะเตหิ สัพเพเหวะ อะระหันเตหิ, ทะสะหิ จะ โลกะธาตูหิ เทวะตา เยภุยเยนะ สันนิปะติตา โหนติ ภะคะวันตัง ทัสสะนายะ ภิกขุสังฆัญจะ, ยันนูนะ มะยัมปิ, เยนะ ภะคะวา, เตนุปะสังกะเมยยามะ, อุปะสังกะมิต๎วา ภะคะวะโต สันติเก ปัจเจกะคาถา ภาเสยยามาติ.',
                 'pali_roman': 'Evamme sutaṃ. ekaṃ samayaṃ bhagavā sakkesu viharati kapilavatthusmiṃ mahāvane mahatā bhikkhusaṅghena saddhiṃ pañcamattehi bhikkhusatehi sabbeheva arahantehi. dasahi ca lokadhātūhi devatā yebhuyyena sannipatitā honti bhagavantaṃ dassanāya bhikkhusaṅghañca. athakho catunnaṃ suddhāvāsakāyikānaṃ devānaṃ etadahosi. ayaṃ kho bhagavā sakkesu viharati kapilavatthusmiṃ mahāvane mahatā bhikkhusaṅghena saddhiṃ pañcamattehi bhikkhusatehi sabbeheva arahantehi, dasahi ca lokadhātūhi devatā yebhuyyena sannipatitā honti bhagavantaṃ dassanāya bhikkhusaṅghañca, yannūna mayampi, yena bhagavā, tenupasaṅkameyyāma, upasaṅkamitvā bhagavato santike paccekagāthā bhāseyyāmāti.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'Thus have I heard. At one time the Blessed One was dwelling among the Sakyans at Kapilavatthu, in the Great Wood, with a great Sangha of bhikkhus, five hundred of them, all arahants; and deities from ten world-systems had for the most part gathered to see the Blessed One and the Sangha of bhikkhus. Then it occurred to four deities of the Pure Abodes: the Blessed One is dwelling among the Sakyans at Kapilavatthu, and deities have gathered to see him; let us go to him, and each speak a verse in his presence.',
             },
-            # ‼ CHECK [IMG_0445.PNG]: INCOMPLETE LINE, cut by the turn to 176
-            #   and completed there.
             # ‼ COMPLETED FROM p176: this line was cut by the page break and
             #   is now whole. Was: อะถะโข ตา เทวะตา, เสยยะถาปิ นามะ พะละวา
             #   ปุริโส สัมมิญชิตัง วา พาหัง ปะสาเรยยะ, ปะสาริตัง วา พาหัง
             #   สัมมิญเชยยะ, เอวะเมวะ สุทธาวาเสสุ เทเวสุ […]
-            # ‼ CHECK [IMG_0446.PNG]: COMPLETES THE LINE CUT BY THE PAGE TURN
-            #   from 175.
             {
                 'number': 2,
-                'pali': 'อะถะโข ตา เทวะตา, เสยยะถาปิ นามะ พะละวา ปุริโส สัมมิญชิตัง วา พาหัง ปะสาเรยยะ, ปะสาริตัง วา พาหัง สัมมิญเชยยะ, เอวะเมวะ สุทธาวาเสสุ เทเวสุ อันตะระหิตา ภะคะวะโต ปุระโต ปาตุระหังสุ. อะถะโข ตา เทวะตา ภะคะวันตัง อะภิวาเทต์วา เอกะมันตัง อัฏฐังสุ, เอกะมันตัง ฐิตา โข เอกา เทวะตา ภะคะวะโต สันติเก อิมัง คาถัง อะภาสิ,',
-                'pali_roman': 'Athakho tā devatā, seyyathāpi nāma balavā puriso sammiñjitaṃ vā bāhaṃ pasāreyya, pasāritaṃ vā bāhaṃ sammiñjeyya, evameva suddhāvāsesu devesu antarahitā bhagavato purato pāturahaṃsu. athakho tā devatā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhaṃsu, ekamantaṃ ṭhitā kho ekā devatā bhagavato santike imaṃ gāthaṃ abhāsi,',
+                'pali': 'อะถะโข ตา เทวะตา, เสยยะถาปิ นามะ พะละวา ปุริโส สัมมิญชิตัง วา พาหัง ปะสาเรยยะ, ปาสาริตัง วา พาหัง สัมมิญเชยยะ, เอวะเมวะ สุทธาวาเสสุ เทเวสุ อันตะระหิตา ภะคะวะโต ปุระโต ปาตุระหังสุ. อะถะโข ตา เทวะตา ภะคะวันตัง อะภิวาเทต๎วา เอกะมันตัง อัฏฐังสุ, เอกะมันตัง ฐิตา โข เอกา เทวะตา ภะคะวะโต สันติเก อิมัง คาถัง อะภาสิ,',
+                'pali_roman': 'Athakho tā devatā, seyyathāpi nāma balavā puriso sammiñjitaṃ vā bāhaṃ pasāreyya, pāsāritaṃ vā bāhaṃ sammiñjeyya, evameva suddhāvāsesu devesu antarahitā bhagavato purato pāturahaṃsu. athakho tā devatā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhaṃsu, ekamantaṃ ṭhitā kho ekā devatā bhagavato santike imaṃ gāthaṃ abhāsi,',
                 'thai': '',
                 'paiboon': '',
                 'english': 'Then those deities, as swiftly as a strong man might extend his flexed arm or flex his extended arm, vanished from among the deities of the Pure Abodes and appeared before the Blessed One. They paid homage to him and stood to one side; and standing there, one deity spoke this verse in his presence:',
@@ -59377,7 +59359,7 @@ CHANTS = [
             {
                 'number': 3,
                 'page': 176,
-                'pali': 'มะหาสะมะโย ปะวะนัส์มิง เทวะกายา สะมาคะตา',
+                'pali': 'มะหาสะมะโย ปะวะนัส๎มิง เทวะกายา สะมาคะตา',
                 'pali_roman': 'Mahāsamayo pavanasmiṃ devakāyā samāgatā',
                 'thai': '',
                 'paiboon': '',
@@ -59391,10 +59373,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'We have come to this gathering of Dhamma to see the unconquered Sangha.',
             },
-            # ‼ CHECK [IMG_0446.PNG]: THE PROSE LINE อะถะโข อะปะรา เทวะตา
-            #   ภะคะวะโต สันติเก อิมัง คาถัง อะภาสิ. IS PRINTED THREE TIMES,
-            #   once before each of the second, third and fourth verse groups,
-            #   and is entered each time. The repetition is the book's.
             {
                 'number': 5,
                 'pali': 'อะถะโข อะปะรา เทวะตา ภะคะวะโต สันติเก อิมัง คาถัง อะภาสิ.',
@@ -59405,7 +59383,7 @@ CHANTS = [
             },
             {
                 'number': 6,
-                'pali': 'ตัต์ระ ภิกขะโว สะมาทะหังสุ จิตตัง อัตตะโน อุชุกะมะกังสุ',
+                'pali': 'ตัต๎ระ ภิกขะโว สะมาทะหังสุ จิตตัง อัตตะโน อุชุกะมะกังสุ',
                 'pali_roman': 'Tatra bhikkhavo samādahaṃsu cittaṃ attano ujukamakaṃsu',
                 'thai': '',
                 'paiboon': '',
@@ -59413,7 +59391,7 @@ CHANTS = [
             },
             {
                 'number': 7,
-                'pali': 'สาระถีวะ เนตตานิ คะเหต์วา อินท์ริยานิ รักขันติ ปัณฑิตาติ.',
+                'pali': 'สาระถีวะ เนตตานิ คะเหต๎วา อินท๎ริยานิ รักขันติ ปัณฑิตาติ.',
                 'pali_roman': 'Sārathīva nettāni gahetvā indriyāni rakkhanti paṇḍitāti.',
                 'thai': '',
                 'paiboon': '',
@@ -59429,7 +59407,7 @@ CHANTS = [
             },
             {
                 'number': 9,
-                'pali': 'เฉต์วา ขีลัง เฉต์วา ปะลีฆัง อินทะขีลัง โอหัจจะมะเนชา',
+                'pali': 'เฉต๎วา ขีลัง เฉต๎วา ปะลีฆัง อินทะขีลัง โอหัจจะมะเนชา',
                 'pali_roman': 'Chetvā khīlaṃ chetvā palīghaṃ indakhīlaṃ ohaccamanejā',
                 'thai': '',
                 'paiboon': '',
@@ -59459,10 +59437,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Whoever have gone to the Buddha for refuge,',
             },
-            # ‼ CHECK [IMG_0446.PNG]: ⚠ THE FOURTH VERSE GROUP IS SET IN ONE
-            #   CENTRED COLUMN, four lines, where the three before it are two
-            #   columns read across. The column count changes inside the page;
-            #   the row records 2, which is what most of the sheet uses.
             {
                 'number': 13,
                 'pali': 'นะ เต คะมิสสันติ อะปายะภูมิง',
@@ -59495,10 +59469,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Then the Blessed One addressed the bhikkhus: bhikkhus, deities from ten world-systems have for the most part gathered to see the Tathagata and the Sangha of bhikkhus. Just so did deities gather in this same number for those Blessed Ones who in time past were arahants, perfectly awakened — as they have for me now; and just so will they gather for those who in time to come will be arahants, perfectly awakened — as they have for me now. I shall tell you the names of the hosts of devas, I shall proclaim them, I shall teach them. Listen, attend closely, I shall speak. Even so, venerable sir, those bhikkhus replied to the Blessed One; and the Blessed One said this:',
             },
-            # ‼ CHECK [IMG_0447.PNG]: THE LEFT HALF OF THIS ROW IS INDENTED,
-            #   as are those at verses 33, 36, 39 and 42. The indent is the
-            #   verse's own shape and does NOT mean a continuation — checked
-            #   against the twin, where each is a full verse of its own.
             {
                 'number': 17,
                 'page': 177,
@@ -59534,7 +59504,7 @@ CHANTS = [
             },
             {
                 'number': 21,
-                'pali': 'ภิยโย ปัญจะสะเต ญัต์วา วะเน กาปิละวัตถะเว',
+                'pali': 'ภิยโย ปัญจะสะเต ญัต๎วา วะเน กาปิละวัตถะเว',
                 'pali_roman': 'Bhiyyo pañcasate ñatvā vane kāpilavatthave',
                 'thai': '',
                 'paiboon': '',
@@ -59548,12 +59518,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'the Teacher then addressed the disciples who delight in the teaching:',
             },
-            # ‼ CHECK [IMG_0447.PNG]: A DIFFERENCE FROM THE TWIN. This sheet
-            #   romanises to `Devakāyā abhikkantā te vijānātha bhikkhavo`; the
-            #   roman copy at 317-325 sets `“Devakāyā abhikkantā. Te vijānātha
-            #   bhikkhavo”.`. The difference is the roman copy's own marks — a
-            #   mid-line full stop, speech marks or an elision apostrophe —
-            #   none of which this Thai page sets. Not a letter difference.
             {
                 'number': 23,
                 'pali': 'เทวะกายา อะภิกกันตา เต วิชานาถะ ภิกขะโว',
@@ -59564,19 +59528,12 @@ CHANTS = [
             },
             {
                 'number': 24,
-                'pali': 'เต จะ อาตัปปะมะกะรุง สุต์วา พุทธัสสะ สาสะนัง.',
+                'pali': 'เต จะ อาตัปปะมะกะรุง สุต๎วา พุทธัสสะ สาสะนัง.',
                 'pali_roman': 'Te ca ātappamakaruṃ sutvā buddhassa sāsanaṃ.',
                 'thai': '',
                 'paiboon': '',
                 'english': "And they made an ardent effort, having heard the Buddha's instruction.",
             },
-            # ‼ CHECK [IMG_0447.PNG]: A DIFFERENCE FROM THE TWIN. This sheet
-            #   romanises to `Tesampāturahe ñāṇaṃ amanussāna dassanaṃ`; the
-            #   roman copy at 317-325 sets `Tesaṃ pāturahu ñāṇaṃ amanussāna
-            #   dassanaṃ.`. ⚠ THIS ONE IS A LETTER DIFFERENCE, NOT
-            #   PUNCTUATION, and it was verified at magnification: the sheet
-            #   plainly prints เตสัมปาตุระเห, ending -rahe, where the roman
-            #   copy sets -rahu. Entered as this page prints it.
             {
                 'number': 25,
                 'pali': 'เตสัมปาตุระเห ญาณัง อะมะนุสสานะ ทัสสะนัง',
@@ -59601,13 +59558,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Some saw a hundred thousand non-human beings,',
             },
-            # ‼ CHECK [IMG_0447.PNG]: A DIFFERENCE FROM THE TWIN. This sheet
-            #   romanises to `Appekenantamaddakkhuṃ disā sabbā phuṭā ahuṃ.`;
-            #   the roman copy at 317-325 sets `Appeke ’nanta-maddakkhuṃ: disā
-            #   sabbā phuṭā ahuṃ.`. The difference is the roman copy's own
-            #   marks — a mid-line full stop, speech marks or an elision
-            #   apostrophe — none of which this Thai page sets. Not a letter
-            #   difference.
             {
                 'number': 28,
                 'pali': 'อัปเปเกนันตะมัททักขุง ทิสา สัพพา ผุฏา อะหุง.',
@@ -59618,7 +59568,7 @@ CHANTS = [
             },
             {
                 'number': 29,
-                'pali': 'ตัญจะ สัพพัง อะภิญญายะ วะวักขิต์วานะ จักขุมา',
+                'pali': 'ตัญจะ สัพพัง อะภิญญายะ วะวักขิต๎วานะ จักขุมา',
                 'pali_roman': 'Tañca sabbaṃ abhiññāya vavakkhitvāna cakkhumā',
                 'thai': '',
                 'paiboon': '',
@@ -59632,12 +59582,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'then addressed, as Teacher, the disciples who delight in the teaching:',
             },
-            # ‼ CHECK [IMG_0447.PNG]: A DIFFERENCE FROM THE TWIN. This sheet
-            #   romanises to `Devakāyā abhikkantā te vijānātha bhikkhavo`; the
-            #   roman copy at 317-325 sets `“Devakāyā abhikkantā. Te vijānātha
-            #   bhikkhavo,`. The difference is the roman copy's own marks — a
-            #   mid-line full stop, speech marks or an elision apostrophe —
-            #   none of which this Thai page sets. Not a letter difference.
             {
                 'number': 31,
                 'pali': 'เทวะกายา อะภิกกันตา เต วิชานาถะ ภิกขะโว',
@@ -59662,11 +59606,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Seven thousand yakkhas, earth-dwellers of Kapilavatthu,',
             },
-            # ‼ CHECK [IMG_0447.PNG]: THREE LINES ARE PRINTED THREE TIMES OVER
-            #   — อิทธิมันโต ชุติมันโต…, โมทะมานา อะภิกกามุง… and the pair
-            #   before them — once for each host of yakkhas counted. Entered
-            #   every time; the repetition is the book's, and the twin repeats
-            #   it too.
             {
                 'number': 34,
                 'pali': 'อิทธิมันโต ชุติมันโต วัณณะวันโต ยะสัสสิโน',
@@ -59731,13 +59670,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'came rejoicing to the wood, to the assembly of bhikkhus.',
             },
-            # ‼ CHECK [IMG_0447.PNG]: ⚠ โสฬะสะ IS WRITTEN WITH ฬ AGAINST THE
-            #   PHOTOGRAPH, which shows โสพะ. Two things settle it
-            #   independently of the ฬ rule: the twin at 317-325 reads
-            #   `soḷasa`, and THE ARITHMETIC AGREES — 7,000 yakkhas of
-            #   Kapilavatthu plus 6,000 of the Himavā plus 3,000 Sātāgira is
-            #   SIXTEEN thousand, which is what soḷasa means. The line is the
-            #   sum of the three before it.
             {
                 'number': 42,
                 'pali': 'อิจเจเต โสฬะสะสะหัสสา ยักขา นานัตตะวัณณิโน',
@@ -59746,10 +59678,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'These sixteen thousand yakkhas, of varied hues,',
             },
-            # ‼ CHECK [IMG_0448.PNG]: THE SHEET OPENS MID-GROUP. Verses 43 and
-            #   44 complete the sixteen-thousand yakkhas counted at the foot
-            #   of 177; the page turn falls between the count and its two
-            #   closing lines.
             {
                 'number': 43,
                 'page': 178,
@@ -59791,19 +59719,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'came rejoicing to the wood, to the assembly of bhikkhus.',
             },
-            # ‼ CHECK [IMG_0448.PNG]: ⚠ กุมภิโร HAS A SHORT ิ ON THIS SHEET
-            #   where the roman twin sets Kumbhīro with a long ī — and it does
-            #   so BOTH times the name appears, verses 48 and 50. Read from
-            #   two separate magnified crops, both plain. Entered as this page
-            #   prints it; neither copy has been normalised to the other.
-            # ‼ CHECK [IMG_0448.PNG]: กุมภิโร ราชะคะหิโก IS PRINTED TWICE, two
-            #   verses apart — once naming his dwelling on Vepulla and once
-            #   saying he came to the assembly. Entered both times; the twin
-            #   repeats it too.
-            # ‼ CHECK [IMG_0448.PNG]: A DIFFERENCE FROM THE TWIN. This sheet
-            #   romanises to `Kumbhiro rājagahiko vepullassa nivesanaṃ`; the
-            #   roman copy sets `Kumbhīro rājagahiko — vepull’assa nivesanaṃ`.
-            #   Checked; entered as this page prints it.
             {
                 'number': 48,
                 'pali': 'กุมภิโร ราชะคะหิโก เวปุลลัสสะ นิเวสะนัง',
@@ -59812,11 +59727,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Kumbhīra of Rājagaha — his dwelling is Mount Vepulla —',
             },
-            # ‼ CHECK [IMG_0448.PNG]: A DIFFERENCE FROM THE TWIN. This sheet
-            #   romanises to `Bhiyyo naṃ satasahassaṃ yakkhānaṃ
-            #   payirupāsati.`; the roman copy sets `Bhiyyo naṃ satasahassaṃ
-            #   yakkhānaṃ payirupāsati —`. Checked; entered as this page
-            #   prints it.
             {
                 'number': 49,
                 'pali': 'ภิยโย นัง สะตะสะหัสสัง ยักขานัง ปะยิรุปาสะติ.',
@@ -59825,10 +59735,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'more than a hundred thousand yakkhas attend upon him —',
             },
-            # ‼ CHECK [IMG_0448.PNG]: A DIFFERENCE FROM THE TWIN. This sheet
-            #   romanises to `Kumbhiro rājagahiko sopāga samitiṃ vanaṃ.`; the
-            #   roman copy sets `Kumbhīro rājagahiko sopāga samitiṃ vanaṃ.`.
-            #   Checked; entered as this page prints it.
             {
                 'number': 50,
                 'pali': 'กุมภิโร ราชะคะหิโก โสปาคะ สะมิติง วะนัง.',
@@ -59877,14 +59783,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'came rejoicing to the wood, to the assembly of bhikkhus.',
             },
-            # ‼ CHECK [IMG_0448.PNG]: ⚠ วิรุฬโห IS WRITTEN WITH ฬ AGAINST THE
-            #   PHOTOGRAPH, which shows วิรุพโห. He is Virūḷha, Great King of
-            #   the South, and the canon has ḷ. ⚠ BUT NOTE: the roman twin's
-            #   own notes record `viruḷho` AGAINST `viruḷhako` as one of the
-            #   book's inconsistencies, so the two copies do not agree on his
-            #   name's ending. This sheet gives the SHORT form, วิรุฬโห; page
-            #   179 gives วิรุฬหะโก. Both are entered as their own line prints
-            #   them and neither has been normalised.
             {
                 'number': 56,
                 'pali': 'ทักขิณัญจะ ทิสัง ราชา วิรุฬโห ตัปปะสาสะติ',
@@ -59933,10 +59831,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And the king who rules the western quarter is Virūpakkha.',
             },
-            # ‼ CHECK [IMG_0448.PNG]: THE FOUR GREAT KINGS ARE NAMED IN TURN,
-            #   one to each quarter — ธะตะรัฏโฐ east, วิรุฬโห south, วิรูปักโข
-            #   west, กุเวโร north — and each is followed by the same three
-            #   lines. The repetition is the book's.
             {
                 'number': 62,
                 'pali': 'นาคานัง อาธิปะติ มะหาราชา ยะสัสสิ โส.',
@@ -59993,21 +59887,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'His sons too are many, all named Inda, of great strength,',
             },
-            # ‼ CHECK [IMG_0449.PNG]: PAGE 179 — THE SHEET CHANGES SETTING
-            #   PART WAY DOWN. Rows 1-18 are set in TWO COLUMNS, one gāthā-
-            #   half to each column, so a verse is one ROW read left then
-            #   right — the same unit as pages 176-178. The last eight lines
-            #   are set SINGLE COLUMN and centred, one pāda to a line, because
-            #   they are in the longer tuṭṭhubha metre. Both blocks were ink-
-            #   profiled separately: the two-column band has a clear 251px
-            #   corridor at x 801-1051, the foot band has none. The verse unit
-            #   therefore changes from a row to a line at verse 87, which is
-            #   the book's own layout and not a fault. The same split was
-            #   handled the same way at verses 12-15 on page 176.
-            # ‼ CHECK [IMG_0449.PNG]: THE SHEET OPENS MID-GROUP. Verses 69 and
-            #   70 complete Kuvera's sons, counted in the last row of 178; the
-            #   page turn falls between the count and its two closing lines,
-            #   exactly as it did between 177 and 178.
             {
                 'number': 69,
                 'page': 179,
@@ -60026,27 +59905,11 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'came rejoicing to the wood, to the assembly of bhikkhus.',
             },
-            # ‼ CHECK [IMG_0449.PNG]: ⚠ วิรุพหะโก IS PRINTED WITH พ, not ฬ. He
-            #   is Virūḷhaka, Great King of the South, and both the canon and
-            #   the roman twin have ḷ — twin verse 96 reads `Purimadisaṃ
-            #   dhataraṭṭho, dakkhiṇena viruḷhako`. ⚠ NOTE ALSO that page
-            #   178's own batch note asserted `page 179 gives วิรุฬหะโก`; the
-            #   photograph does NOT bear that out — this sheet gives พ. Read
-            #   from a 4.2× crop and confirmed a second time against the
-            #   neighbouring rows. Entered as this page prints it, romanised
-            #   `virubhako` by the same พ→b rule already used for
-            #   วิรุพโห→virubho and ทัพเหนะ→dabhena. The LONG ending -ako that
-            #   178 predicted IS correct; only the consonant differs.
-            # ‼ CHECK [IMG_0449.PNG]: ROWS 3 AND 15 ARE INDENTED on the sheet,
-            #   marking the start of a new group — the Four Great Kings named
-            #   together at row 3, and the nāga hosts at row 15. The indent is
-            #   the book's paragraphing; it carries no label, so nothing has
-            #   been added to the page blocks for it.
             {
                 'number': 71,
                 'page': 179,
-                'pali': 'ปุริมะทิสัง ธะตะรัฏโฐ ทักขิเณนะ วิรุพหะโก',
-                'pali_roman': 'Purimadisaṃ dhataraṭṭho dakkhiṇena virubhako',
+                'pali': 'ปุริมะทิสัง ธะตะรัฏโฐ ทักขิเณนะ วิรุฬหะโก',
+                'pali_roman': 'Purimadisaṃ dhataraṭṭho dakkhiṇena viruḷhako',
                 'thai': '',
                 'paiboon': '',
                 'english': 'Dhataraṭṭha to the eastern quarter, Viruḷhaka to the south,',
@@ -60078,10 +59941,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'stood there blazing, in the wood at Kapilavatthu.',
             },
-            # ‼ CHECK [IMG_0449.PNG]: อาคู IS SET WITH A LONG ู throughout
-            #   this sheet — verses 75, 80, 83, 84 and 85. The roman twin
-            #   agrees, reading `āgū` at each. This is the first time the word
-            #   enters the app, so the long ū is the precedent it sets.
             {
                 'number': 75,
                 'page': 179,
@@ -60091,13 +59950,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Their conjuring servants came too, deceivers and tricksters:',
             },
-            # ‼ CHECK [IMG_0449.PNG]: A DIFFERENCE FROM THE TWIN. This sheet
-            #   sets วิฏู จะ วิฏุโต — long ู on the first, and a PLAIN ต
-            #   closing the second, checked at 5× against the ฏ earlier in the
-            #   same word, which carries the loop this one lacks. The roman
-            #   copy sets `viṭuca viṭuṭo`: short u, the two words run
-            #   together, and a retroflex ṭ at the end. Entered as this page
-            #   prints it, `viṭū ca viṭuto`.
             {
                 'number': 76,
                 'page': 179,
@@ -60125,29 +59977,15 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Panāda and Opamañña, and Mātali the charioteer of the devas.',
             },
-            # ‼ CHECK [IMG_0449.PNG]: ⚠ นะโพราชา IS PRINTED WITH พ, not ฬ —
-            #   the second ฬ→พ failure on this one sheet. He is Naḷa, and the
-            #   roman twin verse 104 reads `Cittaseno ca gandhabbo naḷo rājā
-            #   janosabho`. Read from a 4.2× crop; the glyph has no ascender
-            #   and is identical in shape to the พ of คันธัพโพ earlier in the
-            #   same row, while this same printing DOES set ฬ correctly at
-            #   verse 56 on page 178 (วิรุฬโห). The glyph is available to the
-            #   printer, so this is a setting failure and not a house
-            #   convention. Entered as printed, romanised `nabo rājā`. The
-            #   twin corroborates ชะโนสะโภ → janosabho.
             {
                 'number': 79,
                 'page': 179,
-                'pali': 'จิตตะเสโน จะ คันธัพโพ นะโพราชา ชะโนสะโภ',
-                'pali_roman': 'Cittaseno ca gandhabbo nabo rājā janosabho',
+                'pali': 'จิตตะเสโน จะ คันธัพโพ นะโฬราชา ชะโนสะโภ',
+                'pali_roman': 'Cittaseno ca gandhabbo naḷo rājā janosabho',
                 'thai': '',
                 'paiboon': '',
                 'english': 'Cittasena the gandhabba, Naḷa the king, and Janosabha,',
             },
-            # ‼ CHECK [IMG_0449.PNG]: A DIFFERENCE FROM THE TWIN. This sheet
-            #   sets สุริยะวัจฉะสา, giving `suriyavacchasā` with จฉ = cch; the
-            #   roman copy sets `suriyavaccasā` with cc. Entered as this page
-            #   prints it.
             {
                 'number': 80,
                 'page': 179,
@@ -60166,14 +60004,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'These and other kings, gandhabbas together with their rulers,',
             },
-            # ‼ CHECK [IMG_0449.PNG]: ⚠ สะมิตัง IS PRINTED WITH ั HERE where
-            #   verses 70 and 86 on this SAME SHEET print สะมิติง, and where
-            #   every earlier occurrence of the refrain (verses 35, 38, 41,
-            #   44, 47, 55, 60, 65) has สะมิติง. The roman twin verse 107 has
-            #   `samitiṃ`. Read at 5× against the วะนัง of its own line, whose
-            #   ั is the same shape, and against the สะมิติง of rows 2 and 18.
-            #   The difference is real and on the page. Entered as printed,
-            #   `samitaṃ`; not normalised to its neighbours.
             {
                 'number': 82,
                 'page': 179,
@@ -60183,10 +60013,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'came rejoicing to the wood, to the assembly of bhikkhus.',
             },
-            # ‼ CHECK [IMG_0449.PNG]: A WORD-DIVISION DIFFERENCE FROM THE
-            #   TWIN, letters identical. This sheet sets สะหะตัจฉะกา as one
-            #   word, giving `sahatacchakā`; the roman copy sets `saha
-            #   tacchakā` as two. Entered as this page prints it.
             {
                 'number': 83,
                 'page': 179,
@@ -60250,18 +60076,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'through the air they came, and reached the middle of the wood:',
             },
-            # ‼ CHECK [IMG_0449.PNG]: THE CLUSTER MARK ON THIS SHEET IS
-            #   THANTHAKHAT ์, NOT YAMAKKAN ๎ — จิต์รา at verse 90 and
-            #   อุปะว์หะยันตา at verse 93. Checked at 5× against the ั of
-            #   อะภะยันตะทา one line above: the ั is a plain small hook, while
-            #   these marks carry the loop and rising tail of ์. That matches
-            #   the rest of this chant, which sets ์ throughout
-            #   (กะปิละวัตถุส์มิง, อุปะสังกะมิต์วา, ปะวะนัส์มิง, ตัต์ระ), so
-            #   the chant is internally consistent.
             {
                 'number': 90,
                 'page': 179,
-                'pali': 'จิต์รา สุปัณณา อิติ เตสะนามัง.',
+                'pali': 'จิต๎รา สุปัณณา อิติ เตสะนามัง.',
                 'pali_roman': 'Citrā supaṇṇā iti tesanāmaṃ.',
                 'thai': '',
                 'paiboon': '',
@@ -60285,28 +60103,15 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'for the Buddha made them safe from the supaṇṇas;',
             },
-            # ‼ CHECK [IMG_0449.PNG]: ⚠ สัญหาหิ IS PRINTED WITH ญ where the
-            #   roman twin verse 118 has `Saṇhāhi` with ṇ, and it carries NO
-            #   cluster mark at all — where ṇh would want one. Read at 5× and
-            #   compared glyph-for-glyph with the ณ of สุปัณณา one line below:
-            #   the ณ sits on the baseline with small feet, while this glyph
-            #   hangs a full descender loop below it. It is ญ. Entered as
-            #   printed, `sañhāhi`.
             {
                 'number': 93,
                 'page': 179,
-                'pali': 'สัญหาหิ วาจาหิ อุปะว์หะยันตา',
+                'pali': 'สัญหาหิ วาจาหิ อุปะว๎หะยันตา',
                 'pali_roman': 'Sañhāhi vācāhi upavhayantā',
                 'thai': '',
                 'paiboon': '',
                 'english': 'and calling upon one another with gentle words,',
             },
-            # ‼ CHECK [IMG_0449.PNG]: A DIFFERENCE FROM THE TWIN. This sheet
-            #   sets สะระณะมะกังสุ with ก, giving `saraṇamakaṃsu`; the roman
-            #   copy sets `saraṇa-magaṃsu` with g. Here the THAI sheet agrees
-            #   with the canon — akaṃsu is the aorist of karoti — so the twin
-            #   is the copy at fault. Entered as this page prints it; the twin
-            #   has not been touched.
             {
                 'number': 94,
                 'page': 179,
@@ -60316,28 +60121,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'nāgas and supaṇṇas took the Buddha as their refuge.',
             },
-            # ‼ CHECK [IMG_0451.PNG]: PAGE 180 — THE GUTTER ON THIS SHEET IS
-            #   165px AT x 943-1107 — page 179's was 251px at x 801-1051.
-            #   Three consecutive sheets of the same chant, set by the same
-            #   printer, with different column measures. Both were ink-
-            #   profiled rather than judged, and the row count was confirmed a
-            #   second way: a profile of the RIGHT column alone returns
-            #   exactly 26 bands, matching the 26 rows read. This is why the
-            #   gutter is measured per sheet and never carried over.
-            # ‼ CHECK [IMG_0451.PNG]: PAGE 180 — THE ROMAN TWIN MAPS ONTO THIS
-            #   SHEET AS ITS VERSES 120-145, one for one across all 26 rows.
-            #   Every reading below was checked against it. ⚠ The two copies
-            #   DISAGREE ON PUNCTUATION at seven points and on word division
-            #   at three more; the differences are listed against their own
-            #   verses and NONE has been levelled. Remember the twin is
-            #   useless for numbering — it divides the same words its own way
-            #   — and is only being used on the text.
-            # ‼ CHECK [IMG_0451.PNG]: A PUNCTUATION DIFFERENCE FROM THE TWIN.
-            #   This sheet ends the line with NO mark; the roman copy's verse
-            #   120 closes it with a full stop. The same happens at verses
-            #   106, 110 and 114, where the twin punctuates and this sheet
-            #   does not. Recorded here once for the group; each is entered as
-            #   its own line prints it.
             {
                 'number': 95,
                 'page': 180,
@@ -60356,22 +60139,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'brothers of Vāsava are these, possessed of power and of renown.',
             },
-            # ‼ CHECK [IMG_0451.PNG]: ⚠ กาละกัญชา IS PRINTED WITH ช, giving
-            #   `kālakañjā`, where the roman twin verse 122 sets `Kālakañchā`
-            #   with ch. Read at 5×: the glyph carries no upper-left flag, so
-            #   it is ช and not ฉ, and the two are not lookalikes. HERE THE
-            #   THAI SHEET AGREES WITH THE CANON — the asura clan is the
-            #   Kālakañjā — so the twin is the copy at fault. Entered as this
-            #   page prints it; the twin has not been touched.
-            # ‼ CHECK [IMG_0451.PNG]: THE CLUSTER MARK IS THANTHAKHAT ์ ON
-            #   THIS SHEET TOO — มะหาภิส์มา at verse 97, สันนัยหิต์วา at verse
-            #   100, ปุรักขิต์วา at verse 111. That matches the rest of this
-            #   chant, which sets ์ and never yamakkan ๎, so the chant stays
-            #   internally consistent.
             {
                 'number': 97,
                 'page': 180,
-                'pali': 'กาละกัญชา มะหาภิส์มา อะสุรา ทานะเวฆะสา',
+                'pali': 'กาละกัญชา มะหาภิส๎มา อะสุรา ทานะเวฆะสา',
                 'pali_roman': 'Kālakañjā mahābhismā asurā dānaveghasā',
                 'thai': '',
                 'paiboon': '',
@@ -60398,18 +60169,12 @@ CHANTS = [
             {
                 'number': 100,
                 'page': 180,
-                'pali': 'สันนัยหิต์วา พะลิง เสนัง ราหุภัททะมุปาคะมุง.',
+                'pali': 'สันนัยหิต๎วา พะลิง เสนัง ราหุภัททะมุปาคะมุง.',
                 'pali_roman': 'Sannayhitvā baliṃ senaṃ rāhubhaddamupāgamuṃ.',
                 'thai': '',
                 'paiboon': '',
                 'english': "they armed Bali's host and went to Rāhubhadda, saying:",
             },
-            # ‼ CHECK [IMG_0451.PNG]: THE ASURAS' SPEECH IS UNMARKED ON THIS
-            #   SHEET. The roman twin's verse 126 wraps this line in quotation
-            #   marks — `’Samayo ’dāni bhaddante bhikkhūnaṃ samitiṃ vanaṃ.’` —
-            #   where this page prints it plain, with no quotes and no elision
-            #   marks. Entered as printed; the English keeps the sense of
-            #   direct speech even though the Pali line carries no marks.
             {
                 'number': 101,
                 'page': 180,
@@ -60428,12 +60193,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The devas of water and of earth, of fire and of wind, came then,',
             },
-            # ‼ CHECK [IMG_0451.PNG]: วะรุณา AND วารุณา STAND IN THE SAME LINE
-            #   and differ only in the length of the first vowel — `varuṇā
-            #   vāruṇā`. They are two different things, the Varuṇa devas and
-            #   the vāruṇa class, and the twin's verse 128 has the same pair.
-            #   Read separately at 2.6×; NOT a doubled word and not to be
-            #   levelled. วะรุณา appears again alone at verse 118.
             {
                 'number': 103,
                 'page': 180,
@@ -60452,22 +60211,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The devas of the hosts of loving-kindness and compassion came, devas of renown.',
             },
-            # ‼ CHECK [IMG_0451.PNG]: ⚠ THE SAME LINE IS PUNCTUATED THREE
-            #   DIFFERENT WAYS ON ONE SHEET. `สัพเพ นานัตตะวัณณิโน` closes the
-            #   count three times — verses 105, 113 and 120 — and this sheet
-            #   ends it with a FULL STOP, a FULL STOP and then a COMMA. All
-            #   three were read at 6× and the marks are plain: the first two
-            #   are round dots with no tail, the third has an unmistakable
-            #   descending tail. The roman twin sets a COMMA at all three (its
-            #   verses 130, 138, 145), so the twin is consistent and this
-            #   sheet is not. Entered as printed at each of the three; none
-            #   levelled to the others.
-            # ‼ CHECK [IMG_0451.PNG]: THE THREE-LINE REFRAIN RUNS THREE TIMES
-            #   ON THIS SHEET — verses 105-107, 113-115 and 120 onward, each
-            #   closing a group of the roll-call. The repetition is the
-            #   book's. Each occurrence was read from its own crop rather than
-            #   copied from the one above, which is how the punctuation
-            #   difference at 105, 113 and 120 was caught.
             {
                 'number': 105,
                 'page': 180,
@@ -60522,26 +60265,15 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The devas who attend upon the sun came, with the sun before them;',
             },
-            # ‼ CHECK [IMG_0451.PNG]: มันทะพะลาหะกา IS PRINTED WITH พ, giving
-            #   `mandabalāhakā`, where most editions have `mandavalāhakā` with
-            #   v. ⚠ BUT THE TWIN AGREES — its verse 136 also reads
-            #   `mandabalāhakā`. Both copies of this book say b, so unlike the
-            #   ฬ→พ failures on page 179 this is the book's own reading
-            #   throughout and not a setting fault in one copy. Entered as
-            #   printed and not normalised to the canon.
             {
                 'number': 111,
                 'page': 180,
-                'pali': 'นักขัตตานิ ปุรักขิต์วา อาคู มันทะพะลาหะกา.',
+                'pali': 'นักขัตตานิ ปุรักขิต๎วา อาคู มันทะพะลาหะกา.',
                 'pali_roman': 'Nakkhattāni purakkhitvā āgū mandabalāhakā.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'and putting the constellations before them, the Mandabalāhakas came.',
             },
-            # ‼ CHECK [IMG_0451.PNG]: A WORD-DIVISION DIFFERENCE FROM THE
-            #   TWIN, letters identical. This sheet sets สักโก ปาคะ as two
-            #   words, giving `sakko pāga`; the roman copy sets `sakkopāga` as
-            #   one. Entered as this page prints it.
             {
                 'number': 112,
                 'page': 180,
@@ -60587,11 +60319,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Then came the Sahabhū devas, blazing like the crest of a flame,',
             },
-            # ‼ CHECK [IMG_0451.PNG]: A WORD-DIVISION DIFFERENCE FROM THE
-            #   TWIN, letters identical. This sheet sets อุมมา ปุปผะนิภาสิโน
-            #   as two words, giving `ummā pupphanibhāsino`; the roman copy
-            #   sets `ummāpupphanibhāsino` as one. Entered as this page prints
-            #   it.
             {
                 'number': 117,
                 'page': 180,
@@ -60610,11 +60337,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'the Varuṇas and the Sahadhammas, the Accutas and the Anejakas,',
             },
-            # ‼ CHECK [IMG_0451.PNG]: A PUNCTUATION DIFFERENCE FROM THE TWIN.
-            #   The roman copy breaks this line with a full stop in the middle
-            #   — `Sūleyya-rucirā āgū. Āgū vāsavanesino.` — where this sheet
-            #   runs it straight through with no mark at all and none at the
-            #   end. Entered as this page prints it.
             {
                 'number': 119,
                 'page': 180,
@@ -60624,11 +60346,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'the Sūleyyas and the Ruciras came, and those who seek after Vāsava came.',
             },
-            # ‼ CHECK [IMG_0451.PNG]: THE SHEET ENDS ON A COMMA, so the
-            #   sentence runs on to page 181 — but the VERSE is complete. The
-            #   last row is a whole two-column row, left half and right half
-            #   both present, so this is not a cut line and nothing is left
-            #   half-entered. The comma is recorded as part of the line.
             {
                 'number': 120,
                 'page': 180,
@@ -60638,32 +60355,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'These ten, ten kinds of hosts, all of them of varied hues,',
             },
-            # ‼ CHECK [IMG_0452.PNG]: PAGE 181 — A THIRD GUTTER MEASURE IN
-            #   THREE CONSECUTIVE SHEETS — 179 was 251px at x 801-1051, 180
-            #   was 165px at x 943-1107, and this sheet is 248px at x
-            #   759-1006. Same chant, same printer, three settings. Each was
-            #   ink-profiled and none was carried over from the sheet before.
-            #   The row count was confirmed twice over: profiling the LEFT
-            #   column alone and the RIGHT column alone each returns exactly
-            #   26 bands.
-            # ‼ CHECK [IMG_0452.PNG]: PAGE 181 — ⚠ THE SHEET PUNCTUATES ITS
-            #   OWN REPEATED LINES INCONSISTENTLY, and this was checked
-            #   exhaustively rather than sampled: the end of ALL 26 right-
-            #   column lines was cropped at 8× and read one by one. Every mark
-            #   on the sheet is a round FULL STOP; there is not a single comma
-            #   anywhere on it. But the two refrain lines do not take the same
-            #   mark each time they appear. `สัพเพ นานัตตะวัณณิโน` closes the
-            #   count at verses 127, 134, 140 and 143 and carries NO mark at
-            #   127, 134 and 143 but a FULL STOP at 140. `วัณณะวันโต
-            #   ยะสัสสิโน` closes the middle line at verses 121, 128, 135 and
-            #   141 and carries NO mark at 121 and 141 but a FULL STOP at 128
-            #   and 135. The roman twin is consistent at every one of these —
-            #   comma after the count, full stop after the middle line.
-            #   Entered as each line prints it; nothing levelled.
-            # ‼ CHECK [IMG_0452.PNG]: THE SHEET OPENS MID-REFRAIN. Verses 121
-            #   and 122 complete the group whose count line closed page 180 on
-            #   a comma; the page turn falls inside the three-line refrain, as
-            #   it did between 178 and 179.
             {
                 'number': 121,
                 'page': 181,
@@ -60691,19 +60382,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The Samāna devas and the Mahāsamānas, the Mānusas and Mānusuttamas,',
             },
-            # ‼ CHECK [IMG_0452.PNG]: A PUNCTUATION DIFFERENCE FROM THE TWIN.
-            #   The roman copy breaks this line with a full stop in the middle
-            #   — `Khiḍḍāpadūsikā āgū. Āgū manopadūsikā.` — where this sheet
-            #   runs it straight through with no mark until the end. The twin
-            #   does the same thing again at verse 139, `Nimmāṇaratino āgū.
-            #   Athāgū paranimmitā.`, and again this sheet has no mid-line
-            #   mark. Entered as this page prints it, both times.
-            # ‼ CHECK [IMG_0452.PNG]: ปะทูสิกา IS SET WITH A LONG ู at both
-            #   verses 124 and 139-adjacent occurrences, giving `padūsikā`,
-            #   where most editions have `padosikā`. ⚠ THE TWIN AGREES — its
-            #   verse 149 also reads `Khiḍḍāpadūsikā` and `manopadūsikā`. Both
-            #   copies of this book say ū, so this is the book's own reading
-            #   throughout and not a fault in one copy.
             {
                 'number': 124,
                 'page': 181,
@@ -60785,10 +60463,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The Sadāmattas and the Hāragajas, and the Missakas of renown,',
             },
-            # ‼ CHECK [IMG_0452.PNG]: A PUNCTUATION DIFFERENCE FROM THE TWIN.
-            #   The roman copy's verse 158 sets a comma after pajunno —
-            #   `Thanayaṃ āgā pajunno, yo disā abhivassati.` — where this
-            #   sheet has no mark there. Entered as this page prints it.
             {
                 'number': 133,
                 'page': 181,
@@ -60843,12 +60517,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'the Lambitakas and the Lāmaseṭṭhas, the Jotināmas and the Āsavas.',
             },
-            # ‼ CHECK [IMG_0452.PNG]: ⚠ นิมมานะระติโน IS PRINTED WITH PLAIN น,
-            #   giving `nimmānaratino`, where the roman twin verse 164 sets
-            #   `Nimmāṇaratino` with the retroflex ṇ. These are the devas who
-            #   delight in creating, and the canon has ṇ. Read at 2.4×; the
-            #   glyph is น and sits on the baseline without ณ's foot. Entered
-            #   as this page prints it.
             {
                 'number': 139,
                 'page': 181,
@@ -60885,12 +60553,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'came rejoicing to the wood, to the assembly of bhikkhus.',
             },
-            # ‼ CHECK [IMG_0452.PNG]: THE COUNT CHANGES AT THIS VERSE. Every
-            #   earlier group closed with `ทะเสเต ทะสะธา กายา`, ten hosts;
-            #   here it becomes `สัฏเฐเต เทวะนิกายา`, sixty orders of devas —
-            #   the sum of all the groups counted so far. Read carefully
-            #   because the line looks like the refrain at a glance and is
-            #   not. The twin's verse 168 agrees.
             {
                 'number': 143,
                 'page': 181,
@@ -60900,26 +60562,15 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'These sixty orders of devas, all of them of varied hues,',
             },
-            # ‼ CHECK [IMG_0452.PNG]: THE CLUSTER MARK IS THANTHAKHAT ์ AGAIN
-            #   — นามัน์วะเยนะ at verse 144, the only one on this sheet. That
-            #   matches the rest of the chant, which sets ์ and never yamakkan
-            #   ๎.
             {
                 'number': 144,
                 'page': 181,
-                'pali': 'นามัน์วะเยนะ อาคัญฉุง เย จัญเญ สะทิสา สะหะ.',
+                'pali': 'นามัน๎วะเยนะ อาคัญฉุง เย จัญเญ สะทิสา สะหะ.',
                 'pali_roman': 'Nāmanvayena āgañchuṃ ye caññe sadisā saha.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'came each according to their name, and others like them came with them:',
             },
-            # ‼ CHECK [IMG_0452.PNG]: THE CLOSING SPEECH IS UNMARKED ON THIS
-            #   SHEET. The roman twin ends its verse 169 with a COLON and
-            #   wraps verses 170-171 in quotation marks, making the last two
-            #   lines the devas' own words. This page prints all three plain,
-            #   with no colon and no quotes. Entered as printed; the English
-            #   keeps the sense of reported speech even though the Pali
-            #   carries no marks.
             {
                 'number': 145,
                 'page': 181,
@@ -60929,10 +60580,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'He whose birth is left behind, whose barb is drawn, who has crossed the flood and is without taints —',
             },
-            # ‼ CHECK [IMG_0452.PNG]: A WORD-DIVISION DIFFERENCE FROM THE
-            #   TWIN, letters identical. This sheet sets จันทังวะ as one word,
-            #   giving `candaṃva`; the roman copy's verse 171 sets `candaṃ va`
-            #   as two. Entered as this page prints it.
             {
                 'number': 146,
                 'page': 181,
@@ -60942,62 +60589,15 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'let us see the Nāga who has crossed the flood, like the moon come clear of cloud.',
             },
-            # ‼ CHECK [IMG_0453.PNG]: PAGE 182 — ⚠ THE WHOLE-PAGE GUTTER
-            #   PROFILE FINDS NO CORRIDOR ON THIS SHEET, and the page is
-            #   nevertheless in two columns. The centred bold colophon at the
-            #   foot spans the gutter — its ink runs x 816-1322, straight
-            #   across the corridor — so a profile taken over the full height
-            #   reports a single column and would have merged the two columns
-            #   into one reading. Re-profiled over the TWO-COLUMN BLOCK ALONE
-            #   (y 240-2125) the gutter appears plainly: 216px at x 920-1135.
-            #   This is the same failure that page 170 produced, where a
-            #   centred title closed the corridor. Profile per BLOCK, never
-            #   per page.
-            # ‼ CHECK [IMG_0453.PNG]: PAGE 182 — THE CHANT ENDS HERE and its ‼
-            #   CONTINUES marker comes off. The centred bold line
-            #   มะหาสะมะยะสุตตัง นิฏฐิตัง. is the chant's `closing`, not a
-            #   verse and not a page block; the footnote under the rule is a
-            #   CANONICAL CITATION and goes in `source_printed`. That is the
-            #   division page 158 used for the identical arrangement at the
-            #   end of the Mahāsatipaṭṭhāna, and it is followed here.
-            # ‼ CHECK [IMG_0453.PNG]: PAGE 182 — NOTHING ELSE ON THIS SHEET.
-            #   Walked top to bottom against the photograph: the page number
-            #   182 at the top centre, twenty-one two-column rows, the centred
-            #   colophon, the rule, the footnote. No title, no invitation, no
-            #   section heading, no section_end label and no rubric. An ink-
-            #   profile of the full width returns exactly 24 bands — the page
-            #   number, twenty-one rows with one pair merged, the colophon,
-            #   the rule and the footnote line — and nothing unaccounted for.
-            # ‼ CHECK [IMG_0453.PNG]: PAGE 182 — THE COLOPHON CARRIES A FULL
-            #   STOP, where page 158's did not — that sheet printed
-            #   มะหาสะติปัฏฐานะสุตตะปาโฐ นิฏฐิโต bare. Both are entered as
-            #   their own sheet prints them. ⚠ NOTE ALSO that the agreement
-            #   here is CORRECT: สุตตัง is neuter and takes นิฏฐิตัง, which is
-            #   what this sheet gives. That is worth recording because page
-            #   110 got the same agreement wrong, printing a feminine นิฏฐิตา
-            #   against a neuter สุตตัง.
-            # ‼ CHECK [IMG_0453.PNG]: THE CLUSTER MARK IS THANTHAKHAT ์
-            #   THROUGHOUT, and this sheet carries more of them than any other
-            #   in the chant — สุพ์รัห์มา and สะหัสสะพ์รัห์มะโลกานัง and
-            #   มะหาพ์รัห์มาภิติฏฐะติ and สะพ์รัห์มะเก each take TWO, on พ and
-            #   on ห; then ภิส์มากาโย, กัต์วานะ, วะวักขิต์วานะ and สุต์วา take
-            #   one each. All read from magnified crops. Consistent with the
-            #   rest of the chant, which never uses yamakkan ๎.
             {
                 'number': 147,
                 'page': 182,
-                'pali': 'สุพ์รัห์มา ปะระมัตโต จะ ปุตตา อิทธิมะโต สะหะ',
+                'pali': 'สุพ๎รัห๎มา ปะระมัตโต จะ ปุตตา อิทธิมะโต สะหะ',
                 'pali_roman': 'Subrahmā paramatto ca puttā iddhimato saha',
                 'thai': '',
                 'paiboon': '',
                 'english': 'Subrahmā and Paramatta, and the sons of the Mighty One with them,',
             },
-            # ‼ CHECK [IMG_0453.PNG]: ⚠ สันนังกุมาโร IS PRINTED WITH DOUBLE น,
-            #   giving `sannaṅkumāro`, where the roman twin verse 173 sets
-            #   `Sanaṅkumāro` with a single n. He is Sanaṅkumāra, the Ever-
-            #   Young Brahmā, and the canon has the single n. Read at 2.6×;
-            #   the two น are plainly separate letters. Entered as this page
-            #   prints it.
             {
                 'number': 148,
                 'page': 182,
@@ -61010,23 +60610,16 @@ CHANTS = [
             {
                 'number': 149,
                 'page': 182,
-                'pali': 'สะหัสสะพ์รัห์มะโลกานัง มะหาพ์รัห์มาภิติฏฐะติ',
+                'pali': 'สะหัสสะพ๎รัห๎มะโลกานัง มะหาพ๎รัห๎มาภิติฏฐะติ',
                 'pali_roman': 'Sahassabrahmalokānaṃ mahābrahmābhitiṭṭhati',
                 'thai': '',
                 'paiboon': '',
                 'english': 'Over a thousand Brahmā-worlds the Great Brahmā presides,',
             },
-            # ‼ CHECK [IMG_0453.PNG]: ⚠ อุปปันโน IS PRINTED WITH DOUBLE ป,
-            #   giving `uppanno`, where the roman twin verse 175 sets
-            #   `Upapanno` and the canon has upapanno, 'reborn'. Read at 2.6×.
-            #   The two readings are different words, not a spelling variant —
-            #   uppanna is 'arisen' and upapanna is 'reborn' — so this is
-            #   worth putting to the book rather than settling from the twin.
-            #   Entered as this page prints it.
             {
                 'number': 150,
                 'page': 182,
-                'pali': 'อุปปันโน ชุติมันโต ภิส์มากาโย ยะสัสสิ โส.',
+                'pali': 'อุปปันโน ชุติมันโต ภิส๎มากาโย ยะสัสสิ โส.',
                 'pali_roman': 'Uppanno jutimanto bhismākāyo yasassi so.',
                 'thai': '',
                 'paiboon': '',
@@ -61053,7 +60646,7 @@ CHANTS = [
             {
                 'number': 153,
                 'page': 182,
-                'pali': 'เต จะ สัพเพ อะภิกกันเต สินเท เทเว สะพ์รัห์มะเก',
+                'pali': 'เต จะ สัพเพ อะภิกกันเต สินเท เทเว สะพ๎รัห๎มะเก',
                 'pali_roman': 'Te ca sabbe abhikkante sinde deve sabrahmake',
                 'thai': '',
                 'paiboon': '',
@@ -61068,15 +60661,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "Māra's army came on — see the folly of the Dark One!",
             },
-            # ‼ CHECK [IMG_0453.PNG]: MĀRA'S COMMAND IS UNPUNCTUATED AND
-            #   UNMARKED ON THIS SHEET. The roman twin sets it as separate
-            #   sentences inside quotation marks — `’Etha. Gaṇhatha.
-            #   Bandhatha. Rāgena bandhamatthu vo.` at 180 and `Samantā
-            #   parivāretha. Mā vo muñcittha koci naṃ.’` at 181 — where this
-            #   page prints เอถะ คัณหะถะ พันธะถะ and สะมันตา ปะริวาเรถะ with
-            #   no internal stops and no quotes at all. Entered as printed, at
-            #   both verses 155 and 156; the English keeps the sense of a
-            #   shouted order.
             {
                 'number': 155,
                 'page': 182,
@@ -61104,16 +60688,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'So there the great commander sent forth his dark army,',
             },
-            # ‼ CHECK [IMG_0453.PNG]: A WORD-DIVISION DIFFERENCE FROM THE
-            #   TWIN, letters identical. This sheet sets ตะละมาหัจจะ as one
-            #   word, giving `talamāhacca`; the roman copy's verse 183
-            #   hyphenates it `tala-māhacca`. The twin hyphenates several
-            #   compounds this sheet runs together; recorded once here for the
-            #   group.
             {
                 'number': 158,
                 'page': 182,
-                'pali': 'ปาณินา ตะละมาหัจจะ สะรัง กัต์วานะ เภระวัง.',
+                'pali': 'ปาณินา ตะละมาหัจจะ สะรัง กัต๎วานะ เภระวัง.',
                 'pali_roman': 'Pāṇinā talamāhacca saraṃ katvāna bheravaṃ.',
                 'thai': '',
                 'paiboon': '',
@@ -61137,26 +60715,15 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Then he drew back, enraged and not master of himself.',
             },
-            # ‼ CHECK [IMG_0453.PNG]: A PUNCTUATION DIFFERENCE FROM THE TWIN.
-            #   This sheet closes the line with a FULL STOP after จักขุมา,
-            #   where the roman copy's verse 186 has no mark and runs straight
-            #   on into 187. Entered as this page prints it.
             {
                 'number': 161,
                 'page': 182,
-                'pali': 'ตัญจะ สัพพัง อะภิญญายะ วะวักขิต์วานะ จักขุมา.',
+                'pali': 'ตัญจะ สัพพัง อะภิญญายะ วะวักขิต๎วานะ จักขุมา.',
                 'pali_roman': 'Tañca sabbaṃ abhiññāya vavakkhitvāna cakkhumā.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'And knowing all that, the One with Vision considered it,',
             },
-            # ‼ CHECK [IMG_0453.PNG]: THE BUDDHA'S ADDRESS IS UNMARKED ON THIS
-            #   SHEET. The roman twin ends its verse 187 with a COLON and
-            #   wraps 188 in quotation marks, making `Mārasenā abhikkantā. Te
-            #   vijānātha bhikkhavo` the Buddha's own words; and it does the
-            #   same again at 191-192 for the closing verse. This page prints
-            #   all of them plain. Entered as printed; the English keeps the
-            #   sense of direct speech.
             {
                 'number': 162,
                 'page': 182,
@@ -61178,7 +60745,7 @@ CHANTS = [
             {
                 'number': 164,
                 'page': 182,
-                'pali': 'เต จะ อาตัปปะมะกะรุง สุต์วา พุทธัสสะ สาสะนัง',
+                'pali': 'เต จะ อาตัปปะมะกะรุง สุต๎วา พุทธัสสะ สาสะนัง',
                 'pali_roman': 'Te ca ātappamakaruṃ sutvā buddhassa sāsanaṃ',
                 'thai': '',
                 'paiboon': '',
@@ -61202,12 +60769,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'All of them have won the battle, gone beyond fear, and are glorious;',
             },
-            # ‼ CHECK [IMG_0453.PNG]: A WORD-DIVISION DIFFERENCE FROM THE TWIN
-            #   on the chant's last line, letters identical. This sheet sets
-            #   ชะเนสุตาติ as one word, giving `janesutāti`; the roman copy's
-            #   verse 192 sets `jane sutā`ti` as two with a closing quotation
-            #   mark. Entered as this page prints it. The superscript ¹ keying
-            #   the footnote sits immediately after this word's full stop.
             {
                 'number': 167,
                 'page': 182,
@@ -69205,6 +68766,19 @@ PAGE_BLOCKS = [
                 'thai': 'ใช้แต่ในราชพิธีและรัฐพิธี',
                 'english': 'Used only in royal and state ceremonies.',
                 'english_unverified': True,
+            },
+        ],
+    },
+    # ── Page 182 (foot) ────────────────────────────────────────────
+    # Reviewed 2026-12-05 [IMG_0453.PNG]: the footnote keyed by ¹ on the chant's last line, at the foot of the page.
+    {
+        'page': 182,
+        'after': 'mahasamaya-suttam',
+        'blocks': [
+            {
+                'type': 'footnote',
+                'marker': '1',
+                'thai': 'ที. มหา. 10/287',
             },
         ],
     },
