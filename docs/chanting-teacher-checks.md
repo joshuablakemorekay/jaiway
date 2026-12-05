@@ -111,3 +111,13 @@ Josh decides those (see `chanting-review-questions.md`).
 21. **มะหาสะมะยะสุตตัง**, page 182 — **อุปปันโน** ชุติมันโต. The usual
     reading is **อุปะปันโน** (upapanno, "reborn"). อุปปันโน (uppanno) means
     "arisen", a different word. Should it be อุปะปันโน?
+
+## The 7th-day waning-moon sutta — คิริมานันทะสุตตัง
+
+22. Page 184, the อาทีนะวะสัญญา paragraph — the book prints ภิกขุ
+    **อารัญญะคะโต** วา, where every other paragraph has **อะรัญญะคะโต**.
+    Should it be อะรัญญะคะโต?
+23. Page 184 — **พะหุทุกโข อะยัง กาโย**. The usual reading is พะหุทุกโข
+    **โข** อะยัง กาโย (bahudukkho kho ayaṃ kāyo). Is a โข missing?
+24. Page 184, the list of illnesses — **ทัณฑุ** กัณฑุ กัจฉุ. The usual
+    reading is **ทัททุ** (daddu, ringworm). Should it be ทัททุ?

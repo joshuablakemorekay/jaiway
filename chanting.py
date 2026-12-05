@@ -58187,15 +58187,13 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0454.PNG]: ⚠ THIS CHANT HAS ONLY ONE WITNESS. Nothing
-        #   of it is anywhere else in the app, so the twin comparison that
-        #   caught real errors elsewhere in this pass cannot help. The
-        #   photographs are the only check, which is why the two lists and the
-        #   sixteen breathing steps were magnified rather than read off the
-        #   whole page.
-        # ‼ CHECK [IMG_0454.PNG]: THE SECTION HEADING USES ARABIC 7 where the
-        #   สารบัญ prints Thai ๗ — the same disagreement as page 187's
-        #   heading.
+        # Reviewed 2026-12-05 [IMG_0454-IMG_0457]: pages 183-186 checked. Fixed:
+        #   the missing page-183 section heading; the cluster mark as the yamakkan ๎
+        #   (35 places, plus two in the page-186 commentary); and four places where
+        #   the app had corrected the book, now as printed — อารัญญะคะโต, พะหุทุกโข
+        #   อะยัง, ทัณฑุ (p. 184; teacher items 22-24) and no full stop after the
+        #   first จิตตะสังขาระ… pair (p. 185). Everything else as printed,
+        #   including the irregular punctuation of the sixteen breathing steps.
         'id': 'girimananda-suttam',
         'title_thai': 'คิริมานันทะสุตตัง',
         'title_pali': '',
@@ -58248,19 +58246,15 @@ CHANTS = [
             {
                 'number': 1,
                 'page': 183,
-                'pali': 'เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา สาวัตถิยัง วิหะระติ เชตะวะเน อะนาถะปิณฑิกัสสะ อาราเม. เตนะ โข ปะนะ สะมะเยนะ อายัส์มา คิริมานันโท อาพาธิโก โหติ ทุกขิโต พาฬ์หะคิลาโน. อะถะโข อายัส์มา อานันโท, เยนะ ภะคะวา, เตนุปะสังกะมิ, อุปะสังกะมิต์วา ภะคะวันตัง อะภิวาเทต์วา เอกะมันตัง นิสีทิ, เอกะมันตัง นิสินโน โข อายัส์มา อานันโท ภะคะวันตัง เอตะทะโวจะ.',
+                'pali': 'เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา สาวัตถิยัง วิหะระติ เชตะวะเน อะนาถะปิณฑิกัสสะ อาราเม. เตนะ โข ปะนะ สะมะเยนะ อายัส๎มา คิริมานันโท อาพาธิโก โหติ ทุกขิโต พาฬ๎หะคิลาโน. อะถะโข อายัส๎มา อานันโท, เยนะ ภะคะวา, เตนุปะสังกะมิ, อุปะสังกะมิต๎วา ภะคะวันตัง อะภิวาเทต๎วา เอกะมันตัง นิสีทิ, เอกะมันตัง นิสินโน โข อายัส๎มา อานันโท ภะคะวันตัง เอตะทะโวจะ.',
                 'pali_roman': 'Evamme sutaṃ. ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. tena kho pana samayena āyasmā girimānando ābādhiko hoti dukkhito bāḷhagilāno. athakho āyasmā ānando, yena bhagavā, tenupasaṅkami, upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ nisīdi, ekamantaṃ nisinno kho āyasmā ānando bhagavantaṃ etadavoca.',
                 'thai': '',
                 'paiboon': '',
                 'english': "Thus have I heard. At one time the Blessed One was dwelling at Sāvatthī, in Jeta's Grove, Anāthapiṇḍika's park. Now on that occasion the venerable Girimānanda was sick, afflicted, gravely ill. Then the venerable Ānanda went to the Blessed One, paid homage, sat down to one side, and said this to him:",
             },
-            # ‼ CHECK [IMG_0454.PNG]: ⚠ THE LIST OF TEN ENDS WITH NO MARK AT
-            #   ALL — the tenth, อานาปานัสสะติ, is followed by nothing, no
-            #   comma and no full stop, where the other nine are each followed
-            #   by a comma. Read at magnification. Entered as printed.
             {
                 'number': 2,
-                'pali': 'อายัส์มา ภันเต คิริมานันโท อาพาธิโก โหติ ทุกขิโต พาฬ์หะคิลาโน, สาธุ ภันเต ภะคะวา, เยนายัส์มา คิริมานันโท, เตนุปะสังกะมะตุ อะนุกัมปัง อุปาทายาติ. สะเจ โข ต์วัง อานันทะ คิริมานันทัสสะ ภิกขุโน อุปะสังกะมิต์วา ทะสะ สัญญา ภาเสยยาสิ, ฐานัง โข ปะเนตัง วิชชะติ, ยัง คิริมานันทัสสะ ภิกขุโน ทะสะ สัญญา สุต์วา โส อาพาโธ ฐานะโส ปะฏิปปัสสัมเภยยะ. กะตะมา ทะสะ. อะนิจจะสัญญา, อะนัตตะสัญญา, อะสุภะสัญญา, อาทีนะวะสัญญา, ปะหานะสัญญา, วิราคะสัญญา, นิโรธะสัญญา, สัพพะโลเก อะนะภิระตะสัญญา, สัพพะสังขาเรสุ อะนิจจะสัญญา, อานาปานัสสะติ',
+                'pali': 'อายัส๎มา ภันเต คิริมานันโท อาพาธิโก โหติ ทุกขิโต พาฬ๎หะคิลาโน, สาธุ ภันเต ภะคะวา, เยนายัส๎มา คิริมานันโท, เตนุปะสังกะมะตุ อะนุกัมปัง อุปาทายาติ. สะเจ โข ต๎วัง อานันทะ คิริมานันทัสสะ ภิกขุโน อุปะสังกะมิต๎วา ทะสะ สัญญา ภาเสยยาสิ, ฐานัง โข ปะเนตัง วิชชะติ, ยัง คิริมานันทัสสะ ภิกขุโน ทะสะ สัญญา สุต๎วา โส อาพาโธ ฐานะโส ปะฏิปปัสสัมเภยยะ. กะตะมา ทะสะ. อะนิจจะสัญญา, อะนัตตะสัญญา, อะสุภะสัญญา, อาทีนะวะสัญญา, ปะหานะสัญญา, วิราคะสัญญา, นิโรธะสัญญา, สัพพะโลเก อะนะภิระตะสัญญา, สัพพะสังขาเรสุ อะนิจจะสัญญา, อานาปานัสสะติ',
                 'pali_roman': 'Āyasmā bhante girimānando ābādhiko hoti dukkhito bāḷhagilāno, sādhu bhante bhagavā, yenāyasmā girimānando, tenupasaṅkamatu anukampaṃ upādāyāti. sace kho tvaṃ ānanda girimānandassa bhikkhuno upasaṅkamitvā dasa saññā bhāseyyāsi, ṭhānaṃ kho panetaṃ vijjati, yaṃ girimānandassa bhikkhuno dasa saññā sutvā so ābādho ṭhānaso paṭippassambheyya. katamā dasa. aniccasaññā, anattasaññā, asubhasaññā, ādīnavasaññā, pahānasaññā, virāgasaññā, nirodhasaññā, sabbaloke anabhiratasaññā, sabbasaṅkhāresu aniccasaññā, ānāpānassati',
                 'thai': '',
                 'paiboon': '',
@@ -58282,48 +58276,34 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what is the perception of not-self? Here a bhikkhu, gone to a forest, to the root of a tree, or to an empty hut, reflects thus: the eye is not-self, forms are not-self; the ear is not-self, sounds are not-self; the nose is not-self, odours are not-self; the tongue is not-self, tastes are not-self; the body is not-self, tangibles are not-self; the mind is not-self, mind-objects are not-self. Thus he dwells contemplating not-self in these six internal and external sense bases. This is called the perception of not-self.',
             },
-            # ‼ CHECK [IMG_0455.PNG]: ⚠ THE BODY-PART LIST IS 31, NOT 32 — it
-            #   ends at มุตตัง with no มัตถะลุงคัง. Read at magnification,
-            #   since a list of bare nouns has no sense to check it against.
-            #   Note อัฏฐิมัญชัง, where the canon has aṭṭhimiñjaṃ; the book
-            #   prints มัญ. เขโฬ takes ฬ and it is plainly legible here.
             {
                 'number': 5,
                 'page': 184,
-                'pali': 'กะตะมา จานันทะ อะสุภะสัญญา. อิธานันทะ ภิกขุ อิมะเมวะ กายัง อุทธัง ปาทะตะลา, อะโธ เกสะมัตถะกา, ตะจะปะริยันตัง ปูรันนานัปปะการัสสะ อะสุจิโน ปัจจะเวกขะติ. อัตถิ อิมัส์มิง กาเย เกสา โลมา นะขา ทันตา ตะโจ, มังสัง นะหารู อัฏฐี อัฏฐิมัญชัง วักกัง, หะทะยัง ยะกะนัง กิโลมะกัง ปิหะกัง ปัปผาสัง, อันตัง อันตะคุณัง อุทะริยัง กะรีสัง, ปิตตัง เสมหัง ปุพโพ โลหิตัง เสโท เมโท, อัสสุ วะสา เขโฬ สิงฆานิกา ละสิกา มุตตันติ. อิติ อิมัส์มิง กาเย อะสุภานุปัสสี วิหะระติ, อะยัง วุจจะตานันทะ อะสุภะสัญญา.',
+                'pali': 'กะตะมา จานันทะ อะสุภะสัญญา. อิธานันทะ ภิกขุ อิมะเมวะ กายัง อุทธัง ปาทะตะลา, อะโธ เกสะมัตถะกา, ตะจะปะริยันตัง ปูรันนานัปปะการัสสะ อะสุจิโน ปัจจะเวกขะติ. อัตถิ อิมัส๎มิง กาเย เกสา โลมา นะขา ทันตา ตะโจ, มังสัง นะหารู อัฏฐี อัฏฐิมัญชัง วักกัง, หะทะยัง ยะกะนัง กิโลมะกัง ปิหะกัง ปัปผาสัง, อันตัง อันตะคุณัง อุทะริยัง กะรีสัง, ปิตตัง เสมหัง ปุพโพ โลหิตัง เสโท เมโท, อัสสุ วะสา เขโฬ สิงฆานิกา ละสิกา มุตตันติ. อิติ อิมัส๎มิง กาเย อะสุภานุปัสสี วิหะระติ, อะยัง วุจจะตานันทะ อะสุภะสัญญา.',
                 'pali_roman': 'Katamā cānanda asubhasaññā. idhānanda bhikkhu imameva kāyaṃ uddhaṃ pādatalā, adho kesamatthakā, tacapariyantaṃ pūrannānappakārassa asucino paccavekkhati. atthi imasmiṃ kāye kesā lomā nakhā dantā taco, maṃsaṃ nahārū aṭṭhī aṭṭhimañjaṃ vakkaṃ, hadayaṃ yakanaṃ kilomakaṃ pihakaṃ papphāsaṃ, antaṃ antaguṇaṃ udariyaṃ karīsaṃ, pittaṃ semhaṃ pubbo lohitaṃ sedo medo, assu vasā kheḷo siṅghānikā lasikā muttanti. iti imasmiṃ kāye asubhānupassī viharati, ayaṃ vuccatānanda asubhasaññā.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'And what is the perception of unattractiveness? Here a bhikkhu reviews this very body, upward from the soles of the feet and downward from the tips of the hair, bounded by skin and full of many kinds of impurity: in this body there are head-hairs, body-hairs, nails, teeth, skin; flesh, sinews, bones, bone-marrow, kidneys; heart, liver, membrane, spleen, lungs; bowels, entrails, undigested food, excrement; bile, phlegm, pus, blood, sweat, fat; tears, grease, spittle, snot, oil of the joints, urine. Thus he dwells contemplating unattractiveness in this body. This is called the perception of unattractiveness.',
             },
-            # ‼ CHECK [IMG_0455.PNG]: ⚠ ปิฬะกา IS WRITTEN WITH ฬ AGAINST THE
-            #   PHOTOGRAPH, which shows ปิพะกา. The canon has piḷakā, boils,
-            #   and the ฬ-as-พ rule settled at the book on 2026-08-25 applies.
-            #   The rest of the disease list was read at magnification and
-            #   entered as printed.
             {
                 'number': 6,
-                'pali': 'กะตะมา จานันทะ อาทีนะวะสัญญา. อิธานันทะ ภิกขุ อะรัญญะคะโต วา รุกขะมูละคะโต วา สุญญาคาระคะโต วา อิติ ปะฏิสัญจิกขะติ. พะหุทุกโข โข อะยัง กาโย พะหุอาทีนะโวติ. อิติ อิมัส์มิง กาเย วิวิธา อาพาธา อุปปัชชันติ. เสยยะถีทัง, จักขุโรโค โสตะโรโค, ฆานะโรโค ชิวหาโรโค กายะโรโค สีสะโรโค กัณณะโรโค มุขะโรโค, ทันตะโรโค, กาโส สาโส ปินาโส ฑะโห ชะโร กุจฉิโรโค, มุจฉา ปักขันทิกา สุลา วิสูจิกา, กุฏฐัง คัณโฑ กิลาโส โสโส อะปะมาโร, ทัททุ กัณฑุ กัจฉุ ระขะสา วิตัจฉิกา, โลหิตัง ปิตตัง มะธุเมโห อังสา ปิฬะกา ภะคัณฑะลา, ปิตตะสะมุฏฐานา อาพาธา, เสมหะสะมุฏฐานา อาพาธา, วาตะสะมุฏฐานา อาพาธา, สันนิปาติกา อาพาธา, อุตุปะริณามะชา อาพาธา, วิสะมะปะริหาระชา อาพาธา, โอปักกะมิกา อาพาธา, กัมมะวิปากะชา อาพาธา, สีตัง อุณหัง ชิฆัจฉา ปิปาสา อุจจาโร ปัสสาโวติ. อิติ อิมัส์มิง กาเย อาทีนะวานุปัสสี วิหะระติ, อะยัง วุจจะตานันทะ อาทีนะวะสัญญา.',
-                'pali_roman': 'Katamā cānanda ādīnavasaññā. idhānanda bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā iti paṭisañcikkhati. bahudukkho kho ayaṃ kāyo bahuādīnavoti. iti imasmiṃ kāye vividhā ābādhā uppajjanti. seyyathīdaṃ, cakkhurogo sotarogo, ghānarogo jivhārogo kāyarogo sīsarogo kaṇṇarogo mukharogo, dantarogo, kāso sāso pināso ḍaho jaro kucchirogo, mucchā pakkhandikā sulā visūcikā, kuṭṭhaṃ gaṇḍo kilāso soso apamāro, daddu kaṇḍu kacchu rakhasā vitacchikā, lohitaṃ pittaṃ madhumeho aṃsā piḷakā bhagaṇḍalā, pittasamuṭṭhānā ābādhā, semhasamuṭṭhānā ābādhā, vātasamuṭṭhānā ābādhā, sannipātikā ābādhā, utupariṇāmajā ābādhā, visamaparihārajā ābādhā, opakkamikā ābādhā, kammavipākajā ābādhā, sītaṃ uṇhaṃ jighacchā pipāsā uccāro passāvoti. iti imasmiṃ kāye ādīnavānupassī viharati, ayaṃ vuccatānanda ādīnavasaññā.',
+                'pali': 'กะตะมา จานันทะ อาทีนะวะสัญญา. อิธานันทะ ภิกขุ อารัญญะคะโต วา รุกขะมูละคะโต วา สุญญาคาระคะโต วา อิติ ปะฏิสัญจิกขะติ. พะหุทุกโข อะยัง กาโย พะหุอาทีนะโวติ. อิติ อิมัส๎มิง กาเย วิวิธา อาพาธา อุปปัชชันติ. เสยยะถีทัง, จักขุโรโค โสตะโรโค, ฆานะโรโค ชิวหาโรโค กายะโรโค สีสะโรโค กัณณะโรโค มุขะโรโค, ทันตะโรโค, กาโส สาโส ปินาโส ฑะโห ชะโร กุจฉิโรโค, มุจฉา ปักขันทิกา สุลา วิสูจิกา, กุฏฐัง คัณโฑ กิลาโส โสโส อะปะมาโร, ทัณฑุ กัณฑุ กัจฉุ ระขะสา วิตัจฉิกา, โลหิตัง ปิตตัง มะธุเมโห อังสา ปิฬะกา ภะคัณฑะลา, ปิตตะสะมุฏฐานา อาพาธา, เสมหะสะมุฏฐานา อาพาธา, วาตะสะมุฏฐานา อาพาธา, สันนิปาติกา อาพาธา, อุตุปะริณามะชา อาพาธา, วิสะมะปะริหาระชา อาพาธา, โอปักกะมิกา อาพาธา, กัมมะวิปากะชา อาพาธา, สีตัง อุณหัง ชิฆัจฉา ปิปาสา อุจจาโร ปัสสาโวติ. อิติ อิมัส๎มิง กาเย อาทีนะวานุปัสสี วิหะระติ, อะยัง วุจจะตานันทะ อาทีนะวะสัญญา.',
+                'pali_roman': 'Katamā cānanda ādīnavasaññā. idhānanda bhikkhu āraññagato vā rukkhamūlagato vā suññāgāragato vā iti paṭisañcikkhati. bahudukkho ayaṃ kāyo bahuādīnavoti. iti imasmiṃ kāye vividhā ābādhā uppajjanti. seyyathīdaṃ, cakkhurogo sotarogo, ghānarogo jivhārogo kāyarogo sīsarogo kaṇṇarogo mukharogo, dantarogo, kāso sāso pināso ḍaho jaro kucchirogo, mucchā pakkhandikā sulā visūcikā, kuṭṭhaṃ gaṇḍo kilāso soso apamāro, daṇḍu kaṇḍu kacchu rakhasā vitacchikā, lohitaṃ pittaṃ madhumeho aṃsā piḷakā bhagaṇḍalā, pittasamuṭṭhānā ābādhā, semhasamuṭṭhānā ābādhā, vātasamuṭṭhānā ābādhā, sannipātikā ābādhā, utupariṇāmajā ābādhā, visamaparihārajā ābādhā, opakkamikā ābādhā, kammavipākajā ābādhā, sītaṃ uṇhaṃ jighacchā pipāsā uccāro passāvoti. iti imasmiṃ kāye ādīnavānupassī viharati, ayaṃ vuccatānanda ādīnavasaññā.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'And what is the perception of danger? Here a bhikkhu, gone to a forest, to the root of a tree, or to an empty hut, reflects thus: this body is a mass of suffering, beset with much danger; for in this body many kinds of affliction arise — diseases of the eye, ear, nose, tongue, body, head, ear, mouth and teeth; cough, asthma, catarrh, fever, ague, stomach ache, fainting, dysentery, gripes, cholera, leprosy, boils, skin disease, consumption, epilepsy, ringworm, itch, scab, chapping, scabies, blood and bile disorders, diabetes, cancer, fistula; afflictions arising from bile, from phlegm, from wind, from their conjunction, from change of season, from careless behaviour, from assault, from the ripening of kamma; cold, heat, hunger, thirst, excrement and urine. Thus he dwells contemplating danger in this body. This is called the perception of danger.',
             },
             {
                 'number': 7,
-                'pali': 'กะตะมา จานันทะ ปะหานะสัญญา. อิธานันทะ ภิกขุ อุปปันนัง กามะวิตักกัง นาธิวาเสติ ปะชะหะติ, วิโนเทติ พ์ยันตีกะโรติ อะนะภาวัง คะเมติ, อุปปันนัง พ์ยาปาทะวิตักกัง นาธิวาเสติ ปะชะหะติ, วิโนเทติ พ์ยันตีกะโรติ อะนะภาวัง คะเมติ. อุปปันนัง วิหิงสาวิตักกัง นาธิวาเสติ ปะชะหะติ, วิโนเทติ พ์ยันตีกะโรติ อะนะภาวัง คะเมติ, อุปปันนุปปันเน ปาปะเก อะกุสะเล ธัมเม นาธิวาเสติ ปะชะหะติ, วิโนเทติ พ์ยันตีกะโรติ อะนะภาวัง คะเมติ, อะยัง วุจจะตานันทะ ปะหานะสัญญา.',
+                'pali': 'กะตะมา จานันทะ ปะหานะสัญญา. อิธานันทะ ภิกขุ อุปปันนัง กามะวิตักกัง นาธิวาเสติ ปะชะหะติ, วิโนเทติ พ๎ยันตีกะโรติ อะนะภาวัง คะเมติ, อุปปันนัง พ๎ยาปาทะวิตักกัง นาธิวาเสติ ปะชะหะติ, วิโนเทติ พ๎ยันตีกะโรติ อะนะภาวัง คะเมติ. อุปปันนัง วิหิงสาวิตักกัง นาธิวาเสติ ปะชะหะติ, วิโนเทติ พ๎ยันตีกะโรติ อะนะภาวัง คะเมติ, อุปปันนุปปันเน ปาปะเก อะกุสะเล ธัมเม นาธิวาเสติ ปะชะหะติ, วิโนเทติ พ๎ยันตีกะโรติ อะนะภาวัง คะเมติ, อะยัง วุจจะตานันทะ ปะหานะสัญญา.',
                 'pali_roman': 'Katamā cānanda pahānasaññā. idhānanda bhikkhu uppannaṃ kāmavitakkaṃ nādhivāseti pajahati, vinodeti byantīkaroti anabhāvaṃ gameti, uppannaṃ byāpādavitakkaṃ nādhivāseti pajahati, vinodeti byantīkaroti anabhāvaṃ gameti. uppannaṃ vihiṃsāvitakkaṃ nādhivāseti pajahati, vinodeti byantīkaroti anabhāvaṃ gameti, uppannuppanne pāpake akusale dhamme nādhivāseti pajahati, vinodeti byantīkaroti anabhāvaṃ gameti, ayaṃ vuccatānanda pahānasaññā.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'And what is the perception of abandoning? Here a bhikkhu does not tolerate an arisen thought of sensuality but abandons it, dispels it, makes an end of it, brings it to non-existence; nor an arisen thought of ill will; nor an arisen thought of cruelty; nor evil, unwholesome states whenever they arise. This is called the perception of abandoning.',
             },
-            # ‼ CHECK [IMG_0455.PNG]: INCOMPLETE LINE, cut by the turn to 185
-            #   and completed there.
             # ‼ COMPLETED FROM p185: this line was cut by the page break and
             #   is now whole. Was: กะตะมา จานันทะ วิราคะสัญญา. อิธานันทะ ภิกขุ
             #   อะรัญญะคะโต วา […]
-            # ‼ CHECK [IMG_0456.PNG]: COMPLETES THE LINE CUT BY THE PAGE TURN
-            #   from 184.
             {
                 'number': 8,
                 'pali': 'กะตะมา จานันทะ วิราคะสัญญา. อิธานันทะ ภิกขุ อะรัญญะคะโต วา รุกขะมูละคะโต วา สุญญาคาระคะโต วา อิติ ปะฏิสัญจิกขะติ. เอตัง สันตัง เอตัง ปะณีตัง. ยะทิทัง, สัพพะสังขาระสะมะโถ สัพพูปะธิ ปะฏินิสสัคโค ตัณหักขะโย วิราโค นิพพานันติ, อะยัง วุจจะตานันทะ วิราคะสัญญา.',
@@ -58332,12 +58312,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what is the perception of dispassion? Here a bhikkhu, gone to a forest, to the root of a tree, or to an empty hut, reflects thus: this is peaceful, this is sublime — namely, the stilling of all formations, the relinquishing of all attachments, the destruction of craving, dispassion, Nibbāna. This is called the perception of dispassion.',
             },
-            # ‼ CHECK [IMG_0456.PNG]: ⚠ TWO NEAR-IDENTICAL PARAGRAPHS,
-            #   PUNCTUATED DIFFERENTLY. วิราคะสัญญา sets ยะทิทัง, with a COMMA
-            #   and สัพพูปะธิ ปะฏินิสสัคโค SPACED; นิโรธะสัญญา, two paragraphs
-            #   later, sets ยะทิทัง. with a FULL STOP and joins them as
-            #   สัพพูปะธิปะฏินิสสัคโค. Read at magnification. Neither has been
-            #   made to match the other.
             {
                 'number': 9,
                 'page': 185,
@@ -58347,10 +58321,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what is the perception of cessation? Here a bhikkhu, gone to a forest, to the root of a tree, or to an empty hut, reflects thus: this is peaceful, this is sublime — namely, the stilling of all formations, the relinquishing of all attachments, the destruction of craving, cessation, Nibbāna. This is called the perception of cessation.',
             },
-            # ‼ CHECK [IMG_0456.PNG]: THIS SAÑÑĀ'S OPENING ENDS WITH A COMMA —
-            #   สัพพะโลเก อะนะภิระตะสัญญา, — where the other nine open with a
-            #   full stop before อิธานันทะ. So does อานาปานัสสะติ at verse 12.
-            #   Entered as printed.
             {
                 'number': 10,
                 'pali': 'กะตะมา จานันทะ สัพพะโลเก อะนะภิระตะสัญญา, อิธานันทะ ภิกขุ เย โลเก อุปายุปาทานา เจตะโส อะธิฏฐานาภินิเวสานุสะยา, เต ปะชะหันโต วิระมะติ นะ อุปาทิยันโต, อะยัง วุจจะตานันทะ สัพพะโลเก อะนะภิระตะสัญญา.',
@@ -58367,10 +58337,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'And what is the perception of impermanence in all formations? Here a bhikkhu is troubled by all formations, ashamed of them, disgusted with them. This is called the perception of impermanence in all formations.',
             },
-            # ‼ CHECK [IMG_0456.PNG]: INCOMPLETE LINE. The seventh breathing
-            #   step is cut by the turn — 185 ends at จิตตะปะฏิสังเวที and 186
-            #   opens ปัสสะสิสสามีติ — so verse 12 ends […] and is completed
-            #   by batch-186-186.
             # ‼ COMPLETED FROM p186: this line was cut by the page break and
             #   is now whole. Was: กะตะมา จานันทะ อานาปานัสสะติ, อิธานันทะ
             #   ภิกขุ อะรัญญะคะโต วา รุกขะมูละคะโต วา สุญญาคาระคะโต วา
@@ -58391,20 +58357,10 @@ CHANTS = [
             #   จิตตะสังขารัง อัสสะสิสสามีติ สิกขะติ. ปัสสัมภะยัง
             #   จิตตะสังขารัง ปัสสะสิสสามีติ สิกขะติ. จิตตะปะฏิสังเวที
             #   อัสสะสิสสามีติ สิกขะติ, จิตตะปะฏิสังเวที […]
-            # ‼ CHECK [IMG_0457.PNG]: COMPLETES THE LINE CUT BY THE PAGE TURN
-            #   from 185.
-            # ‼ CHECK [IMG_0457.PNG]: ⚠ THE SIXTEEN BREATHING STEPS ARE
-            #   PUNCTUATED IRREGULARLY AND EVERY MARK WAS READ FROM A
-            #   MAGNIFIED CROP. The pattern is mostly pair-comma then pair-
-            #   stop, but it breaks: ปัสสัมภะยัง กายะสังขารัง takes a FULL
-            #   STOP after its first half, วิโมจะยัง จิตตัง takes a COMMA
-            #   after its second where a stop is due, and วิราคานุปัสสี takes
-            #   a FULL STOP after its first half and a COMMA after its second.
-            #   Nothing has been normalised.
             {
                 'number': 12,
-                'pali': 'กะตะมา จานันทะ อานาปานัสสะติ, อิธานันทะ ภิกขุ อะรัญญะคะโต วา รุกขะมูละคะโต วา สุญญาคาระคะโต วา นิสีทะติ ปัลลังกัง อาภุชิต์วา, อุชุง กายัง ปะณิธายะ ปะริมุขัง สะติง อุปัฏฐะเปต์วา, โส สะโตวะ อัสสะสะติ, สะโต ปัสสะสะติ. ทีฆัง วา อัสสะสันโต ทีฆัง อัสสะสามีติ ปะชานาติ, ทีฆัง วา ปัสสะสันโต ทีฆัง ปัสสะสามีติ ปะชานาติ. รัสสัง วา อัสสะสันโต รัสสัง อัสสะสามีติ ปะชานาติ, รัสสัง วา ปัสสะสันโต รัสสัง ปัสสะสามีติ ปะชานาติ, สัพพะกายะปะฏิสังเวที อัสสะสิสสามีติ สิกขะติ, สัพพะกายะปะฏิสังเวที ปัสสะสิสสามีติ สิกขะติ. ปัสสัมภะยัง กายะสังขารัง อัสสะสิสสามีติ สิกขะติ. ปัสสัมภะยัง กายะสังขารัง ปัสสะสิสสามีติ สิกขะติ. ปีติปะฏิสังเวที อัสสะสิสสามีติ สิกขะติ, ปีติปะฏิสังเวที ปัสสะสิสสามีติ สิกขะติ. สุขะปะฏิสังเวที อัสสะสิสสามีติ สิกขะติ, สุขะปะฏิสังเวที ปัสสะสิสสามีติ สิกขะติ. จิตตะสังขาระปะฏิสังเวที อัสสะสิสสามีติ สิกขะติ, จิตตะสังขาระปะฏิสังเวที ปัสสะสิสสามีติ สิกขะติ. ปัสสัมภะยัง จิตตะสังขารัง อัสสะสิสสามีติ สิกขะติ. ปัสสัมภะยัง จิตตะสังขารัง ปัสสะสิสสามีติ สิกขะติ. จิตตะปะฏิสังเวที อัสสะสิสสามีติ สิกขะติ, จิตตะปะฏิสังเวที ปัสสะสิสสามีติ สิกขะติ. อะภิปปะโมทะยัง จิตตัง อัสสะสิสสามีติ สิกขะติ, อะภิปปะโมทะยัง จิตตัง ปัสสะสิสสามีติ สิกขะติ. สะมาทะหัง จิตตัง อัสสะสิสสามีติ สิกขะติ, สะมาทะหัง จิตตัง ปัสสะสิสสามีติ สิกขะติ. วิโมจะยัง จิตตัง อัสสะสิสสามีติ สิกขะติ, วิโมจะยัง จิตตัง ปัสสะสิสสามีติ สิกขะติ, อะนิจจานุปัสสี อัสสะสิสสามีติ สิกขะติ, อะนิจจานุปัสสี ปัสสะสิสสามีติ สิกขะติ. วิราคานุปัสสี อัสสะสิสสามีติ สิกขะติ. วิราคานุปัสสี ปัสสะสิสสามีติ สิกขะติ, นิโรธานุปัสสี อัสสะสิสสามีติ สิกขะติ, นิโรธานุปัสสี ปัสสะสิสสามีติ สิกขะติ. ปะฏินิสสัคคานุปัสสี อัสสะสิสสามีติ สิกขะติ, ปะฏินิสสัคคานุปัสสี ปัสสะสิสสามีติ สิกขะติ, อะยัง วุจจะตานันทะ อานาปานัสสะติ.',
-                'pali_roman': 'Katamā cānanda ānāpānassati, idhānanda bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā nisīdati pallaṅkaṃ ābhujitvā, ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā, so satova assasati, sato passasati. dīghaṃ vā assasanto dīghaṃ assasāmīti pajānāti, dīghaṃ vā passasanto dīghaṃ passasāmīti pajānāti. rassaṃ vā assasanto rassaṃ assasāmīti pajānāti, rassaṃ vā passasanto rassaṃ passasāmīti pajānāti, sabbakāyapaṭisaṃvedī assasissāmīti sikkhati, sabbakāyapaṭisaṃvedī passasissāmīti sikkhati. passambhayaṃ kāyasaṅkhāraṃ assasissāmīti sikkhati. passambhayaṃ kāyasaṅkhāraṃ passasissāmīti sikkhati. pītipaṭisaṃvedī assasissāmīti sikkhati, pītipaṭisaṃvedī passasissāmīti sikkhati. sukhapaṭisaṃvedī assasissāmīti sikkhati, sukhapaṭisaṃvedī passasissāmīti sikkhati. cittasaṅkhārapaṭisaṃvedī assasissāmīti sikkhati, cittasaṅkhārapaṭisaṃvedī passasissāmīti sikkhati. passambhayaṃ cittasaṅkhāraṃ assasissāmīti sikkhati. passambhayaṃ cittasaṅkhāraṃ passasissāmīti sikkhati. cittapaṭisaṃvedī assasissāmīti sikkhati, cittapaṭisaṃvedī passasissāmīti sikkhati. abhippamodayaṃ cittaṃ assasissāmīti sikkhati, abhippamodayaṃ cittaṃ passasissāmīti sikkhati. samādahaṃ cittaṃ assasissāmīti sikkhati, samādahaṃ cittaṃ passasissāmīti sikkhati. vimocayaṃ cittaṃ assasissāmīti sikkhati, vimocayaṃ cittaṃ passasissāmīti sikkhati, aniccānupassī assasissāmīti sikkhati, aniccānupassī passasissāmīti sikkhati. virāgānupassī assasissāmīti sikkhati. virāgānupassī passasissāmīti sikkhati, nirodhānupassī assasissāmīti sikkhati, nirodhānupassī passasissāmīti sikkhati. paṭinissaggānupassī assasissāmīti sikkhati, paṭinissaggānupassī passasissāmīti sikkhati, ayaṃ vuccatānanda ānāpānassati.',
+                'pali': 'กะตะมา จานันทะ อานาปานัสสะติ, อิธานันทะ ภิกขุ อะรัญญะคะโต วา รุกขะมูละคะโต วา สุญญาคาระคะโต วา นิสีทะติ ปัลลังกัง อาภุชิต๎วา, อุชุง กายัง ปะณิธายะ ปะริมุขัง สะติง อุปัฏฐะเปต๎วา, โส สะโตวะ อัสสะสะติ, สะโต ปัสสะสะติ. ทีฆัง วา อัสสะสันโต ทีฆัง อัสสะสามีติ ปะชานาติ, ทีฆัง วา ปัสสะสันโต ทีฆัง ปัสสะสามีติ ปะชานาติ. รัสสัง วา อัสสะสันโต รัสสัง อัสสะสามีติ ปะชานาติ, รัสสัง วา ปัสสะสันโต รัสสัง ปัสสะสามีติ ปะชานาติ, สัพพะกายะปะฏิสังเวที อัสสะสิสสามีติ สิกขะติ, สัพพะกายะปะฏิสังเวที ปัสสะสิสสามีติ สิกขะติ. ปัสสัมภะยัง กายะสังขารัง อัสสะสิสสามีติ สิกขะติ. ปัสสัมภะยัง กายะสังขารัง ปัสสะสิสสามีติ สิกขะติ. ปีติปะฏิสังเวที อัสสะสิสสามีติ สิกขะติ, ปีติปะฏิสังเวที ปัสสะสิสสามีติ สิกขะติ. สุขะปะฏิสังเวที อัสสะสิสสามีติ สิกขะติ, สุขะปะฏิสังเวที ปัสสะสิสสามีติ สิกขะติ. จิตตะสังขาระปะฏิสังเวที อัสสะสิสสามีติ สิกขะติ, จิตตะสังขาระปะฏิสังเวที ปัสสะสิสสามีติ สิกขะติ ปัสสัมภะยัง จิตตะสังขารัง อัสสะสิสสามีติ สิกขะติ. ปัสสัมภะยัง จิตตะสังขารัง ปัสสะสิสสามีติ สิกขะติ. จิตตะปะฏิสังเวที อัสสะสิสสามีติ สิกขะติ, จิตตะปะฏิสังเวที ปัสสะสิสสามีติ สิกขะติ. อะภิปปะโมทะยัง จิตตัง อัสสะสิสสามีติ สิกขะติ, อะภิปปะโมทะยัง จิตตัง ปัสสะสิสสามีติ สิกขะติ. สะมาทะหัง จิตตัง อัสสะสิสสามีติ สิกขะติ, สะมาทะหัง จิตตัง ปัสสะสิสสามีติ สิกขะติ. วิโมจะยัง จิตตัง อัสสะสิสสามีติ สิกขะติ, วิโมจะยัง จิตตัง ปัสสะสิสสามีติ สิกขะติ, อะนิจจานุปัสสี อัสสะสิสสามีติ สิกขะติ, อะนิจจานุปัสสี ปัสสะสิสสามีติ สิกขะติ. วิราคานุปัสสี อัสสะสิสสามีติ สิกขะติ. วิราคานุปัสสี ปัสสะสิสสามีติ สิกขะติ, นิโรธานุปัสสี อัสสะสิสสามีติ สิกขะติ, นิโรธานุปัสสี ปัสสะสิสสามีติ สิกขะติ. ปะฏินิสสัคคานุปัสสี อัสสะสิสสามีติ สิกขะติ, ปะฏินิสสัคคานุปัสสี ปัสสะสิสสามีติ สิกขะติ, อะยัง วุจจะตานันทะ อานาปานัสสะติ.',
+                'pali_roman': 'Katamā cānanda ānāpānassati, idhānanda bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā nisīdati pallaṅkaṃ ābhujitvā, ujuṃ kāyaṃ paṇidhāya parimukhaṃ satiṃ upaṭṭhapetvā, so satova assasati, sato passasati. dīghaṃ vā assasanto dīghaṃ assasāmīti pajānāti, dīghaṃ vā passasanto dīghaṃ passasāmīti pajānāti. rassaṃ vā assasanto rassaṃ assasāmīti pajānāti, rassaṃ vā passasanto rassaṃ passasāmīti pajānāti, sabbakāyapaṭisaṃvedī assasissāmīti sikkhati, sabbakāyapaṭisaṃvedī passasissāmīti sikkhati. passambhayaṃ kāyasaṅkhāraṃ assasissāmīti sikkhati. passambhayaṃ kāyasaṅkhāraṃ passasissāmīti sikkhati. pītipaṭisaṃvedī assasissāmīti sikkhati, pītipaṭisaṃvedī passasissāmīti sikkhati. sukhapaṭisaṃvedī assasissāmīti sikkhati, sukhapaṭisaṃvedī passasissāmīti sikkhati. cittasaṅkhārapaṭisaṃvedī assasissāmīti sikkhati, cittasaṅkhārapaṭisaṃvedī passasissāmīti sikkhati passambhayaṃ cittasaṅkhāraṃ assasissāmīti sikkhati. passambhayaṃ cittasaṅkhāraṃ passasissāmīti sikkhati. cittapaṭisaṃvedī assasissāmīti sikkhati, cittapaṭisaṃvedī passasissāmīti sikkhati. abhippamodayaṃ cittaṃ assasissāmīti sikkhati, abhippamodayaṃ cittaṃ passasissāmīti sikkhati. samādahaṃ cittaṃ assasissāmīti sikkhati, samādahaṃ cittaṃ passasissāmīti sikkhati. vimocayaṃ cittaṃ assasissāmīti sikkhati, vimocayaṃ cittaṃ passasissāmīti sikkhati, aniccānupassī assasissāmīti sikkhati, aniccānupassī passasissāmīti sikkhati. virāgānupassī assasissāmīti sikkhati. virāgānupassī passasissāmīti sikkhati, nirodhānupassī assasissāmīti sikkhati, nirodhānupassī passasissāmīti sikkhati. paṭinissaggānupassī assasissāmīti sikkhati, paṭinissaggānupassī passasissāmīti sikkhati, ayaṃ vuccatānanda ānāpānassati.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'And what is mindfulness of breathing? Here a bhikkhu, gone to a forest, to the root of a tree, or to an empty hut, sits down, folds his legs crosswise, holds his body erect, and sets up mindfulness before him. Ever mindful he breathes in, mindful he breathes out. Breathing in long, he knows he breathes in long; and so through the sixteen steps, to contemplating relinquishment. This is called mindfulness of breathing.',
@@ -58412,7 +58368,7 @@ CHANTS = [
             {
                 'number': 13,
                 'page': 186,
-                'pali': 'สะเจ โข ต์วัง อานันทะ คิริมานันทัสสะ ภิกขุโน อุปะสังกะมิต์วา อิมา ทะสะ สัญญา ภาเสยยาสิ, ฐานัง โข ปะเนตัง วิชชะติ, ยัง คิริมานันทัสสะ ภิกขุโน อิมา ทะสะ สัญญา สุต์วา โส อาพาโธ ฐานะโส ปะฏิปปัสสัมเภยยาติ.',
+                'pali': 'สะเจ โข ต๎วัง อานันทะ คิริมานันทัสสะ ภิกขุโน อุปะสังกะมิต๎วา อิมา ทะสะ สัญญา ภาเสยยาสิ, ฐานัง โข ปะเนตัง วิชชะติ, ยัง คิริมานันทัสสะ ภิกขุโน อิมา ทะสะ สัญญา สุต๎วา โส อาพาโธ ฐานะโส ปะฏิปปัสสัมเภยยาติ.',
                 'pali_roman': 'Sace kho tvaṃ ānanda girimānandassa bhikkhuno upasaṅkamitvā imā dasa saññā bhāseyyāsi, ṭhānaṃ kho panetaṃ vijjati, yaṃ girimānandassa bhikkhuno imā dasa saññā sutvā so ābādho ṭhānaso paṭippassambheyyāti.',
                 'thai': '',
                 'paiboon': '',
@@ -58420,7 +58376,7 @@ CHANTS = [
             },
             {
                 'number': 14,
-                'pali': 'อะถะโข อายัส์มา อานันโท ภะคะวะโต สันติเก อิมา ทะสะ สัญญา อุคคะเหต์วา, เยนายัส์มา คิริมานันโท, เตนุปะสังกะมิ, อุปะสังกะมิต์วา อายัส์มะโต คิริมานันทัสสะ อิมา ทะสะ สัญญา อะภาสิ. อะถะโข อายัส์มะโต คิริมานันทัสสะ อิมา ทะสะ สัญญา สุต์วา โส อาพาโธ ฐานะโส ปะฏิปปัสสัมภิ, วุฏฐะหิ จายัส์มา คิริมานันโท ตัมหา อาพาธา ตะถาปะหีโน จะ ปะนายัส์มะโต คิริมานันทัสสะ โส อาพาโธ อะโหสีติ.',
+                'pali': 'อะถะโข อายัส๎มา อานันโท ภะคะวะโต สันติเก อิมา ทะสะ สัญญา อุคคะเหต๎วา, เยนายัส๎มา คิริมานันโท, เตนุปะสังกะมิ, อุปะสังกะมิต๎วา อายัส๎มะโต คิริมานันทัสสะ อิมา ทะสะ สัญญา อะภาสิ. อะถะโข อายัส๎มะโต คิริมานันทัสสะ อิมา ทะสะ สัญญา สุต๎วา โส อาพาโธ ฐานะโส ปะฏิปปัสสัมภิ, วุฏฐะหิ จายัส๎มา คิริมานันโท ตัมหา อาพาธา ตะถาปะหีโน จะ ปะนายัส๎มะโต คิริมานันทัสสะ โส อาพาโธ อะโหสีติ.',
                 'pali_roman': 'Athakho āyasmā ānando bhagavato santike imā dasa saññā uggahetvā, yenāyasmā girimānando, tenupasaṅkami, upasaṅkamitvā āyasmato girimānandassa imā dasa saññā abhāsi. athakho āyasmato girimānandassa imā dasa saññā sutvā so ābādho ṭhānaso paṭippassambhi, vuṭṭhahi cāyasmā girimānando tamhā ābādhā tathāpahīno ca panāyasmato girimānandassa so ābādho ahosīti.',
                 'thai': '',
                 'paiboon': '',
@@ -69212,7 +69168,7 @@ PAGE_BLOCKS = [
         'blocks': [
             {
                 'type': 'prose',
-                'thai': 'อิมัส์มิญหิ สุตเต สัพพะสังขาเรสุ อะนิจจะสัญญาติ เอวัง อะยัง โปตถะเกสุ เลขากาเรนะ ทัสสิโต ปาโฐ ทิสสะติ. สุขุมากาเรนะ ปะนะ อุปะปะริกขะตัง วิญญูนัง อะนิจจะสัญญาติ วา อะนิฏฐะสัญญาติ วา ปาเฐนะ ภะวิตัพพันติ ปาฐันตะระปะริกัปโป อุปปันโน. ยุตตะตะรัง หิ อัตถะวัณณะนัง ละภิต์วา อะนิจจะสัญญาติ วา อะนิฏฐะสัญญาติ วา ธาเรตุง ยุชชะติ.',
+                'thai': 'อิมัส๎มิญหิ สุตเต สัพพะสังขาเรสุ อะนิจจะสัญญาติ เอวัง อะยัง โปตถะเกสุ เลขากาเรนะ ทัสสิโต ปาโฐ ทิสสะติ. สุขุมากาเรนะ ปะนะ อุปะปะริกขะตัง วิญญูนัง อะนิจจะสัญญาติ วา อะนิฏฐะสัญญาติ วา ปาเฐนะ ภะวิตัพพันติ ปาฐันตะระปะริกัปโป อุปปันโน. ยุตตะตะรัง หิ อัตถะวัณณะนัง ละภิต๎วา อะนิจจะสัญญาติ วา อะนิฏฐะสัญญาติ วา ธาเรตุง ยุชชะติ.',
                 'english': "An editorial note in PALI, printed after the colophon: in this sutta the ninth perception appears in the manuscripts, by the scribes' hand, as sabbasaṅkhāresu aniccasaññā; but to those who examine it closely the reading ought to be either aniccasaññā or aniṭṭhasaññā, and a variant reading has arisen. Having found the more fitting commentary, it is proper to keep either aniccasaññā or aniṭṭhasaññā.",
                 'english_unverified': True,
             },
@@ -69278,6 +69234,20 @@ PAGE_BLOCKS = [
                 'marker': '1',
                 'thai': 'อํ. ติก. 20/368-9',
                 'english': 'Aṅguttara Nikāya, Book of Threes, 20/368-9.',
+                'english_unverified': True,
+            },
+        ],
+    },
+    # ── Page 183 ───────────────────────────────────────────────────
+    # Reviewed 2026-12-05 [IMG_0454.PNG]: the section heading at the top of
+    # the page, missed when the page was first entered.
+    {
+        'page': 183,
+        'blocks': [
+            {
+                'type': 'heading',
+                'thai': 'พระสูตรที่กำหนดสวดในวันแรม 7 ค่ำ เวลาเย็น',
+                'english': 'The discourse appointed for chanting on the 7th of the waning moon, in the evening',
                 'english_unverified': True,
             },
         ],

@@ -93,10 +93,10 @@ Progress is kept at the bottom of this file.
   verse 27 of มะหาสะติปัฏฐานะสุตตะปาโฐ over the page turn (อิติ สังขารา…
   starts flush left), and the app shows that run-on as its own verse.
 
-- **The cluster mark ์ is still in two chants.** `girimananda-suttam` (35)
-  and `kham-athitthan-pha-kathin` (1) write the cluster mark as ์. The book
-  draws the yamakkan that way, so when the review reaches them they
-  should become ๎, as the Mahāsamaya's did.
+- **The cluster mark ์ is still in one chant.** `kham-athitthan-pha-kathin`
+  writes it as ์ once. The book draws the yamakkan that way, so when the
+  review reaches it, it should become ๎, as the Mahāsamaya's and
+  Girimānanda's did.
 
 - **A page block anchored to the wrong chant passes every check.**
   Page 166's rubric was anchored one chant early; `check_pages` and
@@ -182,8 +182,11 @@ Progress is kept at the bottom of this file.
 | 175 | ปะสาริตัง (the app had corrected the book) | ปาสาริตัง as printed; on the teacher list |
 | 179 | วิรุพหะโก, นะโพราชา | วิรุฬหะโก, นะโฬราชา by the ฬ rule |
 | 182 | the reference ที. มหา. 10/287 showed only as a source line | footnote 1 at the foot, as printed, and the chant's source |
+| 183 | the section heading พระสูตรที่กำหนดสวดในวันแรม 7 ค่ำ เวลาเย็น was missing | added at the top of the page |
+| 183–186 | คิริมานันทะสุตตัง: the cluster mark as ์ (37 places) | ๎ |
+| 184–185 | อะรัญญะคะโต, พะหุทุกโข โข อะยัง, ทัททุ and a full stop the book doesn't print — the app had corrected the book | อารัญญะคะโต, พะหุทุกโข อะยัง, ทัณฑุ, no stop, as printed; teacher items 22–24 |
 
 ## Progress
 
-- Pages 1–182 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 580.
+- Pages 1–186 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 568.
