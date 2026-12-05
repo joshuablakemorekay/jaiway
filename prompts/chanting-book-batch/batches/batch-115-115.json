@@ -20,7 +20,8 @@
     "blocks": [
      {
       "type": "footnote",
-      "thai": "1. อํ. ฉกฺก. 22/322",
+      "marker": "1",
+      "thai": "อํ. ฉกฺก. 22/322",
       "english": "Aṅguttara Nikāya, Book of Sixes, 22/322.",
       "english_unverified": true
      }
@@ -70,8 +71,8 @@
     {
      "number": 6,
      "page": 115,
-     "pali": "ปุนะ จะปะรัง ภิกขะเว ภิกขุ, ยานิ ตานิ สีลานิ อะขัณฑานิ อะฉิททานิ อะสะพะลานิ อะกัมมาสานิ, ภุชิสสานิ วิญญุปะสัตถานิ อะปะรามัตถานิ สะมาธิสังวัตตะนิกานิ, ตะถารูเปสุ สีเลสุ สีลสามัญญะคะโต วิหะระติ, สะพ๎รัห๎มะจารีหิ อาวิ เจวะ ระโห จะ, อะยัมปิ ธัมโม สาราณีโย ปิยะกะระโณ คะรุกะระโณ, สังคะหายะ อะวิวาทายะ สามัคคิยา เอกีภาวายะ สังวัตตะติ.",
-     "pali_roman": "Puna caparaṃ bhikkhave bhikkhu, yāni tāni sīlāni akhaṇḍāni achiddāni asabalāni akammāsāni, bhujissāni viññupasatthāni aparāmatthāni samādhisaṃvattanikāni, tathārūpesu sīlesu sīlsāmaññagato viharati, sabrahmacārīhi āvi ceva raho ca, ayampi dhammo sārāṇīyo piyakaraṇo garukaraṇo, saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṃvattati.",
+     "pali": "ปุนะ จะปะรัง ภิกขะเว ภิกขุ, ยานิ ตานิ สีลานิ อะขัณฑานิ อะฉิททานิ อะสะพะลานิ อะกัมมาสานิ, ภุชิสสานิ วิญญุปะสัตถานิ อะปะรามัตถานิ สะมาธิสังวัตตะนิกานิ, ตะถารูเปสุ สีเลสุ สีละสามัญญะคะโต วิหะระติ, สะพ๎รัห๎มะจารีหิ อาวิ เจวะ ระโห จะ, อะยัมปิ ธัมโม สาราณีโย ปิยะกะระโณ คะรุกะระโณ, สังคะหายะ อะวิวาทายะ สามัคคิยา เอกีภาวายะ สังวัตตะติ.",
+     "pali_roman": "Puna caparaṃ bhikkhave bhikkhu, yāni tāni sīlāni akhaṇḍāni achiddāni asabalāni akammāsāni, bhujissāni viññupasatthāni aparāmatthāni samādhisaṃvattanikāni, tathārūpesu sīlesu sīlasāmaññagato viharati, sabrahmacārīhi āvi ceva raho ca, ayampi dhammo sārāṇīyo piyakaraṇo garukaraṇo, saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṃvattati.",
      "thai": "",
      "paiboon": "",
      "english": "And further, monks, a monk dwells possessed — openly and in private, in common with his companions in the holy life — of those virtues that are unbroken, untorn, unblemished, unmottled, freeing, praised by the wise, untarnished, and conducive to concentration. This too is a principle of cordiality, endearing and respectful, conducing to helpfulness, to non-dispute, to concord and to unity.",

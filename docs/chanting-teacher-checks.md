@@ -67,3 +67,7 @@ Josh decides those (see `chanting-review-questions.md`).
 11. **ทะสะนาถะกะระณะธัมมะสุตตัง**, item 6 — the book prints ภิกขุ ธัมมะกาโม
     **โหต**, with no ิ. The repeat in the same item prints โหติ. Should it be
     โหติ?
+
+12. **ภิกขุอะปะริหานิยะธัมมะสุตตัง**, items 1 and 4 — the book prints
+    **วุฑติเยวะ** (ฑ + ติ). Items 2, 3 and 5–7 print วุฑฒิเยวะ (vuḍḍhi). Should
+    items 1 and 4 be วุฑฒิเยวะ?

@@ -84,6 +84,12 @@ Progress is kept at the bottom of this file.
   29, 60, 78, 82, …). Not wrong text, but not the page's look either; one
   template change would add the marker. Page 59's is now a real footnote.
 
+- **A chant's last paragraph that starts on one page and ends on the
+  next** shows wholly on the second page (so the colophon lands right).
+  Page 111 therefore doesn't show the opening lines of
+  กะระณียากะระณียะสุตตัง's second paragraph. Would need a template change
+  to split a paragraph across pages.
+
 ## Fixed so far (for the record)
 
 | page | what was wrong | now |
@@ -134,8 +140,15 @@ Progress is kept at the bottom of this file.
 | 97 | full stop after the Bojjhaṅga colophon | removed — the page prints none |
 | 99 | title ชะยะปะริตตัง ท์วาทะสะมัง | ท๎วาทะสะมัง, the yamakkan its verses use |
 | 104 | a comma after the second สุตะสันนิจจะโย in ทะสะนาถะกะระณะธัมมะสุตตัง | a full stop, as printed |
+| 106 | title อะภิณ์หะ… | อะภิณ๎หะ, the yamakkan, everywhere it appears |
+| 114 | สาราณียะธัมมะสุตตัง item 4 had lost its printed number 4. | number restored |
+| 115 | สีลสามัญญะคะโต; footnote without its marker | สีละสามัญญะคะโต as printed; numbered footnote 1 |
+| 116, 117, 119 | ตัตระ in three nidānas | ตัต๎ระ, the yamakkan, as printed |
+| 117 | Thai note on when to chant shown at the top of the page | after the colophon, where it is printed |
+| 118 | ยะถากะมัง in บทขัด จะตุรัปปะมัญญาปาฐะ; footnote without its marker | ยะถากกะมัง as printed; numbered footnote 1 |
+| 120 | Thai note on ปัญญาเปติ shown at the top of the page; footnote without its marker | after the colophon; numbered footnote 1 |
 
 ## Progress
 
-- Pages 1–105 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 1168.
+- Pages 1–120 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 1041.
