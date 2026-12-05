@@ -26,7 +26,8 @@ Josh decides those (see `chanting-review-questions.md`).
 3. **ปะริตตะกะระณะปาฐะ, the verse ยัมพุทธะเสฏโฐ ปะริวัณณะยี สุจิง** — the
    verse praises concentration, which is the Dhamma, and the Ratana Sutta
    reads **อิทัมปิ ธัมเม** ระตะนัง ปะณีตัง. The book prints
-   **อิทัมปิ สังเฆ**. Should it be ธัมเม?
+   **อิทัมปิ สังเฆ**. Should it be ธัมเม? (The book's own later printing,
+   ระตะนะสุตตัง ทุติยัง in สิบสองตำนาน, prints ธัมเม in this verse.)
 
 ## Evening chanting and the novices' chants
 
@@ -55,3 +56,8 @@ Josh decides those (see `chanting-review-questions.md`).
 9. **โอวาทะปาติโมกขาทิปาฐะ** (Māgha day), the first jhāna — the book prints
    ปะฐะมัง ฌานัง อุปะสัมปัชชะ **วิหะระต**, with no ิ. Everywhere else it is
    วิหะระติ. Correct, or keep?
+
+## Evening chants — สิบสองตำนาน
+
+10. **สัมพุทเธ** — the title is printed **สัมพัทเธ**, while every verse
+    begins สัมพุทเธ. Should the title be สัมพุทเธ?

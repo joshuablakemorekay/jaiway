@@ -128,8 +128,11 @@ Progress is kept at the bottom of this file.
 | 67 | อะโธปิ in the Visākha สะระภัญญะคาถา | อะโถปิ — the page clearly prints ถ |
 | 72 | สุปัญเญณะ in the Māgha สะระภัญญะคาถา | สุปัญเญนะ — the page prints น |
 | 76 | footnote shown as "another reading", without its condition | the footnote as printed, ถ้ามีพระพุทธรูปเป็นประธานใช้ … |
+| 88 | อุณณะนาภี in ขันธะปะริตตัง | อุณณานาภี — the page prints า |
+| 93 | footnote 1 not shown; footnote 2 shown as "another reading" (โกฏฺิโย, with dots the page doesn't print) | both as numbered page footnotes: ที.ปา 11/209 and โกฏิโย อยํ หิ อิตถีลิงคํ |
+| 96 | full stops after the Āṭānāṭiya and Aṅgulimāla colophons | removed — the page prints none |
 
 ## Progress
 
-- Pages 1–76 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 1455.
+- Pages 1–96 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 1249.
