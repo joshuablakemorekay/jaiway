@@ -20,6 +20,17 @@ Progress is kept at the bottom of this file.
    ตังขะณิกะปัจจะเวกขะณะปาโฐ (p.6–7) and ปัตติทานะคาถา's "ฐาตุ จิรัง" verses
    (p.7–8).)
 
+2. **สัพพะทุกขูกะสะมะ (page 9, the long invitation).** The book clearly
+   prints ก — สัพพะทุกขูกะสะมะ — where the Pali word is upasama, normally
+   written สัพพะทุกขูปะสะมะ (with ป). The app shows it as printed. **Is this a
+   misprint to correct (ป), or the way your temple chants it?** A question for
+   the Abbot or your Thai teachers.
+
+3. **"องค์ 5 ประการ" in the คำแปล of คำประกาศอุโบสถ (page 11).** The
+   translation lists all eight precepts and says "องค์ 8 ประการ" twice
+   before, but then says "จงสมาทานองค์ 5 ประการนั้นโดยเคารพ" — five. The
+   book clearly prints 5. **Correct it to 8, or keep the book's wording?**
+
 ## Still to sweep
 
 - **์ where the yamakkan (๎) probably belongs**, in about a dozen Pali words
@@ -37,8 +48,13 @@ Progress is kept at the bottom of this file.
 | 6 | อุณ๎หัสสะ (twice) | อุณหัสสะ — this book prints no yamakkan here |
 | 7 | footnote นัย ม. มู ๑๒/๑๓-๘ | ๑๒/๑๗-๘ — page 17, not 13 |
 | 8 | โอติณณาม์หะ in the notes for lay chanters | โอติณณาม๎หะ, yamakkan as printed |
+| 9 | อะนุสสะริตวา in the long invitation | อะนุสสะริต๎วา, yamakkan as printed |
+| 10 | พ์รัห์มะจะริยัง in instruction 6 | พ๎รัห๎มะจะริยัง, yamakkan as printed |
+| 10–11 | two stray spaces in the instructions and คำแปล | removed, as printed |
+| 12 | instruction ended without its full stop | ดังนี้. as printed |
+| 13 | ทุกะนิสสะระณัสเสวะ (a misreading) | ทุกขะนิสสะระณัสเสวะ, as printed |
 
 ## Progress
 
-- Pages 1–8 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 2056.
+- Pages 1–13 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 2017.

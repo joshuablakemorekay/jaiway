@@ -7544,18 +7544,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0272.PNG] TITLE: the book prints no title for this
-        #   passage at all; it is introduced only by instruction item 5.
-        #   title_thai and title_pali left EMPTY rather than invented.
-        #   title_english is the app's own and will be hidden in book layout.
-        # ‼ CHECK [IMG_0272.PNG] VERSE SEGMENTATION: split at the printed
-        #   commas, following the book's own instruction elsewhere to
-        #   หยุดตามจุดลูกน้ำ (stop at the commas). 18 units.
-        # ‼ CHECK [IMG_0272.PNG] RELATION TO PAGE 2: this is the พิสดาร
-        #   (elaborate) form of the invitation, used on วันธรรมสวนะ and
-        #   Sundays. The ordinary form is kham-choen-bucha-lae-suat-namo on
-        #   page 2. They open with the same words and then diverge - do not
-        #   merge them.
+        # Reviewed 2026-12-05 [IMG_0272.PNG]: no printed title (introduced by
+        #   item 5); split at the printed commas into 18 units. The พิสดาร
+        #   form of the page 2 invitation — keep the two separate.
         'id': 'kham-choen-bucha-phitsadan',
         'title_thai': '',
         'title_pali': '',
@@ -7684,9 +7675,7 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'who taught the Dhamma for the stilling of all suffering and for final liberation -',
             },
-            # ‼ CHECK [IMG_0272.PNG]: อานิยะติ read with a long อา. Worth a
-            #   glance - อะนิยะติ would also be a plausible reading at this
-            #   print size and the two differ in meaning.
+            # Reviewed 2026-12-05 [IMG_0272.PNG]: อานิยะติ, long อา, confirmed.
             {
                 'number': 6,
                 'pali': 'อะยัง ธัมมะวินะโย ยาวัชชะตะนาปิ ยะถากะถัญจิ อานิยะติ ปะวัตติยะติ,',
@@ -7703,10 +7692,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'For the growing of confidence in such a Dhamma,',
             },
-            # ‼ CHECK [IMG_0272.PNG]: the book breaks ปัจฉิมาชะนะ-ตานุกัมปัง
-            #   across a line with a hyphen. Rejoined to
-            #   ปัจฉิมาชะนะตานุกัมปัง, as the rule for typesetter's line
-            #   breaks requires. The hyphen is not reproduced.
             {
                 'number': 8,
                 'pali': 'เตนะ ภะคะวะตา ปัจฉิมาชะนะตานุกัมปัง ปะฏิจจะ อัตตะโน อัจจะเยนะ ถูปะปะติฏฐาปะนัง อะนุมะตัง,',
@@ -7733,7 +7718,9 @@ CHANTS = [
             },
             {
                 'number': 11,
-                'pali': 'ยาวะเทวะ ทัสสะเนนะ ตัง ภะคะวันตัง อะนุสสะริตวา ปะสาทะสังเวคะปะฏิลาภายะ เจวะ,',
+                'pali': 'ยาวะเทวะ ทัสสะเนนะ ตัง ภะคะวันตัง อะนุสสะริต๎วา ปะสาทะสังเวคะปะฏิลาภายะ เจวะ,',
+                # Reviewed 2026-12-05 [IMG_0272.PNG]: the book prints the
+                #   yamakkan in อะนุสสะริต๎วา (added).
                 'pali_roman': 'yāvadeva dassanena taṃ bhagavantaṃ anussaritvā pasādasaṃvegapaṭilābhāya ceva,',
                 'thai': '',
                 'paiboon': '',
@@ -7798,19 +7785,11 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0273.PNG]: THE MOST IMPORTANT CHECK ON THIS PAGE. The
-        #   book prints the whole Pali passage as one prose block, then the
-        #   whole คำแปล as another. The Thai is a free, expanded rendering,
-        #   not a unit-for-unit translation — verse 1's Thai opens with a
-        #   preamble ('ข้าพเจ้าขอประกาศเริ่มเรื่อง…') that has no Pali behind
-        #   it. The 5-to-5 pairing of Pali units to Thai chunks is mine, made
-        #   by meaning. Please read it against the page.
-        # ‼ CHECK [IMG_0273.PNG]: The book prints no Pali title and no
-        #   romanised title for this passage — only the Thai heading
-        #   คำประกาศอุโบสถ. title_pali is left empty rather than invented;
-        #   title_english is the app's own.
-        # ‼ CHECK [IMG_0273.PNG]: No invitation (หันทะ มะยัง…) is printed for
-        #   this passage. None has been written.
+        # Reviewed 2026-12-05 [IMG_0273/0274.PNG]: Pali and คำแปล read
+        #   against the pages; every word is there and in order. The book
+        #   prints them as two blocks, so pairing five Pali units with five
+        #   Thai chunks is ours, made by meaning — it reads correctly. No
+        #   Pali title and no invitation are printed.
         # ‼ CHECK [IMG_0274.PNG]: PAGE FIDELITY: all five Pali units are on
         #   page 10, but the คำแปล block begins on page 10 and finishes on
         #   page 11. So the `thai` layer of verses 3, 4 and 5 is physically
@@ -7895,11 +7874,6 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0273.PNG]: The numeral '15' in the Thai layer is
-            #   printed in Arabic digits, not Thai numerals. Reproduced as
-            #   printed. Same for '8' in verses 2 and 3 and the '1' repeated
-            #   after each abstention in verse 4 (which is the book's way of
-            #   counting items, not a footnote marker).
             {
                 'number': 1,
                 'pali': 'อัชชะ โภนโต ปักขัสสะ ปัณณะระสี ทิวะโส',
@@ -7908,10 +7882,6 @@ CHANTS = [
                 'paiboon': 'kâa-pá-jâo kɔ̌ɔ bprà-gàat rə̂əm rʉ̂aŋ nai gaan tîi jà dâai rák-sǎa ù-boo-sòt hâi sǎa-tú-chon sâap tûa-gan gɔ̀ɔn dtɛ̀ɛ sà-maa-taan ná bàt-níi wan-níi bpen bpan-ná-rá-sǐi dì-tǐi tîi sìp-hâa hɛ̀ŋ bpàk',
                 'english': 'Venerable sirs, today is the fifteenth day of the lunar fortnight.',
             },
-            # ‼ CHECK [IMG_0273.PNG]: 'อุปาสะกะอุปาสิกานัง' is printed as one
-            #   unbroken run. I have romanised it 'upāsaka-upāsikānaṃ' with a
-            #   hyphen for legibility, which the Thai does not have. Say if
-            #   you would rather it were unhyphenated.
             {
                 'number': 2,
                 'pali': 'เอวะรูโป โข โภนโต ทิวะโส, พุทเธนะ ภะคะวะตา ปัญญัตตัสสะ ธัมมัสสะวะนัสสะ เจวะ ตะทัตถายะ อุปาสะกะอุปาสิกานัง อุโปสะถัสสะ จะ กาโล โหติ,',
@@ -7928,22 +7898,15 @@ CHANTS = [
                 'paiboon': 'bàt-níi kɔ̌ɔ gù-sǒn an yîŋ-yài kʉʉ dtâŋ jìt sà-maa-taan oŋ bpɛ̀ɛt bprà-gaan hɛ̀ŋ ù-boo-sòt nán joŋ gə̀ət mii gɛ̀ɛ sǎa-tú-chon táŋ-lǎai sʉ̂ŋ maa bprà-chum prɔ́ɔm-gan ná tîi-níi',
                 'english': 'Come then, venerable sirs, let all of us gathered here, in honour of that Blessed One and by practice in accordance with the Dhamma, keep the Uposatha for this night and this day.',
             },
-            # ‼ CHECK [IMG_0274.PNG]: The Thai near the end of this verse
-            #   reads 'จงสมาทานองค์ 5 ประการนั้นโดยเคารพ' — FIVE factors —
-            #   where the same passage says eight everywhere else (องค์ 8
-            #   ประการ in verses 2 and 3, and the eight abstentions are listed
-            #   out in this very verse). Reproduced exactly as printed. This
-            #   is either a misprint in the book or my misreading of the
-            #   digit, and it needs the physical page. Do not let me 'correct'
-            #   it.
-            # ‼ CHECK [IMG_0273.PNG]: The yamakkan mark ๎ appears in กัต๎วา,
-            #   กะริต๎วา and หุต๎วา, marking the consonant cluster. Reproduced
-            #   as printed rather than normalised to กัตวา / กะริตวา / หุตวา.
+            # Reviewed 2026-12-05 [IMG_0274.PNG]: the book really does print
+            #   'องค์ 5 ประการ' here, where it means 8 — kept as printed and
+            #   put to Josh as question 3. Yamakkan in กัต๎วา, กะริต๎วา,
+            #   หุต๎วา confirmed.
             {
                 'number': 4,
                 'pali': 'กาละปะริจเฉทัง กัต๎วา ตัง ตัง เวระมะณิง อารัมมะณัง กะริต๎วา อะวิกขิตตะจิตตา หุต๎วา สักกัจจัง อุโปสะถัง สะมาทิเยยยามะ.',
                 'pali_roman': 'kālaparicchedaṃ katvā taṃ taṃ veramaṇiṃ ārammaṇaṃ karitvā avikkhittacittā hutvā sakkaccaṃ uposathaṃ samādiyeyyāma.',
-                'thai': 'จงตั้งจิตคิดกำหนดกาลว่า จะรักษาอุโบสถสิ้นราตรีและวันนี้ จงทำความเว้นจากโทษนั้น ๆ ให้เป็นอารมณ์ คือ เว้นจากการฆ่าสัตว์ 1 เว้นจากลักทรัพย์ 1 เว้นจากกรรมอันเป็นข้าศึกแก่พรหมจรรย์ 1 เว้นจากพูดเท็จ 1 เว้นจากดื่มน้ำเมาคือสุราและเมรัย 1 เว้นจากบริโภคอาหารในเวลาวิกาล ตั้งแต่เที่ยงแล้วไป 1 เว้นจากฟ้อนรำขับร้องประโคมดนตรีและดูการเล่นอันเป็นข้าศึกแก่กุศล และทัดทรงประดับตกแต่งร่างกายด้วยระเบียบดอกไม้ของหอมเครื่องย้อมเครื่องทา 1 เว้นจากที่นอนสูงและที่นอนใหญ่ ภายในยัดด้วยนุ่นและสำลี 1 ฉะนี้ อย่าให้จิตฟุ้งซ่านส่งไปที่อื่น จงสมาทานองค์ 5 ประการนั้นโดยเคารพ เพื่อจะบูชาสมเด็จพระผู้มีพระภาคเจ้าพระองค์นั้น ด้วยธรรมานุธรรมปฏิบัติ ตามกำลังของคฤหัสถ์ทั้งหลาย',
+                'thai': 'จงตั้งจิตคิดกำหนดกาลว่า จะรักษาอุโบสถสิ้นราตรีและวันนี้จงทำความเว้นจากโทษนั้น ๆ ให้เป็นอารมณ์ คือ เว้นจากการฆ่าสัตว์ 1 เว้นจากลักทรัพย์ 1 เว้นจากกรรมอันเป็นข้าศึกแก่พรหมจรรย์ 1 เว้นจากพูดเท็จ 1 เว้นจากดื่มน้ำเมาคือสุราและเมรัย 1 เว้นจากบริโภคอาหารในเวลาวิกาล ตั้งแต่เที่ยงแล้วไป 1 เว้นจากฟ้อนรำขับร้องประโคมดนตรีและดูการเล่นอันเป็นข้าศึกแก่กุศล และทัดทรงประดับตกแต่งร่างกายด้วยระเบียบดอกไม้ของหอมเครื่องย้อมเครื่องทา 1 เว้นจากที่นอนสูงและที่นอนใหญ่ ภายในยัดด้วยนุ่นและสำลี 1 ฉะนี้ อย่าให้จิตฟุ้งซ่านส่งไปที่อื่น จงสมาทานองค์ 5 ประการนั้นโดยเคารพ เพื่อจะบูชาสมเด็จพระผู้มีพระภาคเจ้าพระองค์นั้น ด้วยธรรมานุธรรมปฏิบัติ ตามกำลังของคฤหัสถ์ทั้งหลาย',
                 'paiboon': 'joŋ dtâŋ jìt kít gam-nòt gaan wâa jà rák-sǎa ù-boo-sòt sîn raa-dtrii lɛ́ wan-níi joŋ tam kwaam wén jàak tôot nán-nán hâi bpen aa-rom kʉʉ wén jàak gaan kâa sàt nʉ̀ŋ wén jàak lák sáp nʉ̀ŋ wén jàak gam an bpen kâa-sʉ̀k gɛ̀ɛ prom-má-jan nʉ̀ŋ wén jàak pûut tét nʉ̀ŋ wén jàak dʉ̀ʉm nám-mao kʉʉ sù-raa lɛ́ mee-rai nʉ̀ŋ wén jàak bɔɔ-rí-pôok aa-hǎan nai wee-laa wí-gaan dtâŋ-dtɛ̀ɛ tîaŋ lɛ́ɛo bpai nʉ̀ŋ wén jàak fɔ́ɔn-ram kàp-rɔ́ɔŋ bprà-koom don-dtrii lɛ́ duu gaan-lên an bpen kâa-sʉ̀k gɛ̀ɛ gù-sǒn lɛ́ tát-soŋ bprà-dàp dtòk-dtɛ̀ŋ râaŋ-gaai dûay rá-bìap dɔ̀ɔk-máai kɔ̌ɔŋ-hɔ̌ɔm krʉ̂aŋ-yɔ́ɔm krʉ̂aŋ-taa nʉ̀ŋ wén jàak tîi-nɔɔn sǔuŋ lɛ́ tîi-nɔɔn yài paai-nai yát dûay nûn lɛ́ sǎm-lii nʉ̀ŋ chà-níi yàa hâi jìt fúŋ-sâan sòŋ bpai tîi-ʉ̀ʉn joŋ sà-maa-taan oŋ hâa bprà-gaan nán dooy kao-róp pʉ̂a jà buu-chaa sǒm-dèt prá-pûu-mii-prá-pâak-jâo prá-oŋ nán dûay tam-maa-nú-tam-bpà-dtì-bàt dtaam gam-laŋ kɔ̌ɔŋ ká-rʉ́-hàt táŋ-lǎai',
                 'english': 'Having marked out the period of time, and having made each several abstention the object of the mind, with minds undistracted let us respectfully undertake the Uposatha.',
             },
@@ -7958,15 +7921,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0274.PNG]: The book prints this in Pali only, with no
-        #   Thai translation, so `thai` and `paiboon` are empty and
-        #   english_unverified is set — the English is a working translation
-        #   made for this edition, not the book's.
-        # ‼ CHECK [IMG_0274.PNG]: No Pali title is printed, only the Thai
-        #   heading คำอาราธนาอุโบสถศีล. title_pali left empty.
-        # ‼ CHECK [IMG_0274.PNG]: All three repetitions are printed in full
-        #   and are recorded in full. The book does not abbreviate the second
-        #   and third with ฯเปฯ, so neither do I.
+        # Reviewed 2026-12-05 [IMG_0274.PNG]: Pali only, no Pali title; all
+        #   three repetitions printed in full and matching, commas as printed.
         'id': 'kham-aradhana-ubosot-sila',
         'title_thai': 'คำอาราธนาอุโบสถศีล',
         'title_pali': '',
@@ -8037,9 +7993,6 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0274.PNG]: The comma placement — 'มะยัง ภันเต,
-            #   ติสะระเณนะ สะหะ,' — is reproduced as printed, including the
-            #   comma after สะหะ.
             {
                 'number': 1,
                 'pali': 'มะยัง ภันเต, ติสะระเณนะ สะหะ, อัฏฐังคะสะมันนาคะตัง อุโปสะถัง ยาจามะ.',
@@ -8067,19 +8020,10 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0275.PNG]: The book prints NO title for this passage.
-        #   The id and the English title are mine; title_thai and title_pali
-        #   are left empty rather than invented. Same treatment as
-        #   'pubbabhaga-namakara' on page 2.
-        # ‼ CHECK [IMG_0275.PNG]: Grouping the นะโม (verses 1-3) together with
-        #   the refuge-going (verses 4-6) as ONE chant is my reading. The book
-        #   separates them only by a line break, and closes the whole with
-        #   ติสะระณะคะมะนัง นิฏฐิตัง, which names only the refuge-going.
-        #   Splitting them into two chants is defensible and is your call.
-        # ‼ CHECK [IMG_0275.PNG]: ขุ.ขุ. abbreviates ขุททกนิกาย ขุททกปาฐะ —
-        #   Khuddaka-nikāya, Khuddakapāṭha. Recorded here rather than in the
-        #   field, because the reference is reproduced exactly as printed and
-        #   never expanded.
+        # Reviewed 2026-12-05 [IMG_0275.PNG]: matches the page word for word.
+        #   No printed title. The นะโม (no full stop here) and the refuges are kept
+        #   as one chant, as the elder leads them as one act; the page footnote
+        #   ขุ.ขุ. 25/1-2 serves this chant and อุโบสถศีล once, as printed.
         'id': 'tisarana-gamana-ubosot',
         'title_thai': '',
         'title_pali': '',
@@ -8148,18 +8092,6 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0275.PNG]: DECISION NEEDED. Verses 1-3 are the same
-            #   นะโม line already in the app as 'pubbabhaga-namakara' on page
-            #   2. I have NOT treated this as a repeat, because the prompt's
-            #   rule is that a printing which DIFFERS is not a repeat, and
-            #   this one differs twice over: page 2 prints it with a closing
-            #   full stop and page 12 does not, and here it runs straight on
-            #   into the refuges as one act led by the elder rather than
-            #   standing alone after its own invitation. A chant dict also
-            #   carries only ONE page_start, so making it a repeat would leave
-            #   page 12 in the app without the นะโม the book prints on it.
-            #   Please confirm this is the right call — it will recur
-            #   constantly across a book whose services overlap.
             {
                 'number': 1,
                 'pali': 'นะโม ตัสสะ ภะคะวะโต อะระหะโต สัมมาสัมพุทธัสสะ',
@@ -8184,10 +8116,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Homage to the Blessed One, the Worthy One, the Perfectly Self-Awakened One.',
             },
-            # ‼ CHECK [IMG_0275.PNG]: Each refuge round is set as ONE printed
-            #   line running Buddha, Dhamma, Saṅgha, so it is kept as one
-            #   verse rather than split into three. Rounds 2 and 3 wrap onto a
-            #   second line through justification only.
             {
                 'number': 4,
                 'pali': 'พุทธัง สะระณัง คัจฉามิ, ธัมมัง สะระณัง คัจฉามิ, สังฆัง สะระณัง คัจฉามิ,',
@@ -8204,16 +8132,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'For a second time I go to the Buddha as refuge, for a second time I go to the Dhamma as refuge, for a second time I go to the Saṅgha as refuge,',
             },
-            # ‼ CHECK [IMG_0275.PNG]: FOOTNOTE, ONE SERVING TWO MARKERS. Page
-            #   12 prints a single footnote '1. ขุ.ขุ. 25/1-2' but TWO
-            #   superscript 1 markers: one here on the last refuge line, one
-            #   on precept 8 of อุโบสถศีล. The range fits both halves —
-            #   Khuddakapāṭha 1 is the Saraṇattaya and 2 the Sikkhāpada. It is
-            #   therefore carried as ONE page footnote block, not as
-            #   source_printed on each chant, which would have printed the
-            #   citation twice where the book prints it once. Neither chant
-            #   carries source_printed as a result — say if you would rather
-            #   the citation also hung off the chants for the study view.
             {
                 'number': 6,
                 'pali': 'ตะติยัมปิ พุทธัง สะระณัง คัจฉามิ, ตะติยัมปิ ธัมมัง สะระณัง คัจฉามิ, ตะติยัมปิ สังฆัง สะระณัง คัจฉามิ.',
@@ -8225,9 +8143,10 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0275.PNG]: Pali only — the book prints no Thai
-        #   translation anywhere on page 12, so `thai` and `paiboon` are empty
-        #   on every verse and english_unverified is set.
+        # Reviewed 2026-12-05 [IMG_0275.PNG]: matches the page word for word,
+        #   including the long seventh precept and yamakkan in อะพ๎รัห๎มะจะริยา.
+        #   Pali only. The closing undertaking is printed unnumbered after
+        #   precept 8, and carries no printed_number here either.
         'id': 'ubosot-sila',
         'title_thai': 'อุโบสถศีล',
         'title_pali': '',
@@ -8317,9 +8236,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'I undertake the training rule to abstain from taking what is not given.',
             },
-            # ‼ CHECK [IMG_0275.PNG]: 'อะพ์รัห์มะจะริยา' carries the yamakkan
-            #   mark ๎ on both พ์ and ห์, reproduced as printed rather than
-            #   normalised to อะพรัหมะจะริยา.
             {
                 'number': 3,
                 'printed_number': 3,
@@ -8356,11 +8272,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'I undertake the training rule to abstain from eating at the wrong time.',
             },
-            # ‼ CHECK [IMG_0275.PNG]: The seventh precept is a single unbroken
-            #   compound running to 71 Thai characters, wrapping across two
-            #   printed lines mid-word. Rejoined with the hyphenation dropped,
-            #   per the run-on rule. Worth a careful look — it is the longest
-            #   single word in the book so far.
             {
                 'number': 7,
                 'printed_number': 7,
@@ -8370,11 +8281,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'I undertake the training rule to abstain from dancing, singing, music and unseemly shows, and from wearing garlands, scents and cosmetics, and from adornment and beautifying.',
             },
-            # ‼ CHECK [IMG_0275.PNG]: Footnote marker 1 sits here, and a
-            #   second marker 1 sits on the last refuge line of the chant
-            #   above. One printed footnote serves both, so it is carried once
-            #   as a page footnote block and neither chant carries
-            #   source_printed.
             {
                 'number': 8,
                 'printed_number': 8,
@@ -8384,10 +8290,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'I undertake the training rule to abstain from a high bed and a large bed.',
             },
-            # ‼ CHECK [IMG_0275.PNG]: The book numbers the precepts 1-8 but
-            #   prints this closing undertaking UNNUMBERED, immediately after
-            #   precept 8. It is entered as verse 9 so it is not lost; say if
-            #   you would rather it were set apart from the numbered eight.
             {
                 'number': 9,
                 'pali': 'อิมัง อัฏฐังคะสะมันนาคะตัง, พุทธะปัญญัตตัง อุโปสะถัง, อิมัญจะ รัตติง อิมัญจะ ทิวะสัง, สัมมะเทวะ อะภิรักขิตุง สะมาทิยามิ.',
@@ -8399,15 +8301,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0276.PNG]: The book prints NO title for this line. The
-        #   id and English title are mine; title_thai and title_pali are left
-        #   empty rather than invented. It is set as its own chant because the
-        #   book separates it from what follows with a prose instruction, and
-        #   because Pali cannot live in a page block — blocks carry Thai and
-        #   English only.
-        # ‼ CHECK [IMG_0276.PNG]: Pali only — no Thai translation is printed
-        #   anywhere on page 13, so thai and paiboon are empty throughout and
-        #   english_unverified is set.
+        # Reviewed 2026-12-05 [IMG_0276.PNG]: matches the page, yamakkan in
+        #   กัต๎วา as printed. No printed title; Pali only.
         'id': 'imani-attha-sikkhapadani',
         'title_thai': '',
         'title_pali': '',
@@ -8461,9 +8356,6 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0276.PNG]: 'กัต๎วา' carries the yamakkan mark ๎,
-            #   reproduced as printed rather than normalised to กัตวา. Same
-            #   word and same treatment as on page 10.
             {
                 'number': 1,
                 'pali': 'อิมานิ อัฏฐะ สิกขาปะทานิ อุโปสะถะสีละวะเสนะ สาธุกัง กัต๎วา อัปปะมาเทนะ รักขิตัพพานิ.',
@@ -8475,9 +8367,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0276.PNG]: The book prints no title. The id and English
-        #   title are mine. This is the well-known two-line gatha on sila,
-        #   spoken by the elder after the assembly's āma bhante.
+        # Reviewed 2026-12-05 [IMG_0276.PNG]: two columns joined into two
+        #   verses, matching the page; ตัส๎มา with the yamakkan as printed.
         'id': 'silena-sugatim-yanti',
         'title_thai': '',
         'title_pali': '',
@@ -8537,11 +8428,6 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0276.PNG]: TWO COLUMNS — first pairing, for you to
-            #   confirm against the page. Left half 'สีเลนะ สุคะติง ยันติ'
-            #   joined to right half 'สีเลนะ โภคะสัมปะทา' as ONE verse. The
-            #   honest test passes: the left column alone reads as unfinished
-            #   half-lines, so the right column completes them.
             {
                 'number': 1,
                 'pali': 'สีเลนะ สุคะติง ยันติ สีเลนะ โภคะสัมปะทา',
@@ -8550,8 +8436,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'By virtue beings go to a good destination; by virtue is prosperity attained;',
             },
-            # ‼ CHECK [IMG_0276.PNG]: 'ตัส๎มา' carries the yamakkan mark ๎,
-            #   reproduced as printed rather than normalised to ตัสมา.
             {
                 'number': 2,
                 'pali': 'สีเลนะ นิพพุติง ยันติ ตัส๎มา สีลัง วิโสธะเย.',
@@ -8563,16 +8447,10 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0276.PNG]: The invitation 'หันทะ มะยัง
-        #   สะระณะคะมะนานุสสะระณะคาถาโย ภะณามะ เส.' IS printed, but inside the
-        #   prose paragraph above rather than on its own line. It is left in
-        #   that block and the invitation field left empty, so the page does
-        #   not print it twice. Say if you would rather it were lifted into
-        #   the field.
-        # ‼ CHECK [IMG_0276.PNG]: The book prints the title in Thai script
-        #   only. title_pali carries the IAST form and title_roman is left
-        #   empty, per the rule for a title that is Pali written in Thai
-        #   script.
+        # Reviewed 2026-12-05 [IMG_0276.PNG]: matches the page; columns joined
+        #   into six verses. Zoomed: the book prints ทุกขะนิสสะระณัสเสวะ (with ข),
+        #   now corrected from an earlier misreading. Invitation stays in the
+        #   prose above; footnotes 1–2 are the page's own.
         'id': 'sarana-gamananussarana-gatha',
         'title_thai': 'สะระณะคะมะนานุสสะระณะคาถา',
         'title_pali': 'Saraṇagamanānussaraṇagāthā',
@@ -8647,16 +8525,6 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0276.PNG]: TWO COLUMNS — first pairing, for you to
-            #   confirm against the page. Left half 'อะหัง พุทธัญจะ ธัมมัญจะ'
-            #   joined to right half 'สังฆัญจะ สะระณัง คะโต' as ONE verse. The
-            #   honest test passes: the left column alone reads as unfinished
-            #   half-lines. All six verses are read the same way.
-            # ‼ CHECK [IMG_0276.PNG]: Footnote marker 1 sits on คะโต at the
-            #   end of this verse. The footnote is an EDITORIAL note about the
-            #   gendered form (คะโต for a layman, คะตา for a laywoman), not a
-            #   citation, so it is carried as a page footnote block and NOT as
-            #   source_printed.
             {
                 'number': 1,
                 'pali': 'อะหัง พุทธัญจะ ธัมมัญจะ สังฆัญจะ สะระณัง คะโต',
@@ -8665,9 +8533,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'I have gone to the Buddha, the Dhamma and the Saṅgha as refuge,',
             },
-            # ‼ CHECK [IMG_0276.PNG]: Footnote marker 2 sits on อุปาสะกัตตัง
-            #   at the start of this verse — the second footnote on the page,
-            #   also an editorial note about the gendered form.
             {
                 'number': 2,
                 'pali': 'อุปาสะกัตตัง เทเสสิง ภิกขุสังฆัสสะ สัมมุขา.',
@@ -8700,17 +8565,10 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'As far as my strength allows, may I practise the teaching of the Perfectly Self-Awakened One,',
             },
-            # ‼ CHECK [IMG_0276.PNG]: SPELLING, needs the physical page. The
-            #   book appears to print 'ทุกะนิสสะระณัสเสวะ' where standard
-            #   editions read 'ทุกขะนิสสะระณัสเสวะ' (dukkha-, with the doubled
-            #   kh). I have reproduced what I read and romanised it faithfully
-            #   as 'dukanissaraṇasseva' rather than silently correcting it to
-            #   the standard form. Either the book differs here or I have
-            #   misread the photograph — please check.
             {
                 'number': 6,
-                'pali': 'ทุกะนิสสะระณัสเสวะ ภาคี อัสสัง อะนาคะเต.',
-                'pali_roman': 'dukanissaraṇasseva bhāgī assaṃ anāgate.',
+                'pali': 'ทุกขะนิสสะระณัสเสวะ ภาคี อัสสัง อะนาคะเต.',
+                'pali_roman': 'dukkhanissaraṇasseva bhāgī assaṃ anāgate.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'and may I share in the escape from suffering in time to come.',
@@ -75341,7 +75199,7 @@ PAGE_BLOCKS = [
             {
                 'type': 'prose',
                 'thai': (
-                    'หรือใช้ศัพท์สาธารณะสามัญว่า มะหาชะเน พุทธะสาสะนิเกนะ ก็ได้ เมื่อเข้า'
+                    'หรือใช้ศัพท์สาธารณะสามัญว่า มะหาชะเน พุทธะสาสะนิเกนะ ก็ได้เมื่อเข้า'
                     'ประโยคแล้วเป็นดังนี้ อะยัง ปะฏิมา มะหาชะเนนะ พุทธะสาสะนิเกนะ ตัง '
                     'ภะคะวันตัง อุททิสสะ กะตา ปะติฏฐาปิตา.'
                 ),
@@ -75360,7 +75218,7 @@ PAGE_BLOCKS = [
                 'thai': (
                     'การทำวัตรเช้าวันธรรมสวนะ ไม่มีสวดมนต์ต่อท้าย มีระเบียบปฏิบัติดังนี้ '
                     'เมื่อได้เวลา 09.00 น. ตรง ประธานนำจุดธูปเทียน นำทำวัตรเช้าเหมือน'
-                    'วันปกติทุกประการ จบลงเพียง ตัง โน พ์รัห์มะจะริยัง อิมัสสะ เกวะลัสสะ '
+                    'วันปกติทุกประการ จบลงเพียง ตัง โน พ๎รัห๎มะจะริยัง อิมัสสะ เกวะลัสสะ '
                     'ทุกขักขันธัสสะ อันตะกิริยายะ สังวัตตะตูติ ต่อจากนั้นสามเณรสวด'
                     'สามเณรานุสิกขาทั้ง 3 บท ไม่สวดบทขัด เมื่อสามเณรสวดสามเณรานุสิกขา'
                     'จบแล้ว อุบาสกอุบาสิกาทำวัตรเช้าจบลงที่ สังเวคะปะริกิตตะนะปาฐะ '
@@ -75468,7 +75326,7 @@ PAGE_BLOCKS = [
                 'type': 'prose',
                 'thai': (
                     'พระเถระที่จะแสดงธรรมตั้งพัดให้อุโบสถศีล อุบาสกอุบาสิกาตั้งใจสมาทาน '
-                    'คือว่าตามพระโดยเคารพดังนี้'
+                    'คือว่าตามพระโดยเคารพดังนี้.'
                 ),
                 'english': (
                     'The elder who is to give the Dhamma talk sets up his fan '
