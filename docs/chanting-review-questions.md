@@ -54,6 +54,12 @@ Progress is kept at the bottom of this file.
    Vinaya reads สัก๎ยะปุตตัสสะ อุปะนันทัสสะ … ทูเสสิ. All are clearly
    printed and kept. **Correct them, or keep the book's wording?**
 
+8. **Misprints in the festival chants (pages 64–70).** The Visākha
+   สะระภัญญะคาถา prints **กะโรนาตา** and **เอกัตตะ** (page 68), where its
+   Aṭṭhamī twin prints กะโรนตา and เอกัตถะ (page 70), the standard forms.
+   The Aṭṭhamī one prints สัพพะ**คัมธานัง** (gandhānaṃ, usually คันธานัง).
+   All clearly printed and kept. **Correct them, or keep the book's wording?**
+
 ## Still to sweep
 
 - **Blocks in the wrong place, footnotes twice.** `check_render` passes
@@ -114,8 +120,11 @@ Progress is kept at the bottom of this file.
 | 60 | หิริโกปีนะ- (long ี) | หิริโกปินะ-, short ิ as printed |
 | 60 | ขิต์วา in the rubric (the verses below use ๎) | the yamakkan, matching the verses |
 | 62 | หัส์มิ in note 1 | หัส๎มิ, matching the verses it quotes |
+| 64 | สัมมะเทวะ โลเก; โอพารกา โอพาริเกนะ | สัมมะเทวะโลเก, one word as printed; โอฬาริกา โอฬาริเกนะ (ิ as printed, ฬ by the typeface rule) |
+| 66 | อัฏฐะมี in the instructions | อัฏฐมี, as printed |
+| 67 | อะโธปิ in the Visākha สะระภัญญะคาถา | อะโถปิ — the page clearly prints ถ |
 
 ## Progress
 
-- Pages 1–63 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 1586.
+- Pages 1–71 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 1507.
