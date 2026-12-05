@@ -83,6 +83,7 @@ def test_real_pali_titles_are_still_recognised():
     assert is_pali('ระตะนัตตะยัปปะณามะคาถา')
     assert is_pali('ธัมมะจักกัปปะวัตตะนะสุตตัง')
     assert is_pali('ท์วัตติงสาการะปาโฐ')      # cluster written with ์
+    assert is_pali('ท๎วัตติงสาการะปาโฐ')      # cluster written with yamakkan ๎
 
 
 # ── The two readings of ง ──────────────────────────────────────────────────

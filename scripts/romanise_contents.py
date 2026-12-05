@@ -69,10 +69,12 @@ VOWELS_AFTER = {
 # writes them to the left; the reader says them to the right.
 VOWELS_BEFORE = {'เ': 'e', 'โ': 'o'}
 
-# Marks that cancel a vowel rather than write one. Both mean "this consonant
-# joins the next" — a cluster, e.g. ท์ว = dv — which is exactly what a bare
-# consonant already does in this book's spelling, so both are simply skipped.
-SILENT = {'์', 'ฺ'}
+# Marks that cancel a vowel rather than write one. All three mean "this
+# consonant joins the next" — a cluster, e.g. ท๎ว = dv — which is exactly what
+# a bare consonant already does in this book's spelling, so all are skipped.
+# The yamakkan ๎ is the book's own cluster mark (its typeface draws it like
+# ์), and the app writes it as ๎, so it must count here too.
+SILENT = {'์', 'ฺ', '๎'}
 
 NIKKHAHIT = 'ํ'          # the ṃ written as a ring above the letter
 
