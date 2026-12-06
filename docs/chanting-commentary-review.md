@@ -1,8 +1,8 @@
 # Digital Chanting Book — commentary for review
 
-Generated 2026-09-10 from `chanting.py`. Read-only extract: editing this file changes nothing.
+Generated 2026-12-06 from `chanting.py`. Read-only extract: editing this file changes nothing.
 
-**305 of 305 chants have commentary. 0 still to write.**
+**306 of 306 chants have commentary. 0 still to write.**
 
 Everything below is prose written for this edition. The Pali, Thai and English of the verses themselves are not reproduced here — this is only the commentary, so that it can be read as writing rather than checked as data.
 
@@ -23,11 +23,11 @@ What to look for: does it sound like the book? Is anything claimed that the chan
 
 **Historical background**
 
-This is the first chant in the book, and the book prints three headings above it — ระเบียบ, ทำวัตร - สวดมนต์, ทำวัตรเช้า — which name the morning service as a whole rather than this chant. They belong to the page rather than to the text and are recorded in the page note.
+This is the first chant in the book, and the book prints three headings above it — ระเบียบ, ทำวัตร - สวดมนต์, ทำวัตรเช้า — which name the morning service as a whole rather than this chant. They belong to the page rather than to this chant.
 
 บูชา, from the Pali pūjā, is honouring done by an act rather than by a feeling: something is brought and set down. The gifts of the fifth line — สักกาเรหิ, with these gifts — are the candles, incense and flowers arranged before the shrine, and the chant is spoken over them once they are in place. The wording is the tradition's own; the epithets it uses are canonical, but the arrangement into an offering formula is the work of the liturgy that built this service.
 
-The book prints no Thai rendering here, so the chant stands at two of the five layers: the Pali as it is chanted, and an English translation written for this edition rather than taken from the book. The page closes with an instruction to the leader, who invites the assembly to make the offering and chant the Namo; that instruction is a rubric and is kept in the page note.
+The book prints no Thai rendering here, so the chant stands at two of the five layers: the Pali as it is chanted, and an English translation written for this edition rather than taken from the book. The page closes with an instruction to the leader, who invites the assembly to make the offering and chant the Namo; that instruction is a rubric, not part of the chant.
 
 **Meaning and purpose**
 
@@ -54,7 +54,7 @@ That candour is the point of the chant. It is not an attempt to reach someone, a
 
 The three lines are built from the same three phrases as the offering that precedes them — อะระหัง สัมมาสัมพุทโธ, สวากขาโต and สุปะฏิปันโน. Those phrases belong to the standard recollections of the Buddha, the Dhamma and the Sangha and recur widely in the canon; what the tradition composed here is the arrangement of them into three salutations short enough to bow after.
 
-The bows are printed. Each line is followed by (กราบพร้อมกัน), bow together, set on its own centred line — an instruction to the chanters rather than words to be chanted, and it is what gives this chant its shape: three statements, three prostrations. It is recorded in this file as a rubric rather than as a verse, since nobody says it aloud.
+The bows are printed. Each line is followed by (กราบพร้อมกัน), bow together, set on its own centred line — an instruction to the chanters rather than words to be chanted, and it is what gives this chant its shape: three statements, three prostrations. It is an instruction rather than a verse, since nobody says it aloud.
 
 **Meaning and purpose**
 
@@ -108,7 +108,7 @@ What the invitation marks is a change of medium. Up to this point the service ha
 
 **Historical background**
 
-The book prints no title above this chant. The name used here is taken from the word ปุพพะภาคะนะมะการัง in the invitation on the same page, and title_thai and title_pali are left empty rather than invented.
+The book prints no title above this chant. The name used here is taken from the word ปุพพะภาคะนะมะการัง in the invitation on the same page, rather than invented.
 
 It is also printed three times in full rather than marked as a repeat, and entered here the same way, with an instruction beside it that the deputy leader begins and the others join, three times, pausing for one breath after each. The book is specific about the breath because the line is chanted by a room rather than a person, and a shared pause is what keeps a room together.
 
@@ -137,7 +137,7 @@ Its work is to mark a threshold. Said three times, it separates ordinary speech 
 
 **Historical background**
 
-The book prints no title above this chant. The name used here is taken from the word พุทธาภิถุติง in its own invitation line — หันทะ มะยัง พุทธาภิถุติง กะโรมะ เส, now let us give praise to the Buddha — which the leader says to open it. title_thai and title_pali are left empty rather than invented.
+The book prints no title above this chant. The name used here is taken from the word พุทธาภิถุติง in its own invitation line — หันทะ มะยัง พุทธาภิถุติง กะโรมะ เส, now let us give praise to the Buddha — which the leader says to open it.
 
 The material is not new. The string of epithets belongs to the standard recollection of the Buddha, and the passages about making this world known and teaching a Dhamma admirable in beginning, middle and end are stock formulas that recur widely in the canon. What the liturgy composed is the frame: the relative pronoun โย โส, that one who, opened at the start and left unresolved across every clause that follows.
 
@@ -166,7 +166,7 @@ The sentence ends in two acts rather than a conclusion: to that Blessed One I ma
 
 **Historical background**
 
-The book prints no title above this chant. The name used here is taken from the word ธัมมาภิถุติง in its own invitation line, and title_thai and title_pali are left empty rather than invented.
+The book prints no title above this chant. The name used here is taken from the word ธัมมาภิถุติง in its own invitation line, rather than invented.
 
 It is the middle panel of a set of three, and the three are built to the same plan: โย โส, that one which, followed by the qualities, and closing on ตะมะหัง — to that I make offering, to that I bow my head. Read alone it looks abrupt at three verses; read in place it is one third of a single movement, and its brevity is what sets off the nine clauses given to the Buddha.
 
@@ -195,7 +195,7 @@ That is also why it is still recited. The verse is not information about the Dha
 
 **Historical background**
 
-The book prints no title here either; the name is taken from the word สังฆาภิถุติง in the invitation, and title_thai and title_pali are left empty rather than invented. The chant is followed by a fuller rubric than the two before it — bow together, then all sit in the side-resting posture — which marks the close of the whole opening movement rather than of this chant alone.
+The book prints no title here either; the name is taken from the word สังฆาภิถุติง in the invitation. The chant is followed by a fuller rubric than the two before it — bow together, then all sit in the side-resting posture — which marks the close of the whole opening movement rather than of this chant alone.
 
 สังโฆ here does not mean the monastic community in the ordinary sense. The fifth line defines it: the four pairs, the eight types of noble ones — those who have reached each of the four stages of awakening and those established in them. Membership is by attainment rather than by ordination, and the praise is addressed to that body wherever its members happen to be.
 
@@ -253,7 +253,7 @@ The last stanza changes register entirely. Having made the salutations, it asks 
 
 สังเวคะ, saṃvega, has no comfortable English equivalent. It names the jolt of recognising that the situation is serious and that time is limited — not despair, which stops a person, but the thing that starts one. The title says the passage exists to bring that about, which is unusual: most chants say what they are about rather than what they are for.
 
-The passage shares its invitation with the verses before it — one line on page 3 covers both — so the two are chanted as a single unbroken stretch, and this chant's own invitation is left empty in the file rather than duplicated.
+The passage shares its invitation with the verses before it — one line on page 3 covers both — so the two are chanted as a single unbroken stretch.
 
 Much of the wording is canonical and will be recognised: the statement of the first noble truth, the list of the five aggregates, and the formulas of impermanence and not-self. What the liturgy has done is set them in the first person plural and close them with a statement of the reciters' own position.
 
@@ -313,7 +313,7 @@ This is why it survives as a daily chant rather than a rule. A rule can be kept 
 
 ปัตติทานะ is the giving over of merit — puñña, the good accumulated by an action. The tradition holds that merit is not spent by being shared, so a service ends by handing on what it has just made rather than by keeping it. Almost every formal chanting in this book closes with some form of this.
 
-It is the last chant of the morning service, and the book says so on the page: below the final verse it prints จบพิธีทำวัตรเช้า, centred and bold. That line closes the whole service rather than this chant, so it has no field here and is kept in the page note.
+It is the last chant of the morning service, and the book says so on the page: below the final verse it prints จบพิธีทำวัตรเช้า, centred and bold. That line closes the whole service rather than this chant.
 
 The chant falls into two movements of different character, and the second begins at ฐาตุ จิรัง. No Thai rendering is printed, so the chant stands at the Pali and an English translation written for this edition.
 
@@ -460,7 +460,7 @@ Going for refuge is the act by which a person becomes a follower of this traditi
 
 The book prints no title for the passage; the name used in this app records where it sits, in the sequence for the observance day. The same words are used at every other occasion when refuge is taken, so nothing here is peculiar to the Uposatha except its position.
 
-The homage is printed in full at the head, three times, and each refuge is then said three times over. Nothing is abbreviated, and the file follows the page.
+The homage is printed in full at the head, three times, and each refuge is then said three times over. Nothing is abbreviated, and this edition follows the page.
 
 **Meaning and purpose**
 
@@ -780,9 +780,9 @@ That structure is the reason the chant is used where it is. What is offered to a
 
 This is a short discourse rather than a set of verses, and the book prints it in the standard sutta shape: the opening formula naming where it was spoken, the address to the monks, the teaching itself, and the monks' delight at the close. The setting is the one most familiar in the canon, Anāthapiṇḍika's monastery in Jeta's Grove at Sāvatthī.
 
-The teaching is built around a numbered list, and the Pali makes the count explicit twice — once as a question, กะตะเม เอกาทะสะ, which eleven, and once in the summary that closes the teaching. That structure makes the text unusually easy to verify: the benefits should number exactly eleven, and in what you pasted they do.
+The teaching is built around a numbered list, and the Pali makes the count explicit twice — once as a question, กะตะเม เอกาทะสะ, which eleven, and once in the summary that closes the teaching. That structure makes the text unusually easy to check: the benefits number exactly eleven.
 
-As with the three preceding chants, no Thai rendering is printed, so this entry stands at two of the five layers and the English is my own off the Pali.
+As with the three preceding chants, no Thai rendering is printed, so the chant is given in Pali with an English translation made for this edition.
 
 **Meaning and purpose**
 
@@ -796,7 +796,7 @@ The middle items concern safety and steadiness: neither fire nor poison nor blad
 
 ## เมตตานิสังสะคาถา — The Verses on the Benefits of Loving-Kindness
 
-*page 23 · English is a working translation*  
+*page 23 · chant 4 in the book · English is a working translation*  
 `mettanisamsa-gatha`
 
 **Source (written for this edition):** ขุ.ชา. เตมิย. 401/154
@@ -811,7 +811,7 @@ This set of verses is paired in the book with chant 3, the Mettānisaṃsasutta�
 
 The construction is a refrain form. Each of the ten stanzas states three rewards and then closes with the identical line โย มิตตานัง นะ ทุพภะติ, he who does not betray his friends. The final occurrence adds the quotative ติ to close the whole. A chant of this shape is easy to recite and easy to verify, since any stanza missing its refrain is a stanza with a line missing.
 
-As with the four preceding chants, no Thai rendering is printed, so this entry stands at two of the five layers and the English is my own off the Pali.
+As with the four preceding chants, no Thai rendering is printed, so the chant is given in Pali with an English translation made for this edition.
 
 **Meaning and purpose**
 
@@ -906,7 +906,7 @@ The closing line states the result plainly. The person to whom the devas are wel
 
 ## ติลักขะณาทิคาถา — The Verses on the Three Characteristics and Others
 
-*pages 27–28 · English is a working translation*  
+*pages 27–28 · chant 9 in the book · English is a working translation*  
 `tilakkhanadi-gatha`
 
 **Source (written for this edition):** ขุ.ขุ. 25/51
@@ -937,7 +937,7 @@ The closing stanza describes the finished work rather than prescribing it. Those
 
 ## เทวะตาภิสัมมันตะนะคาถา — The Verses of Address to the Devas
 
-*page 27 · English is a working translation*  
+*page 27 · chant 8 in the book · English is a working translation*  
 `devatabhisammantana`
 
 **Source (written for this edition):** ขุ.ขุ. 25/89, ขุ.อุ. 25/221
@@ -959,6 +959,29 @@ The opening stanza is an address, not a request. It calls upon whatever beings h
 The second movement states what is being offered them: a well-spoken word, something that gives rise to mindfulness in merit, free of evil, an instruction in Dhamma for those who would follow it. The gift to the devas is the teaching itself. Only after this does the verse turn, with ตัส์มา หิ, therefore — and the request follows.
 
 The request is for loving-kindness towards the human race, and specifically towards those who bear strong devotion to these beings and who carry offerings by day and by night. The final stanza gives the reason with unusual candour: human beings are of slender power, while these beings are unseen and of great might. The asymmetry is stated plainly, and the closing line draws its conclusion — therefore guard them, being heedful.
+
+---
+
+## เขมาเขมะสะระณะคะมะนะปะริทีปิกาคาถา — Verses Showing the Secure and Insecure Refuge
+
+*page 28 · chant 10 in the book · English is a working translation*  
+`khemakhema-saranagamana-p28`
+
+**Source (written for this edition):** Dhammapada 188–192
+
+**What it is.** Five verses contrasting the refuges people run to when frightened — mountains, forests, shrines — with the only refuge that actually ends suffering.
+
+**When it is chanted.** Chanted among the suttas and verses set for the morning service.
+
+**Historical background**
+
+During the Buddha's lifetime, many people believed that mountains, forests, sacred trees and shrines could protect them from danger. The Buddha taught that although such places may give temporary comfort, they cannot bring lasting freedom from suffering.
+
+The book prints these verses twice: here, in Pali only, and again later with a Thai translation beside them.
+
+**Meaning and purpose**
+
+The verses contrast ordinary refuges with the Triple Gem — the Buddha, the Dhamma and the Sangha. Genuine refuge is found by seeing the Four Noble Truths and following the Noble Eightfold Path, which leads beyond suffering.
 
 ---
 
@@ -989,12 +1012,12 @@ The closing verses complete the exchange, and the direction of the return is wor
 
 ---
 
-## สัจจะปานะวิธ์ยานุรูปะคาถา — The Verses Befitting the Drinking of Truth
+## สัจจะปานะวิธ๎ยานุรูปะคาถา — The Verses Befitting the Drinking of Truth
 
 *pages 29–30 · chant 12 in the book · English is a working translation*  
 `saccapanavidhyanurupa-gatha`
 
-**Source (printed in the book):** ขุ.สุ. 25/360-361
+**Source (written for this edition):** ขุ.สุ. 25/360-361
 
 **What it is.** Verses on truth as the sweetest of flavours, and on the four things — truth, Dhamma, steadfastness, generosity — that keep a householder from grief.
 
@@ -1021,7 +1044,7 @@ The close is the reason the verses suit their occasion. In the faithful househol
 *pages 30–31 · chant 14 in the book · English is a working translation*  
 `pabbatopama-gatha`
 
-**Source (printed in the book):** ส.ส. 15/148
+**Source (written for this edition):** สํ.ส. 15/148
 
 **What it is.** As mountains reaching the sky would crush all before them from every quarter, so ageing and death roll over every being, sparing no rank.
 
@@ -1033,7 +1056,7 @@ The verses take their name from their opening simile and belong to a discourse a
 
 The book gives two footnote references, one to the Sutta-nipāta and one to the Saṃyutta, which suggests the passage is either found in both places or that the two markers belong to different points on the page. Both are recorded in the source field as the book gives them.
 
-As with several preceding chants, no Thai rendering is printed, so this entry stands at two of the five layers and the English is my own off the Pali.
+As with several preceding chants, no Thai rendering is printed, so the chant is given in Pali with an English translation made for this edition.
 
 **Meaning and purpose**
 
@@ -1050,7 +1073,7 @@ The conclusion is drawn as advice rather than as lament. Therefore a wise person
 *page 30 · chant 13 in the book · English is a working translation*  
 `adiyasutta-gatha`
 
-**Source (printed in the book):** ส.ส. 15/315-6
+**Source (written for this edition):** สํ.ส. 15/315-6
 
 **What it is.** Verses in which a householder reviews what his wealth has been used for and finds nothing in the account to regret.
 
@@ -1077,7 +1100,7 @@ The line the chant exists for is the next one: กะตัง อะนะน�
 *page 31 · English is a working translation*  
 `ariyadhana-gatha`
 
-**Source (printed in the book):** อง. จตุกุก. 21/74 อง. ปัญจก. 22/59
+**Source (written for this edition):** องฺ. จตุกฺก. 21/74 องฺ. ปญฺจก. 22/59
 
 **What it is.** One whose faith is unshaken, whose virtue is good, who trusts the Saṅgha and sees uprightly, is called not poor, and his life is not in vain.
 
@@ -1087,7 +1110,7 @@ The line the chant exists for is the next one: กะตัง อะนะน�
 
 The noble wealth, ariyadhana, is a standard enumeration of the goods that cannot be lost to theft, fire or the state — usually given as seven, though these verses treat four of them: faith, virtue, confidence in the Saṅgha, and upright vision. The title of the chant names the whole category and the verses illustrate it.
 
-The page prints the chant in two columns, both Pali, with each printed row forming one complete line of the metre. There is no Thai translation on this page, so the entry stands at two of the five layers and the English is my own off the Pali.
+The page prints the chant in two columns, both Pali, with each printed row forming one complete line of the metre. There is no Thai translation on this page, so the chant is given in Pali with an English translation made for this edition.
 
 **Meaning and purpose**
 
@@ -1104,7 +1127,7 @@ The closing couplet turns the description into instruction. Therefore let the wi
 *pages 31–32 · chant 15 in the book · English is a working translation*  
 `paticcasamuppada-patho`
 
-**Source (printed in the book):** ขุ.อุ. 25/74-5-6, วิ. มหา. 4/2-3-4
+**Source (written for this edition):** ขุ.อุ. 25/74-5-6, วิ. มหา. 4/2-3-4
 
 **What it is.** The twelve links stated forward, from ignorance to the whole mass of suffering, and then in reverse, from the fading of ignorance to its cessation.
 
@@ -1116,7 +1139,7 @@ This is the doctrinal formula rather than a devotional text, and the book prints
 
 The book supplies its own headings here, which is unusual in this collection — most of the chants you have sent print none. It also gives three footnote references, placed between the two sections, pointing to the Saṃyutta, the Aṅguttara and the Udāna with a Vinaya parallel.
 
-No Thai rendering is printed, so this entry stands at two of the five layers and the English is my own off the Pali.
+No Thai rendering is printed, so the chant is given in Pali with an English translation made for this edition.
 
 **Meaning and purpose**
 
@@ -1162,7 +1185,7 @@ The third stanza changes shape. Instead of naming something known, it gives an i
 *page 33 · chant 16 in the book · English is a working translation*  
 `bhaddekaratta-gatha`
 
-**Source (printed in the book):** ม.อุ. 14/348
+**Source (written for this edition):** ม.อุ. 14/348
 
 **What it is.** Do not chase the past or hope for the future; see the present clearly, strive today, for who knows death tomorrow — such a one is called auspicious.
 
@@ -1172,7 +1195,7 @@ The third stanza changes shape. Instead of naming something known, it gives an i
 
 The title has occupied translators for a long time. Bhaddekaratta is literally the auspicious single night, and the verses describe the person who deserves the name rather than defining the term. The tradition treats it as naming an ideal day and night well spent, and the closing stanza gives the epithet its explanation: it is the sage at peace who so declares.
 
-These four stanzas are given in the canon within a discourse of the same name, and are followed there by a detailed exposition of what pursuing the past and hoping for the future consist in. The chanting books print the verses alone. No Thai rendering appears on this page, so the entry stands at two of the five layers and the English is my own off the Pali.
+These four stanzas are given in the canon within a discourse of the same name, and are followed there by a detailed exposition of what pursuing the past and hoping for the future consist in. The chanting books print the verses alone. No Thai rendering appears on this page, so the chant is given in Pali with an English translation made for this edition.
 
 **Meaning and purpose**
 
@@ -1245,7 +1268,7 @@ The reason to chant the set rather than one of them is in that sameness. Two of 
 *pages 36–37 · chant 19 in the book · English is a working translation*  
 `mahacunda-bojjhanga-suttam`
 
-**Source (printed in the book):** ที.ปา 11/209
+**Source (written for this edition):** ที.ปา 11/209
 
 **What it is.** The third of the set, and the one that turns around: here the Buddha is the one who is ill, and Mahācunda recites the factors to him.
 
@@ -1255,7 +1278,7 @@ The reason to chant the set rather than one of them is in that sameness. Two of 
 
 The third and last of the set, shorter than the two before it, and different in a way that is easy to read past: the sick person here is the Buddha himself. The setting is the same Bamboo Grove at Rājagaha.
 
-Alone of the three, this one carries a printed reference in the book, which is kept verbatim in source_printed.
+Alone of the three, this one carries a reference printed in the book.
 
 **Meaning and purpose**
 
@@ -1299,7 +1322,7 @@ What it does at a funeral is stand in for a body of text far too large to recite
 *page 39 · English is a working translation*  
 `phra-sut-sangkhep`
 
-**Source (printed in the book):** ที. สี. 9/1
+**Source (written for this edition):** ที. สี. 9/1
 
 **What it is.** The Suttas in summary: the opening of a discourse, in which a wanderer abuses the Buddha and his own pupil praises him along the same road.
 
@@ -1407,7 +1430,7 @@ It is here because the service represents each book by its opening, and this boo
 *page 40 · English is a working translation*  
 `phra-pukkhalabanyat`
 
-**Source (printed in the book):** อภิ.ปุ. 36/1-2-3
+**Source (written for this edition):** อภิ.ปุ. 36/1-2-3
 
 **What it is.** The opening of the fourth book of the Abhidhamma: six kinds of designation, and then the kinds of person set out in pairs.
 
@@ -1434,7 +1457,7 @@ Not one of these describes a personality, a history or a name. Every distinction
 *pages 40–41 · English is a working translation*  
 `phra-kathawatthu`
 
-**Source (printed in the book):** อภิ.ยม. 38/1
+**Source (written for this edition):** อภิ.ยม. 38/1
 
 **What it is.** The opening of the fifth book of the Abhidhamma: a debate over whether a person is apprehended as a real and ultimate fact.
 
@@ -1461,7 +1484,7 @@ That this sits inside a funeral service is remarkable and worth sitting with. It
 *page 41 · English is a working translation*  
 `phra-yamaka`
 
-**Source (printed in the book):** อภิ.ป. 40/1
+**Source (written for this edition):** อภิ.ป. 40/1
 
 **What it is.** The opening of the sixth book of the Abhidhamma: paired questions, each put forwards and then immediately backwards.
 
@@ -1471,7 +1494,7 @@ That this sits inside a funeral service is remarkable and worth sitting with. It
 
 ยะมะกะ means a pair, and the book's method is announced by its name. Every question is asked twice, once in each direction, so that a proposition and its converse are both put to the test rather than one being assumed from the other.
 
-A reference is printed on the page for it. The file's own check on this page records that the citations here look shifted by one against the texts they sit on, which is a question for the book rather than for this edition.
+A reference is printed on the page for it. The citations printed on this page look shifted by one against the texts they sit beside, which is a question for the book rather than for this edition.
 
 **Meaning and purpose**
 
@@ -1488,7 +1511,7 @@ Like the third book, what the extract puts in the room is machinery rather than 
 *page 41 · English is a working translation*  
 `phra-mahapatthan`
 
-**Source (printed in the book):** อภิ.ป. 40/1
+**Source (written for this edition):** อภิ.ป. 40/1
 
 **What it is.** The last book of the Abhidhamma, represented by its list of the twenty-four conditions by which anything stands in relation to anything else.
 
@@ -1515,7 +1538,7 @@ It is a fitting close. Having named the wholesome and the unwholesome, the aggre
 *pages 41–43 · chant 22 in the book · English is a working translation*  
 `thammasangkhani-matika-patho`
 
-**Source (printed in the book):** อภิ.สํ. 34/1-2
+**Source (written for this edition):** อภิ.สํ. 34/1-2
 
 **What it is.** The table of headings of the first book of the Abhidhamma — the triads under which every state is classified, recited in full.
 
@@ -1714,7 +1737,7 @@ That is a practical doctrine in a practical place. At a ceremony where one house
 
 สังคะหะวัตถุ are the grounds of kindness, or the bases of drawing people together. There are four of them, and they are among the most quoted lists in Thai Buddhism for lay life — the part of the teaching that is about living with others rather than about the mind.
 
-Beneath the title the book prints a Thai line naming the occasion the verses belong to, which is recorded in the file with the chant.
+Beneath the title the book prints a Thai line naming the occasion the verses belong to.
 
 **Meaning and purpose**
 
@@ -2246,7 +2269,7 @@ Read as a pair they set out a graded response, which is easy to miss when either
 *page 59 · English is a working translation*  
 `thanthakam-5-sikkhabot`
 
-**Source (printed in the book):** วิ.มหา. 4/171
+**Source (written for this edition):** วิ.มหา. 4/171
 
 **What it is.** The five grounds on which a novice may be given a penalty, all of them acts against the monks rather than breaches of virtue.
 
@@ -3245,7 +3268,7 @@ That makes this the most defensive text in the collection, and it is why the cha
 *pages 92–96 · English is a working translation*  
 `atanatiya-parittam-atthamam`
 
-**Source (printed in the book):** ที.ปา 11/209
+**Source (written for this edition):** ที.ปา 11/209
 
 **What it is.** Homage to the seven Buddhas by name, followed by a long protective formula against harm from non-human beings.
 
@@ -3483,7 +3506,7 @@ The verse then widens past the event: for the safety, the welfare and the happin
 
 ---
 
-## ชะยะปะริตตัง ท์วาทะสะมัง — The Jaya Paritta, the Twelfth
+## ชะยะปะริตตัง ท๎วาทะสะมัง — The Jaya Paritta, the Twelfth
 
 *page 99 · English is a working translation*  
 `jaya-parittam-dvadasamam`
@@ -3672,7 +3695,7 @@ That is a more careful claim than most prefatory verses make. It does not say th
 
 ---
 
-## อะภิณ์หะปัจจะเวกขะณะปาฐะ — The Recitation of the Constant Reflections
+## อะภิณ๎หะปัจจะเวกขะณะปาฐะ — The Recitation of the Constant Reflections
 
 *pages 106–107 · chant 17 in the book · English is a working translation*  
 `abhinha-paccavekkhana-patha`
@@ -4379,7 +4402,7 @@ The closing instruction about manner is worth noticing. This discourse can be ch
 *pages 159–163 · English is a working translation*  
 `dhammacakkappavattana-suttam`
 
-**Source (printed in the book):** วิ. มหา. 4/17-23
+**Source (written for this edition):** วิ. มหา. 4/17-23
 
 **What it is.** The first sermon: the two extremes, the middle way, the four noble truths in three phases, and Koṇḍañña's understanding.
 
@@ -4865,7 +4888,7 @@ And the purpose given for reciting is unusual: for the gladdening of the hosts o
 *pages 175–182 · English is a working translation*  
 `mahasamaya-suttam`
 
-**Source (printed in the book):** ที. มหา. 10/287
+**Source (written for this edition):** ที. มหา. 10/287
 
 **What it is.** The great gathering: deities from ten world-systems assembling to see the Buddha and five hundred arahants, named host by host.
 
@@ -5008,7 +5031,7 @@ That is worth saying plainly because it changes what the book is. The first half
 
 **Historical background**
 
-The same chant that opens the whole book at page 1, printed again here with its Thai. The two printings differ in one small mark, which is recorded in the file's notes.
+The same chant that opens the whole book at page 1, printed again here with its Thai. The two printings differ in one small mark.
 
 It is the first chant of the translated half, so it is where a reader working through the second pass begins.
 
@@ -5022,7 +5045,7 @@ Reading the two printings side by side is the best short demonstration of what t
 
 ---
 
-## คำนมัสการพระรัตนตรัย — Homage to the Triple Gem
+## kam ná-mát-sà-gaan prá-rát-dtà-ná-dtrai — Homage to the Triple Gem
 
 *page 194 · English is a working translation*  
 `kham-namatsakan-phra-ratanattaya-plae`
@@ -5091,7 +5114,7 @@ Three times, as everywhere. What the translated printing adds is that somebody s
 
 The same chant printed at page 2 without a translation. This printing divides it into eighteen units against the earlier nine, because the Thai is set as its own units.
 
-The file records that the two passes divide the same text differently, and that this is not a discrepancy to be reconciled.
+The two printings divide the same text differently; that is a difference of layout, not of text.
 
 **Meaning and purpose**
 
@@ -5184,7 +5207,7 @@ The last stanza changes register and is the reason the chant sits where it does.
 
 ---
 
-## สังเวคะปะริกิตตะนะปาฐะ — The Passage on Spiritual Urgency
+## Saṃvegaparikittanapāṭha — The Passage on Spiritual Urgency
 
 *pages 199–203 · English is a working translation*  
 `samvega-parikittana-patha-plae`
@@ -5224,7 +5247,7 @@ The third brings it to the people chanting — all of us are beset by birth, age
 
 **Historical background**
 
-The same eight verses printed at page 44, here with their Thai. The book gives this printing no English title of its own — the entry carries a Thai title and a romanisation but no title_english — so the name used in this app is supplied.
+The same eight verses printed at page 44, here with their Thai. The book gives this printing no English title of its own, so the name used in this app is supplied.
 
 Its Thai title names the occasion as well as the text: พุทธชัยมังคลคาถา (ถวายพรพระ), which is where these verses are actually heard.
 
@@ -5427,7 +5450,7 @@ The fifth answers the first four. Where they describe what cannot be escaped, it
 
 ---
 
-## ท์วัตติงสาการะปาโฐ — The Passage on the Thirty-Two Parts of the Body
+## ท๎วัตติงสาการะปาโฐ — The Passage on the Thirty-Two Parts of the Body
 
 *pages 217–218*  
 `dvattimsakara-patha`
@@ -5442,7 +5465,7 @@ The fifth answers the first four. Where they describe what cannot be escaped, it
 
 This is one of the oldest and most widely used reflections in the tradition, and the Thai chanting books print it in a fixed shape: a preamble that frames the body as a bounded, impure whole, followed by the enumeration of its thirty-two parts. The parts are chanted as a bare list, each with its Thai gloss beneath.
 
-This completes the enumeration begun in the previous paste. The list runs from the liver through the solid organs, then through the twelve liquids, and ends with the brain in the skull — the part that some older recensions omit, giving thirty-one, and that the Thai books consistently include.
+The list runs from the liver through the solid organs, then through the twelve liquids, and ends with the brain in the skull — the part that some older recensions omit, giving thirty-one, and that the Thai books consistently include.
 
 The chant then returns to its opening. The same four lines that framed the body before the list are repeated after it, with เอวะมะยัง, thus is this, in place of อะยัง โข, this indeed. The reflection is therefore circular by design: the survey is stated, the evidence is given, and the survey is stated again, now with the list standing behind it.
 
@@ -5523,7 +5546,7 @@ The closing movement narrows to a single, concrete wish. All beings in the world
 *page 222*  
 `sankhara-contemplation`
 
-**Source (written for this edition):** Dhammapada 277–279, 41
+**Source (written for this edition):** Dhammapada 277–279 (verses 1–3) and 41 (verses 10–13)
 
 **What it is.** Reflections on impermanence, unsatisfactoriness and not-self, ending with the body laid on the ground like a discarded log.
 
@@ -5599,7 +5622,7 @@ That candour is the point. It is not an attempt to reach someone, and it does no
 
 ---
 
-## คำนมัสการพระรัตนตรัย — The Words of Homage to the Triple Gem
+## kam ná-mát-sà-gaan prá-rát-dtà-ná-dtrai — The Words of Homage to the Triple Gem
 
 *page 225 · English is a working translation*  
 `kham-namatsakan-phra-ratanattaya-yen-plae`
@@ -5869,7 +5892,7 @@ Then the claim that makes it protective: these are all established here, revered
 
 ---
 
-## อุณ์หิสสะวิชะยะคาถา — The Uṇhissavijaya Verses
+## อุณ๎หิสสะวิชะยะคาถา — The Uṇhissavijaya Verses
 
 *page 237 · English is a working translation*  
 `unhissavijaya-gatha`
@@ -5923,7 +5946,7 @@ The last line is in the present tense and describes a place the reciter is now i
 
 ---
 
-## อุททิสะนาธิฏฐานะคาถา — The Verses of Dedication and Resolve
+## อุททิสสะนาธิฏฐานะคาถา — The Verses of Dedication and Resolve
 
 *pages 239–240 · English is a working translation*  
 `uddissanadhitthana-gatha-plae`
@@ -7516,7 +7539,7 @@ That this and the lay declaration share a form says something plain about where 
 
 ---
 
-## คำอาราธนาศีล ๘ — The Words of Requesting the Eight Precepts
+## คำอาราธนาศีล 8 — The Words of Requesting the Eight Precepts
 
 *page 299 · English is a working translation*  
 `kham-aradhana-sin-8`
@@ -7948,7 +7971,7 @@ The rest is a plain statement of position: refuge in the Blessed One, in the Dha
 
 ---
 
-## กิจวัตร ๑๐ อย่าง — The Ten Duties
+## กิจวัตร 10 อย่าง — The Ten Duties
 
 *page 304 · English is a working translation*  
 `kitchawat-10-yang`
@@ -7975,7 +7998,7 @@ The closing line says how the list is to be used, and it is firmer than the cont
 
 ---
 
-## คำอปโลกน์กฐิน แบบ ๒ รูป — The Words of Announcing the Kathina, the Form for Two Monks
+## คำอปโลกน์กฐิน แบบ 2 รูป — The Words of Announcing the Kathina, the Form for Two Monks
 
 *page 305 · English is a working translation*  
 `kham-apalok-kathin-baep-2-rup`
@@ -8002,7 +8025,7 @@ The second monk then names his choice and gives his reason — I consider it fit
 
 ---
 
-## คำอปโลกน์กฐิน แบบ ๔ รูป — The Words of Announcing the Kathina, the Form for Four Monks
+## คำอปโลกน์กฐิน แบบ 4 รูป — The Words of Announcing the Kathina, the Form for Four Monks
 
 *pages 306–307 · English is a working translation*  
 `kham-apalok-kathin-baep-4-rup`
@@ -8177,7 +8200,7 @@ The closing verses say what has been built and what it does: by the power of the
 
 **Historical background**
 
-The second of the two chants this book prints in ROMAN Pali rather than Thai script, in the appendix at the back. The Thai and Paiboon layers are empty because the printed page has none.
+The second of the two chants this book prints in ROMAN Pali rather than Thai script, in the appendix at the back. The Thai and JaiScript layers are empty because the printed page has none.
 
 Its title claims a great deal — the peak, or summit, of the Tipitaka — and the chant works by compression: the standard recollections first in full, then progressively reduced.
 
@@ -8204,7 +8227,7 @@ The last verses reduce further still, to syllables — ma-a-u, and the heart syl
 
 **Historical background**
 
-One verse, nine words of Pali, and the shortest chant in the book. It is printed in the roman-script appendix, so the Thai and Paiboon layers are empty.
+One verse, nine words of Pali, and the shortest chant in the book. It is printed in the roman-script appendix, so the Thai and JaiScript layers are empty.
 
 Its title in the book is given as VIPASSIT, set in capitals, and no Thai-script title is printed for it at all.
 
@@ -8231,7 +8254,7 @@ Reduced to a single line, it is what all the protective chanting amounts to when
 
 **Historical background**
 
-This is one of two chants in this book printed in ROMAN Pali rather than Thai script. It sits in the appendix at the back, where the layers a reader meets are the romanised Pali and the English — the Thai script and Paiboon columns are empty because the page has none.
+This is one of two chants in this book printed in ROMAN Pali rather than Thai script. It sits in the appendix at the back, where the layers a reader meets are the romanised Pali and the English — the Thai script and JaiScript columns are empty because the page has none.
 
 At a hundred and ninety-two verses it is the longest chant in the book. The Mahāsamaya is a catalogue: deva after deva, host after host, named and placed.
 

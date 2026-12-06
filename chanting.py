@@ -369,11 +369,13 @@ CHANTS = [
         # verse 1 opens `Sabbe saṅkhārā aniccā`, so this is the opening word
         # rather than the whole opening line.
         'title_english': 'Reflection on Conditioned Phenomena (Sabbe)',
-        # ⚠️ UNVERIFIED: attributed by Claude, not taken from Josh's book.
-        # Verses 1–3 answer to Dhammapada 277–279 and the closing verse to
-        # Dhammapada 41; the middle lines are the traditional death-recollection
-        # formula. Josh to confirm what his book prints, or clear this field.
-        'source': 'Dhammapada 277–279, 41',
+        # Verified 2026-12-06 (review question 13): verses 1–3 are Dhammapada
+        # 277–279 (sabbe saṅkhārā aniccā / dukkhā, sabbe dhammā anattā) and
+        # verses 10–13 are Dhammapada 41 (aciraṃ vatayaṃ kāyo … kaliṅgaraṃ),
+        # word for word. Verses 4–9 are the traditional death-recollection
+        # lines, not from the Dhammapada, so the source names only the verses
+        # it covers. The page itself prints no source.
+        'source': 'Dhammapada 277–279 (verses 1–3) and 41 (verses 10–13)',
         'group': 'General chanting',
 
         'summary': (
