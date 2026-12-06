@@ -527,6 +527,11 @@ PHOTO_CAPTION = 'Parivāsa at Wat Buddhapadipa, Wimbledon, 10 July 2026'
 COLLAGE = {side: os.path.join(BOOK_FOLDER, 'Collage', f'collage-{side}.jpg')
            for side in ('left', 'right')}
 
+# The portraits on the monks page before the collage (Josh, 2026-12-06),
+# cropped to one size by build_monk_portraits.py. A missing one is left out.
+MONK_PORTRAITS = os.path.join(BOOK_FOLDER, 'Monks')
+MONK_KEYS = ('laow', 'robert', 'wichet', 'apichat', 'joshua')
+
 
 def file_url(path):
     return 'file:///' + path.replace(os.sep, '/')
@@ -731,6 +736,8 @@ def render_html(template, book, books, pages, proof, pad_blank=False, colour='mo
         collage=({s: file_url(p) for s, p in COLLAGE.items()}
                  if book.get('has_collage') else None),
         collage_blank=collage_blank,
+        monk_photos={k: file_url(os.path.join(MONK_PORTRAITS, f'{k}.jpg')) for k in MONK_KEYS
+                     if os.path.exists(os.path.join(MONK_PORTRAITS, f'{k}.jpg'))},
         photo_caption=PHOTO_CAPTION,
         day_chants=DAY_CHANTS,
         daily_order=DAILY_ORDER,

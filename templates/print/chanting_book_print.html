@@ -103,12 +103,14 @@
     }
     .blank-page { page: front; break-before: page; height: 1px; }
     /* The monks of Wat Mahathat, facing the photo collage. */
-    .monks-page { page: front; break-before: page; text-align: center; padding-top: 55mm; font-size: 11pt; }
-    .monks-page h1.front-heading { margin-bottom: 12mm; }
-    .monks-page .monk { margin: 0 0 9mm; }
+    .monks-page { page: front; break-before: page; text-align: center; padding-top: 12mm; font-size: 10pt; }
+    .monks-page h1.front-heading { margin-bottom: 9mm; }
+    .monks-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 8mm 4mm; }
+    .monks-page .monk { width: 52mm; break-inside: avoid; }
+    .monks-page .monk img { display: block; width: 36mm; height: 48mm; object-fit: cover; margin: 0 auto 3mm; }
     .monks-page .monk p { margin: 0 0 1mm; max-width: none; }
-    .monks-page .monk-name { font-size: 13pt; font-weight: 600; }
-    .monks-page .monks-note { margin-top: 12mm; font-size: 9.5pt; font-style: italic; }
+    .monks-page .monk-name { font-size: 11.5pt; font-weight: 600; }
+    .monks-page .monks-note { margin-top: 10mm; font-size: 9.5pt; font-style: italic; }
     .credit-page p { margin: 0 0 2.5mm; }
     .credit-page .credit-name { font-size: 16pt; font-weight: 600; margin: 3mm 0 4mm; }
     .credit-page .credit-app { margin-top: 22mm; font-size: 10pt; line-height: 1.6; }
@@ -443,7 +445,7 @@
     {# Two-colour printing has only black and red ink, so a colour photo
        cannot print: it goes grey, as it would on the press anyway. #}
     {% if colour == 'two' %}
-    .photo-page img, .collage-page img { filter: grayscale(1); }
+    .photo-page img, .collage-page img, .monks-page img { filter: grayscale(1); }
     {% endif %}
 </style>
 </head>
@@ -1100,29 +1102,36 @@
    be "corrected". Vassa counted as of 1 November 2026. #}
 <section class="monks-page">
     <h1 class="front-heading">The monks of Wat Mahathat,<br>King's Bromley, UK</h1>
+    <div class="monks-grid">
     <div class="monk">
+        {% if monk_photos.laow %}<img src="{{ monk_photos.laow }}" alt="">{% endif %}
         <p class="monk-name">The Most Venerable Phra Rajawithetpanyakhun<br>(Dr Laow Panyasiri)</p>
         <p>46 vassa</p>
-        <p>Abbot of Buddhapadipa Temple, London,<br>and former Abbot of Wat Mahathat</p>
+        <p>Abbot of Buddhapadipa Temple, London, and former Abbot of Wat Mahathat</p>
     </div>
     <div class="monk">
+        {% if monk_photos.robert %}<img src="{{ monk_photos.robert }}" alt="">{% endif %}
         <p class="monk-name">Pra Kru Samu Robert Panya Vajiro</p>
         <p>6 vassa</p>
         <p>Trustee of Wat Mahathat</p>
     </div>
     <div class="monk">
+        {% if monk_photos.wichet %}<img src="{{ monk_photos.wichet }}" alt="">{% endif %}
         <p class="monk-name">Phramaha Wichet Suvaddano Sriprom</p>
         <p>16 vassa</p>
         <p>Head Monk of Wat Mahathat</p>
     </div>
     <div class="monk">
+        {% if monk_photos.apichat %}<img src="{{ monk_photos.apichat }}" alt="">{% endif %}
         <p class="monk-name">Pra Maha Apichat Sudthiyano</p>
         <p>31 vassa</p>
         <p>Former Head Monk of Wat Mahathat</p>
     </div>
     <div class="monk">
+        {% if monk_photos.joshua %}<img src="{{ monk_photos.joshua }}" alt="">{% endif %}
         <p class="monk-name">Phra Joshua Vajirapanyo</p>
         <p>2 vassa</p>
+    </div>
     </div>
     <p class="monks-note">Vassa counted as of 1 November 2026.</p>
 </section>
