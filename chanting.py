@@ -1586,21 +1586,23 @@ CHANTS = [
                 'number': 1,
                 'pali': 'ยังกิญจิ กุสะลัง กัมมัง, กัตตัพพัง กิริยัง มะมะ,',
                 'pali_roman': 'yaṅkiñci kusalaṃ kammaṃ, kattabbaṃ kiriyaṃ mama,',
-                'thai': 'กิจที่ควรจะกระทำ, คือกุศลกรรมสิ่งใดสิ่งหนึ่ง,',
-                'paiboon': 'gìt tîi kuan jà grà-tam, kʉʉ gù-sǒn-lá-gam sìŋ dai sìŋ nʉ̀ŋ,',
-                'english': (
-                    "Whatever wholesome action there may be, the deed that is "
-                    "to be done by me,"
-                ),
+                # Page 220 prints this line and the next as two Pali lines
+                # with ONE Thai paragraph beneath both, so the Thai (and its
+                # JaiScript and English) is all on verse 2.
+                'thai': '',
+                'paiboon': '',
+                'english': '',
             },
             {
                 'number': 2,
                 'pali': 'กาเยนะ วาจา มะนะสา, ติทะเส สุคะตัง กะตัง,',
                 'pali_roman': 'kāyena vācā manasā, tidase sugataṃ kataṃ,',
-                'thai': 'อันสัตว์พึงกระทำด้วยกาย วาจา ใจ เป็นของของตนนั้น, ข้าพเจ้าก็ได้สะสมบำเพ็ญแล้ว มีอยู่, กุศลกรรม ทั้งปวงเหล่านั้น ข้าพเจ้าก็ได้กระทำแล้ว, ให้เป็นไป ในเหล่าไตรทศเทพยดาทั้งหลาย, คือมีอานุภาพ วิบาก สมบัติกล้า, ควรจะนำให้อุบัติบังเกิดในดาวดึงสาลัยทิพยสถาน,',
-                'paiboon': 'an sàt pʉŋ grà-tam dûay gaai waa-jaa jai bpen kɔ̌ɔŋ kɔ̌ɔŋ dton nán, kâa-pá-jâao gɔ̂ dâai sà-sǒm bam-pen lɛ́ɛo mii yùu, gù-sǒn-lá-gam táŋ-bpuaŋ lào nán kâa-pá-jâao gɔ̂ dâai grà-tam lɛ́ɛo, hâi bpen bpai nai lào dtrai-tót têep-pá-yá-daa táŋ-lǎai, kʉʉ mii aa-nú-pâap wí-bàak sǒm-bàt glâa, kuan jà nam hâi ù-bàt baŋ-gə̀ət nai daao-dʉŋ-sǎa-lai típ-pá-yá-sà-tǎan,',
+                'thai': 'กิจที่ควรจะกระทำ, คือกุศลกรรมสิ่งใดสิ่งหนึ่ง, อันสัตว์พึงกระทำด้วยกาย วาจา ใจ เป็นของของตนนั้น, ข้าพเจ้าก็ได้สะสมบำเพ็ญแล้ว มีอยู่, กุศลกรรม ทั้งปวงเหล่านั้น ข้าพเจ้าก็ได้กระทำแล้ว, ให้เป็นไป ในเหล่าไตรทศเทพยดาทั้งหลาย, คือมีอานุภาพ วิบาก สมบัติกล้า, ควรจะนำให้อุบัติบังเกิดในดาวดึงสาลัยทิพยสถาน,',
+                'paiboon': 'gìt tîi kuan jà grà-tam, kʉʉ gù-sǒn-lá-gam sìŋ dai sìŋ nʉ̀ŋ, an sàt pʉŋ grà-tam dûay gaai waa-jaa jai bpen kɔ̌ɔŋ kɔ̌ɔŋ dton nán, kâa-pá-jâao gɔ̂ dâai sà-sǒm bam-pen lɛ́ɛo mii yùu, gù-sǒn-lá-gam táŋ-bpuaŋ lào nán kâa-pá-jâao gɔ̂ dâai grà-tam lɛ́ɛo, hâi bpen bpai nai lào dtrai-tót têep-pá-yá-daa táŋ-lǎai, kʉʉ mii aa-nú-pâap wí-bàak sǒm-bàt glâa, kuan jà nam hâi ù-bàt baŋ-gə̀ət nai daao-dʉŋ-sǎa-lai típ-pá-yá-sà-tǎan,',
                 'english': (
-                    "by body, by speech and by mind — such as a being should "
+                    "Whatever wholesome action there may be, the deed that is "
+                    "to be done by me, by body, by speech and by mind — such "
+                    "as a being should "
                     "do and hold as their own: these I have gathered and "
                     "fulfilled, and all those wholesome actions I have indeed "
                     "performed, done such that it leads well among the thirty "

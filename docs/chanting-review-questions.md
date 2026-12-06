@@ -211,6 +211,8 @@ Progress is kept at the bottom of this file.
   ติโลกะวิชะยะราชะปัตติทานะคาถา (two Pali lines); the app splits it between
   verses 1 and 2. Same words, different look; would need a template
   change to show one Thai block under two Pali lines.
+  **Done 2026-12-06.** Verse 1's Thai, JaiScript and English moved onto
+  verse 2, so the page shows both Pali lines, then the one paragraph.
 
 - **Run-on prose set as a list.** On pages 157–158 the book prints the
   "seven years … seven days" passage of มะหาสะติปัฏฐานะสุตตะปาโฐ as one
