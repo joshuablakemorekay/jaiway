@@ -32916,7 +32916,7 @@ CHANTS = [
             # Reviewed 2026-12-05 [IMG_0572]: page 305 checked; as printed, the speaker
             #   labels, the printed blanks and the bold rubrics included. Fixed: the
             #   heading reads แบบ 2 รูป with the Arabic digit the page prints. สัทธสัญญา:
-            #   Josh's 2026-08-28 correction is kept; it is part of review question 14.
+            #   Josh's 2026-08-28 correction is kept (review question 14, closed 2026-12-06).
             {
                 'number': 1,
                 'page': 305,
@@ -34636,7 +34636,7 @@ CHANTS = [
         # Reviewed 2026-12-05 [IMG_0567]: page 300 checked; as printed, the
         #   translation lines and the spaced คือ เว้นจาก included. Fixed: the eight
         #   precepts lose numbers the page doesn't print. สะทามิยามิ: Josh's 2026-08-28
-        #   correction is kept; logged as review question 14 against the fidelity rule.
+        #   correction is kept (review question 14, closed 2026-12-06).
         'id': 'kham-samathan-sin',
         'title_thai': 'คำสมาทานศีล',
         'title_pali': '',
@@ -48319,10 +48319,10 @@ CHANTS = [
         # Reviewed 2026-12-05 [IMG_0511-IMG_0515]: pages 241-245 checked; as printed,
         #   including ปาระมี/ปาระมิ, จักกะวาฬะ (ฬ rule), อุอุ, มิตติ and the twin
         #   differences, which are the book's own. Fixed: ธาตุสะมาธิญาณะ on the
-        #   สะกิทาคามิผะละ line is printed solid (roman joined too). OPEN for Josh:
-        #   verse 28 (อิติปิ โส ภะคะวา.) was added on 2026-08-28 after a check of the
-        #   physical book, but photo IMG_0512 shows page 242 with no such line under
-        #   พุทธัง สิระสา นะมามิ. See the review-questions doc. The page prints Thai
+        #   สะกิทาคามิผะละ line is printed solid (roman joined too). Verse 28
+        #   (อิติปิ โส ภะคะวา.) stays: Josh confirmed it on the physical page on
+        #   2026-08-28, which outranks photo IMG_0512 (review question 11, closed
+        #   2026-12-06). The page prints Thai
         #   stanza numerals (๑.) where the app shows 1. (book-wide sweep item).
         'id': 'yod-phrakantraipidok-thai',
         'title_thai': 'ยอดพระกัณฑ์ไตรปิฎก',

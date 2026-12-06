@@ -81,6 +81,8 @@ Progress is kept at the bottom of this file.
     สิระสา นะมามิ. to ๓. with no such line. **Could you look at page 242
     once more?** If it isn't there, verse 28 comes out (the page then
     has 85 units to the roman copy's 86, which the book is allowed).
+    **Closed 2026-12-06: verse 28 stays.** You checked the physical page on
+    2026-08-28 and the line is there; the book outranks the photograph.
 
 12. **The print edition leaves out page blocks and verse rubrics.**
     The print templates (`chanting_book_print.html`, `chant_body.html`)
@@ -108,6 +110,10 @@ Progress is kept at the bottom of this file.
     left corrected for now. The same ruling covers page 305's
     **สัทธสัญญาสาธุการ** (ธ), which you corrected on the same day to match
     page 306's สัททสัญญา; it is also left corrected.
+    **Closed 2026-12-06: your corrections stand.** All three of your
+    2026-08-28 rulings at the book are kept as the only departures from the
+    printed text: สะมาทิยามิ (page 300), สัททสัญญา (page 305) and สิรีมะโต
+    (pages 258 and 260, printed สีรีมะโต; page 92 prints สิรีมะโต).
 
 ## Still to sweep
 
