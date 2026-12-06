@@ -483,10 +483,12 @@
     <div class="pb pb-{{ b.type }}">
         {% if b.thai %}<p class="l-thai">{% if b.type == 'item' and b.number %}{{ b.number }}. {% elif b.type == 'footnote' and b.marker %}{{ b.marker }}. {% endif %}{{ b.thai }}</p>{% endif %}
         {# A scripture reference gets its plain-English reading (2026-12-06). #}
-        {% set cite = b.thai|cite_english(b.marker) if b.type == 'footnote' else '' %}
+        {# Our own editorial note, where there is one, is the only English
+           under the footnote: it replaces the usual reading of the reference. #}
+        {% set cite = b.thai|cite_english(b.marker) if b.type == 'footnote' and not b.editor_note else '' %}
         {% if cite %}<p class="l-english">{{ cite }}</p>{% if b.thai|cite_links(b.marker) %}<p class="l-english">{{ b.thai|cite_links(b.marker) }}</p>{% endif %}{% elif b.english %}<p class="l-english">{{ b.english }}</p>{% endif %}
-        {% if b.editor_note %}<p class="l-english pb-editor-note">{{ b.editor_note }}</p>{% endif %}
-        {% if b.editor_link %}<p class="l-english pb-editor-note"><a href="{{ b.editor_link.url }}">{{ b.editor_link.label }}</a>: {{ b.editor_link.url|replace('https://', '') }}</p>{% endif %}
+        {% if b.editor_note %}{% set note = b.editor_note.split('{link}') %}
+        <p class="l-english pb-editor-note">{{ note[0] }}{% if b.editor_link and note|length > 1 %}<a href="{{ b.editor_link.url }}">{{ b.editor_link.label }}</a> ({{ b.editor_link.url|replace('https://', '') }}){{ note[1] }}{% endif %}</p>{% endif %}
     </div>
     {% endif %}
     {% endfor %}
