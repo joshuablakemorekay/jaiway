@@ -465,6 +465,8 @@ def book_ids(book):
         ids.append(OWEN_GLOSSARY['id'])
     ids += [c['id'] for c in book['reflection_chants']]
     ids += [g for g in GUIDE_IDS if g != 'guide-days' or book['day_guide']]
+    if book.get('has_collage'):
+        ids.append('collage')
     return ids
 
 
@@ -556,8 +558,7 @@ def render_html(template, book, books, pages, proof, pad_blank=False, colour='mo
         photo_url=file_url(PHOTO) if os.path.exists(PHOTO) else None,
         # Only at the very back of the edition: the one book, or Volume 3.
         collage=({s: file_url(p) for s, p in COLLAGE.items()}
-                 if book is books[-1] and all(os.path.exists(p) for p in COLLAGE.values())
-                 else None),
+                 if book.get('has_collage') else None),
         collage_blank=collage_blank,
         photo_caption=PHOTO_CAPTION,
         day_chants=DAY_CHANTS,
@@ -694,6 +695,9 @@ def main():
     proof = not args.final
 
     books = make_books(args.volumes)
+    # Only at the very back of the edition: the one book, or Volume 3. The
+    # contents lists it too (Josh, 2026-12-06), so it is checked like a chant.
+    books[-1]['has_collage'] = all(os.path.exists(p) for p in COLLAGE.values())
     if args.colour != 'mono':
         suffix = {'two': '-two-colour', 'full': '-full-colour'}[args.colour]
         for b in books:

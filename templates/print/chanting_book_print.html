@@ -788,6 +788,14 @@
     </div>
     {% endfor %}
     {% endif %}
+    {% if collage %}
+    <div class="toc-entry">
+        <span class="toc-no"></span>
+        <span class="toc-title">Photographs</span>
+        <span class="toc-dots"></span>
+        <span class="toc-page">{{ page('collage') }}</span>
+    </div>
+    {% endif %}
     </div>
 </section>
 
