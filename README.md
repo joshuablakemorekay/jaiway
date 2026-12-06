@@ -275,6 +275,12 @@ This is the part I care about most — not "I built it," but "here's the proof i
 
 ---
 
+## Copyright
+
+© 2025–2026 Joshua Kay. All rights reserved. The code is public to read, not to reuse — see [`LICENSE`](./LICENSE) for what is and isn't allowed.
+
+---
+
 *Jaiway is my first web app and an ongoing learning project. It's live, the core is verified, and I'm still building it in the open. The full build story — every win and mistake — is in [`JOURNAL.md`](./JOURNAL.md).*
 
 <p align="center"><em>🙏 May your practice bring wisdom and peace.</em></p>
