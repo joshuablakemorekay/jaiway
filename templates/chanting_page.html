@@ -213,6 +213,7 @@
         color: #55483a;
         margin: 0.4rem 0 0;
     }
+    .block-editor-note { font-style: italic; }
     .block-footnote-rule {
         border: none;
         border-top: 1px solid #8a7a5e;
@@ -697,6 +698,9 @@
             <span class="layer layer-thai">{{ block.thai }}</span>
             {% if block.english %}<span class="layer layer-english{% if block.english_printed %} is-printed{% endif %}">{{ block.english }}</span>{% endif %}
         </p>
+        {# Our own note on a printed footnote — not the book's words. #}
+        {% if block.editor_note %}<p class="block-footnote block-editor-note">{{ block.editor_note }}</p>{% endif %}
+        {% if block.editor_link %}<p class="block-footnote block-editor-note"><a href="{{ block.editor_link.url }}" target="_blank" rel="noopener">{{ block.editor_link.label }}</a></p>{% endif %}
 
         {% else %}
         <p class="block-prose">

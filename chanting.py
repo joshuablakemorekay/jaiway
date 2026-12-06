@@ -65338,6 +65338,18 @@ PAGE_BLOCKS = [
                 'marker': '1',
                 'thai': 'สํ. มหา. 19/117-8',
                 'english': '',
+                # Our own note, not the book's (2026-12-06): the paragraph this
+                # footnote closes is the opening of the Parivāra, so the printed
+                # Saṃyutta reference does not find it. The printed reference is
+                # kept as it is; this note and link sit under it. Checked on
+                # SuttaCentral: pli-tv-pvr1.1 opens with this question and answer.
+                'editor_note': ('The passage cited in footnote 1 is found in the Vinaya Piṭaka, '
+                                'Parivāra (วิ. ปริ. 8/2), Katthapaññattivāra, under the first '
+                                'pārājika.'),
+                'editor_link': {
+                    'label': 'English translation — I. B. Horner (Monks’ Pārājika 1)',
+                    'url': 'https://suttacentral.net/pli-tv-pvr1.1/en/horner?lang=en',
+                },
             },
             {
                 'type': 'footnote',
