@@ -398,7 +398,7 @@ def main(argv=None):
     script_problems, elsewhere = script(chanting.CHANTS, whole_file)
     problems += script_problems
     if args.against:
-        problems += against(args.against, chanting.CHANTS)
+        problems += against(args.against, getattr(chanting, 'PRINTED_CHANTS', chanting.CHANTS))
 
     done = sum(1 for c in chanting.CHANTS if c.get('summary') and c.get('background'))
     print('%d chants, %d with commentary' % (len(chanting.CHANTS), done))

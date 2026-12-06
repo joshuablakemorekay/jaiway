@@ -176,7 +176,14 @@ def expected(batch: dict, page: int,
     photograph said, so this asks whether the app agrees with the PAGE rather
     than with itself.
     """
-    by_id = {c["id"]: c for c in batch["chants"]}
+    # The app shows the reviewed corrections (chanting_corrections.py) in
+    # place of the book's misprints, so the page is expected to read as the
+    # corrected record, not the raw transcription.
+    import copy
+    from chanting_corrections import apply_corrections
+    chants = copy.deepcopy(batch["chants"])
+    apply_corrections(chants, strict=False)
+    by_id = {c["id"]: c for c in chants}
     runs: list[list[tuple[str, str]]] = []
     loose: list[tuple[str, str]] = []
 

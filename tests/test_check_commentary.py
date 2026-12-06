@@ -145,7 +145,7 @@ def test_the_real_book_is_unchanged_since_the_page_review():
     and the 168 SPELLING_ADDED excuses are applied to both sides, as before.
     """
     import chanting
-    assert against('af730fb', chanting.CHANTS,
+    assert against('af730fb', chanting.PRINTED_CHANTS,
                    normalise=book_spelling_changes) == []
 
 

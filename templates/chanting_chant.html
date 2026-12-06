@@ -104,6 +104,7 @@
     {% if chant.title_pali %}<span class="title-pali">{{ chant.title_pali }}</span>
     {% elif chant.title_roman %}<span class="title-pali">{{ chant.title_roman }}</span>{% endif %}
     {% if chant.title_english %}<span class="title-english">{{ chant.title_english }}</span>{% endif %}
+    {% for c in chant.corrections or [] %}<p class="verse-variant verse-correction">Title corrected — the temple book prints <span class="variant-word">{{ c.printed }}</span>.{% if c.note %} {{ c.note }}{% endif %}</p>{% endfor %}
     {% if chant.when_chanted %}<span class="title-when">{{ chant.when_chanted }}</span>{% endif %}
     <span class="chant-page-meta">
         {% if span_text %}<span class="card-page">{% if spans.get(chant.id) and spans[chant.id]|length > 1 %}pages{% else %}page{% endif %} {{ span_text }}</span>
