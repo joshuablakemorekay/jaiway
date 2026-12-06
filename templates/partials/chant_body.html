@@ -113,6 +113,11 @@
                 <span class="variant-reading-roman">({{ variant.reading_roman }})</span>{% endif %}
             </p>
             {% endfor %}
+            {# A reviewed correction (chanting_corrections.py): the line above
+               is corrected, and this says what the temple book prints. #}
+            {% for c in verse.corrections or [] %}
+            <p class="verse-variant verse-correction">Corrected — the temple book prints <span class="variant-word">{{ c.printed }}</span>.{% if c.note %} {{ c.note }}{% endif %}</p>
+            {% endfor %}
         </div>
         {# The label the book prints BELOW a movement to close it, rather than
            above it to head it. Rendered here as well as in the page-by-page

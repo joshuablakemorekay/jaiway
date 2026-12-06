@@ -740,6 +740,7 @@
             {% elif chant.title_thai and chant.title_roman %}<span class="page-chant-roman">{{ chant.title_roman }}</span>{% endif %}
             {% if chant.title_english and chant.title_thai or chant.title_english and chant.title_pali %}<span class="page-chant-english">{{ chant.title_english }}</span>{% endif %}
         </h2>
+        {% for c in chant.corrections or [] %}<p class="verse-variant verse-correction">Title corrected — the temple book prints <span class="variant-word">{{ c.printed }}</span>.{% if c.note %} {{ c.note }}{% endif %}</p>{% endfor %}
 
         {# A line the book prints between the title and the first verse —
            page 48's occasion line. #}
@@ -844,6 +845,11 @@
                 <span class="variant-reading">{{ variant.reading }}</span>{% if variant.reading_roman %}
                 <span class="variant-reading-roman">({{ variant.reading_roman }})</span>{% endif %}
             </p>
+            {% endfor %}
+            {# A reviewed correction (chanting_corrections.py): the line above
+               is corrected, and this says what the temple book prints. #}
+            {% for c in verse.corrections or [] %}
+            <p class="verse-variant verse-correction">Corrected — the temple book prints <span class="variant-word">{{ c.printed }}</span>.{% if c.note %} {{ c.note }}{% endif %}</p>
             {% endfor %}
         </div>
         {# A direction printed BETWEEN the lines rather than after the chant —

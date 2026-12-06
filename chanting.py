@@ -63851,6 +63851,17 @@ CHANTS = [
     },
 ]
 
+# Everything above is the temple book exactly as printed. The reviewed
+# corrections (teachers' questionnaire items 1–36) are kept apart in
+# chanting_corrections.py and laid over the chants here, so the app and the
+# printed edition show the corrected text and note what the book prints.
+# PRINTED_CHANTS keeps the book exactly as printed, for the checks that hold
+# the transcription to the page photographs.
+import copy as _copy  # noqa: E402
+from chanting_corrections import apply_corrections  # noqa: E402
+PRINTED_CHANTS = _copy.deepcopy(CHANTS)
+apply_corrections(CHANTS)
+
 
 # The layers a reader can switch on and off, in the order they appear on the
 # page. `key` matches the verse dict.

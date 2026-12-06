@@ -210,3 +210,41 @@ E1. **Page 38, พระวินัยสังเขป, footnote 1** — the 
     in error. This passage is from the Parivāra, Katthapaññattivāra, under
     the first pārājika (วิ. ปริ. 8/2). See I. B. Horner's English
     translation."* The last words link to Horner's translation.
+
+## Answers applied (2026-12-06)
+
+The reviewed answers to items 1–36 are in. The corrections are NOT made in
+`chanting.py`, which stays the faithful transcription of the temple book.
+They live in `chanting_corrections.py`, one entry per item, and are laid over
+the chants when the app loads. Each corrected line in the app and the printed
+edition carries a small note: "Corrected — the temple book prints …".
+`chanting.PRINTED_CHANTS` keeps the book exactly as printed, for the checks
+against the page photographs.
+
+**Corrected:** 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18,
+20, 21, 22, 23, 24, 25, 26, 27, 30, 31, 32, 33, 34, 35, 36.
+
+**Kept as printed (notes only):**
+
+- **5. บทขัดนาสะนังคะ** — keep the printed wording. A parallel chanting book
+  attests the distinctive wording สักยะปุตโต ปะนันทะสะ and ทุสิ.
+  ภิกขุนิง / ภิกขุณิง is recorded as a spelling difference, for later
+  comparison with the temple's base edition.
+- **19. มะหาสะมะยะสุตตัง** — keep นิมมานะระติโน (nimmānaratino), plain น.
+- **28–29. กรรมวาจาอุปสมบท** — the printed cluster marks stay as they are for
+  now. The proposed forms **ตุณ์หี** and **ตุณ์หัสสะ** are optional notation
+  changes, waiting for the temple to confirm.
+
+**Recorded alongside a correction:**
+
+- **8.** มาฆะทานัง → มาคะธานัง (māgadhānaṃ) is an editorial correction from
+  the Pāli meaning ("of the Magadhans"). The older spelling also circulates in
+  Thai printings.
+- **18.** วิฏุโฏ (viṭuṭo) follows the Siamese reading.
+- **20.** สะนังกุมาโร (Sanaṅkumāro) is the chosen Siamese reading; the
+  alternative สันนังกุมาโร is also attested in Thai chanting.
+- **32.** VIPASSIT now reads vinassantu / วินัสสันตุ; vināssantu / วินาสสันตุ
+  is recorded as the older printed reading (pages 245 and 316).
+- **14.** Only the line straight after อิติปิ โส changed (โน เจ มัง …, อะถะ
+  ธัมมัง …). The following Dhamma paragraph keeps its ธัมมัง … สังฆัง step,
+  and the English follows the corrected order.

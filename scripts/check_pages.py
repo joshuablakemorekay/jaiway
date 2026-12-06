@@ -147,7 +147,9 @@ def collect(batch_files):
 def app_placement(chanting):
     """Where the APP puts every verse, by carrying each page marker forward."""
     where, text = {}, {}
-    for chant in chanting.CHANTS:
+    # The book as printed, before chanting_corrections is laid over it: this
+    # check holds the transcription to the photographs.
+    for chant in getattr(chanting, "PRINTED_CHANTS", chanting.CHANTS):
         page = chant.get("page_start")
         for verse in chant["verses"]:
             page = verse.get("page", page)
