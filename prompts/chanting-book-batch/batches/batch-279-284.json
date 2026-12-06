@@ -293,8 +293,8 @@
     },
     {
      "number": 21,
-     "pali": "ตะติยัมปิ อะหัง ภันเต, สะระณะสีลัง ยาจามิ,",
-     "pali_roman": "Tatiyampi ahaṃ bhante, saraṇasīlaṃ yācāmi,",
+     "pali": "ตะติยัมปิ อะหัง ภันเต, สะระณะสีลัง ยาจามิ.",
+     "pali_roman": "Tatiyampi ahaṃ bhante, saraṇasīlaṃ yācāmi.",
      "thai": "",
      "paiboon": "",
      "english": "For a third time, Venerable sir, I ask for the refuges and the precepts.",
@@ -450,7 +450,6 @@
      "english": "I undertake the training rule of abstaining from killing living beings.",
      "para_start": true,
      "para_layout": "lines",
-     "printed_number": 1,
      "page": 281
     },
     {
@@ -461,8 +460,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from taking what is not given.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 2
+     "para_layout": "lines"
     },
     {
      "number": 38,
@@ -472,8 +470,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from unchastity.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 3
+     "para_layout": "lines"
     },
     {
      "number": 39,
@@ -483,8 +480,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from false speech.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 4
+     "para_layout": "lines"
     },
     {
      "number": 40,
@@ -494,8 +490,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from intoxicants, the basis of heedlessness.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 5
+     "para_layout": "lines"
     },
     {
      "number": 41,
@@ -505,8 +500,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from eating at the wrong time.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 6
+     "para_layout": "lines"
     },
     {
      "number": 42,
@@ -516,8 +510,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from dancing, singing, music and unseemly shows.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 7
+     "para_layout": "lines"
     },
     {
      "number": 43,
@@ -527,8 +520,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from garlands, scents, cosmetics and adornment.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 8
+     "para_layout": "lines"
     },
     {
      "number": 44,
@@ -538,8 +530,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from high and large beds and seats.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 9
+     "para_layout": "lines"
     },
     {
      "number": 45,
@@ -549,8 +540,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from accepting gold and silver.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 10
+     "para_layout": "lines"
     },
     {
      "number": 46,
@@ -1133,8 +1123,8 @@
     },
     {
      "number": 106,
-     "pali": "สังฆัมภันเต, อุปะสัมปะทัง ยาจามิ, อุลลุมปะตุ มัง ภันเต, สังโฆ อะนุกัมปัง อุปาทายะ.",
-     "pali_roman": "Saṅghambhante, upasampadaṃ yācāmi, ullumpatu maṃ bhante, saṅgho anukampaṃ upādāya.",
+     "pali": "สังฆัมภันเต, อุปะสัมปะทัง ยาจามิ, อุลลุมปะตุ มัง ภันเต, สังโฆ อะนุกัมปัง อุปาทายะ",
+     "pali_roman": "Saṅghambhante, upasampadaṃ yācāmi, ullumpatu maṃ bhante, saṅgho anukampaṃ upādāya",
      "thai": "",
      "paiboon": "",
      "english": "Venerable sirs, I ask the Saṅgha for ordination. May the Saṅgha raise me up out of compassion.",

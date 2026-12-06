@@ -91,6 +91,13 @@ Progress is kept at the bottom of this file.
     "Dhammapada 277–279, 41", marked UNVERIFIED; the page prints no
     source. Keep it, verify it, or drop it?
 
+14. **Page 300: สะทามิยามิ.** The second of the eight precepts prints
+    สิกขาปะทัง **สะทามิยามิ** (ม and ท swapped). On 2026-08-28 you ruled it a
+    misprint at the book, so the app reads สะมาทิยามิ like the other seven.
+    The later fidelity rule keeps misprints as printed and sends them to the
+    teachers. **Keep your correction, or restore the printed reading?** It is
+    left corrected for now.
+
 ## Still to sweep
 
 - **Blocks in the wrong place, footnotes twice.** `check_render` passes
@@ -256,8 +263,19 @@ Progress is kept at the bottom of this file.
 | 272 | มงคลจักรวาฬน้อย (ย่อ) ended ชีวะสิทธิ | ชีวะสิทธี / jīvasiddhī, the long ī the page prints |
 | 274 | อะนิทัสสะนาปะปะฏิฆา (an extra ะ) | อะนิทัสสะนาปปะฏิฆา, as printed |
 | 276 | คำอธิบายประกอบ item 5 ended ผู้ตายด้วย with no full stop | ผู้ตายด้วย., as printed |
+| 280 | the third สะระณะสีลัง request ended ยาจามิ, (comma) | ยาจามิ. / yācāmi., as printed |
+| 281, 286, 300 | the ten precepts (twice) and the eight precepts numbered 1.–10. / 1.–8. | unnumbered, as printed |
+| 283 | the first upasampadā request ended อุปาทายะ. | no full stop, as printed |
+| 285 | the rubric ended ว่าตามไปดังนี้ with no full stop | ดังนี้., as printed |
+| 287 | page 288 began at กุฏฐัง, but items 1–2 are printed at the foot of 287 | the break moved to กิลาโส, in the app and the batch record |
+| 291–292 | อะสักยะปุตติโย, eight times | อะสัก๎ยะปุตติโย, the yamakkan the pages print |
+| 294, 297 | the Thai word สงฆ์ written สงฆ๎ in (ที่ประชุมสงฆ์รับพร้อมกันว่า): the yamakkan sweep caught a Thai word | สงฆ์ |
+| 296 | the rubric (ถามทีละรูป ข้อความเหมือนกัน) was missing | added, inline as printed |
+| 296 | ตัส๎มา ตุณ๎หี | ตุณหี, no mark, as printed; teacher item 28 |
+| 298 | ตุณ๎หัสสะ ×3; อุปัชฌาเยนะ in the second round | ตุณหัสสะ and อุปัชเฌเยนะ, as printed; teacher items 29–30 |
+| 299 | heading คำอาราธนาศีล ๘ | คำอาราธนาศีล 8, the Arabic digit the page prints (the contents keeps ๘) |
 
 ## Progress
 
-- Pages 1–277 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 207.
+- Pages 1–300 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 158.

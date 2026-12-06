@@ -137,3 +137,14 @@ Josh decides those (see `chanting-review-questions.md`).
     **ปะริวัณณะนี** สุจิง. The Ratana Sutta, and the book's own printings on
     pages 20, 82 and 168, read ปะริวัณณะยี (parivaṇṇayī, "praised"). Should
     it be ยี?
+
+## Ordination — อุปสมบท
+
+28. Page 296, กรรมวาจาอุปสมบท (one candidate) — the book prints ตัส์มา
+    **ตุณหี** with no cluster mark, though ตุณ์หัสสะ on the same page has one.
+    The usual reading is ตุณ๎หี (tuṇhī). Is ตุณหี intended?
+29. Page 298, คำสวดกรรมวาจาอุปสมบท (two candidates) — **ตุณหัสสะ** is
+    printed three times with no cluster mark; the one-candidate form on
+    pages 295–296 has ตุณ์หัสสะ. Intended?
+30. Page 298, the second round of the same — **อุปัชเฌเยนะ**, where every
+    other line reads อุปัชฌาเยนะ (upajjhāyena). A misprint?
