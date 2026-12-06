@@ -164,6 +164,9 @@ def app_blocks(chanting):
             if item["kind"] == "blocks":
                 for block in item["blocks"]:
                     out[entry["page"]].add(block.get("thai", ""))
+            # A line printed between a chant's title and its first verse.
+            for block in item.get("under_title") or ():
+                out[entry["page"]].add(block.get("thai", ""))
     return out
 
 

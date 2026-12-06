@@ -65457,6 +65457,8 @@ PAGE_BLOCKS = [
     # Written from batch-048-048.json.
     {
         'page': 48,
+        # Printed between the title and the first verse.
+        'under_title': 'sangahavatthu-gatha',
         'blocks': [
             {
                 'type': 'prose',
@@ -69067,6 +69069,13 @@ def build_page_index(chants=None, page_blocks=None):
                 out.append(block)
             return out
 
+        # A line the book prints BETWEEN a chant's title and its first verse
+        # (page 48's occasion line) is a group marked
+        # `under_title`: it rides inside that chant's entry, so it shows
+        # under the title rather than above it.
+        under = {group['under_title']: group for group in groups
+                 if group.get('under_title')}
+        groups = [group for group in groups if not group.get('under_title')]
         entries = []
         # Printed above every chant on the page.
         entries.extend({'kind': 'blocks', 'blocks': resolved(group['blocks'])}
@@ -69074,6 +69083,8 @@ def build_page_index(chants=None, page_blocks=None):
         for entry in chant_entries:
             entry['kind'] = 'chant'
             entry['invitation_in_block'] = entry['chant']['id'] in invitation_in_prose
+            if entry['starts_here'] and entry['chant']['id'] in under:
+                entry['under_title'] = resolved(under[entry['chant']['id']]['blocks'])
             entries.append(entry)
             entries.extend({'kind': 'blocks', 'blocks': resolved(group['blocks'])}
                            for group in groups if group.get('after') == entry['chant']['id'])

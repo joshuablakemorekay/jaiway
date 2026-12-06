@@ -150,6 +150,10 @@ Progress is kept at the bottom of this file.
   occasion line under สังคะหะวัตถุคาถา, page 48) can only be a page block,
   which shows above the title. Needs a small template change — worth
   doing once the review shows how many pages have one.
+  **Done 2026-12-06.** A page-block group can be marked `under_title`;
+  page 48's line now shows under the title, in the app and the PDF. It is
+  the only page that needs it (page 223's subtitle was already a
+  `rubric_before`).
 - **Footnotes hidden in `source`.** A chant's `source` does not show on the
   page view, so a printed footnote stored only there is invisible. Check
   each page's footnotes render.

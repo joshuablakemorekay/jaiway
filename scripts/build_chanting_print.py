@@ -145,6 +145,9 @@ def page_material():
         lambda: {'before': [], 'after': [], 'before_verse': collections.defaultdict(list)})
 
     for i, entry in enumerate(seq):
+        # A line printed between a chant's title and its first verse.
+        if entry.get('under_title'):
+            out[entry['chant']['id']]['before'].extend(entry['under_title'])
         if entry.get('kind') != 'blocks':
             continue
         blocks = [b for b in entry['blocks']

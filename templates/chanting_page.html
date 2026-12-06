@@ -726,6 +726,22 @@
             {% if chant.title_english and chant.title_thai or chant.title_english and chant.title_pali %}<span class="page-chant-english">{{ chant.title_english }}</span>{% endif %}
         </h2>
 
+        {# A line the book prints between the title and the first verse —
+           page 48's occasion line. #}
+        {% for block in entry.under_title or [] %}
+        {% if block.type == 'heading' %}
+        <h3 class="block-heading under-title">
+            <span class="layer layer-thai">{{ block.thai }}</span>
+            {% if block.english %}<span class="layer layer-english">{{ block.english }}</span>{% endif %}
+        </h3>
+        {% else %}
+        <p class="block-prose under-title">
+            <span class="layer layer-thai">{{ block.thai }}</span>
+            {% if block.english %}<span class="layer layer-english">{{ block.english }}</span>{% endif %}
+        </p>
+        {% endif %}
+        {% endfor %}
+
         {# Suppressed where the page prints the invitation inside a paragraph
            instead of on its own line — showing both puts it on the page
            twice. It stays on the chant for the by-title view. #}
