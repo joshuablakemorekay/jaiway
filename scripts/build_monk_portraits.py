@@ -4,8 +4,9 @@
 
 Josh's photos (2026-12-06) are all different shapes: some wide, some tall,
 some with the monk off to one side. The monks page of the printed book
-shows them side by side, so each is cropped here to the same 3:4
-head-and-shoulders frame and saved in the book folder's "Monks" folder,
+shows them side by side, so each is cropped here to the same square
+frame, wide enough to keep the monk's title fans in (Josh wants them
+shown, 2026-12-06), and saved in the book folder's "Monks" folder,
 where build_chanting_print.py picks them up. The originals are never
 changed.
 
@@ -24,14 +25,14 @@ OUT = os.path.join(BOOK_FOLDER, 'Monks')
 
 # key: (original file in Photos, crop box)
 PORTRAITS = {
-    'laow':    ('68E77843-0923-436B-9897-9F1A1DF70679.jpg', (380, 80, 800, 640)),
-    'robert':  ('IMG_1785.jpg', (530, 300, 890, 780)),
-    'wichet':  ('IMG_1779.JPG', (440, 170, 1040, 970)),
-    'apichat': ('IMG_1759.JPG', (495, 560, 1035, 1280)),
-    'joshua':  ('IMG_1725.jpg', (395, 40, 763, 531)),
+    'laow':    ('68E77843-0923-436B-9897-9F1A1DF70679.jpg', (80, 0, 934, 854)),
+    'robert':  ('IMG_1785.jpg', (300, 0, 1099, 799)),
+    'wichet':  ('IMG_1779.JPG', (0, 40, 1206, 1246)),
+    'apichat': ('IMG_1759.JPG', (0, 380, 1366, 1746)),
+    'joshua':  ('IMG_1725.jpg', (170, 0, 817, 647)),
 }
 
-SIZE = (600, 800)   # 3:4; about 300 dpi at the printed size
+SIZE = (800, 800)   # square; about 380 dpi at the printed size
 
 
 def main():
