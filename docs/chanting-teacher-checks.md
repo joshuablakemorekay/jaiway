@@ -138,6 +138,18 @@ Josh decides those (see `chanting-review-questions.md`).
     pages 20, 82 and 168, read ปะริวัณณะยี (parivaṇṇayī, "praised"). Should
     it be ยี?
 
+## Ceremonies — pages 258–305 (restored to the printed reading 2026-12-06)
+
+34. Pages 258 and 260, ระเบียบสวดมนต์งานพิธีมงคล and ระเบียบสวดเจ็ดตำนานอย่างเต็มที่, the line naming อาฏานาฏิยะปะริตตะ — the book prints
+    จักขุมันตัสสะ **สีรีมะโต**. Page 92 prints **สิรีมะโต** (sirīmato).
+    Should it be สิรีมะโต?
+35. Page 300, คำสมาทานศีล, the second precept — the book prints สิกขาปะทัง
+    **สะทามิยามิ** (ม and ท swapped). The other seven read **สะมาทิยามิ**.
+    Should it be สะมาทิยามิ?
+36. Page 305, คำอปโลกน์กฐิน แบบ 2 รูป — the book prints
+    **สัทธสัญญาสาธุการ** (ธ). Page 306 prints **สัททสัญญา**. Should it be
+    สัททสัญญา?
+
 ## Ordination — อุปสมบท
 
 28. Page 296, กรรมวาจาอุปสมบท (one candidate) — the book prints ตัส์มา

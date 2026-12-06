@@ -137,6 +137,9 @@ Progress is kept at the bottom of this file.
     2026-08-28 rulings at the book are kept as the only departures from the
     printed text: สะมาทิยามิ (page 300), สัททสัญญา (page 305) and สิรีมะโต
     (pages 258 and 260, printed สีรีมะโต; page 92 prints สิรีมะโต).
+    **Reversed 2026-12-06 (Josh): exactly as the book prints.** All three are
+    restored to the printed reading — สะทามิยามิ (page 300), สัทธสัญญา (page
+    305) and สีรีมะโต (pages 258 and 260) — and added to the teachers' list.
 
 ## Still to sweep
 

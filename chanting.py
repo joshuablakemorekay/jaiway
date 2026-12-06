@@ -33336,8 +33336,8 @@ CHANTS = [
         'verses': [
             # Reviewed 2026-12-05 [IMG_0572]: page 305 checked; as printed, the speaker
             #   labels, the printed blanks and the bold rubrics included. Fixed: the
-            #   heading reads แบบ 2 รูป with the Arabic digit the page prints. สัทธสัญญา:
-            #   Josh's 2026-08-28 correction is kept (review question 14, closed 2026-12-06).
+            #   heading reads แบบ 2 รูป with the Arabic digit the page prints. สัทธสัญญา (ธ)
+            #   is kept as printed: Josh 2026-12-06 reverted his 2026-08-28 correction.
             {
                 'number': 1,
                 'page': 305,
@@ -33395,7 +33395,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'ผ้ากฐินทาน กับทั้งผ้าอานิสงสบริวารทั้งปวงนี้ ข้าพเจ้าพิจารณาเห็นสมควรแก่.............เป็นผู้มีสติปัญญาสามารถ เพื่อกระทำกฐินัตถารกิจให้ถูกต้องตามพระบรมพุทธานุญาตได้ ถ้าพระภิกษุรูปใดเห็นไม่สมควรจงทักท้วงขึ้นในท่ามกลางระหว่างสงฆ์ (หยุดนิดหนึ่ง) ถ้าเห็นสมควรแล้วไซร้จงให้สัททสัญญาสาธุการขึ้นให้พร้อมกัน เทอญ. (สาธุ)',
+                'thai': 'ผ้ากฐินทาน กับทั้งผ้าอานิสงสบริวารทั้งปวงนี้ ข้าพเจ้าพิจารณาเห็นสมควรแก่.............เป็นผู้มีสติปัญญาสามารถ เพื่อกระทำกฐินัตถารกิจให้ถูกต้องตามพระบรมพุทธานุญาตได้ ถ้าพระภิกษุรูปใดเห็นไม่สมควรจงทักท้วงขึ้นในท่ามกลางระหว่างสงฆ์ (หยุดนิดหนึ่ง) ถ้าเห็นสมควรแล้วไซร้จงให้สัทธสัญญาสาธุการขึ้นให้พร้อมกัน เทอญ. (สาธุ)',
                 'paiboon': '',
                 'english': 'This kathina cloth, with all its accompanying requisites, I consider fitting for ............., who has the mindfulness and understanding to carry out the spreading of the kathina correctly, in accordance with what the Buddha allowed. If any monk sees it as unfitting, let him object in the midst of the Saṅgha. (pause a moment) If it is seen as fitting, let all raise the sound of approval together. (Sādhu)',
             },
@@ -35056,8 +35056,8 @@ CHANTS = [
     {
         # Reviewed 2026-12-05 [IMG_0567]: page 300 checked; as printed, the
         #   translation lines and the spaced คือ เว้นจาก included. Fixed: the eight
-        #   precepts lose numbers the page doesn't print. สะทามิยามิ: Josh's 2026-08-28
-        #   correction is kept (review question 14, closed 2026-12-06).
+        #   precepts lose numbers the page doesn't print. สะทามิยามิ (ม/ท swapped) is
+        #   kept as printed: Josh 2026-12-06 reverted his 2026-08-28 correction.
         'id': 'kham-samathan-sin',
         'title_thai': 'คำสมาทานศีล',
         'title_pali': '',
@@ -35112,8 +35112,8 @@ CHANTS = [
             },
             {
                 'number': 2,
-                'pali': 'อะทินนาทานา เวระมะณี สิกขาปะทัง สะมาทิยามิ.',
-                'pali_roman': 'Adinnādānā veramaṇī sikkhāpadaṃ samādiyāmi.',
+                'pali': 'อะทินนาทานา เวระมะณี สิกขาปะทัง สะทามิยามิ.',
+                'pali_roman': 'Adinnādānā veramaṇī sikkhāpadaṃ sadāmiyāmi.',
                 'thai': '(ข้าพเจ้าสมาทานซึ่งสิกขาบท คือเว้นจากลักทรัพย์ด้วยตนเองและใช้ให้ผู้อื่นลัก)',
                 'paiboon': '(kâa-pá-jâo sà-maa-taan sʉ̂ŋ sìk-kǎa-bòt kʉʉ wén jàak lák sáp dûay dton-eeŋ lɛ́ chái hâi pûu ʉ̀ʉn lák)',
                 'english': 'I undertake the training rule to abstain from taking what is not given. (I undertake the training rule, that is, to refrain from stealing myself and from having others steal.)',
@@ -45380,9 +45380,9 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'อาฏานาฏิยะปะริตตะ ขึ้น วิปัสสิสสะ นะมัตถุ จักขุมันตัสสะ สิรีมะโต ฯเปฯ จัตตาโร ธัมมา วัฑฒันติ อายุ วัณโณ สุขัง พะลัง.',
+                'thai': 'อาฏานาฏิยะปะริตตะ ขึ้น วิปัสสิสสะ นะมัตถุ จักขุมันตัสสะ สีรีมะโต ฯเปฯ จัตตาโร ธัมมา วัฑฒันติ อายุ วัณโณ สุขัง พะลัง.',
                 'paiboon': '',
-                'english': 'The Āṭānāṭiya Paritta, beginning vipassissa namatthu cakkhumantassa sirīmato … ending cattāro dhammā vaḍḍhanti āyu vaṇṇo sukhaṃ balaṃ.',
+                'english': 'The Āṭānāṭiya Paritta, beginning vipassissa namatthu cakkhumantassa sīrīmato … ending cattāro dhammā vaḍḍhanti āyu vaṇṇo sukhaṃ balaṃ.',
             },
             {
                 'number': 19,
@@ -45828,7 +45828,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'อาฏานาฏิยะปะริตตะ ขึ้น วิปัสสิสสะ นะมัตถุ จักขุมันตัสสะ สิรีมะโต ฯเปฯ วิชชาจะระณะสัมปันนัง พุทธัง วันทามะ โคตะมันติ.',
+                'thai': 'อาฏานาฏิยะปะริตตะ ขึ้น วิปัสสิสสะ นะมัตถุ จักขุมันตัสสะ สีรีมะโต ฯเปฯ วิชชาจะระณะสัมปันนัง พุทธัง วันทามะ โคตะมันติ.',
                 'paiboon': '',
                 'english': 'The Āṭānāṭiya Paritta, beginning vipassissa namatthu cakkhumantassa sīrīmato … vijjācaraṇasampannaṃ buddhaṃ vandāma gotamanti.',
             },
