@@ -102,6 +102,13 @@
         font-size: 11pt;
     }
     .blank-page { page: front; break-before: page; height: 1px; }
+    /* The monks of Wat Mahathat, facing the photo collage. */
+    .monks-page { page: front; break-before: page; text-align: center; padding-top: 55mm; font-size: 11pt; }
+    .monks-page h1.front-heading { margin-bottom: 12mm; }
+    .monks-page .monk { margin: 0 0 9mm; }
+    .monks-page .monk p { margin: 0 0 1mm; max-width: none; }
+    .monks-page .monk-name { font-size: 13pt; font-weight: 600; }
+    .monks-page .monks-note { margin-top: 12mm; font-size: 9.5pt; font-style: italic; }
     .credit-page p { margin: 0 0 2.5mm; }
     .credit-page .credit-name { font-size: 16pt; font-weight: 600; margin: 3mm 0 4mm; }
     .credit-page .credit-app { margin-top: 22mm; font-size: 10pt; line-height: 1.6; }
@@ -1088,6 +1095,33 @@
    facing pair: the left one must fall on an even page, so the build adds a
    blank page before it when it would not. #}
 {% if collage %}
+{# The monks of Wat Mahathat (Josh, 2026-12-06), on the page before the
+   collage that used to be blank. Names exactly as Josh gave them; not to
+   be "corrected". Vassa counted as of 1 November 2026. #}
+<section class="monks-page">
+    <h1 class="front-heading">The monks of Wat Mahathat,<br>King's Bromley, UK</h1>
+    <div class="monk">
+        <p class="monk-name">The Most Venerable Phra Rajawithetpanyakhun<br>(Dr Laow Panyasiri)</p>
+        <p>46 vassa</p>
+        <p>Abbot of Buddhapadipa Temple, London,<br>and former Abbot of Wat Mahathat</p>
+    </div>
+    <div class="monk">
+        <p class="monk-name">Pra Kru Samu Robert Panya Vajiro</p>
+        <p>6 vassa</p>
+        <p>Abbot and Trustee of Wat Mahathat</p>
+    </div>
+    <div class="monk">
+        <p class="monk-name">Phramaha Wichet Suvaddano Sriprom</p>
+        <p>16 vassa</p>
+        <p>Head Monk of Wat Mahathat</p>
+    </div>
+    <div class="monk">
+        <p class="monk-name">Pra Maha Apichat Sudthiyano</p>
+        <p>31 vassa</p>
+        <p>Former Head Monk of Wat Mahathat</p>
+    </div>
+    <p class="monks-note">Vassa counted as of 1 November 2026.</p>
+</section>
 {% if collage_blank %}<section class="blank-page"></section>{% endif %}
 <section class="collage-page"><span class="locator collage-loc">{{ locator('collage') }}</span><img src="{{ collage.left }}" alt=""></section>
 <section class="collage-page"><img src="{{ collage.right }}" alt=""></section>
