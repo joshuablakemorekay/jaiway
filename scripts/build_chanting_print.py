@@ -17,7 +17,7 @@ with an index of every chant. `--volumes` prints the same chants, in the
 same order, as _print/chanting-volume-1/2/3.pdf, following the plan in
 chanting_volumes.py — which Part goes in which volume is one number there,
 so the abbot's decision is a one-line change. Both editions carry the
-occasion guide, the day-of-the-week chants, the Part 18 reflections
+occasion guide, the day-of-the-week chants, the reflections (Part 17)
 (chanting_reflections.py) and the indexes.
 
 Every chant in book order, with all five layers and a short commentary, laid
@@ -95,7 +95,6 @@ PRINT_FONTS = os.path.join(ROOT, 'scripts', 'print_fonts')
 # text changes, re-check the last page of each Part and update this list.
 TIGHT_CHANTS = {
     'kham-kho-khama-phra-rattanatrai', 'mahacunda-bojjhanga-suttam',
-    'dhatupatikula-paccavekkhana',
     'reflection-striving',
 }
 
@@ -667,7 +666,7 @@ def main():
         sys.exit('The edition does not hold every chant exactly once.')
     if sum(bool(b['owen_chants']) for b in books) != 1 or \
             sum(bool(b['reflection_chants']) for b in books) != 1:
-        sys.exit("Ajarn Owen's chants and the Part 18 reflections must each be in exactly one book.")
+        sys.exit("Ajarn Owen's chants and the reflections must each be in exactly one book.")
 
     # Every book is laid out once with placeholder numbers; only then are all
     # pages known, because the occasion guide and the index in one volume

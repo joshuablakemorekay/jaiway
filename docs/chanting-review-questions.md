@@ -192,6 +192,10 @@ Progress is kept at the bottom of this file.
   cited in Thai rubrics and notes still has ์ where the book prints the
   yamakkan: อายัส์มันเตหิปิ (254), ผะริต์วานะ, หันต์วา, สักกัต์วา (256–260),
   page 111 and others. Extend the rule to Pali words inside `thai` fields?
+  **Done 2026-12-06.** Checked at magnification on pages 254 and 256: the
+  Pali words in the notes carry the same zigzag yamakkan as the chant text,
+  clearly unlike the ring of the Thai ์ in มนต์ on the same page. 20 Pali
+  words in Thai notes (pages 254–302) now use ๎; Thai words keep ์.
 
 - **One printed Thai block split across two verses.** On page 220 the
   book prints one Thai paragraph under stanza 1 of

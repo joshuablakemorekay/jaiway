@@ -176,189 +176,6 @@ way and left alone.
 
 CHANTS = [
     {
-        'id': 'khemakhema-saranadipika',
-        'title_thai': 'เขมาเขมะสะระณะทีปิกาคาถา',
-        'title_pali': 'Khemākhema-saraṇadīpikā-gāthā',
-        'title_english': 'Verses on the Secure and Insecure Refuge',
-        'source': 'Dhammapada 188–192',
-        'group': 'General chanting',
-
-        # The one-line summary that shows on the closed card in the index.
-        'summary': (
-            "Five verses contrasting the refuges people run to when "
-            "frightened — mountains, forests, shrines — with the only refuge "
-            "that actually ends suffering."
-        ),
-
-        'when_chanted': 'After the Recollection Verses.',
-
-        'background': [
-            "During the Buddha's lifetime, many people believed that "
-            "mountains, forests, sacred trees and shrines could protect them "
-            "from danger. Observing this, the Buddha taught that although "
-            "such places may provide temporary comfort or a sense of "
-            "security, they cannot bring lasting freedom from suffering.",
-
-            "These verses were spoken to show that true refuge is not found "
-            "in external places, but in understanding and practising the "
-            "Dhamma.",
-        ],
-
-        'meaning': [
-            "The verses contrast ordinary refuges with the Triple Gem — the "
-            "Buddha, the Dhamma and the Sangha.",
-
-            "The Buddha explains that genuine refuge is found by "
-            "understanding the Four Noble Truths and following the Noble "
-            "Eightfold Path, which lead beyond suffering.",
-
-            "These verses are traditionally chanted to reaffirm confidence in "
-            "the Triple Gem and to remind practitioners that lasting safety "
-            "is found through wisdom, ethical conduct and mental cultivation "
-            "rather than external places or objects.",
-        ],
-
-        # The leader's invitation. Pali, so it carries no Thai and no Paiboon.
-        'invitation': {
-            'pali': 'หันทะ มะยัง เขมาเขมะสะระณะทีปิกาคาถาโย ภะณามะ เส',
-            'pali_roman': 'Handa mayaṃ khemākhemasaraṇadīpikāgāthāyo bhaṇāma se',
-            'thai': '',
-            'paiboon': '',
-            'english': (
-                'Now let us recite the verses illuminating the secure and '
-                'insecure refuges.'
-            ),
-        },
-
-        'verses': [
-            {
-                'number': 1,
-                'pali': (
-                    'พะหุง เว สะระณัง ยันติ ปัพพะตานิ วะนานิ จะ\n'
-                    'อารามะรุกขะเจติยานิ มะนุสสา ภะยะตัชชิตา'
-                ),
-                'pali_roman': (
-                    'Bahuṃ ve saraṇaṃ yanti, pabbatāni vanāni ca\n'
-                    'Ārāmarukkhacetiyāni, manussā bhayatajjitā'
-                ),
-                'thai': (
-                    'มนุษย์เป็นอันมาก เมื่อเกิดมีภัยคุกคามแล้ว ก็ถือเอาภูเขาบ้าง '
-                    'ป่าไม้บ้าง อาราม และรุกขเจดีย์บ้าง เป็นสรณะ'
-                ),
-                'paiboon': (
-                    'má-nút bpen an mâak, mʉ̂a gə̀ət mii pai kúk-kaam lɛ́ɛo, '
-                    'gɔ̂ tʉ̌ʉ ao puu-kǎo bâaŋ, bpàa máai bâaŋ, aa-raam '
-                    'lɛ́ rúk-kà-jee-dii bâaŋ, bpen sà-rá-ná'
-                ),
-                'english': (
-                    'Many people, when threatened by fear, go for refuge to '
-                    'mountains, to forests, to parks and to tree-shrines.'
-                ),
-            },
-            {
-                'number': 2,
-                'pali': (
-                    'เนตัง โข สะระณัง เขมัง เนตัง สะระณะมุตตะมัง\n'
-                    'เนตัง สะระณะมาคัมมะ สัพพะทุกขา ปะมุจจะติ'
-                ),
-                'pali_roman': (
-                    'Netaṃ kho saraṇaṃ khemaṃ, netaṃ saraṇamuttamaṃ\n'
-                    'Netaṃ saraṇamāgamma, sabbadukkhā pamuccati'
-                ),
-                'thai': (
-                    'นั่นมิใช่สรณะอันเกษมเลย นั่นมิใช่สรณะอันสูงสุด '
-                    'เขาอาศัยสรณะนั่นแล้ว ย่อมไม่พ้นจากทุกข์ทั้งปวงได้'
-                ),
-                'paiboon': (
-                    'nân mí châi sà-rá-ná an gà-sěem ləəy, nân mí châi '
-                    'sà-rá-ná an sǔuŋ-sùt, kǎo aa-sǎi sà-rá-ná nân lɛ́ɛo, '
-                    'yɔ̂m mâi pón jàak túk táŋ-bpuaŋ dâai'
-                ),
-                'english': (
-                    'That is not a secure refuge, that is not the supreme '
-                    'refuge. Having gone to such a refuge, one is not freed '
-                    'from all suffering.'
-                ),
-            },
-            {
-                'number': 3,
-                'pali': (
-                    'โย จะ พุทธัญจะ ธัมมัญจะ สังฆัญจะ สะระณัง คะโต\n'
-                    'จัตตาริ อะริยะสัจจานิ สัมมัปปัญญายะ ปัสสะติ'
-                ),
-                'pali_roman': (
-                    'Yo ca buddhañca dhammañca, saṅghañca saraṇaṃ gato\n'
-                    'Cattāri ariyasaccāni, sammappaññāya passati'
-                ),
-                'thai': (
-                    'ส่วนผู้ใดถือเอาพระพุทธ พระธรรม พระสงฆ์ เป็นสรณะแล้ว '
-                    'เห็นอริยสัจ คือความจริงอันประเสริฐสี่ ด้วยปัญญาอันชอบ'
-                ),
-                'paiboon': (
-                    'sùan pûu dai tʉ̌ʉ ao prá-pút, prá-tam, prá-sǒŋ bpen '
-                    'sà-rá-ná lɛ́ɛo, hěn à-rí-yá-sàt kʉʉ kwaam jiŋ an '
-                    'bprà-sə̀ət sìi dûay bpan-yaa an chɔ̂ɔp'
-                ),
-                'english': (
-                    'But whoever goes for refuge to the Buddha, the Dhamma '
-                    'and the Sangha sees, with right wisdom, the Four Noble '
-                    'Truths:'
-                ),
-            },
-            {
-                'number': 4,
-                'pali': (
-                    'ทุกขัง ทุกขะสะมุปปาทัง ทุกขัสสะ จะ อะติกกะมัง\n'
-                    'อะริยัญจะ อัฏฐังคิกัง มัคคัง ทุกขูปะสะมะคามินัง'
-                ),
-                'pali_roman': (
-                    'Dukkhaṃ dukkhasamuppādaṃ, dukkhassa ca atikkamaṃ\n'
-                    'Ariyañca aṭṭhaṅgikaṃ maggaṃ, dukkhūpasamagāminaṃ'
-                ),
-                'thai': (
-                    'คือเห็นความทุกข์ เหตุให้เกิดทุกข์ ความก้าวล่วงทุกข์เสียได้ '
-                    'และหนทางมีองค์แปดอันประเสริฐ เครื่องถึงความระงับทุกข์'
-                ),
-                'paiboon': (
-                    'kʉʉ hěn kwaam túk, hèet hâi gə̀ət túk, kwaam gâao lûaŋ '
-                    'túk sǐa dâai, lɛ́ hǒn-taaŋ mii oŋ bpɛ̀ɛt an bprà-sə̀ət, '
-                    'krʉ̂aŋ tʉ̌ŋ kwaam rá-ŋáp túk'
-                ),
-                'english': (
-                    'suffering, the arising of suffering, the transcending of '
-                    'suffering, and the Noble Eightfold Path leading to the '
-                    'stilling of suffering.'
-                ),
-            },
-            {
-                'number': 5,
-                'pali': (
-                    'เอตัง โข สะระณัง เขมัง เอตัง สะระณะมุตตะมัง\n'
-                    'เอตัง สะระณะมาคัมมะ สัพพะทุกขา ปะมุจจะติ ฯ'
-                ),
-                'pali_roman': (
-                    'Etaṃ kho saraṇaṃ khemaṃ, etaṃ saraṇamuttamaṃ\n'
-                    'Etaṃ saraṇamāgamma, sabbadukkhā pamuccati'
-                ),
-                'thai': (
-                    'นั่นแหละเป็นสรณะอันเกษม นั่นเป็นสรณะอันสูงสุด '
-                    'เขาอาศัยสรณะนั่นแล้ว ย่อมพ้นจากทุกข์ทั้งปวงได้'
-                ),
-                'paiboon': (
-                    'nân lɛ̀ bpen sà-rá-ná an gà-sěem, nân bpen sà-rá-ná an '
-                    'sǔuŋ-sùt, kǎo aa-sǎi sà-rá-ná nân lɛ́ɛo, yɔ̂m pón jàak '
-                    'túk táŋ-bpuaŋ dâai'
-                ),
-                'english': (
-                    'That is the secure refuge, that is the supreme refuge. '
-                    'Having gone to such a refuge, one is freed from all '
-                    'suffering.'
-                ),
-            },
-        ],
-    },
-
-    {
         'id': 'sankhara-contemplation',
         'page_start': 222,
         'title_thai': 'บทพิจารณาสังขาร',
@@ -540,471 +357,6 @@ CHANTS = [
                 'thai': 'ประดุจดังว่าท่อนไม้และท่อนฟืน ซึ่งไร้ประโยชน์ แล้วนั้นแล',
                 'paiboon': 'bprà-dùt daŋ wâa tɔ̂n-máai lɛ́ tɔ̂n-fʉʉn sʉ̂ŋ rái bprà-yòot lɛ́ɛo nán-lɛɛ',
                 'english': 'Just like a log of wood or firewood, which is without use.',
-            },
-        ],
-    },
-
-    {
-        # ‼ CHECK: The invitation reads ธาตุปะฏิกูละปัจจะเวกขะณะปารัง. ปารัง
-        #          looks like an OCR slip for ปาฐัง (pāṭhaṃ), which would agree
-        #          with the title ปาโฐ. Reproduced as pasted and romanised
-        #          faithfully as pāraṃ; compare the printed invitation line.
-        # ‼ CHECK: source left empty. The book text you pasted gives no
-        #          canonical attribution, and I have not supplied one from
-        #          memory. If the book prints a source line, it needs adding by
-        #          hand.
-        # ‼ CHECK: The rubric for the second movement reads ขณะรับบิณฑบาต) with
-        #          a closing parenthesis but no opening one, unlike the other
-        #          three. Check whether the book prints ( there.
-
-        'id': 'dhatupatikula-paccavekkhana',
-        'title_thai': 'ธาตุปะฏิกูละปัจจะเวกขะณะปาโฐ',
-        'title_pali': 'Dhātupaṭikūlapaccavekkhaṇapāṭho',
-        # The book prints no separate romanised Thai title, so this
-        # stays empty and the template falls back to `title_pali`.
-        'title_roman': '',
-        'title_english': 'The Reflection on the Elements and on Repulsiveness',
-        # Left empty on purpose: the book text gives no canonical
-        # attribution and none has been supplied from memory.
-        'source': '',
-        'group': 'General chanting',
-
-        'summary': (
-            "A fourfold reflection at the moment of receiving robe, almsfood, "
-            "lodging and medicine: requisite and user alike are mere elements, "
-            "empty of self, made foul by the body."
-        ),
-
-        'when_chanted': (
-            "Recited over the four requisites — robe, almsfood, lodging and "
-            "medicinal support — at the time of receiving or using them, and "
-            "included in the evening chanting of many Thai monasteries."
-        ),
-
-        'background': [
-            "Monastic training requires that the four requisites be received "
-            "and used with reflection rather than appetite, and the chanting "
-            "books preserve more than one formula for doing so. This one takes "
-            "the elemental line: whatever is received is analysed into bare "
-            "elements arising according to conditions, and the same analysis "
-            "is turned at once upon the person receiving it, so that neither "
-            "the gift nor the recipient is left standing as a solid thing.",
-
-            "The text is built as a single reflection repeated four times, "
-            "with only the name of the requisite and the grammatical number "
-            "changing — จีวร and เสนาสนะ taking plural forms, บิณฑบาต and "
-            "คิลานเภสัชบริขาร taking singular. The book marks each repetition "
-            "with a rubric in parentheses naming the moment at which it is "
-            "used. A reader who learns the first movement has effectively "
-            "learned all four.",
-        ],
-
-        'meaning': [
-            "The opening line sets the frame: what lies here is only "
-            "element-matter, ยะถาปัจจะยัง, proceeding as its causes and "
-            "conditions proceed. Nothing is denied existence; what is denied "
-            "is that the thing possesses any nature of its own beyond the "
-            "conditions currently sustaining it. The Thai renders this with "
-            "สักว่าธาตุตามธรรมชาติ, merely elements after the manner of "
-            "nature.",
-
-            "The reflection then extends to the one who uses the requisite. He "
-            "too is ธาตุมัตตะโก, mere elements; นิสสัตโต, not an enduring "
-            "being; นิชชีโว, not a soul or person; สุญโญ, empty of the meaning "
-            "of selfhood. The force of the passage lies in this symmetry. It "
-            "is not that the robe is impersonal while the wearer remains a "
-            "self; the same analysis is applied to both sides of the "
-            "transaction, and the act of using ceases to be an encounter "
-            "between a person and a possession.",
-
-            "The closing movement turns to repulsiveness, and does so with a "
-            "precision worth noticing. The requisites are said to be "
-            "อะชิคุจฉะนียานิ, not repulsive in themselves — cloth, food, "
-            "shelter and medicine are not by nature foul. It is contact with "
-            "this body, perpetually decaying, that renders them so. The "
-            "reflection therefore locates the impurity where the training "
-            "places it: not in the world, but in the body that meets the "
-            "world.",
-        ],
-
-        'invitation': {
-            'pali': 'หันทะ มะยัง ธาตุปะฏิกูละปัจจะเวกขะณะปารัง ภะณามะ เส.',
-            'pali_roman': (
-                "handa mayaṃ dhātupaṭikūlapaccavekkhaṇapāraṃ bhaṇāma se."
-            ),
-            'thai': '',
-            'paiboon': '',
-            'english': (
-                "Now let us recite the passage on the elements and on "
-                "repulsiveness."
-            ),
-        },
-
-        'verses': [
-            # ‼ CORRECTED: thai  เนื่องนิจ → เนืองนิจ. เนื่องนิจ (mai ek) is a
-            #              slip for เนืองนิจ "constantly"; verses 10 and 19
-            #              print it correctly. Verify against the printed page.
-            # ‼ CORRECTED: thai  ตามเหตุตาม ปัจจัย → ตามเหตุตามปัจจัย. Stray
-            #              space inside ปัจจัย closed up; verses 10, 19 and 28
-            #              print it unbroken. Verify against the printed page.
-            # ‼ CORRECTED: paiboon  nʉ̂aŋ nít → nʉaŋ nít. Follows the เนืองนิจ
-            #              correction. Verify against the printed page.
-            {
-                'number': 1,
-                'rubric_before': '(ขณะรับจีวร)',
-                'pali': 'ยะถาปัจจะยัง ปะวัตตะมานัง ธาตุมัตตะเมเวตัง,',
-                'pali_roman': 'yathāpaccayaṃ pavattamānaṃ dhātumattamevetaṃ,',
-                'thai': 'สิ่งเหล่านี้ นี่เป็นสักว่าธาตุตามธรรมชาติเท่านั้น, กำลังเป็นไปตามเหตุตามปัจจัยอยู่เนืองนิจ,',
-                'paiboon': 'sìŋ lào níi nîi bpen sàk wâa tâat dtaam tam-má-châat tâo-nán, gam-laŋ bpen bpai dtaam hèet dtaam bpàt-jai yùu nʉaŋ nít,',
-                'english': 'These things here are merely elements after the manner of nature, proceeding continually according to their causes and conditions,',
-            },
-            {
-                'number': 2,
-                'pali': 'ยะทิทัง จีวะรัง, ตะทุปะภุญชะโก จะ ปุคคะโล,',
-                'pali_roman': 'yadidaṃ cīvaraṃ, tadupabhuñjako ca puggalo,',
-                'thai': 'สิ่งเหล่านี้คือจีวร, และคนผู้ใช้สอยจีวรนั้น,',
-                'paiboon': 'sìŋ lào níi kʉʉ jii-wɔɔn, lɛ́ kon pûu chái sɔ̌ɔy jii-wɔɔn nán,',
-                'english': 'that is to say, this robe, and the person who makes use of it,',
-            },
-            # ‼ CHECK: Pali and Thai are printed run together with no space:
-            #          ธาตุมัตตะโก,เป็นสักว่าธาตุตามธรรมชาติ,. I split them at
-            #          the comma into layers 1 and 3. The same run-together
-            #          occurs at verses 12, 21 and 30.
-            {
-                'number': 3,
-                'pali': 'ธาตุมัตตะโก,',
-                'pali_roman': 'dhātumattako,',
-                'thai': 'เป็นสักว่าธาตุตามธรรมชาติ,',
-                'paiboon': 'bpen sàk wâa tâat dtaam tam-má-châat,',
-                'english': 'are merely elements after the manner of nature,',
-            },
-            {
-                'number': 4,
-                'pali': 'นิสสัตโต,',
-                'pali_roman': 'nissatto,',
-                'thai': 'มิได้เป็นสัตวะอันยั่งยืน,',
-                'paiboon': 'mí dâai bpen sàt-dtà-wá an yâŋ-yʉʉn,',
-                'english': 'not an enduring being,',
-            },
-            # ‼ CORRECTED: thai  ชีวะ อันเป็น → ชีวะอันเป็น. Stray space closed
-            #              up; verses 14, 23 and 32 print ชีวะอันเป็น. Verify
-            #              against the printed page.
-            {
-                'number': 5,
-                'pali': 'นิชชีโว,',
-                'pali_roman': 'nijjīvo,',
-                'thai': 'มิได้เป็นชีวะอันเป็นบุรุษบุคคล,',
-                'paiboon': 'mí dâai bpen chii-wá an bpen bù-rùt bùk-kon,',
-                'english': 'not a soul that is a man or an individual,',
-            },
-            {
-                'number': 6,
-                'pali': 'สุญโญ,',
-                'pali_roman': 'suñño,',
-                'thai': 'ว่างเปล่าจากความหมายแห่งความเป็นตัวตน,',
-                'paiboon': 'wâaŋ bplào jàak kwaam-mǎai hɛ̀ŋ kwaam bpen dtua dton,',
-                'english': 'empty of all meaning of selfhood,',
-            },
-            {
-                'number': 7,
-                'pali': 'สัพพานิ ปะนะ อิมานิ จีวะรานิ อะชิคุจฉะนียานิ,',
-                'pali_roman': 'sabbāni pana imāni cīvarāni ajigucchanīyāni,',
-                'thai': 'ก็จีวรทั้งหมดนี้ ไม่เป็นของน่าเกลียดมาแต่เดิม,',
-                'paiboon': 'gɔ̂ jii-wɔɔn táŋ-mòt níi mâi bpen kɔ̌ɔŋ nâa glìat maa dtɛ̀ɛ dəəm,',
-                'english': 'and all these robes are not from the first things of repulsiveness,',
-            },
-            # ‼ CORRECTED: pali  ปิต์วา → ปัตวา. ปิต์วา is a slip for ปัตวา;
-            #              verses 17, 26 and 35 print ปัตวา, as do standard
-            #              editions. Verify against the printed page.
-            # ‼ CORRECTED: pali_roman  pitvā → patvā. Follows the ปัตวา
-            #              correction. Verify against the printed page.
-            {
-                'number': 8,
-                'pali': 'อิมัง ปูติกายัง ปัตวา',
-                'pali_roman': 'imaṃ pūtikāyaṃ patvā',
-                'thai': 'ครั้นมาถูกเข้ากับกายอันเน่าอยู่เป็นนิจนี้แล้ว,',
-                'paiboon': 'krán maa tùuk kâo gàp gaai an nâo yùu bpen nít níi lɛ́ɛo,',
-                'english': 'but having come into contact with this body, which is perpetually foul,',
-            },
-            # ‼ CHECK: Ends with a comma and no ฯ, where the parallel closing
-            #          lines at verses 18 and 27 end with ฯ. The Thai line
-            #          likewise carries no closing punctuation.
-            {
-                'number': 9,
-                'pali': 'อะติวิยะ ชิคุจฉะนียานิ ชายันติ,',
-                'pali_roman': 'ativiya jigucchanīyāni jāyanti,',
-                'thai': 'ย่อมกลายเป็นของน่าเกลียดอย่างยิ่งไปด้วยกัน',
-                'paiboon': 'yɔ̂m glaai bpen kɔ̌ɔŋ nâa glìat yàaŋ-yîŋ bpai dûay-gan',
-                'english': 'they too become exceedingly repulsive.',
-            },
-            # ‼ CHECK: Thai ends with a full stop (เนืองนิจ.) where the
-            #          parallel lines end with a comma. Reproduced as pasted.
-            {
-                'number': 10,
-                'rubric_before': '(ขณะรับบิณฑบาต)',
-                'pali': 'ยะถาปัจจะยัง ปะวัตตะมานัง ธาตุมัตตะเมเวตัง,',
-                'pali_roman': 'yathāpaccayaṃ pavattamānaṃ dhātumattamevetaṃ,',
-                'thai': 'สิ่งเหล่านี้ นี่เป็นสักว่าธาตุตามธรรมชาติเท่านั้น, กำลังเป็นไปตามเหตุตามปัจจัยอยู่เนืองนิจ.',
-                'paiboon': 'sìŋ lào níi nîi bpen sàk wâa tâat dtaam tam-má-châat tâo-nán, gam-laŋ bpen bpai dtaam hèet dtaam bpàt-jai yùu nʉaŋ nít.',
-                'english': 'These things here are merely elements after the manner of nature, proceeding continually according to their causes and conditions.',
-            },
-            # ‼ CHECK: Thai reads คือบิณฑบาต และคน with no comma after บิณฑบาต,
-            #          where verses 2 and 20 place a comma there. Reproduced as
-            #          pasted.
-            {
-                'number': 11,
-                'pali': 'ยะทิทัง ปิณฑะปาโต, ตะทุปะภุญชะโก จะ ปุคคะโล,',
-                'pali_roman': 'yadidaṃ piṇḍapāto, tadupabhuñjako ca puggalo,',
-                'thai': 'สิ่งเหล่านี้คือบิณฑบาต และคนบริโภคบิณฑบาตนั้น,',
-                'paiboon': 'sìŋ lào níi kʉʉ bin-tá-bàat lɛ́ kon bɔɔ-rí-pôok bin-tá-bàat nán,',
-                'english': 'that is to say, this almsfood, and the person who consumes it,',
-            },
-            {
-                'number': 12,
-                'pali': 'ธาตุมัตตะโก,',
-                'pali_roman': 'dhātumattako,',
-                'thai': 'เป็นสักว่าธาตุตามธรรมชาติ,',
-                'paiboon': 'bpen sàk wâa tâat dtaam tam-má-châat,',
-                'english': 'are merely elements after the manner of nature,',
-            },
-            {
-                'number': 13,
-                'pali': 'นิสสัตโต,',
-                'pali_roman': 'nissatto,',
-                'thai': 'มิได้เป็นสัตวะอันยั่งยืน,',
-                'paiboon': 'mí dâai bpen sàt-dtà-wá an yâŋ-yʉʉn,',
-                'english': 'not an enduring being,',
-            },
-            {
-                'number': 14,
-                'pali': 'นิชชีโว,',
-                'pali_roman': 'nijjīvo,',
-                'thai': 'มิได้เป็นชีวะอันเป็นบุรุษบุคคล,',
-                'paiboon': 'mí dâai bpen chii-wá an bpen bù-rùt bùk-kon,',
-                'english': 'not a soul that is a man or an individual,',
-            },
-            {
-                'number': 15,
-                'pali': 'สุญโญ,',
-                'pali_roman': 'suñño,',
-                'thai': 'ว่างเปล่าจากความหมายแห่งความเป็นตัวตน,',
-                'paiboon': 'wâaŋ bplào jàak kwaam-mǎai hɛ̀ŋ kwaam bpen dtua dton,',
-                'english': 'empty of all meaning of selfhood,',
-            },
-            {
-                'number': 16,
-                'pali': 'สัพโพ ปะนายัง ปิณฑะปาโต อะชิคุจฉะนีโย,',
-                'pali_roman': 'sabbo panāyaṃ piṇḍapāto ajigucchanīyo,',
-                'thai': 'ก็บิณฑบาตทั้งหมดนี้ ไม่เป็นของน่าเกลียดมาแต่เดิม,',
-                'paiboon': 'gɔ̂ bin-tá-bàat táŋ-mòt níi mâi bpen kɔ̌ɔŋ nâa glìat maa dtɛ̀ɛ dəəm,',
-                'english': 'and all this almsfood is not from the first a thing of repulsiveness,',
-            },
-            # ‼ CHECK: Pali and Thai are printed run together with no space:
-            #          ปัตวา,ครั้นมาถูกเข้า. I split them at the comma. The
-            #          same run-together occurs at verse 35.
-            {
-                'number': 17,
-                'pali': 'อิมัง ปูติกายัง ปัตวา,',
-                'pali_roman': 'imaṃ pūtikāyaṃ patvā,',
-                'thai': 'ครั้นมาถูกเข้ากับกายอันเน่าอยู่เป็นนิจนี้แล้ว,',
-                'paiboon': 'krán maa tùuk kâo gàp gaai an nâo yùu bpen nít níi lɛ́ɛo,',
-                'english': 'but having come into contact with this body, which is perpetually foul,',
-            },
-            # ‼ CHECK: The ฯ at the end of the Pali line has been rendered as a
-            #          full stop in pali_roman, since IAST has no equivalent
-            #          mark. Same treatment at verse 27.
-            {
-                'number': 18,
-                'pali': 'อะติวิยะ ชิคุจฉะนีโย ชายะติ ฯ',
-                'pali_roman': 'ativiya jigucchanīyo jāyati.',
-                'thai': 'ย่อมกลายเป็นของน่าเกลียดอย่างยิ่งไปด้วยกัน',
-                'paiboon': 'yɔ̂m glaai bpen kɔ̌ɔŋ nâa glìat yàaŋ-yîŋ bpai dûay-gan',
-                'english': 'it too becomes exceedingly repulsive.',
-            },
-            # ‼ CHECK: Thai lacks the comma after เท่านั้น and has no closing
-            #          punctuation at all, unlike the parallel lines at verses
-            #          1, 10 and 28. Reproduced as pasted.
-            {
-                'number': 19,
-                'rubric_before': '(ขณะรับเสนาสนะ)',
-                'pali': 'ยะถาปัจจะยัง ปะวัตตะมานัง ธาตุมัตตะเมเวตัง,',
-                'pali_roman': 'yathāpaccayaṃ pavattamānaṃ dhātumattamevetaṃ,',
-                'thai': 'สิ่งเหล่านี้ นี่เป็นสักว่าธาตุตามธรรมชาติเท่านั้น กำลังเป็นไปตามเหตุตามปัจจัยอยู่เนืองนิจ',
-                'paiboon': 'sìŋ lào níi nîi bpen sàk wâa tâat dtaam tam-má-châat tâo-nán gam-laŋ bpen bpai dtaam hèet dtaam bpàt-jai yùu nʉaŋ nít',
-                'english': 'These things here are merely elements after the manner of nature, proceeding continually according to their causes and conditions,',
-            },
-            # ‼ CHECK: Pali reads ยะทิทัง เสนาสะนัง ตะทุปะภุญชะโก with no comma
-            #          after เสนาสะนัง, where verses 2 and 29 have one.
-            #          Reproduced as pasted.
-            {
-                'number': 20,
-                'pali': 'ยะทิทัง เสนาสะนัง ตะทุปะภุญชะโก จะ ปุคคะโล,',
-                'pali_roman': 'yadidaṃ senāsanaṃ tadupabhuñjako ca puggalo,',
-                'thai': 'สิ่งเหล่านี้คือเสนาสนะ, และบุคคลผู้ใช้สอยเสนาสนะนั้น,',
-                'paiboon': 'sìŋ lào níi kʉʉ sěe-naa-sà-ná, lɛ́ bùk-kon pûu chái sɔ̌ɔy sěe-naa-sà-ná nán,',
-                'english': 'that is to say, this lodging, and the person who makes use of it,',
-            },
-            {
-                'number': 21,
-                'pali': 'ธาตุมัตตะโก,',
-                'pali_roman': 'dhātumattako,',
-                'thai': 'เป็นสักว่าธาตุตามธรรมชาติ,',
-                'paiboon': 'bpen sàk wâa tâat dtaam tam-má-châat,',
-                'english': 'are merely elements after the manner of nature,',
-            },
-            # ‼ CORRECTED: thai  มีได้ → มิได้. มีได้ is a slip for มิได้ "is
-            #              not"; verses 4, 13 and 31 print มิได้. Verify
-            #              against the printed page.
-            # ‼ CORRECTED: paiboon  mii dâai → mí dâai. Follows the มิได้
-            #              correction. Verify against the printed page.
-            {
-                'number': 22,
-                'pali': 'นิสสัตโต,',
-                'pali_roman': 'nissatto,',
-                'thai': 'มิได้เป็นสัตวะอันยั่งยืน,',
-                'paiboon': 'mí dâai bpen sàt-dtà-wá an yâŋ-yʉʉn,',
-                'english': 'not an enduring being,',
-            },
-            {
-                'number': 23,
-                'pali': 'นิชชีโว,',
-                'pali_roman': 'nijjīvo,',
-                'thai': 'มิได้เป็นชีวะอันเป็นบุรุษบุคคล,',
-                'paiboon': 'mí dâai bpen chii-wá an bpen bù-rùt bùk-kon,',
-                'english': 'not a soul that is a man or an individual,',
-            },
-            {
-                'number': 24,
-                'pali': 'สุญโญ,',
-                'pali_roman': 'suñño,',
-                'thai': 'ว่างเปล่าจากความหมายแห่งความเป็นตัวตน,',
-                'paiboon': 'wâaŋ bplào jàak kwaam-mǎai hɛ̀ŋ kwaam bpen dtua dton,',
-                'english': 'empty of all meaning of selfhood,',
-            },
-            {
-                'number': 25,
-                'pali': 'สัพพานิ ปะนะ อิมานิ เสนาสะนานิ อะชิคุจฉะนียานิ,',
-                'pali_roman': 'sabbāni pana imāni senāsanāni ajigucchanīyāni,',
-                'thai': 'ก็เสนาสนะทั้งหมดนี้ ไม่เป็นของน่าเกลียดมาแต่เดิม,',
-                'paiboon': 'gɔ̂ sěe-naa-sà-ná táŋ-mòt níi mâi bpen kɔ̌ɔŋ nâa glìat maa dtɛ̀ɛ dəəm,',
-                'english': 'and all these lodgings are not from the first things of repulsiveness,',
-            },
-            # ‼ CHECK: The source breaks this line as อิมัง / ปูติกายัง ปัตวา,
-            #          across two lines. I joined it with a single space;
-            #          confirm the book prints it as one line.
-            {
-                'number': 26,
-                'pali': 'อิมัง ปูติกายัง ปัตวา,',
-                'pali_roman': 'imaṃ pūtikāyaṃ patvā,',
-                'thai': 'ครั้นมาถูกเข้ากับกายอันเน่าอยู่เป็นนิจนี้แล้ว,',
-                'paiboon': 'krán maa tùuk kâo gàp gaai an nâo yùu bpen nít níi lɛ́ɛo,',
-                'english': 'but having come into contact with this body, which is perpetually foul,',
-            },
-            {
-                'number': 27,
-                'pali': 'อะติวิยะ ชิคุจฉะนียานิ ชายันติ ฯ',
-                'pali_roman': 'ativiya jigucchanīyāni jāyanti.',
-                'thai': 'ย่อมกลายเป็นของน่าเกลียดอย่างยิ่งไปด้วยกัน',
-                'paiboon': 'yɔ̂m glaai bpen kɔ̌ɔŋ nâa glìat yàaŋ-yîŋ bpai dûay-gan',
-                'english': 'they too become exceedingly repulsive.',
-            },
-            # ‼ CHECK: Thai has เนื่องนิจ again, matching verse 1 but differing
-            #          from verses 10 and 19. Reproduced as pasted.
-            # ‼ CORRECTED: thai  เนื่องนิจ → เนืองนิจ. Same slip as verse 1.
-            #              Verify against the printed page.
-            # ‼ CORRECTED: paiboon  nʉ̂aŋ nít → nʉaŋ nít. Follows the เนืองนิจ
-            #              correction. Verify against the printed page.
-            {
-                'number': 28,
-                'rubric_before': '(ขณะรับคิลานเภสัช)',
-                'pali': 'ยะถาปัจจะยัง ปะวัตตะมานัง ธาตุมัตตะเมเวตัง,',
-                'pali_roman': 'yathāpaccayaṃ pavattamānaṃ dhātumattamevetaṃ,',
-                'thai': 'สิ่งเหล่านี้ นี่เป็นสักว่าธาตุตามธรรมชาติเท่านั้น, กำลังเป็นไปตามเหตุตามปัจจัยอยู่เนืองนิจ,',
-                'paiboon': 'sìŋ lào níi nîi bpen sàk wâa tâat dtaam tam-má-châat tâo-nán, gam-laŋ bpen bpai dtaam hèet dtaam bpàt-jai yùu nʉaŋ nít,',
-                'english': 'These things here are merely elements after the manner of nature, proceeding continually according to their causes and conditions,',
-            },
-            # ‼ CORRECTED: thai  เภสัชบริบาร → เภสัชบริขาร. บริบาร is a slip
-            #              for บริขาร (parikkhāra, "requisite"). Verify against
-            #              the printed page.
-            # ‼ CORRECTED: thai  เภสัชบริชาร → เภสัชบริขาร. บริชาร is a second,
-            #              different slip for บริขาร in the same line. Verify
-            #              against the printed page.
-            # ‼ CORRECTED: paiboon  bɔɔ-rí-baan → bɔɔ-rí-kǎan. Follows the
-            #              บริขาร correction. Verify against the printed page.
-            # ‼ CORRECTED: paiboon  bɔɔ-rí-chaan → bɔɔ-rí-kǎan. Follows the
-            #              บริขาร correction. Verify against the printed page.
-            {
-                'number': 29,
-                'pali': 'ยะทิทัง คิลานะปัจจะยะเภสัชชะปะริกขาโร, ตะทุปะภุญชะโก จะ ปุคคะโล,',
-                'pali_roman': 'yadidaṃ gilānapaccayabhesajjaparikkhāro, tadupabhuñjako ca puggalo,',
-                'thai': 'สิ่งเหล่านี้คือเภสัชบริขารอันเกื้อกูลแก่คนไข้, และคนผู้บริโภคเภสัชบริขารนั้น,',
-                'paiboon': 'sìŋ lào níi kʉʉ pee-sàt bɔɔ-rí-kǎan an gʉ̂a-guun gɛ̀ɛ kon-kâi, lɛ́ kon pûu bɔɔ-rí-pôok pee-sàt bɔɔ-rí-kǎan nán,',
-                'english': 'that is to say, this medicinal requisite that supports the sick, and the person who makes use of it,',
-            },
-            {
-                'number': 30,
-                'pali': 'ธาตุมัตตะโก,',
-                'pali_roman': 'dhātumattako,',
-                'thai': 'เป็นสักว่าธาตุตามธรรมชาติ,',
-                'paiboon': 'bpen sàk wâa tâat dtaam tam-má-châat,',
-                'english': 'are merely elements after the manner of nature,',
-            },
-            {
-                'number': 31,
-                'pali': 'นิสสัตโต,',
-                'pali_roman': 'nissatto,',
-                'thai': 'มิได้เป็นสัตวะอันยั่งยืน,',
-                'paiboon': 'mí dâai bpen sàt-dtà-wá an yâŋ-yʉʉn,',
-                'english': 'not an enduring being,',
-            },
-            {
-                'number': 32,
-                'pali': 'นิชชีโว,',
-                'pali_roman': 'nijjīvo,',
-                'thai': 'มิได้เป็นชีวะอันเป็นบุรุษบุคคล,',
-                'paiboon': 'mí dâai bpen chii-wá an bpen bù-rùt bùk-kon,',
-                'english': 'not a soul that is a man or an individual,',
-            },
-            {
-                'number': 33,
-                'pali': 'สุญโญ,',
-                'pali_roman': 'suñño,',
-                'thai': 'ว่างเปล่าจากความหมายแห่งความเป็นตัวตน,',
-                'paiboon': 'wâaŋ bplào jàak kwaam-mǎai hɛ̀ŋ kwaam bpen dtua dton,',
-                'english': 'empty of all meaning of selfhood,',
-            },
-            # ‼ CORRECTED: thai  คิลานเภสัชบริการ → คิลานเภสัชบริขาร. บริการ
-            #              ("service") is a slip for บริขาร (parikkhāra); the
-            #              Pali line reads ปะริกขาโร. Verify against the
-            #              printed page.
-            # ‼ CORRECTED: paiboon  bɔɔ-rí-gaan → bɔɔ-rí-kǎan. Follows the
-            #              บริขาร correction. Verify against the printed page.
-            {
-                'number': 34,
-                'pali': 'สัพโพ ปะนายัง คิลานะปัจจะยะเภสัชชะปะริกขาโร อะชิคุจฉะนีโย,',
-                'pali_roman': 'sabbo panāyaṃ gilānapaccayabhesajjaparikkhāro ajigucchanīyo,',
-                'thai': 'ก็คิลานเภสัชบริขารทั้งหมดนี้ ไม่เป็นของน่าเกลียดมาแต่เดิม,',
-                'paiboon': 'gɔ̂ kí-laa-ná-pee-sàt bɔɔ-rí-kǎan táŋ-mòt níi mâi bpen kɔ̌ɔŋ nâa glìat maa dtɛ̀ɛ dəəm,',
-                'english': 'and all this medicinal support is not from the first a thing of repulsiveness,',
-            },
-            {
-                'number': 35,
-                'pali': 'อิมัง ปูติกายัง ปัตวา,',
-                'pali_roman': 'imaṃ pūtikāyaṃ patvā,',
-                'thai': 'ครั้นมาถูกเข้ากับกายอันเน่าอยู่เป็นนิจนี้แล้ว,',
-                'paiboon': 'krán maa tùuk kâo gàp gaai an nâo yùu bpen nít níi lɛ́ɛo,',
-                'english': 'but having come into contact with this body, which is perpetually foul,',
-            },
-            # ‼ CHECK: Ends with a comma rather than ฯ, unlike verses 18 and
-            #          27, and the Thai adds ดังนี้ which the other three
-            #          movements do not have. Both reproduced as pasted.
-            {
-                'number': 36,
-                'pali': 'อะติวิยะ ชิคุจฉะนีโย ชายะติ,',
-                'pali_roman': 'ativiya jigucchanīyo jāyati,',
-                'thai': 'ย่อมกลายเป็นของน่าเกลียดอย่างยิ่งไปด้วยกัน ดังนี้,',
-                'paiboon': 'yɔ̂m glaai bpen kɔ̌ɔŋ nâa glìat yàaŋ-yîŋ bpai dûay-gan daŋ-níi,',
-                'english': 'it too becomes exceedingly repulsive. So it is.',
             },
         ],
     },
@@ -1308,8 +660,9 @@ CHANTS = [
     {
         # Reviewed 2026-12-05 [IMG_0290.PNG]: added from the photograph of
         #   page 28. Josh chose a separate entry for this printing, so the
-        #   older unpaged copy ('khemakhema-saranadipika', with its Thai
-        #   translation and invitation) is kept exactly as it was. Page 28
+        #   older unpaged copy ('khemakhema-saranadipika', typed from pasted
+        #   text) was REMOVED 2026-12-06 (Josh): every chant now comes from
+        #   the book's own pages. Page 28
         #   prints this chant Pali only, as ten two-column lines, under the
         #   LONG title and number 10., with no invitation. Footnote 2 sits on
         #   the title and footnote 3 on the last line; both are page
@@ -34376,7 +33729,7 @@ CHANTS = [
                 'number': 5,
                 'pali': '',
                 'pali_roman': '',
-                'thai': '(ถ้า 2 ผืนว่า ท์วิจีวะรัง ถ้าทั้ง 3 ผืนว่า ติจีวะรัง)',
+                'thai': '(ถ้า 2 ผืนว่า ท๎วิจีวะรัง ถ้าทั้ง 3 ผืนว่า ติจีวะรัง)',
                 'paiboon': '',
                 'english': '(For two cloths say tvicīvaraṃ; for all three say ticīvaraṃ)',
             },
@@ -43502,7 +42855,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'ถ้าเป็นงานมงคล สวดพระคาถาหรือพระสูตรที่มีความหมายเกี่ยวกับงานมงคล เช่น เทวะตาทิสสะทักขิณานุโมทะนาคาถา วิหาระทานะคาถา กาละทานะสุตตะคาถา อัคคัปปะสาทะสุตตะ และมงคลจักรวาฬน้อย เป็นต้นต่อจาก ยะถา-สัพพี- แล้วจึงสวด ภะวะตุ สัพพะมังคะลัง ฯเปฯ ต่อไป ตัวอย่างเช่น อนุโมทนาในงานทำบุญฉลองอายุเมื่อสวด ยะถา- สัพพี -จบแล้ว สวด เทวะตาทิสสะทักขิณานุโมทะนาคาถา และ เทวะตาภิสัมมันตะนะคาถา ต่อกันรวดเดียว คือ ยัส์มิง ปะเทเส กัปเปติ ฯเปฯ ตัส์มา หิ เน รักขะณะ อัปปะมัตตา แล้วสวด โส อัตถะลัทโธ สำหรับเจ้าภาพเป็นบุรุษ หรือ สา อัตถะลัทธา สำหรับเจ้าภาพเป็นสตรี หรือ เต อัตถะลัทธา สำหรับเจ้าภาพ',
+                'thai': 'ถ้าเป็นงานมงคล สวดพระคาถาหรือพระสูตรที่มีความหมายเกี่ยวกับงานมงคล เช่น เทวะตาทิสสะทักขิณานุโมทะนาคาถา วิหาระทานะคาถา กาละทานะสุตตะคาถา อัคคัปปะสาทะสุตตะ และมงคลจักรวาฬน้อย เป็นต้นต่อจาก ยะถา-สัพพี- แล้วจึงสวด ภะวะตุ สัพพะมังคะลัง ฯเปฯ ต่อไป ตัวอย่างเช่น อนุโมทนาในงานทำบุญฉลองอายุเมื่อสวด ยะถา- สัพพี -จบแล้ว สวด เทวะตาทิสสะทักขิณานุโมทะนาคาถา และ เทวะตาภิสัมมันตะนะคาถา ต่อกันรวดเดียว คือ ยัส๎มิง ปะเทเส กัปเปติ ฯเปฯ ตัส๎มา หิ เน รักขะณะ อัปปะมัตตา แล้วสวด โส อัตถะลัทโธ สำหรับเจ้าภาพเป็นบุรุษ หรือ สา อัตถะลัทธา สำหรับเจ้าภาพเป็นสตรี หรือ เต อัตถะลัทธา สำหรับเจ้าภาพ',
                 'paiboon': '',
                 'english': 'If it is an auspicious occasion, chant verses or discourses whose meaning bears on such an occasion — for instance the Devatādissadakkhiṇānumodanā verses, the Vihāradāna verses, the Kāladānasutta verses, the Aggappasāda Sutta and the Lesser Maṅgala Cakkavāḷa — after yathā-sabbī-, and then chant bhavatu sabbamaṅgalaṃ … For example, at a merit-making for long life: when yathā- sabbī- is finished, chant the Devatādissadakkhiṇānumodanā verses and the Devatābhisammantana verses straight through, that is yasmiṃ padese kappeti … tasmā hi ne rakkhaṇa appamattā; then chant so atthaladdho if the host is a man, or sā atthaladdhā if the host is a woman, or te atthaladdhā if the hosts',
             },
@@ -43638,7 +42991,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': '๔. สวด ชะยะปะริตตะคาถา ขึ้น มะหาการุณิโก นาโถ หิตายะ สัพพะปาณินัง ฯเปฯ ปะทักขิณานิ กัต์วานะ ละภันตัตเถ ปะทักขิเณ สวด ภะวะตุ สัพพะมังคะลัง ฯเปฯ สะทา โสตถี ภะวันตุ เต. ต่อรวดเดียว ไม่หยุดขึ้นใหม่ เมื่อสวดจบแล้วจึงเตรียมการฉันภัตตาหารต่อไป',
+                'thai': '๔. สวด ชะยะปะริตตะคาถา ขึ้น มะหาการุณิโก นาโถ หิตายะ สัพพะปาณินัง ฯเปฯ ปะทักขิณานิ กัต๎วานะ ละภันตัตเถ ปะทักขิเณ สวด ภะวะตุ สัพพะมังคะลัง ฯเปฯ สะทา โสตถี ภะวันตุ เต. ต่อรวดเดียว ไม่หยุดขึ้นใหม่ เมื่อสวดจบแล้วจึงเตรียมการฉันภัตตาหารต่อไป',
                 'paiboon': '',
                 'english': 'Chant the Jayaparitta verses, beginning mahākāruṇiko nātho hitāya sabbapāṇinaṃ … ending padakkhiṇāni katvāna labhantatthe padakkhiṇe; then chant bhavatu sabbamaṅgalaṃ … sadā sotthī bhavantu te, straight through without stopping and starting again. When the chanting is finished, preparations for the meal follow.',
             },
@@ -44074,7 +43427,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'สวด นักขัตตะยักขะภูตานัง ฯเปฯ หันต์วา เตสัง อุปัททะเว.',
+                'thai': 'สวด นักขัตตะยักขะภูตานัง ฯเปฯ หันต๎วา เตสัง อุปัททะเว.',
                 'paiboon': '',
                 'english': 'Chant nakkhattayakkhabhūtānaṃ … hantvā tesaṃ upaddave.',
             },
@@ -44199,7 +43552,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'การหยดเทียนพระพุทธมนต์ลงในน้ำพระพุทธมนต์ ปรกติเป็นหน้าที่ของพระเถระผู้เป็นประธานสวด มีนิยมใช้หยดเทียนในเมื่อสวดถึงบท ระตะนะสุตตะ คือพอสวดไปถึงบท มังคะละสุตตะ ให้เจ้าภาพงานเริ่มจุดเทียนพระพุทธมนต์ ติดไว้ที่ภาชนะน้ำพระพุทธมนต์ แล้วยกภาชนะนั้นประเคนพระเถระผู้เป็นประธาน พอสวดไปถึงบท ระตะนะสุตตะ ขึ้น เย สุปปะยุตตา มะนะสา ทัฬเหนะ ฯเปฯ ประธานเริ่มหยดเทียนลงในน้ำพระพุทธมนต์ พอสวดถึงบท ขีณัง ปุราณัง นะวัง นัตถิ สัมภะวัง วิรัตตะจิตตายะติเก ภะวัส์มิง เต ขีณะพีชา อะวิรุฬหิฉันทา นิพพันติ ธีรา ให้จุ่ม',
+                'thai': 'การหยดเทียนพระพุทธมนต์ลงในน้ำพระพุทธมนต์ ปรกติเป็นหน้าที่ของพระเถระผู้เป็นประธานสวด มีนิยมใช้หยดเทียนในเมื่อสวดถึงบท ระตะนะสุตตะ คือพอสวดไปถึงบท มังคะละสุตตะ ให้เจ้าภาพงานเริ่มจุดเทียนพระพุทธมนต์ ติดไว้ที่ภาชนะน้ำพระพุทธมนต์ แล้วยกภาชนะนั้นประเคนพระเถระผู้เป็นประธาน พอสวดไปถึงบท ระตะนะสุตตะ ขึ้น เย สุปปะยุตตา มะนะสา ทัฬเหนะ ฯเปฯ ประธานเริ่มหยดเทียนลงในน้ำพระพุทธมนต์ พอสวดถึงบท ขีณัง ปุราณัง นะวัง นัตถิ สัมภะวัง วิรัตตะจิตตายะติเก ภะวัส๎มิง เต ขีณะพีชา อะวิรุฬหิฉันทา นิพพันติ ธีรา ให้จุ่ม',
                 'paiboon': '',
                 'english': 'Dripping the candle into the lustral water is ordinarily the duty of the presiding elder. It is usual to drip the candle when the chanting reaches the Ratana Sutta. That is: when the chanting reaches the Maṅgala Sutta, the host lights the candle and fixes it to the vessel of lustral water, then lifts the vessel and presents it to the presiding elder. When the chanting reaches the Ratana Sutta at ye suppayuttā manasā daḷhena …, the one presiding begins to drip the candle into the water. When the chanting reaches khīṇaṃ purāṇaṃ navaṃ natthi sambhavaṃ, virattacittāyatike bhavasmiṃ, te khīṇabījā aviruḷhichandā, nibbanti dhīrā, he dips',
             },
@@ -44231,7 +43584,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'บทขัดชุมนุมเทวดานั้น ถ้าเป็นพระราชพิธีและสวดมนต์ในพระราชสถาน ให้ขึ้นต้นบทขัดตั้งแต่ สะรัชชัง สะเสนัง สะพันธุง นะรินทัง ฯเปฯ ธัมมัสสะวะนะกาโล อะยัมภะทันตา. ถ้าเป็นงานพิธีอื่นๆ นอกจากพระราชพิธี ให้ขึ้นบทขัดชุมนุมเทวดา เริ่มแต่ ผะริต์วานะ เมตตัง สะเมตตา เป็นต้นไป จงระมัดระวังมักเผลอไปขึ้นต้นบท ปะริตตานุภาโว ฯเปฯ',
+                'thai': 'บทขัดชุมนุมเทวดานั้น ถ้าเป็นพระราชพิธีและสวดมนต์ในพระราชสถาน ให้ขึ้นต้นบทขัดตั้งแต่ สะรัชชัง สะเสนัง สะพันธุง นะรินทัง ฯเปฯ ธัมมัสสะวะนะกาโล อะยัมภะทันตา. ถ้าเป็นงานพิธีอื่นๆ นอกจากพระราชพิธี ให้ขึ้นบทขัดชุมนุมเทวดา เริ่มแต่ ผะริต๎วานะ เมตตัง สะเมตตา เป็นต้นไป จงระมัดระวังมักเผลอไปขึ้นต้นบท ปะริตตานุภาโว ฯเปฯ',
                 'paiboon': '',
                 'english': 'As for the introduction assembling the devas: if it is a royal ceremony and the chanting is in a royal place, begin the introduction at sarajjaṃ sasenaṃ sabandhuṃ narindaṃ … ending dhammassavanakālo ayambhadantā. If it is any other ceremony than a royal one, begin the introduction assembling the devas at pharitvāna mettaṃ sametā onward. Take care — it is easy to slip and begin at parittānubhāvo … instead.',
             },
@@ -44534,7 +43887,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'สวด อะนัตตะลักขะณะสุตตัง ประธานขึ้นต้นบท เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา ฯเปฯ เอวัง เม วิญญาณัง มา อะโหสีติ. ลงตรงนี้แล้วประธานขึ้นต่อไป ตัง กิง มัญญะถะ ภิกขะเว ฯเปฯ เอวะเมตัง ยะถาภูตัง สัมมัปปัญญายะ ทัฏฐัพพัง ลงตรงนี้อีกวาระหนึ่งแล้วประธานขึ้นต่อไป เอวัง ปัสสัง ภิกขะเว สุต์วา อะริยะสาวะโก ฯเปฯ ปัญจะวัคคิยานัง ภิกขูนัง อะนุปาทายะ อาสะเวหิ จิตตานิ วิมุจจิงสูติ.',
+                'thai': 'สวด อะนัตตะลักขะณะสุตตัง ประธานขึ้นต้นบท เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา ฯเปฯ เอวัง เม วิญญาณัง มา อะโหสีติ. ลงตรงนี้แล้วประธานขึ้นต่อไป ตัง กิง มัญญะถะ ภิกขะเว ฯเปฯ เอวะเมตัง ยะถาภูตัง สัมมัปปัญญายะ ทัฏฐัพพัง ลงตรงนี้อีกวาระหนึ่งแล้วประธานขึ้นต่อไป เอวัง ปัสสัง ภิกขะเว สุต๎วา อะริยะสาวะโก ฯเปฯ ปัญจะวัคคิยานัง ภิกขูนัง อะนุปาทายะ อาสะเวหิ จิตตานิ วิมุจจิงสูติ.',
                 'paiboon': '',
                 'english': 'Chant the Anattalakkhaṇa Sutta. The one presiding begins evaṃ me sutaṃ, ekaṃ samayaṃ bhagavā … down to evaṃ me viññāṇaṃ mā ahosīti, and stops there; then he continues taṃ kiṃ maññatha bhikkhave … down to evametaṃ yathābhūtaṃ sammappaññāya daṭṭhabbaṃ, and stops there once more; then he continues evaṃ passaṃ bhikkhave sutvā ariyasāvako … ending pañcavaggiyānaṃ bhikkhūnaṃ anupādāya āsavehi cittāni vimucciṃsūti.',
             },
@@ -44567,7 +43920,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'สวด ภัทเทกะรัตตะคาถา ขึ้น อะตีตัง นาน์วาคะเมยยะ นัปปะฏิกังเข อะนาคะตัง ฯเปฯ ตัง เว ภัทเทกะรัตโตติ สันโต อาจิกขะเต มุนีติ.',
+                'thai': 'สวด ภัทเทกะรัตตะคาถา ขึ้น อะตีตัง นาน๎วาคะเมยยะ นัปปะฏิกังเข อะนาคะตัง ฯเปฯ ตัง เว ภัทเทกะรัตโตติ สันโต อาจิกขะเต มุนีติ.',
                 'paiboon': '',
                 'english': 'Chant the Bhaddekaratta verses, beginning atītaṃ nānvāgameyya nappaṭikaṅkhe anāgataṃ … ending taṃ ve bhaddekaratto ti santo ācikkhate munīti.',
             },
@@ -44599,7 +43952,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'การสวด อาทิตตะปะริยายะสุตตะ มีนิยมขึ้นในระหว่างดังนี้ เมื่อขัดจบแล้วขึ้น เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา ฯเปฯ ลง มะโน อาทิตโต ธัมมา อาทิตตา ฯเปฯ โสเกหิ ปะริเทเวหิ ทุกเขหิ โทมะนัสเสหิ อุปายาเสหิ อาทิตตันติ วะทามิ. แล้วขึ้น เอวัง ปัสสัง ภิกขะเว สุต์วา อะริยะสาวะโก ฯเปฯ ตัสสะ ภิกขุสะหัสสัสสะ อะนุปาทายะ อาสะเวหิ จิตตานิ วิมุจจิงสูติ.',
+                'thai': 'การสวด อาทิตตะปะริยายะสุตตะ มีนิยมขึ้นในระหว่างดังนี้ เมื่อขัดจบแล้วขึ้น เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา ฯเปฯ ลง มะโน อาทิตโต ธัมมา อาทิตตา ฯเปฯ โสเกหิ ปะริเทเวหิ ทุกเขหิ โทมะนัสเสหิ อุปายาเสหิ อาทิตตันติ วะทามิ. แล้วขึ้น เอวัง ปัสสัง ภิกขะเว สุต๎วา อะริยะสาวะโก ฯเปฯ ตัสสะ ภิกขุสะหัสสัสสะ อะนุปาทายะ อาสะเวหิ จิตตานิ วิมุจจิงสูติ.',
                 'paiboon': '',
                 'english': 'For the Ādittapariyāya Sutta it is usual to break in the middle thus: when the introduction is finished, begin evaṃ me sutaṃ, ekaṃ samayaṃ bhagavā … down to mano āditto dhammā ādittā … sokehi paridevehi dukkhehi domanassehi upāyāsehi ādittanti vadāmi; then begin evaṃ passaṃ bhikkhave sutvā ariyasāvako … ending tassa bhikkhusahassassa anupādāya āsavehi cittāni vimucciṃsūti.',
             },
@@ -44869,7 +44222,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'กะระณียะเมตตะสุตตะ ขึ้น เมตตัญจะ สัพพะโลกัส์มิง ฯเปฯ นะ หิ ชาตุ คัพภะเสยยัง ปุนะเรตีติ.',
+                'thai': 'กะระณียะเมตตะสุตตะ ขึ้น เมตตัญจะ สัพพะโลกัส๎มิง ฯเปฯ นะ หิ ชาตุ คัพภะเสยยัง ปุนะเรตีติ.',
                 'paiboon': '',
                 'english': 'The Karaṇīyametta Sutta, beginning mettañca sabbalokasmiṃ … ending na hi jātu gabbhaseyyaṃ punaretīti.',
             },
@@ -44934,7 +44287,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'นัตถิ เม สะระณัง อัญญัง ฯเปฯ โหตุ เต ชะยะมังคะลัง ยังกิญจิ ระตะนัง โลเก ฯเปฯ ตัส์มา โสตถี ภะวันตุ เต.',
+                'thai': 'นัตถิ เม สะระณัง อัญญัง ฯเปฯ โหตุ เต ชะยะมังคะลัง ยังกิญจิ ระตะนัง โลเก ฯเปฯ ตัส๎มา โสตถี ภะวันตุ เต.',
                 'paiboon': '',
                 'english': 'Natthi me saraṇaṃ aññaṃ … hotu te jayamaṅgalaṃ; yaṃ kiñci ratanaṃ loke … tasmā sotthī bhavantu te.',
             },
@@ -44978,7 +44331,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'นักขัตตะยักขะภูตานัง ฯเปฯ หันต์วา เตสัง อุปัททะเว.',
+                'thai': 'นักขัตตะยักขะภูตานัง ฯเปฯ หันต๎วา เตสัง อุปัททะเว.',
                 'paiboon': '',
                 'english': 'Nakkhattayakkhabhūtānaṃ … hantvā tesaṃ upaddave.',
             },
@@ -45008,7 +44361,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'เมื่อทายกอาราธนาพระปริตรจบแล้ว พระภิกษุรูปหนึ่งตั้งพัดขัดชุมนุมเทวดาขึ้น ผะริต์วานะ เมตตัง สะเมตตา ฯเปฯ ธัมมัสสะวะนะกาโล อะยัมภะทันตา วางพัดไว้แล้ว ประธานนำสวดดังนี้',
+                'thai': 'เมื่อทายกอาราธนาพระปริตรจบแล้ว พระภิกษุรูปหนึ่งตั้งพัดขัดชุมนุมเทวดาขึ้น ผะริต๎วานะ เมตตัง สะเมตตา ฯเปฯ ธัมมัสสะวะนะกาโล อะยัมภะทันตา วางพัดไว้แล้ว ประธานนำสวดดังนี้',
                 'paiboon': '',
                 'english': 'When the layman has finished requesting the parittas, one monk raises his fan and chants the introduction assembling the devas, pharitvāna mettaṃ sametā … ending dhammassavanakālo ayambhadantā; then he sets the fan down and the one presiding leads the chanting thus:',
             },
@@ -45085,7 +44438,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'กะระณียะเมตตะสุตตะ ขึ้น เมตตัญจะ สัพพะโลกัส์มิง ฯเปฯ นะ หิ ชาตุ คัพภะเสยยัง ปุนะเรตีติ.',
+                'thai': 'กะระณียะเมตตะสุตตะ ขึ้น เมตตัญจะ สัพพะโลกัส๎มิง ฯเปฯ นะ หิ ชาตุ คัพภะเสยยัง ปุนะเรตีติ.',
                 'paiboon': '',
                 'english': 'The Karaṇīyametta Sutta, mettañca sabbalokasmiṃ … na hi jātu gabbhaseyyaṃ punaretīti.',
             },
@@ -45199,7 +44552,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'เมื่อทายกอาราธนาพระปริตรจบแล้ว พระภิกษุรูปหนึ่งตั้งพัดขัดชุมนุมเทวดา ขึ้น ผะริต์วานะ เมตตัง สะเมตตา ภะทันตา ฯเปฯ ธัมมัสสะวะนะกาโล อะยัมภะทันตา. วางพัดไว้ แล้วพระเถระผู้เป็นประธานนำสวดต่อไปตามลำดับดังต่อไปนี้',
+                'thai': 'เมื่อทายกอาราธนาพระปริตรจบแล้ว พระภิกษุรูปหนึ่งตั้งพัดขัดชุมนุมเทวดา ขึ้น ผะริต๎วานะ เมตตัง สะเมตตา ภะทันตา ฯเปฯ ธัมมัสสะวะนะกาโล อะยัมภะทันตา. วางพัดไว้ แล้วพระเถระผู้เป็นประธานนำสวดต่อไปตามลำดับดังต่อไปนี้',
                 'paiboon': '',
                 'english': 'When the layman has finished requesting the parittas, one monk raises his fan and chants the introduction assembling the devas, pharitvāna mettaṃ sametā bhadantā … ending dhammassavanakālo ayambhadantā. He sets the fan down, and the presiding elder leads the chanting in order as follows:',
             },
@@ -45349,7 +44702,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'ข. ขึ้น ภูตะปุพพัง ภิกขะเว แล้วลง มะเมวะ ตัส์มิง สะมะเย อะนุสสะเรยยาถะ.',
+                'thai': 'ข. ขึ้น ภูตะปุพพัง ภิกขะเว แล้วลง มะเมวะ ตัส๎มิง สะมะเย อะนุสสะเรยยาถะ.',
                 'paiboon': '',
                 'english': 'b. Begin bhūtapubbaṃ bhikkhave and end at mameva tasmiṃ samaye anussareyyātha.',
             },
@@ -45423,7 +44776,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'สักกัต์วา พุทธะระตะนัง ฯเปฯ โรคา วูปะสะเมนตุ เต แล้วสวด นัตถิ เม สะระณัง อัญญัง และ ยังกิญจิ ระตะนัง โลเก ต่อไปโดยไม่ต้องหยุดในระหว่าง ดังนี้ นัตถิ เม สะระณัง อัญญัง ฯเปฯ โหตุ เต ชะยะมังคะลัง ยังกิญจิ ระตะนัง โลเก ฯเปฯ ตัส์มา โสตถี ภะวันตุ เต.',
+                'thai': 'สักกัต๎วา พุทธะระตะนัง ฯเปฯ โรคา วูปะสะเมนตุ เต แล้วสวด นัตถิ เม สะระณัง อัญญัง และ ยังกิญจิ ระตะนัง โลเก ต่อไปโดยไม่ต้องหยุดในระหว่าง ดังนี้ นัตถิ เม สะระณัง อัญญัง ฯเปฯ โหตุ เต ชะยะมังคะลัง ยังกิญจิ ระตะนัง โลเก ฯเปฯ ตัส๎มา โสตถี ภะวันตุ เต.',
                 'paiboon': '',
                 'english': 'Sakkatvā buddharatanaṃ … rogā vūpasamentu te; then chant natthi me saraṇaṃ aññaṃ and yaṃ kiñci ratanaṃ loke straight on without stopping in between, thus: natthi me saraṇaṃ aññaṃ … hotu te jayamaṅgalaṃ; yaṃ kiñci ratanaṃ loke … tasmā sotthī bhavantu te.',
             },
@@ -45467,7 +44820,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'นักขัตตะยักขะภูตานัง ฯเปฯ หันต์วา เตสัง อุปัททะเว.',
+                'thai': 'นักขัตตะยักขะภูตานัง ฯเปฯ หันต๎วา เตสัง อุปัททะเว.',
                 'paiboon': '',
                 'english': 'Nakkhattayakkhabhūtānaṃ … hantvā tesaṃ upaddave.',
             },
@@ -45667,7 +45020,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'เมื่อทายกอาราธนาพระปริตรจบแล้ว พระภิกษุรูปหนึ่งตั้งพัดขัดชุมนุมเทวดาขึ้น ผะริต์วานะ เมตตัง สะเมตตา ภะทันตา ฯเปฯ ธัมมัสสะวะนะกาโล อะยัมภะทันตา. วางพัดไว้แล้วพระเถระผู้เป็นประธานนำสวดต่อไปตามลำดับดังนี้ คือ',
+                'thai': 'เมื่อทายกอาราธนาพระปริตรจบแล้ว พระภิกษุรูปหนึ่งตั้งพัดขัดชุมนุมเทวดาขึ้น ผะริต๎วานะ เมตตัง สะเมตตา ภะทันตา ฯเปฯ ธัมมัสสะวะนะกาโล อะยัมภะทันตา. วางพัดไว้แล้วพระเถระผู้เป็นประธานนำสวดต่อไปตามลำดับดังนี้ คือ',
                 'paiboon': '',
                 'english': 'When the layman has finished requesting the parittas, one monk raises his fan and chants the introduction assembling the devas, pharitvāna mettaṃ sametā bhadantā … ending dhammassavanakālo ayambhadantā. He sets the fan down, and the presiding elder leads the chanting in order, thus:',
             },
@@ -45732,7 +45085,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'หยุดสวดไว้เพียงนี้ แล้วพระภิกษุรูปที่ขัดตั้งพัดเริ่มขัด เย สันตา สันตะจิตตา ติสะระณะสะระณา เอตถะ โลกันตะเร วา ฯเปฯ อะนีฆา สุมะนา โหนตุ สะหะ สัพเพหิ ญาติภิ แล้วขัด ธัมมะจักกัปปะวัตตะนะสุตตะ ต่อไปว่า อะนุตตะรัง อะภิสัมโพธิง สัมพุชฌิต์วา ตะถาคะโต ฯเปฯ เวยยากะระณะปาเฐนะ สังคีตันตัมภะณามะ เส.',
+                'thai': 'หยุดสวดไว้เพียงนี้ แล้วพระภิกษุรูปที่ขัดตั้งพัดเริ่มขัด เย สันตา สันตะจิตตา ติสะระณะสะระณา เอตถะ โลกันตะเร วา ฯเปฯ อะนีฆา สุมะนา โหนตุ สะหะ สัพเพหิ ญาติภิ แล้วขัด ธัมมะจักกัปปะวัตตะนะสุตตะ ต่อไปว่า อะนุตตะรัง อะภิสัมโพธิง สัมพุชฌิต๎วา ตะถาคะโต ฯเปฯ เวยยากะระณะปาเฐนะ สังคีตันตัมภะณามะ เส.',
                 'paiboon': '',
                 'english': 'The chanting stops here. The monk who gave the introduction raises his fan and begins ye santā santacittā tisaraṇasaraṇā ettha lokantare vā … anīghā sumanā hontu saha sabbehi ñātibhi; then he gives the introduction to the Dhammacakkappavattana Sutta, anuttaraṃ abhisambodhiṃ sambujjhitvā tathāgato … veyyākaraṇapāṭhena saṅgītantambhaṇāma se.',
             },
@@ -45742,7 +45095,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'วางพัดไว้ พระเถระผู้เป็นประธานนำสวด ธัมมะจักกัปปะวัตตะนะสุตตัง ขึ้นต้นบทว่า เอวัมเม สุตัง รองประธานและพระภิกษุนอกนี้รับ เอกัง สะมะยัง ภะคะวา ฯเปฯ ต่อกันไปจนถึง อิทัง โข ปะนะ ภิกขะเว ทุกขะนิโรธะคามินี ปะฏิปะทา อะริยะสัจจัง. อะยะเมวะ อะริโย อัฏฐังคิโก มัคโค. เสยยะถีทัง. สัมมาทิฏฐิ สัมมาสังกัปโป สัมมาวาจา สัมมากัมมันโต สัมมาอาชีโว สัมมาวายาโม สัมมาสะติ สัมมาสะมาธิ. ลงพร้อมกันที่ตรงนี้ แล้วประธานขึ้นบทต่อไปว่า อิทัง ทุกขัง นอกนี้รับต่อพร้อมกันว่า อะริยะสัจจันติ เม ภิกขะเว ฯเปฯ สวดจนถึง ปะวัตติเต จะ ภะคะวะตา ธัมมะจักเก ภุมมา เทวา สัททะมะนุสสาเวสุง เอตัมภะคะวะตา ฯเปฯ พ์รัห์มุนา วา เกนะจิ วา โลกัส์มินติ. ลงพร้อมกันที่ตรงนี้เป็นวาระที่ 2 แล้วประธานขึ้นบทต่อไปว่า ภุมมานัง นอกนี้รับพร้อมกันว่า เทวานัง สัททัง สุต์วา ฯเปฯ สวดไปจนถึง พ์รัห์มุนา วา เกนะจิ วา โลกัส์มินติ. ลงพร้อมกันที่ตรงนี้เป็นวาระที่ 3 แล้วประธานขึ้นบทต่อไปว่า อิติหะ เตนะ นอกนี้รับพร้อมกันว่า ขะเณนะ เตนะ มุหุตเตนะ ฯเปฯ สวดต่อไปจนจบ คือ อัญญาโกณฑัญโญเต์ววะ นามัง อะโหสีติ.',
+                'thai': 'วางพัดไว้ พระเถระผู้เป็นประธานนำสวด ธัมมะจักกัปปะวัตตะนะสุตตัง ขึ้นต้นบทว่า เอวัมเม สุตัง รองประธานและพระภิกษุนอกนี้รับ เอกัง สะมะยัง ภะคะวา ฯเปฯ ต่อกันไปจนถึง อิทัง โข ปะนะ ภิกขะเว ทุกขะนิโรธะคามินี ปะฏิปะทา อะริยะสัจจัง. อะยะเมวะ อะริโย อัฏฐังคิโก มัคโค. เสยยะถีทัง. สัมมาทิฏฐิ สัมมาสังกัปโป สัมมาวาจา สัมมากัมมันโต สัมมาอาชีโว สัมมาวายาโม สัมมาสะติ สัมมาสะมาธิ. ลงพร้อมกันที่ตรงนี้ แล้วประธานขึ้นบทต่อไปว่า อิทัง ทุกขัง นอกนี้รับต่อพร้อมกันว่า อะริยะสัจจันติ เม ภิกขะเว ฯเปฯ สวดจนถึง ปะวัตติเต จะ ภะคะวะตา ธัมมะจักเก ภุมมา เทวา สัททะมะนุสสาเวสุง เอตัมภะคะวะตา ฯเปฯ พ๎รัห๎มุนา วา เกนะจิ วา โลกัส๎มินติ. ลงพร้อมกันที่ตรงนี้เป็นวาระที่ 2 แล้วประธานขึ้นบทต่อไปว่า ภุมมานัง นอกนี้รับพร้อมกันว่า เทวานัง สัททัง สุต๎วา ฯเปฯ สวดไปจนถึง พ๎รัห๎มุนา วา เกนะจิ วา โลกัส๎มินติ. ลงพร้อมกันที่ตรงนี้เป็นวาระที่ 3 แล้วประธานขึ้นบทต่อไปว่า อิติหะ เตนะ นอกนี้รับพร้อมกันว่า ขะเณนะ เตนะ มุหุตเตนะ ฯเปฯ สวดต่อไปจนจบ คือ อัญญาโกณฑัญโญเต๎ววะ นามัง อะโหสีติ.',
                 'paiboon': '',
                 'english': 'He sets the fan down. The presiding elder leads the Dhammacakkappavattana Sutta, beginning evaṃ me sutaṃ; the vice-president and the other monks take it up at ekaṃ samayaṃ bhagavā … and carry on to idaṃ kho pana bhikkhave dukkhanirodhagāminī paṭipadā ariyasaccaṃ, ayameva ariyo aṭṭhaṅgiko maggo, seyyathīdaṃ, sammādiṭṭhi sammāsaṅkappo sammāvācā sammākammanto sammāājīvo sammāvāyāmo sammāsati sammāsamādhi. All close together here. The president then begins idaṃ dukkhaṃ and the rest take it up together at ariyasaccanti me bhikkhave … chanting as far as pavattite ca bhagavatā dhammacakke bhummā devā saddamanussāvesuṃ etambhagavatā … brahmunā vā kenaci vā lokasminti. All close together here, the second time. The president then begins bhummānaṃ and the rest take it up at devānaṃ saddaṃ sutvā … as far as brahmunā vā kenaci vā lokasminti. All close together here, the third time. The president then begins itiha tena and the rest take it up at khaṇena tena muhuttena … to the end, aññākoṇḍaññoteva nāmaṃ ahosīti.',
             },
@@ -45795,7 +45148,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'กะระณียะเมตตะสุตตะ ขึ้น เมตตัญจะ สัพพะโลกัส์มิง ฯเปฯ นะ หิ ชาตุ คัพภะเสยยัง ปุนะเรตีติ.',
+                'thai': 'กะระณียะเมตตะสุตตะ ขึ้น เมตตัญจะ สัพพะโลกัส๎มิง ฯเปฯ นะ หิ ชาตุ คัพภะเสยยัง ปุนะเรตีติ.',
                 'paiboon': '',
                 'english': 'The Karaṇīyametta Sutta, beginning mettañca sabbalokasmiṃ … na hi jātu gabbhaseyyaṃ punaretīti.',
             },
@@ -45817,7 +45170,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'ธะชัคคะสุตตะ ขึ้น อิติปิ โส ภะคะวา ฯเปฯ ส์วากขาโต ภะคะวะตา ธัมโม ฯเปฯ สุปะฏิปันโน ภะคะวะโต สาวะกะสังโฆ ฯเปฯ อะนุตตะรัง ปุญญักเขตตัง โลกัสสาติ.',
+                'thai': 'ธะชัคคะสุตตะ ขึ้น อิติปิ โส ภะคะวา ฯเปฯ ส๎วากขาโต ภะคะวะตา ธัมโม ฯเปฯ สุปะฏิปันโน ภะคะวะโต สาวะกะสังโฆ ฯเปฯ อะนุตตะรัง ปุญญักเขตตัง โลกัสสาติ.',
                 'paiboon': '',
                 'english': 'The Dhajagga Sutta, beginning itipi so bhagavā … svākkhāto bhagavatā dhammo … supaṭipanno bhagavato sāvakasaṅgho … anuttaraṃ puññakkhettaṃ lokassāti.',
             },
@@ -45860,7 +45213,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'นัตถิ เม สะระณัง อัญญัง พุทโธ เม สะระณัง วะรัง ฯเปฯ เอเตนะ สัจจะวัชเชนะ โหตุ เต ชะยะมังคะลัง แล้วสวด ยังกิญจิ ระตะนัง ต่อไปไม่ต้องลง คือ ยังกิญจิ ระตะนัง โลเก ฯเปฯ ตัส์มา โสตถี ภะวันตุ เต.',
+                'thai': 'นัตถิ เม สะระณัง อัญญัง พุทโธ เม สะระณัง วะรัง ฯเปฯ เอเตนะ สัจจะวัชเชนะ โหตุ เต ชะยะมังคะลัง แล้วสวด ยังกิญจิ ระตะนัง ต่อไปไม่ต้องลง คือ ยังกิญจิ ระตะนัง โลเก ฯเปฯ ตัส๎มา โสตถี ภะวันตุ เต.',
                 'paiboon': '',
                 'english': 'Natthi me saraṇaṃ aññaṃ, buddho me saraṇaṃ varaṃ … etena saccavajjena hotu te jayamaṅgalaṃ; then chant yaṃ kiñci ratanaṃ straight on without closing, that is yaṃ kiñci ratanaṃ loke … tasmā sotthī bhavantu te.',
             },
@@ -45904,7 +45257,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'นักขัตตะยักขะภูตานัง ฯเปฯ หันต์วา เตสัง อุปัททะเว.',
+                'thai': 'นักขัตตะยักขะภูตานัง ฯเปฯ หันต๎วา เตสัง อุปัททะเว.',
                 'paiboon': '',
                 'english': 'Nakkhattayakkhabhūtānaṃ … hantvā tesaṃ upaddave.',
             },
@@ -46081,7 +45434,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'พระเถระตอบว่า อะหัง ขะมามิ, อายัส์มันเตหิปิ เม ขะมิตัพพัง.',
+                'thai': 'พระเถระตอบว่า อะหัง ขะมามิ, อายัส๎มันเตหิปิ เม ขะมิตัพพัง.',
                 'paiboon': '',
                 'english': 'The elder answers ahaṃ khamāmi, āyasmantehipi me khamitabbaṃ.',
             },
@@ -46104,7 +45457,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'นี้สำหรับผู้ขอขมาโทษหลายรูป ถ้ารูปเดียวให้เปลี่ยนตามภาษานิยม คือ คำว่า ขะมะตุ โน ภันเต เปลี่ยนเป็น ขะมะตุ เม ภันเต คำว่า อายัส์มันเตหิปิ เม ขะมิตัพพัง เปลี่ยนเป็น อายัส์มะตาปิ เม ขะมิตัพพัง. คำว่า ขะมามะ ภันเต เปลี่ยนเป็น ขะมามิ ภันเต คำว่า เถเร ปะมาเทนะ สำหรับพระเถระ 10 พรรษาขึ้นไป ถ้าต่ำกว่า 10 พรรษาลงมาเปลี่ยนเป็น อายัส์มันเต ปะมาเทนะ.',
+                'thai': 'นี้สำหรับผู้ขอขมาโทษหลายรูป ถ้ารูปเดียวให้เปลี่ยนตามภาษานิยม คือ คำว่า ขะมะตุ โน ภันเต เปลี่ยนเป็น ขะมะตุ เม ภันเต คำว่า อายัส๎มันเตหิปิ เม ขะมิตัพพัง เปลี่ยนเป็น อายัส๎มะตาปิ เม ขะมิตัพพัง. คำว่า ขะมามะ ภันเต เปลี่ยนเป็น ขะมามิ ภันเต คำว่า เถเร ปะมาเทนะ สำหรับพระเถระ 10 พรรษาขึ้นไป ถ้าต่ำกว่า 10 พรรษาลงมาเปลี่ยนเป็น อายัส๎มันเต ปะมาเทนะ.',
                 'paiboon': '',
                 'english': 'This is for several monks asking pardon together. For one alone the wording changes as usage requires: khamatu no bhante becomes khamatu me bhante; āyasmantehipi me khamitabbaṃ becomes āyasmatāpi me khamitabbaṃ; khamāma bhante becomes khamāmi bhante. And there ye pamādena is for an elder of ten rains or more; below ten rains it becomes āyasmante pamādena.',
             },
@@ -68950,6 +68303,10 @@ def build_contents(chants=None, front_page=None):
         chants = CHANTS
 
     chant_id_by_title = {}
+    # A chant the book prints twice (ธาตุปะฏิกูละปัจจะเวกขะณะปาโฐ on pages 61
+    # and 207) has one title and two entries; each contents line must open
+    # the printing on ITS page, so the page settles it before the title does.
+    chant_id_by_title_page = {}
     english_by_title = {}
     roman_by_title = {}
     roman_fallback_by_title = {}
@@ -68958,6 +68315,8 @@ def build_contents(chants=None, front_page=None):
         if not title:
             continue
         chant_id_by_title.setdefault(title, chant['id'])
+        if chant.get('page_start'):
+            chant_id_by_title_page.setdefault((title, chant['page_start']), chant['id'])
         if chant.get('title_english'):
             english_by_title.setdefault(title, chant['title_english'])
         if chant.get('title_pali'):
@@ -68965,13 +68324,27 @@ def build_contents(chants=None, front_page=None):
         if chant.get('title_roman'):
             roman_fallback_by_title.setdefault(title, chant['title_roman'])
 
-    return [
-        {
+    by_id = {chant['id']: chant for chant in chants}
+
+    def linked(title, printed):
+        cid = (chant_id_by_title_page.get((title, thai_number(printed)))
+               or chant_id_by_title.get(title))
+        return cid, by_id.get(cid, {})
+
+    rows = []
+    for front, level, title, printed in _CONTENTS_LINES:
+        if front_page is not None and front != front_page:
+            continue
+        cid, chant = linked(title, printed)
+        rows.append({
             'front_page': front,
             'level': level,
             'title': title,
-            'title_english': english_by_title.get(
-                title, _CONTENTS_ENGLISH.get(title, '')),
+            # From the chant this line opens, so two printings that share a
+            # title can each keep their own English.
+            'title_english': (chant.get('title_english')
+                              or english_by_title.get(
+                                  title, _CONTENTS_ENGLISH.get(title, ''))),
             # title_pali, then the table, then title_roman — in that order for
             # a reason. `title_pali` is IAST and is the same system the table
             # uses, so it can be trusted first. `title_roman` is older and
@@ -68981,7 +68354,8 @@ def build_contents(chants=None, front_page=None):
             # kept as a last resort, because a rough romanisation still beats a
             # Thai-only line, but it must not outrank a proper one.
             'title_roman': (
-                roman_by_title.get(title)
+                chant.get('title_pali')
+                or roman_by_title.get(title)
                 or _CONTENTS_ROMAN.get(title)
                 or roman_fallback_by_title.get(title, '')),
             # WHICH system that reading is in, named with the CHANT_LAYERS key
@@ -68993,11 +68367,9 @@ def build_contents(chants=None, front_page=None):
                 'pali_roman' if title in _CONTENTS_PALI_ROMAN else 'paiboon'),
             'page_printed': printed,
             'page': thai_number(printed),
-            'chant_id': chant_id_by_title.get(title),
-        }
-        for front, level, title, printed in _CONTENTS_LINES
-        if front_page is None or front == front_page
-    ]
+            'chant_id': cid,
+        })
+    return rows
 
 
 CONTENTS = build_contents()

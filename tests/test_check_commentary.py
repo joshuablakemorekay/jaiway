@@ -171,7 +171,7 @@ def test_the_spelling_rule_only_touches_long_diphthongs():
 
 
 def test_every_chant_in_the_real_book_has_its_commentary():
-    """310 of 310, and nothing else keeps it that way.
+    """308 of 308, and nothing else keeps it that way.
 
     The pass finished with every chant carrying all five fields. This is what
     stops the next chant being added without them and nobody noticing until a
@@ -179,7 +179,7 @@ def test_every_chant_in_the_real_book_has_its_commentary():
     """
     import chanting
     assert shape(chanting.CHANTS) == []
-    assert len(chanting.CHANTS) == 310
+    assert len(chanting.CHANTS) == 308
 
 
 def test_no_lao_and_no_untraceable_thai_in_the_real_book():

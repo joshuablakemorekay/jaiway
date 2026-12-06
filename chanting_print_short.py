@@ -4098,33 +4098,4 @@ SHORT = {
             'stirred.'
         ),
     },
-    'khemakhema-saranadipika': {
-        'background': (
-            "In the Buddha's time many believed mountains, forests, sacred trees "
-            'and shrines could protect them. The Buddha taught that such places may '
-            'comfort, but cannot bring lasting freedom from suffering.'
-        ),
-        'meaning': (
-            'The verses contrast these refuges with the Triple Gem. True refuge is '
-            'found by understanding the four noble truths and following the '
-            'eightfold path. They are chanted to renew confidence that lasting '
-            'safety comes from wisdom, conduct and mental cultivation, not from '
-            'places or objects.'
-        ),
-    },
-    'dhatupatikula-paccavekkhana': {
-        'background': (
-            'Monastic training requires the four requisites to be used with '
-            'reflection rather than appetite. This reflection analyses each '
-            'requisite into elements and then turns the same analysis on the person '
-            'using it. The same paragraph is repeated four times, once per '
-            'requisite.'
-        ),
-        'meaning': (
-            'The robe is merely elements arising from conditions, and so is its '
-            'user: not a being, not a soul, empty. The requisites are not repulsive '
-            'in themselves; contact with this decaying body makes them so. The '
-            'impurity lies not in the world but in the body that meets it.'
-        ),
-    },
 }

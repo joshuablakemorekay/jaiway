@@ -17,7 +17,7 @@ Draft rule (Pra Kru Bob's note):
     Volume 1  the daily book: morning and evening chanting, the protection
               chants and blessings used most (Maṅgala, Bojjhaṅga, Jayamaṅgala,
               sharing of merit, the Mātikā), the day-of-the-week chants and
-              the Part 18 reflections
+              the reflections (Part 17)
     Volume 2  more suttas: the evening discourses and the observance-day
               suttas, and the chanting with Thai translation
     Volume 3  the least used: the Sekhiya rules, formal requests,
@@ -53,10 +53,11 @@ PART_VOLUME = {
     13: 2,   # Morning and Evening Chanting, with Thai Translation
     14: 3,   # Miscellaneous Chants and Formal Requests
     15: 3,   # Appendix: Ceremonies and Procedures
-    16: 3,   # Other Chants
 }
-OWEN_VOLUME = 3        # Part 17, Ajarn Owen's chants and his word lists
-REFLECTIONS_VOLUME = 1   # Part 18, the Part 18 reflections
+OWEN_VOLUME = 3        # Part 16, Ajarn Owen's chants and his word lists
+# (Part 16 "Other Chants" held only two unpaged pasted copies, removed
+# 2026-12-06, so Owen's chants and the reflections moved up one.)
+REFLECTIONS_VOLUME = 1   # Part 17, the reflections
 
 # Part 7 holds the twelve protection chants (book pages 77-102) and then the
 # evening discourses (103-128). The protection chants are Volume 1; from the

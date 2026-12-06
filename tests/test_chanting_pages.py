@@ -26,6 +26,25 @@ from chanting import (  # noqa: E402
     contents_stretches, describe_coverage, describe_pages, page_coverage)
 
 
+
+# Sample chants for the fixtures, by name. They used to be CHANTS[0..3] by
+# position, which silently changed when two unpaged copies were removed from
+# the book (2026-12-06). Real page markers are stripped so each fixture sets
+# its own pages, as the unpaged originals let it.
+SAMPLE_IDS = ('khemakhema-saranadipika-plae', 'sankhara-contemplation',
+              'dhatupatikula-paccavekkhana-plae', 'tilakkhanadi-gatha')
+
+
+def sample(index):
+    import copy
+
+    import chanting as chanting_module
+    chant = copy.deepcopy(chanting_module.get_chant(SAMPLE_IDS[index]))
+    chant.pop('page_start', None)
+    for verse in chant['verses']:
+        verse.pop('page', None)
+    return chant
+
 def verse(number, page=None):
     """A verse with only the keys the page index looks at."""
     v = {'number': number, 'pali': f'line {number}', 'english': f'meaning {number}'}
@@ -539,7 +558,7 @@ class TestThePagesOwnMaterialOnScreen:
         import app as flask_app
         import chanting as chanting_module
 
-        only = copy.deepcopy(chanting_module.CHANTS[0])
+        only = sample(0)
         only['id'] = 'only'
         only['page_start'] = 8
 
@@ -610,7 +629,7 @@ class TestTheInvitationIsPrintedOnce:
         import app as flask_app
         import chanting as chanting_module
 
-        only = copy.deepcopy(chanting_module.CHANTS[0])
+        only = sample(0)
         only['id'] = 'only'
         only['page_start'] = page
         only['invitation'] = {'pali': 'หันทะ มะยัง อิทัง ภะณามะ เส.',
@@ -670,7 +689,7 @@ class TestTheInvitationIsPrintedOnce:
         import app as flask_app
         import chanting as chanting_module
 
-        chant = copy.deepcopy(chanting_module.CHANTS[0])
+        chant = sample(0)
         chant['id'] = 'bows'
         chant['page_start'] = 70
         for verse in chant['verses'][:3]:
@@ -693,7 +712,7 @@ class TestTheInvitationIsPrintedOnce:
         import app as flask_app
         import chanting as chanting_module
 
-        chant = copy.deepcopy(chanting_module.CHANTS[0])
+        chant = sample(0)
         chant['id'] = 'occasions'
         chant['page_start'] = 70
         first = chant['verses'][0]
@@ -742,7 +761,7 @@ class TestTheHeadingsAreTheBooksOwn:
         import app as flask_app
         import chanting as chanting_module
 
-        chant = copy.deepcopy(chanting_module.CHANTS[0])
+        chant = sample(0)
         chant['page_start'] = 60
         chant['title_english'] = 'In Praise of the Buddha'
         mutate(chant)
@@ -1070,7 +1089,7 @@ class TestHowThePageIsSet:
         import app as flask_app
         import chanting as chanting_module
 
-        prose = copy.deepcopy(chanting_module.CHANTS[0])
+        prose = sample(0)
         prose['id'] = 'mahapatthana'
         prose['page_start'] = 41
         prose['layout'] = 'prose'
@@ -1084,7 +1103,7 @@ class TestHowThePageIsSet:
 
         # A second chant starting on the same page and running past it, so the
         # closing and the footnote must NOT appear for it here.
-        runs_on = copy.deepcopy(chanting_module.CHANTS[1])
+        runs_on = sample(1)
         runs_on['id'] = 'runs-on'
         runs_on['page_start'] = 41
         runs_on['source_printed'] = 'อภิ.ยม. 38/1'
@@ -1164,7 +1183,7 @@ class TestItAdaptsToWhateverThePagePrints:
         import app as flask_app
         import chanting as chanting_module
 
-        chant = copy.deepcopy(chanting_module.CHANTS[0])
+        chant = sample(0)
         chant['page_start'] = 60
         mutate(chant)
         monkeypatch.setattr(chanting_module, 'CHANTS', [chant])
@@ -1257,7 +1276,7 @@ class TestAChantSetBothWaysOnOnePage:
         import app as flask_app
         import chanting as chanting_module
 
-        mixed = copy.deepcopy(chanting_module.CHANTS[0])
+        mixed = sample(0)
         mixed['id'] = 'mixed'
         mixed['page_start'] = 73
         mixed['layout'] = 'prose'
@@ -1297,7 +1316,7 @@ class TestAChantSetBothWaysOnOnePage:
         import app as flask_app
         import chanting as chanting_module
 
-        plain = copy.deepcopy(chanting_module.CHANTS[0])
+        plain = sample(0)
         plain['id'] = 'plain'
         plain['page_start'] = 73
         plain['layout'] = 'prose'
@@ -1322,7 +1341,7 @@ class TestAChantSetBothWaysOnOnePage:
         import app as flask_app
         import chanting as chanting_module
 
-        verse_chant = copy.deepcopy(chanting_module.CHANTS[0])
+        verse_chant = sample(0)
         verse_chant['id'] = 'lines-with-a-prose-passage'
         verse_chant['page_start'] = 73
         verse_chant.pop('layout', None)
@@ -1355,9 +1374,9 @@ class TestThePageRoutes:
         import app as flask_app
         import chanting as chanting_module
 
-        first = copy.deepcopy(chanting_module.CHANTS[0])
-        second = copy.deepcopy(chanting_module.CHANTS[1])
-        third = copy.deepcopy(chanting_module.CHANTS[2])
+        first = sample(0)
+        second = sample(1)
+        third = sample(2)
 
         # 47 -> 48 mid-chant, a second chant starting on 48, then a jump to 53.
         # That covers a page turn, a shared page and a gap in one book.
@@ -1512,7 +1531,7 @@ class TestVariantReadingsOnScreen:
         import app as flask_app
         import chanting as chanting_module
 
-        only = copy.deepcopy(chanting_module.CHANTS[0])
+        only = sample(0)
         only['id'] = 'only'
         only['page_start'] = 26
         only['verses'][0]['variants'] = [
