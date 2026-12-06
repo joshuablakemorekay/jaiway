@@ -782,7 +782,7 @@
                Sutta's nidana, for one — pushes the book's item 1 to verse 3.
                Absent on every verse the book leaves unnumbered, which is most
                of them, so nothing is printed where the page prints nothing. #}
-            {% if verse.printed_number %}<span class="verse-number-printed">{{ verse.printed_number }}.</span>{% endif %}
+            {% if verse.printed_number %}<span class="verse-number-printed">{% if chant.printed_numerals == 'thai' %}{{ verse.printed_number|thai_digits }}{% else %}{{ verse.printed_number }}{% endif %}.</span>{% endif %}
             {# Only the layers the book actually prints are ever guaranteed.
                A Pali-only page has no `thai`, and therefore no `paiboon`;
                nothing here fills that in. #}

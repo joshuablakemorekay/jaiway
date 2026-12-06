@@ -48051,9 +48051,10 @@ CHANTS = [
         #   สะกิทาคามิผะละ line is printed solid (roman joined too). Verse 28
         #   (อิติปิ โส ภะคะวา.) stays: Josh confirmed it on the physical page on
         #   2026-08-28, which outranks photo IMG_0512 (review question 11, closed
-        #   2026-12-06). The page prints Thai
-        #   stanza numerals (๑.) where the app shows 1. (book-wide sweep item).
+        #   2026-12-06). The page's Thai stanza numerals (๑.) show as printed.
         'id': 'yod-phrakantraipidok-thai',
+        # The page prints its stanza numbers in Thai numerals (๑.).
+        'printed_numerals': 'thai',
         'title_thai': 'ยอดพระกัณฑ์ไตรปิฎก',
         'title_pali': '',
         'title_roman': 'yɔ̂ɔt prá-gan dtrai-bpì-dòk',
@@ -54322,6 +54323,8 @@ CHANTS = [
     },
     {
         'id': 'abhinha-paccavekkhana-plae',
+        # The page prints its stanza numbers in Thai numerals (๑.).
+        'printed_numerals': 'thai',
         'title_thai': 'อะภิณหะปัจจะเวกขะณะ ๕',
         'title_pali': '',
         'title_roman': 'Abhiṇhapaccavekkhaṇa 5',
@@ -54381,12 +54384,10 @@ CHANTS = [
             #   entry does not carry these lines, and page 217 was entered by
             #   hand long ago with no batch record, so nothing there was
             #   changed.
-            # ‼ CHECK [IMG_0486.PNG]: NO COMMAS ANYWHERE IN THE THAI of the
-            #   chant itself, as on 212 and 215. The footnote below it does
-            #   use them. printed_number is stored as an integer and the app
-            #   renders it as an Arabic digit, where the book prints Thai
-            #   numerals ๑-๕; that is an app-wide display matter, not
-            #   something this page decides.
+            # ‼ NOTED 2026-12-06, as printed — NO COMMAS ANYWHERE IN THE THAI
+            #   of the chant itself, as on 212 and 215. The footnote below it
+            #   does use them. The book's Thai numerals ๑-๕ now show as
+            #   printed (`printed_numerals: 'thai'`).
             {
                 'number': 1,
                 'page': 216,
@@ -67587,6 +67588,16 @@ _CONTENTS_ENGLISH = {
 }
 
 THAI_DIGITS = '๐๑๒๓๔๕๖๗๘๙'
+
+
+def thai_digits(number):
+    """Write a number in Thai numerals, the way two chants print theirs.
+
+    The inverse of `thai_number`. Most of the book numbers its stanzas
+    1. 2. 3.; pages 216 and 241-245 print ๑. ๒. ๓., and a chant marked
+    `printed_numerals: 'thai'` shows its numbers that way.
+    """
+    return ''.join(THAI_DIGITS[int(d)] for d in str(number))
 
 
 def thai_number(printed):

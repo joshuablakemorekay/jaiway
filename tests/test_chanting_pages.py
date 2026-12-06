@@ -1786,3 +1786,12 @@ class TestTheIndexListsTheBookInOrder:
 
 if __name__ == '__main__':
     sys.exit(pytest.main([__file__, '-v']))
+
+
+def test_thai_numeral_stanzas_render_as_printed():
+    """Pages 216 and 241 print ๑. ๒.; every other numbered chant prints 1. 2."""
+    import chanting
+    assert chanting.thai_digits(12) == '๑๒'
+    assert chanting.thai_number(chanting.thai_digits(305)) == 305
+    thai = {c['id'] for c in chanting.CHANTS if c.get('printed_numerals') == 'thai'}
+    assert thai == {'yod-phrakantraipidok-thai', 'abhinha-paccavekkhana-plae'}
