@@ -319,6 +319,8 @@
     .pb-heading .l-thai, .pb-service_closing .l-thai { font-size: 10.5pt; }
     .pb-rubric, .pb-rubric .l-thai, p.pb-rubric { font-style: italic; font-size: 9.5pt; color: #333; }
     .pb-footnote { font-size: 9pt; }
+    .pb-editor-note { font-style: italic; overflow-wrap: anywhere; }
+    .pb-editor-note a { color: inherit; text-decoration: none; }
     .pb-divider {text-align:center; margin:3mm 0}
 .pb-divider svg {margin:0 3mm}
 .fn-sup { font-size: 0.6em; line-height: 0; vertical-align: super; }
@@ -480,7 +482,13 @@
     {% else %}
     <div class="pb pb-{{ b.type }}">
         {% if b.thai %}<p class="l-thai">{% if b.type == 'item' and b.number %}{{ b.number }}. {% elif b.type == 'footnote' and b.marker %}{{ b.marker }}. {% endif %}{{ b.thai }}</p>{% endif %}
-        {% if b.english %}<p class="l-english">{{ b.english }}</p>{% endif %}
+        {# A scripture reference gets its plain-English reading (2026-12-06). #}
+        {# Our own editorial note, where there is one, is the only English
+           under the footnote: it replaces the usual reading of the reference. #}
+        {% set cite = b.thai|cite_english(b.marker) if b.type == 'footnote' and not b.editor_note else '' %}
+        {% if cite %}<p class="l-english">{{ cite }}</p>{% if b.thai|cite_links(b.marker) %}<p class="l-english">{{ b.thai|cite_links(b.marker) }}</p>{% endif %}{% elif b.english %}<p class="l-english">{{ b.english }}</p>{% endif %}
+        {% if b.editor_note %}{% set note = b.editor_note.split('{link}') %}
+        <p class="l-english pb-editor-note">{{ note[0] }}{% if b.editor_link and note|length > 1 %}<a href="{{ b.editor_link.url }}">{{ b.editor_link.label }}</a> ({{ b.editor_link.url|replace('https://', '') }}){{ note[1] }}{% endif %}</p>{% endif %}
     </div>
     {% endif %}
     {% endfor %}
@@ -788,6 +796,14 @@
     </div>
     {% endfor %}
     {% endif %}
+    {% if collage %}
+    <div class="toc-entry">
+        <span class="toc-no"></span>
+        <span class="toc-title">Photographs</span>
+        <span class="toc-dots"></span>
+        <span class="toc-page">{{ page('collage') }}</span>
+    </div>
+    {% endif %}
     </div>
 </section>
 
@@ -935,7 +951,9 @@
     {% if pm %}{{ page_blocks(pm.after) }}{% endif %}
     {# The book's own reference footnote, with the number it prints. #}
     {% if chant.source_printed and chant.source_printed_marker %}
-    <div class="pb pb-footnote"><p class="l-thai">{{ chant.source_printed_marker }}. {{ chant.source_printed }}</p></div>
+    <div class="pb pb-footnote"><p class="l-thai">{{ chant.source_printed_marker }}. {{ chant.source_printed }}</p>
+        {% if chant.source_printed|cite_english %}<p class="l-english">{{ chant.source_printed|cite_english }}</p>{% endif %}
+        {% if chant.source_printed|cite_links %}<p class="l-english">{{ chant.source_printed|cite_links }}</p>{% endif %}</div>
     {% endif %}
     </div>
 </article>

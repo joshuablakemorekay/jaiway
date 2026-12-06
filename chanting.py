@@ -65338,6 +65338,26 @@ PAGE_BLOCKS = [
                 'marker': '1',
                 'thai': 'สํ. มหา. 19/117-8',
                 'english': '',
+                # Our own note, not the book's (editorial correction E1,
+                # 2026-12-06, tracked in docs/chanting-teacher-checks.md apart
+                # from items 1–36): the paragraph this footnote closes is the
+                # opening of the Parivāra, so the printed Saṃyutta reference
+                # does not find it. The printed reference is kept exactly as it
+                # is; this is the ONE English note under it, and the print
+                # edition shows it in place of its usual reading of the
+                # reference. Checked on SuttaCentral: pli-tv-pvr1.1 opens with
+                # this question and answer. Finalised 2026-12-06 after an
+                # independent check (see E1): the printed reference is an
+                # error, and why the book prints it is unknown.
+                # '{link}' marks where the link text sits in the sentence.
+                'editor_note': ('Editorial note: The printed reference (สํ. มหา. 19/117-8) '
+                                'appears to be in error. This passage is from the Parivāra, '
+                                'Katthapaññattivāra, under the first pārājika '
+                                '(วิ. ปริ. 8/2). See {link}.'),
+                'editor_link': {
+                    'label': 'I. B. Horner’s English translation',
+                    'url': 'https://suttacentral.net/pli-tv-pvr1.1/en/horner',
+                },
             },
             {
                 'type': 'footnote',

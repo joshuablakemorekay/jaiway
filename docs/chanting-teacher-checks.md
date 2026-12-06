@@ -178,3 +178,35 @@ Josh decides those (see `chanting-review-questions.md`).
     for saraṇaṃ in item 10, **sāvakasañgho** (ñ for ṅ) in item 12, and
     VIPASSIT **vināssantu** (long ā; the Thai copy on page 245 reads
     วินาสสันตุ too, so this one may be intended). Misprints, or intended?
+
+## Editorial corrections (tracked apart from items 1–36)
+
+These are notes WE add to the edition, not questions about the book's
+wording. The printed Thai stays exactly as printed in every case.
+
+E1. **Page 38, พระวินัยสังเขป, footnote 1** — the footnote after
+    "…ตัส๎มิง วัตถุส๎มินติ." reads **สํ. มหา. 19/117-8** (Saṃyutta, Mahāvagga),
+    but the paragraph ("ยันเตนะ ภะคะวะตา … ปะฐะมัง ปาราชิกัง กัตถะ
+    ปัญญัตตันติ") is the opening of the **Parivāra**, Katthapaññattivāra,
+    under the first pārājika (**วิ. ปริ. 8/2**); its wording matches
+    SuttaCentral's `pli-tv-pvr1.1`.
+
+    **Settled 2026-12-06.** An independent verification (reported by Josh)
+    found that สํ. มหา. 19/117-8 refers to the Virāga Sutta, not this
+    passage, and confirmed วิ. ปริ. 8/2 against three sources:
+    - Thai Royal Tipiṭaka, Pāli in Thai script, volume 8, item 2:
+      https://84000.org/tipitaka/read/pali_item.php?book=8&item=1&items=2&mode=bracket
+    - Roman Pāli, SuttaCentral `pli-tv-pvr1.1` (our own check found the
+      chant's wording there: "paṭhamaṃ pārājikaṃ kattha paññattan",
+      "sudinnaṃ kalandaputtaṃ ārabbha")
+    - I. B. Horner's English translation, which opens with the same
+      question and answer (Vesālī, Sudinna the Kalandaka):
+      https://suttacentral.net/pli-tv-pvr1.1/en/horner
+
+    Ajarn could not help further, so why the book prints this reference is
+    unknown. The printed footnote stays exactly as printed for historical
+    fidelity. The ONE English note under it, in the app and the book, reads:
+    *"Editorial note: The printed reference (สํ. มหา. 19/117-8) appears to be
+    in error. This passage is from the Parivāra, Katthapaññattivāra, under
+    the first pārājika (วิ. ปริ. 8/2). See I. B. Horner's English
+    translation."* The last words link to Horner's translation.

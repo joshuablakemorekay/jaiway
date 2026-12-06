@@ -175,6 +175,177 @@ def page_material():
 PAGE_MATERIAL = page_material()
 
 
+# ── Scripture references in plain English (Josh, 2026-12-06) ──
+# The book's footnotes cite the Thai Tipiṭaka in Thai shorthand, e.g.
+# "อภิ.ยม. 38/1": volume 38, section (ข้อ) 1 — the number after the slash is a
+# section, not a page. The Thai stays exactly as printed; the print edition
+# adds one English line under it so an English reader can tell what it is.
+# Only a reference that is read in full gets a line: anything unrecognised
+# is left alone rather than guessed at.
+_THAI_DIGITS = str.maketrans('๐๑๒๓๔๕๖๗๘๙', '0123456789')
+_AN = 'Aṅguttara Nikāya, Book of '
+_CITE_BOOKS = {
+    'วิจู': 'Vinaya, Cullavagga',
+    'ทีสี': 'Dīgha Nikāya, Sīlakkhandhavagga',
+    'ทีมหา': 'Dīgha Nikāya, Mahāvagga',
+    'ทีปา': 'Dīgha Nikāya, Pāṭikavagga',
+    'มมู': 'Majjhima Nikāya, Mūlapaṇṇāsa',
+    'มอุ': 'Majjhima Nikāya, Uparipaṇṇāsa',
+    'สํส': 'Saṃyutta Nikāya, Sagāthavagga',
+    'สํมหา': 'Saṃyutta Nikāya, Mahāvagga',
+    'ขุขุ': 'Khuddaka Nikāya, Khuddakapāṭha',
+    'ขุธ': 'Khuddaka Nikāya, Dhammapada',
+    'ขุอุ': 'Khuddaka Nikāya, Udāna',
+    'ขุสุ': 'Khuddaka Nikāya, Sutta Nipāta',
+    'อภิสํ': 'Abhidhamma, Dhammasaṅgaṇī',
+    'อภิปุ': 'Abhidhamma, Puggalapaññatti',
+    'อภิยม': 'Abhidhamma, Yamaka',
+    'อภิป': 'Abhidhamma, Paṭṭhāna',
+}
+for _prefix in ('อํ', 'องฺ', 'อง'):
+    for _thai, _book in (('ทุก', 'Twos'), ('ติก', 'Threes'), ('จตุกก', 'Fours'),
+                         ('จตุกฺก', 'Fours'), ('ปญฺจก', 'Fives'), ('ฉกฺก', 'Sixes'),
+                         ('อฏฐก', 'Eights'), ('อฏฺฐก', 'Eights'), ('ทสก', 'Tens'),
+                         ('เอกาทสก', 'Elevens')):
+        _CITE_BOOKS[_prefix + _thai] = _AN + _book
+_CITE_REF = re.compile(r'([฀-๿][฀-๿.\s]*?)\s*(\d+)/([\d\-]+)')
+
+
+# Page 41 (review question 6): the book prints its footnotes 1 and 2 shifted
+# by one volume — the Kathāvatthu is cited as the Yamaka (38) and the Yamaka
+# as the Paṭṭhāna (40); footnote 3, on the Mahāpaṭṭhāna, is right. Josh kept
+# the Thai exactly as printed; the English line says what is printed and
+# names the text the passage really opens (Josh, 2026-12-06). Keyed by the
+# printed reference (as in SUTTACENTRAL) and the footnote's own number.
+CITE_NOTES = {
+    ('อภิยม38/1', '1'): (
+        'Source as printed: Thai Tipiṭaka, Abhidhamma, Yamaka, volume 38, section 1. '
+        'The passage above is the opening of the Kathāvatthu, which is volume 37.',
+        ['kv1.1']),
+    ('อภิป40/1', '2'): (
+        'Source as printed: Thai Tipiṭaka, Abhidhamma, Paṭṭhāna, volume 40, section 1. '
+        'The passage above is the opening of the Yamaka, which is volumes 38–39.',
+        []),
+    ('อภิป40/1', '3'): (None, ['patthana1.1']),
+}
+
+
+def _cite_key(thai):
+    return re.sub(r'[\s.,]', '', (thai or '').translate(_THAI_DIGITS))
+
+
+def cite_english(thai, marker=None):
+    note = CITE_NOTES.get((_cite_key(thai), str(marker)))
+    if note and note[0]:
+        return note[0]
+    return _cite_english(thai)
+
+
+def _cite_english(thai):
+    """'อภิ.ยม. 38/1' -> 'Source in the Thai Tipiṭaka: Abhidhamma, Yamaka,
+    volume 38, section 1.' Empty when any part is not recognised."""
+    text = (thai or '').translate(_THAI_DIGITS).strip().rstrip(',.')
+    if len(text) > 80:  # a sentence of Thai, not a bare reference
+        return ''
+    based_on = text.startswith('นัย')
+    if based_on:
+        text = text[len('นัย'):].strip()
+    parts, at = [], 0
+    for m in _CITE_REF.finditer(text):
+        if text[at:m.start()].strip(' ,.'):
+            return ''
+        abbr = re.sub(r'[\s.]', '', m.group(1))
+        vol, sec = int(m.group(2)), m.group(3)
+        if abbr == 'วิมหา':
+            book = {1: 'Mahāvibhaṅga', 2: 'Mahāvibhaṅga', 4: 'Mahāvagga', 5: 'Mahāvagga'}.get(vol)
+            book = book and 'Vinaya, ' + book
+        else:
+            book = _CITE_BOOKS.get(abbr)
+        if not book:
+            return ''
+        parts.append(f"{book}, volume {vol}, section{'s' if '-' in sec else ''} {sec}")
+        at = m.end()
+    if not parts or text[at:].strip(' ,.'):
+        return ''
+    lead = 'Based on the Thai Tipiṭaka: ' if based_on else 'Source in the Thai Tipiṭaka: '
+    return lead + '; '.join(parts) + '.'
+
+
+# Where an English reader can read the same text free: SuttaCentral
+# (Josh, 2026-12-06). The Thai Tipiṭaka's volume and section numbers do not
+# carry over to SuttaCentral's own numbering, so each reference was matched by
+# hand to the text the chant is, and every page was checked on SuttaCentral
+# to exist and to have an English translation. A reference that could not be
+# matched with confidence (page 27's, whose verses SuttaCentral does not
+# hold, and page 38's first, which names a Saṃyutta reference for words that
+# are the Vinaya's) — or whose text has no English
+# there (the Yamaka, the Puggalapaññatti) — has no link, and the three Abhidhamma references on
+# the book's page 41 have none because they look shifted by one volume
+# (review question 6). Keys are the printed reference with spaces, dots and
+# commas taken out and Thai digits made Arabic.
+SUTTACENTRAL = {
+    'องฺเอกาทสก24/370-371': ['an11.15'],
+    'นัยมมู12/17-8': ['mn2'],
+    'วิจู7/87-88-121-2': ['pli-tv-kd16'],
+    'ขุขุ25/3ขุสุ25/376': ['kp5', 'snp2.4'],
+    'ขุขุ25/5ขุสุ25/367': ['kp6', 'snp2.1'],
+    'ขุขุ25/13ขุสุ25/353': ['kp9', 'snp1.8'],
+    'วิจู7/11-12อํจตุกก21/94-95': ['pli-tv-kd15', 'an4.67'],
+    'สํส15/320-223': ['sn11.3'],
+    'อํทสก24/25-6-7': ['an10.17'],
+    'อํปญฺจก22/81-2-3': ['an5.57'],
+    'สํมหา19/10-12': ['sn45.8'],
+    'ขุธ25/51': ['dhp273-289'],
+    'อํทุก20/73-74': ['an2.11-20'],
+    'อํจตุกฺก21/44': ['an4.34'],
+    'ทีมหา10/324มมู12/303': ['dn22', 'mn10'],
+    'ขุขุ25/1-2': ['kp1', 'kp2'],
+    'วิมหา2/531-542': ['pli-tv-bu-vb-sk'],
+    'วิมหา2/558-570': ['pli-tv-bu-vb-sk'],
+    'วิมหา5/92ทีมหา10/105': ['pli-tv-kd6', 'dn16'],
+    'ขุอุ25/73-4วิมหา4/1': ['ud1.1', 'pli-tv-kd1'],
+    'ขุอุ25/74-5-6วิมหา4/2-3-4': ['ud1.1', 'pli-tv-kd1'],
+    'ทีปา11/209': ['dn32'],
+    'วิมหา1/1': ['pli-tv-bu-vb-pj1'],
+    'ทีสี9/1': ['dn1'],
+    'อภิสํ34/1-2': ['ds1.1'],
+    'วิมหา4/170': ['pli-tv-kd1'],
+    'วิมหา4/171': ['pli-tv-kd1'],
+    'วิมหา4/17-23': ['pli-tv-kd1'],
+    'ทีมหา10/287': ['dn20'],
+    'อํทสก24/115-120': ['an10.60'],
+    'อํอฏฐก23/158-162': ['an8.6'],
+    'สํส15/315-6': ['sn3.25'],
+    # Matched from the page the footnote is printed on (2026-12-06), each
+    # checked by finding the chant's own Pāli wording in SuttaCentral's text.
+    'องทสก24/24-5': ['an10.48'],
+    'ขุสุ25/360-361': ['snp1.10'],
+    'สํส15/148': ['sn11.14'],
+    'องฺจตุกฺก21/74องฺปญฺจก22/59': ['an4.52', 'an5.47'],
+    'มอุ14/348': ['mn131'],
+    'อํฉกฺก22/322': ['an6.12'],
+    'อํทุก20/74-75': ['an2.11-20'],
+    'อํติก20/368-9': ['an3.136'],
+    # Page 28: footnote 1 closes the Tilakkhaṇādi verses (Dhp 277-279 and
+    # 85-89); 2 and 3 mark the Khemākhema verses (Dhp 188-192) — placed from
+    # the photograph of the page (IMG_0290), checked against SuttaCentral.
+    'ขุขุ25/51': ['dhp273-289', 'dhp76-89'],
+    'ขุธ25/26': ['dhp179-196'],
+    'ขุธ25/40': ['dhp179-196'],
+}
+
+
+def cite_links(thai, marker=None):
+    """'ขุ. ขุ. 25/3 ขุ. สุ. 25/376' -> 'Read it in English: suttacentral.net/kp5
+    and suttacentral.net/snp2.4'. Empty for a reference with no match."""
+    key = _cite_key(thai)
+    note = CITE_NOTES.get((key, str(marker)))
+    uids = note[1] if note else SUTTACENTRAL.get(key)
+    if not uids:
+        return ''
+    return 'Read it in English: ' + ' and '.join(f'suttacentral.net/{u}' for u in uids)
+
+
 def book_parts():
     """Every chant in book order, grouped under the book's own part headings.
 
@@ -465,6 +636,8 @@ def book_ids(book):
         ids.append(OWEN_GLOSSARY['id'])
     ids += [c['id'] for c in book['reflection_chants']]
     ids += [g for g in GUIDE_IDS if g != 'guide-days' or book['day_guide']]
+    if book.get('has_collage'):
+        ids.append('collage')
     return ids
 
 
@@ -556,8 +729,7 @@ def render_html(template, book, books, pages, proof, pad_blank=False, colour='mo
         photo_url=file_url(PHOTO) if os.path.exists(PHOTO) else None,
         # Only at the very back of the edition: the one book, or Volume 3.
         collage=({s: file_url(p) for s, p in COLLAGE.items()}
-                 if book is books[-1] and all(os.path.exists(p) for p in COLLAGE.values())
-                 else None),
+                 if book.get('has_collage') else None),
         collage_blank=collage_blank,
         photo_caption=PHOTO_CAPTION,
         day_chants=DAY_CHANTS,
@@ -688,12 +860,17 @@ def main():
     env.filters['pali_words'] = pali_words
     env.filters['pali_marked'] = pali_marked
     env.filters['halves'] = halves
+    env.filters['cite_english'] = cite_english
+    env.filters['cite_links'] = cite_links
     env.filters['is_verse_chant'] = is_verse_chant
     template = env.get_template('print/chanting_book_print.html')
     os.makedirs(os.path.join(ROOT, '_print'), exist_ok=True)
     proof = not args.final
 
     books = make_books(args.volumes)
+    # Only at the very back of the edition: the one book, or Volume 3. The
+    # contents lists it too (Josh, 2026-12-06), so it is checked like a chant.
+    books[-1]['has_collage'] = all(os.path.exists(p) for p in COLLAGE.values())
     if args.colour != 'mono':
         suffix = {'two': '-two-colour', 'full': '-full-colour'}[args.colour]
         for b in books:
