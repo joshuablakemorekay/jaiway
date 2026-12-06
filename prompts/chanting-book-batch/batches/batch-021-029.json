@@ -203,7 +203,7 @@
         {"number": 30, "pali": "ปะฏิสัมภิทา วิโมกขา จะ ยา จะ สาวะกะปาระมี", "pali_roman": "paṭisambhidā vimokkhā ca yā ca sāvakapāramī", "thai": "", "paiboon": "", "english": "The analytical knowledges, the liberations, and the perfection of a disciple,"},
         {"number": 31, "pali": "ปัจเจกะโพธิ พุทธะภูมิ สัพพะเมเตนะ ลัพภะติ.", "pali_roman": "paccekabodhi buddhabhūmi sabbametena labbhati.", "thai": "", "paiboon": "", "english": "solitary awakening, and the ground of a Buddha — all of it is obtained by this."},
         {"number": 32, "pali": "เอวัง มะหัตถิกา เอสา ยะทิทัง ปุญญะสัมปะทา", "pali_roman": "evaṃ mahatthikā esā yadidaṃ puññasampadā", "thai": "", "paiboon": "", "english": "So greatly profitable is this, the blessing of merit;"},
-        {"number": 33, "pali": "ตัส๎มา ธีรา ปะสังสันติ ปัณฑิตา กะตะปุญญะตันติ.", "pali_roman": "tasmā dhīrā pasaṃsanti paṇḍitā katapuññatanti.", "thai": "", "paiboon": "", "english": "and therefore the steadfast and the wise praise the making of merit."}
+        {"number": 33, "marks": [{"mark": "1"}], "pali": "ตัส๎มา ธีรา ปะสังสันติ ปัณฑิตา กะตะปุญญะตันติ.", "pali_roman": "tasmā dhīrā pasaṃsanti paṇḍitā katapuññatanti.", "thai": "", "paiboon": "", "english": "and therefore the steadfast and the wise praise the making of merit."}
       ],
       "closing": {
         "pali": "นิธิกัณฑะคาถา นิฏฐิตา.",
@@ -287,6 +287,7 @@
 
     {
       "id": "devatadissa-dakkhinanumodana",
+      "title_mark": "1",
       "merge_only": true,
       "book_number": 7,
       "working_notes": {
@@ -338,7 +339,7 @@
         {"number": 8, "pali": "เตสัง อันนัญจะ ปานัญจะ วัตถะเสนาสะนานิ จะ.", "pali_roman": "tesaṃ annañca pānañca vatthasenāsanāni ca.", "thai": "", "paiboon": "", "english": "To them food and drink, and robes and lodgings,"},
         {"number": 9, "pali": "ทะเทยยะ อุชุภูเตสุ วิปปะสันเนนะ เจตะสา", "pali_roman": "dadeyya ujubhūtesu vippasannena cetasā", "thai": "", "paiboon": "", "english": "he should give to those grown upright, with a mind made clear."},
         {"number": 10, "pali": "เต ตัสสะ ธัมมัง เทเสนติ สัพพะทุกขาปะนูทะนัง.", "pali_roman": "te tassa dhammaṃ desenti sabbadukkhāpanūdanaṃ.", "thai": "", "paiboon": "", "english": "They teach him the Dhamma that dispels all suffering;"},
-        {"number": 11, "pali": "ยัง โส ธัมมะมิธัญญายะ ปะรินิพพาต๎ยะนาสะโวติ.", "pali_roman": "yaṃ so dhammamidhaññāya parinibbātyanāsavoti.", "thai": "", "paiboon": "", "english": "and having understood that Dhamma here, he attains final Nibbāna, free of the taints."}
+        {"number": 11, "marks": [{"mark": "1"}], "pali": "ยัง โส ธัมมะมิธัญญายะ ปะรินิพพาต๎ยะนาสะโวติ.", "pali_roman": "yaṃ so dhammamidhaññāya parinibbātyanāsavoti.", "thai": "", "paiboon": "", "english": "and having understood that Dhamma here, he attains final Nibbāna, free of the taints."}
       ],
       "closing": {
         "pali": "วิหาระทานะคาถา นิฏฐิตา",

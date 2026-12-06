@@ -139,6 +139,7 @@
         },
         {
           "number": 6,
+          "marks": [{"mark": "1"}],
           "pali": "ตะติยัมปิ พุทธัง สะระณัง คัจฉามิ, ตะติยัมปิ ธัมมัง สะระณัง คัจฉามิ, ตะติยัมปิ สังฆัง สะระณัง คัจฉามิ.",
           "pali_roman": "tatiyampi buddhaṃ saraṇaṃ gacchāmi, tatiyampi dhammaṃ saraṇaṃ gacchāmi, tatiyampi saṅghaṃ saraṇaṃ gacchāmi.",
           "thai": "",
@@ -310,6 +311,7 @@
         },
         {
           "number": 8,
+          "marks": [{"mark": "1"}],
           "pali": "อุจจาสะยะนะมะหาสะยะนา เวระมะณี สิกขาปะทัง สะมาทิยามิ.",
           "pali_roman": "uccāsayanamahāsayanā veramaṇī sikkhāpadaṃ samādiyāmi.",
           "thai": "",

@@ -169,6 +169,7 @@
         },
         {
           "number": 30,
+          "marks": [{"mark": "1"}],
           "pali": "นะ สะสิตถะกัง ปัตตะโธวะนัง อันตะระฆะเร ฉัฑเฑสสามีติ สิกขา กะระณียา.",
           "pali_roman": "na sasitthakaṃ pattadhovanaṃ antaraghare chaḍḍessāmīti sikkhā karaṇīyā.",
           "thai": "",
@@ -244,6 +245,7 @@
       "verses": [
         {
           "number": 1,
+          "marks": [{"mark": "2", "after": "สิกขา"}],
           "pali": "นะ ฉัตตะปาณิสสะ อะคิลานัสสะ ธัมมัง เทเสสสามีติ สิกขา กะระณียา.",
           "pali_roman": "na chattapāṇissa agilānassa dhammaṃ desessāmīti sikkhā karaṇīyā.",
           "thai": "",

@@ -136,8 +136,8 @@ def test_the_real_book_is_unchanged_since_the_page_review():
     It first pinned `5d53f50~1`, the commit before Stage 3, to prove 77,000
     words of prose were written without moving a verse. The 2026-12 page
     review then changed the verses ON PURPOSE, each one against a photograph
-    of the printed book (PR #146), so the baseline is now `378f701`, the last
-    commit of that review. Every non-commentary field of every chant must
+    of the printed book (PR #146), so the baseline is `af730fb`: the last
+    review commit plus the 2026-12-06 fidelity fixes (to page 220's paragraph). Every non-commentary field of every chant must
     still be identical to it: nothing may move without a new, deliberate
     re-pin.
 
@@ -145,7 +145,7 @@ def test_the_real_book_is_unchanged_since_the_page_review():
     and the 168 SPELLING_ADDED excuses are applied to both sides, as before.
     """
     import chanting
-    assert against('378f701', chanting.CHANTS,
+    assert against('af730fb', chanting.CHANTS,
                    normalise=book_spelling_changes) == []
 
 
@@ -171,7 +171,7 @@ def test_the_spelling_rule_only_touches_long_diphthongs():
 
 
 def test_every_chant_in_the_real_book_has_its_commentary():
-    """310 of 310, and nothing else keeps it that way.
+    """308 of 308, and nothing else keeps it that way.
 
     The pass finished with every chant carrying all five fields. This is what
     stops the next chant being added without them and nobody noticing until a
@@ -179,7 +179,7 @@ def test_every_chant_in_the_real_book_has_its_commentary():
     """
     import chanting
     assert shape(chanting.CHANTS) == []
-    assert len(chanting.CHANTS) == 310
+    assert len(chanting.CHANTS) == 308
 
 
 def test_no_lao_and_no_untraceable_thai_in_the_real_book():

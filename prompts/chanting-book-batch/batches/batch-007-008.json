@@ -99,6 +99,7 @@
         },
         {
           "number": 18,
+          "marks": [{"mark": "๑", "after": "อัพ๎ยาปัชฌะปะระมะตายาติ"}],
           "pali": "อัพ๎ยาปัชฌะปะระมะตายาติ ฯ",
           "pali_roman": "Abyāpajjha-paramatāyāti.",
           "thai": "",
@@ -368,6 +369,7 @@
       "verses": [
         {
           "number": 1,
+          "marks": [{"mark": "1"}],
           "pali": "จิระปะรินิพพุตัมปิ ตัง ภะคะวันตัง สะระณัง คะโต,",
           "pali_roman": "Cira-parinibbutampi taṃ bhagavantaṃ saraṇaṃ gato,",
           "thai": "",

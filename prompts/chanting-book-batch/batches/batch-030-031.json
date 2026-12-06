@@ -171,6 +171,7 @@
         },
         {
           "number": 14,
+          "marks": [{"mark": "1"}],
           "pali": "ยะทิ สัจจา ทะมา จาคา ขันต๎ยา ภิยโยธะ วิชชะตีติ.",
           "pali_roman": "yadi saccā damā cāgā khantyā bhiyyodha vijjatīti.",
           "thai": "",
@@ -271,6 +272,7 @@
         },
         {
           "number": 7,
+          "marks": [{"mark": "2"}],
           "pali": "อิเธวะ นัง ปะสังสันติ เปจจะ สัคเค ปะโมทะตีติ.",
           "pali_roman": "idheva naṃ pasaṃsanti pecca sagge pamodatīti.",
           "thai": "",

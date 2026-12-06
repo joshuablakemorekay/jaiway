@@ -93,6 +93,7 @@
         },
         {
           "number": 40,
+          "marks": [{"mark": "1", "after": "ถูโป"}, {"mark": "2", "after": "อุททิสสะ กะโต"}],
           "pali": "อะยัง โข ปะนะ ถูโป ตัง ภะคะวันตัง อุททิสสะ กะโต ยาวะเทวะ ทัสสะเนนะ,",
           "pali_roman": "Ayaṃ kho pana thūpo taṃ bhagavantaṃ uddissa kato yāvadeva dassanena,",
           "thai": "",
@@ -189,6 +190,7 @@
         },
         {
           "number": 52,
+          "marks": [{"mark": "3", "after": "อิมัง ถูปัง"}],
           "pali": "อิมัง ถูปัง ติกขัตตุง ปะทักขิณัง กะริสสามะ,",
           "pali_roman": "Imaṃ thūpaṃ tikkhattuṃ padakkhiṇaṃ karissāma,",
           "thai": "",

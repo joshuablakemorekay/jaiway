@@ -17,7 +17,7 @@ with an index of every chant. `--volumes` prints the same chants, in the
 same order, as _print/chanting-volume-1/2/3.pdf, following the plan in
 chanting_volumes.py — which Part goes in which volume is one number there,
 so the abbot's decision is a one-line change. Both editions carry the
-occasion guide, the day-of-the-week chants, the Part 18 reflections
+occasion guide, the day-of-the-week chants, the reflections (Part 17)
 (chanting_reflections.py) and the indexes.
 
 Every chant in book order, with all five layers and a short commentary, laid
@@ -95,7 +95,6 @@ PRINT_FONTS = os.path.join(ROOT, 'scripts', 'print_fonts')
 # text changes, re-check the last page of each Part and update this list.
 TIGHT_CHANTS = {
     'kham-kho-khama-phra-rattanatrai', 'mahacunda-bojjhanga-suttam',
-    'dhatupatikula-paccavekkhana',
     'reflection-striving',
 }
 
@@ -146,6 +145,9 @@ def page_material():
         lambda: {'before': [], 'after': [], 'before_verse': collections.defaultdict(list)})
 
     for i, entry in enumerate(seq):
+        # A line printed between a chant's title and its first verse.
+        if entry.get('under_title'):
+            out[entry['chant']['id']]['before'].extend(entry['under_title'])
         if entry.get('kind') != 'blocks':
             continue
         blocks = [b for b in entry['blocks']
@@ -160,7 +162,10 @@ def page_material():
             out[nxt['chant']['id']]['before_verse'][nxt['verses'][0]['number']].extend(blocks)
             continue
         for block in blocks:
-            if nxt and (block.get('type') == 'heading' or prev is None):
+            # A title's flourish stays with the heading it sits under.
+            heads = block.get('type') == 'heading' or (
+                block.get('type') == 'divider' and block.get('style') == 'flourish')
+            if nxt and (heads or prev is None):
                 out[nxt['chant']['id']]['before'].append(block)
             else:
                 out[prev['chant']['id']]['after'].append(block)
@@ -252,6 +257,36 @@ def pali_words(text):
         else:
             out.append(_SYLLABLE_END.sub(lambda m: m.group(1) + '­', str(escape(word))))
     return Markup(' '.join(out))
+
+
+def pali_marked(text, marks, first_half=None):
+    """`pali_words`, with the book's raised footnote marks put back.
+
+    A mark with `after` follows the word that ends that text; one without
+    goes at the end of the line. For a line set as two halves, pass the
+    other half as `first_half` when rendering the SECOND half: an `after`
+    mark found in the first half is not repeated, and end marks only go on
+    the second. Called with `first_half=False` for the first half.
+    """
+    if not text:
+        return text
+    if not marks:
+        return pali_words(text)
+    words = [str(pali_words(word)) for word in text.split(' ')]
+    second = first_half not in (None, False)
+    for item in marks:
+        sup = '<sup class="fn-sup">%s</sup>' % escape(item['mark'])
+        after = item.get('after')
+        if after:
+            if second and after in first_half:
+                continue
+            if after not in text:
+                continue
+            end = text.index(after) + len(after)
+            words[text[:end].count(' ')] += sup
+        elif first_half is None or second:
+            words[-1] += sup
+    return Markup(' '.join(words))
 
 
 # ── Contents, organised like Ajarn Owen's and Ajarn Sujan's books ──
@@ -651,6 +686,7 @@ def main():
                       autoescape=True)
     env.filters['book_spelling'] = book_spelling
     env.filters['pali_words'] = pali_words
+    env.filters['pali_marked'] = pali_marked
     env.filters['halves'] = halves
     env.filters['is_verse_chant'] = is_verse_chant
     template = env.get_template('print/chanting_book_print.html')
@@ -667,7 +703,7 @@ def main():
         sys.exit('The edition does not hold every chant exactly once.')
     if sum(bool(b['owen_chants']) for b in books) != 1 or \
             sum(bool(b['reflection_chants']) for b in books) != 1:
-        sys.exit("Ajarn Owen's chants and the Part 18 reflections must each be in exactly one book.")
+        sys.exit("Ajarn Owen's chants and the reflections must each be in exactly one book.")
 
     # Every book is laid out once with placeholder numbers; only then are all
     # pages known, because the occasion guide and the index in one volume

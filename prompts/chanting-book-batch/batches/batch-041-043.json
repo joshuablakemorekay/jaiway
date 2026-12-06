@@ -146,6 +146,7 @@
         },
         {
           "number": 5,
+          "marks": [{"mark": "1"}],
           "pali": "โย สัจฉิกัตโถ ปะระมัตโถ, ตะโต โส ปุคคะโล อุปะลัพภะติ สัจฉิกัตถะปะระมัตเถนาติ มิจฉา.",
           "pali_roman": "yo sacchikattho paramattho, tato so puggalo upalabbhati sacchikatthaparamatthenāti micchā.",
           "thai": "",
@@ -222,6 +223,7 @@
         },
         {
           "number": 4,
+          "marks": [{"mark": "2"}],
           "pali": "เย วา ปะนะ กุสะละมูเลนะ เอกะมูลา, สัพเพ เต ธัมมา กุสะลา.",
           "pali_roman": "ye vā pana kusalamūlena ekamūlā, sabbe te dhammā kusalā.",
           "thai": "",
@@ -453,6 +455,7 @@
         },
         {
           "number": 24,
+          "marks": [{"mark": "3"}],
           "pali": "อะวิคะตะปัจจะโย.",
           "pali_roman": "avigatapaccayo.",
           "thai": "",
@@ -682,6 +685,7 @@
         },
         {
           "number": 22,
+          "marks": [{"mark": "๑"}],
           "pali": "สะนิทัสสะนะสัปปะฏิฆา ธัมมา, อะนิทัสสะนะสัปปะฏิฆา ธัมมา, อะนิทัสสะนาปปะฏิฆา ธัมมา.",
           "pali_roman": "sanidassanasappaṭighā dhammā, anidassanasappaṭighā dhammā, anidassanāppaṭighā dhammā.",
           "thai": "",

@@ -85,6 +85,7 @@
     },
     {
      "number": 12,
+     "marks": [{"mark": "1"}],
      "pali": "วิชชาจะระณะสัมปันนัง มะหันตัง วีตะสาระทัง.",
      "pali_roman": "Vijjācaraṇasampannaṃ mahantaṃ vītasāradaṃ.",
      "thai": "",
@@ -214,6 +215,7 @@
     },
     {
      "number": 28,
+     "marks": [{"mark": "2"}],
      "pali": "เอเต จัญเญ จะ สัมพุทธา อะเนกะสะตะโกฏะโย",
      "pali_roman": "Ete caññe ca sambuddhā anekasatakoṭayo",
      "thai": "",

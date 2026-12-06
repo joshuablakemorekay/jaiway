@@ -150,6 +150,10 @@ Progress is kept at the bottom of this file.
   occasion line under สังคะหะวัตถุคาถา, page 48) can only be a page block,
   which shows above the title. Needs a small template change — worth
   doing once the review shows how many pages have one.
+  **Done 2026-12-06.** A page-block group can be marked `under_title`;
+  page 48's line now shows under the title, in the app and the PDF. It is
+  the only page that needs it (page 223's subtitle was already a
+  `rubric_before`).
 - **Footnotes hidden in `source`.** A chant's `source` does not show on the
   page view, so a printed footnote stored only there is invisible. Check
   each page's footnotes render.
@@ -161,6 +165,10 @@ Progress is kept at the bottom of this file.
   without the printed marker number (1., ๑.). 23 pages do this (7, 22, 25,
   29, 60, 78, 82, …). Not wrong text, but not the page's look either; one
   template change would add the marker. Page 59's is now a real footnote.
+  **Done 2026-12-06.** Every footnote now shows its printed number (1., ๑.),
+  and the raised marks are back in the lines: 80 marks on 72 pages, read off
+  the photographs, Thai ๑ where the page prints it (pages 7, 43, 47, 57, 82,
+  118, 120). The print PDF shows them too.
 
 - **A chant's last paragraph that starts on one page and ends on the
   next** shows wholly on the second page (so the colophon lands right).
@@ -186,18 +194,25 @@ Progress is kept at the bottom of this file.
 - **Printed stanza numbers in Thai digits.** The app shows every
   `printed_number` as 1., 2. …, but pages 241–245 print ๑., ๒. … (page
   237 prints Arabic). A small template change could follow each page.
+  **Done 2026-12-06** (`printed_numerals: 'thai'`, pages 216 and 241-245).
 
 - **Pali words quoted inside Thai prose keep ์.** The yamakkan fix
   (501547f) changed only `pali`, `word` and `reading` values, so Pali
   cited in Thai rubrics and notes still has ์ where the book prints the
   yamakkan: อายัส์มันเตหิปิ (254), ผะริต์วานะ, หันต์วา, สักกัต์วา (256–260),
   page 111 and others. Extend the rule to Pali words inside `thai` fields?
+  **Done 2026-12-06.** Checked at magnification on pages 254 and 256: the
+  Pali words in the notes carry the same zigzag yamakkan as the chant text,
+  clearly unlike the ring of the Thai ์ in มนต์ on the same page. 20 Pali
+  words in Thai notes (pages 254–302) now use ๎; Thai words keep ์.
 
 - **One printed Thai block split across two verses.** On page 220 the
   book prints one Thai paragraph under stanza 1 of
   ติโลกะวิชะยะราชะปัตติทานะคาถา (two Pali lines); the app splits it between
   verses 1 and 2. Same words, different look; would need a template
   change to show one Thai block under two Pali lines.
+  **Done 2026-12-06.** Verse 1's Thai, JaiScript and English moved onto
+  verse 2, so the page shows both Pali lines, then the one paragraph.
 
 - **Run-on prose set as a list.** On pages 157–158 the book prints the
   "seven years … seven days" passage of มะหาสะติปัฏฐานะสุตตะปาโฐ as one
@@ -205,6 +220,8 @@ Progress is kept at the bottom of this file.
   duration, because the prose layout can only be set for a whole chant.
   Same words, different look. **Josh's call:** leave it, or add a
   per-verse prose flag so a passage can run on.
+  **Done 2026-12-06** (Josh: as the book prints). Verses 197-212 now run on
+  as one paragraph, using the existing `para_start`/`para_layout` keys.
 
 ## Fixed so far (for the record)
 

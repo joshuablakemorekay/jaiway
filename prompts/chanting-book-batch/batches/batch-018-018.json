@@ -232,6 +232,7 @@
         },
         {
           "number": 3,
+          "marks": [{"mark": "1"}],
           "pali": "นะ อุทะเก อะคิลาโน อุจจารัง วา ปัสสาวัง วา เขฬัง วา กะริสสามีติ สิกขา กะระณียา.",
           "pali_roman": "na udake agilāno uccāraṃ vā passāvaṃ vā kheḷaṃ vā karissāmīti sikkhā karaṇīyā.",
           "thai": "",

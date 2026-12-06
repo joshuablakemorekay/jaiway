@@ -145,6 +145,7 @@
         },
         {
           "number": 4,
+          "marks": [{"mark": "1"}],
           "pali": "อิติหะ เต อุโภ อาจะริยันเตวาสี อัญญะมัญญัสสะ อุชุวิปัจจะนิกะวาทา ภะคะวันตัง ปิฏฐิโต ปิฏฐิโต อะนุพันธา โหนติ ภิกขุสังฆัญจะ.",
           "pali_roman": "itiha te ubho ācariyantevāsī aññamaññassa ujuvipaccanikavādā bhagavantaṃ piṭṭhito piṭṭhito anubandhā honti bhikkhusaṅghañca.",
           "thai": "",
@@ -667,6 +668,7 @@
         },
         {
           "number": 18,
+          "marks": [{"mark": "1"}],
           "pali": "อะระหา อะระหัตตายะ ปะฏิปันโน.",
           "pali_roman": "arahā arahattāya paṭipanno.",
           "thai": "",

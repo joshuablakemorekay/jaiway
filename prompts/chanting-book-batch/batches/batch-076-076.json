@@ -166,6 +166,7 @@
     },
     {
      "number": 20,
+     "marks": [{"mark": "1", "after": "อิมัง ถูปัง"}],
      "pali": "อิมัง ถูปัง ติกขัตตุง ปะทักขิณัง กะริสสามะ,",
      "pali_roman": "Imaṃ thūpaṃ tikkhattuṃ padakkhiṇaṃ karissāma,",
      "thai": "",

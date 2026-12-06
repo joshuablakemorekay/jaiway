@@ -437,6 +437,9 @@
     }
     .page-footnotes p { margin: 0.5rem 0 0; }
     .page-footnotes .fn-mark { font-weight: bold; }
+    .block-divider { text-align: center; margin: 0.9rem 0; color: #6b5b45; letter-spacing: 0.6em; }
+.block-divider.is-flourish svg { display: inline-block; }
+.fn-sup { font-size: 0.6em; line-height: 0; }
 
     /* The honesty note for a Pali-only chant. Quiet, but present in BOTH
        modes — it is true of the book, not of the app's presentation of it. */
@@ -640,6 +643,15 @@
             {% if block.english %}<span class="layer layer-english{% if block.english_printed %} is-printed{% endif %}">{{ block.english }}</span>{% endif %}
         </h3>
 
+        {# An ornament the page prints between parts: three stars, or the
+           flourish under a section title (pages 193 and 224). #}
+        {% elif block.type == 'divider' %}
+        {% if block.style == 'flourish' %}
+        <div class="block-divider is-flourish" aria-hidden="true"><svg viewBox="0 0 120 16" width="120" height="16"><path d="M2 8 H44 M76 8 H118 M44 8 c4 -7 12 -7 12 0 s-8 4 -8 0 M76 8 c-4 -7 -12 -7 -12 0 s8 4 8 0 M56 8 c2 4 6 4 8 0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></div>
+        {% else %}
+        <p class="block-divider" aria-hidden="true">{{ block.thai }}</p>
+        {% endif %}
+
         {% elif block.type == 'service_closing' %}
         <p class="block-service-closing">
             <span class="layer layer-thai">{{ block.thai }}</span>
@@ -719,11 +731,27 @@
                own way of saying the same thing and is hidden there instead;
                showing both would print the number twice. #}
             {% if chant.book_number %}<span class="chant-number-printed">{{ chant.book_number_printed or chant.book_number }}.</span> {% endif %}
-            {% if chant.title_thai %}{{ chant.title_thai }}{% elif chant.title_pali %}{{ chant.title_pali }}{% else %}{{ chant.title_english }}{% endif %}
+            {% if chant.title_thai %}{{ chant.title_thai }}{% elif chant.title_pali %}{{ chant.title_pali }}{% else %}{{ chant.title_english }}{% endif %}{% if chant.title_mark %}<sup class="fn-sup">{{ chant.title_mark }}</sup>{% endif %}
             {% if chant.title_thai and chant.title_pali %}<span class="page-chant-roman">{{ chant.title_pali }}</span>
             {% elif chant.title_thai and chant.title_roman %}<span class="page-chant-roman">{{ chant.title_roman }}</span>{% endif %}
             {% if chant.title_english and chant.title_thai or chant.title_english and chant.title_pali %}<span class="page-chant-english">{{ chant.title_english }}</span>{% endif %}
         </h2>
+
+        {# A line the book prints between the title and the first verse —
+           page 48's occasion line. #}
+        {% for block in entry.under_title or [] %}
+        {% if block.type == 'heading' %}
+        <h3 class="block-heading under-title">
+            <span class="layer layer-thai">{{ block.thai }}</span>
+            {% if block.english %}<span class="layer layer-english">{{ block.english }}</span>{% endif %}
+        </h3>
+        {% else %}
+        <p class="block-prose under-title">
+            <span class="layer layer-thai">{{ block.thai }}</span>
+            {% if block.english %}<span class="layer layer-english">{{ block.english }}</span>{% endif %}
+        </p>
+        {% endif %}
+        {% endfor %}
 
         {# Suppressed where the page prints the invitation inside a paragraph
            instead of on its own line — showing both puts it on the page
@@ -782,11 +810,12 @@
                Sutta's nidana, for one — pushes the book's item 1 to verse 3.
                Absent on every verse the book leaves unnumbered, which is most
                of them, so nothing is printed where the page prints nothing. #}
-            {% if verse.printed_number %}<span class="verse-number-printed">{{ verse.printed_number }}.</span>{% endif %}
+            {% if verse.printed_number %}<span class="verse-number-printed">{% if chant.printed_numerals == 'thai' %}{{ verse.printed_number|thai_digits }}{% else %}{{ verse.printed_number }}{% endif %}.</span>{% endif %}
             {# Only the layers the book actually prints are ever guaranteed.
                A Pali-only page has no `thai`, and therefore no `paiboon`;
                nothing here fills that in. #}
-            {% if verse.pali %}<p class="layer layer-pali">{{ verse.pali }}</p>{% endif %}
+            {# `marks` are the raised footnote marks the page prints in this line. #}
+            {% if verse.pali %}<p class="layer layer-pali">{% if verse.marks %}{{ verse.pali|with_marks(verse.marks) }}{% else %}{{ verse.pali }}{% endif %}</p>{% endif %}
             {# `is-printed` marks a roman line the BOOK itself sets, rather than
                one this app romanised from the Thai. The back of the book — the
                Mahāsamaya Sutta and the suttas around it — is printed in roman
@@ -914,8 +943,10 @@
     <hr>
     {% for chant in noted %}
     <p>
-        <span class="fn-mark">{{ chant.title_english or chant.title_thai }}</span>
-        — {{ chant.source_printed }}
+        {# As the book prints it: the marker, then the reference. #}
+        {% if chant.source_printed_marker %}<span class="fn-mark">{{ chant.source_printed_marker }}.</span> {{ chant.source_printed }}
+        {% else %}<span class="fn-mark">{{ chant.title_english or chant.title_thai }}</span>
+        — {{ chant.source_printed }}{% endif %}
     </p>
     {% endfor %}
 </div>

@@ -2,7 +2,7 @@
 
 Generated 2026-12-06 from `chanting.py`. Read-only extract: editing this file changes nothing.
 
-**310 of 310 chants have commentary. 0 still to write.**
+**308 of 308 chants have commentary. 0 still to write.**
 
 Everything below is prose written for this edition. The Pali, Thai and English of the verses themselves are not reproduced here — this is only the commentary, so that it can be read as writing rather than checked as data.
 
@@ -8371,60 +8371,6 @@ The setting is given in four lines and then never returns to the human scale. Th
 What follows is the naming, and the naming is the point. Reading it as a list is possible but misses what chanting it does: an hour of unfamiliar names, delivered without pause, builds a sense of scale that no summary can. The room fills up as the chant goes on.
 
 The last verses turn to what Māra's army found when it came. From those free of lust it withdrew; not one hair of theirs was stirred. All of them victors in the battle, gone beyond fear, of renown, they rejoice together with the beings. The enormous assembly turns out to have been gathered to witness people who could not be frightened.
-
----
-
-## เขมาเขมะสะระณะทีปิกาคาถา — Verses on the Secure and Insecure Refuge
-
-*no page number*  
-`khemakhema-saranadipika`
-
-**Source (written for this edition):** Dhammapada 188–192
-
-**What it is.** Five verses contrasting the refuges people run to when frightened — mountains, forests, shrines — with the only refuge that actually ends suffering.
-
-**When it is chanted.** After the Recollection Verses.
-
-**Historical background**
-
-During the Buddha's lifetime, many people believed that mountains, forests, sacred trees and shrines could protect them from danger. Observing this, the Buddha taught that although such places may provide temporary comfort or a sense of security, they cannot bring lasting freedom from suffering.
-
-These verses were spoken to show that true refuge is not found in external places, but in understanding and practising the Dhamma.
-
-**Meaning and purpose**
-
-The verses contrast ordinary refuges with the Triple Gem — the Buddha, the Dhamma and the Sangha.
-
-The Buddha explains that genuine refuge is found by understanding the Four Noble Truths and following the Noble Eightfold Path, which lead beyond suffering.
-
-These verses are traditionally chanted to reaffirm confidence in the Triple Gem and to remind practitioners that lasting safety is found through wisdom, ethical conduct and mental cultivation rather than external places or objects.
-
----
-
-## ธาตุปะฏิกูละปัจจะเวกขะณะปาโฐ — The Reflection on the Elements and on Repulsiveness
-
-*no page number*  
-`dhatupatikula-paccavekkhana`
-
-**Source:** *left empty — none could be given honestly.*
-
-**What it is.** A fourfold reflection at the moment of receiving robe, almsfood, lodging and medicine: requisite and user alike are mere elements, empty of self, made foul by the body.
-
-**When it is chanted.** Recited over the four requisites — robe, almsfood, lodging and medicinal support — at the time of receiving or using them, and included in the evening chanting of many Thai monasteries.
-
-**Historical background**
-
-Monastic training requires that the four requisites be received and used with reflection rather than appetite, and the chanting books preserve more than one formula for doing so. This one takes the elemental line: whatever is received is analysed into bare elements arising according to conditions, and the same analysis is turned at once upon the person receiving it, so that neither the gift nor the recipient is left standing as a solid thing.
-
-The text is built as a single reflection repeated four times, with only the name of the requisite and the grammatical number changing — จีวร and เสนาสนะ taking plural forms, บิณฑบาต and คิลานเภสัชบริขาร taking singular. The book marks each repetition with a rubric in parentheses naming the moment at which it is used. A reader who learns the first movement has effectively learned all four.
-
-**Meaning and purpose**
-
-The opening line sets the frame: what lies here is only element-matter, ยะถาปัจจะยัง, proceeding as its causes and conditions proceed. Nothing is denied existence; what is denied is that the thing possesses any nature of its own beyond the conditions currently sustaining it. The Thai renders this with สักว่าธาตุตามธรรมชาติ, merely elements after the manner of nature.
-
-The reflection then extends to the one who uses the requisite. He too is ธาตุมัตตะโก, mere elements; นิสสัตโต, not an enduring being; นิชชีโว, not a soul or person; สุญโญ, empty of the meaning of selfhood. The force of the passage lies in this symmetry. It is not that the robe is impersonal while the wearer remains a self; the same analysis is applied to both sides of the transaction, and the act of using ceases to be an encounter between a person and a possession.
-
-The closing movement turns to repulsiveness, and does so with a precision worth noticing. The requisites are said to be อะชิคุจฉะนียานิ, not repulsive in themselves — cloth, food, shelter and medicine are not by nature foul. It is contact with this body, perpetually decaying, that renders them so. The reflection therefore locates the impurity where the training places it: not in the world, but in the body that meets the world.
 
 ---
 

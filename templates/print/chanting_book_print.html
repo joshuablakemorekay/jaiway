@@ -319,6 +319,8 @@
     .pb-heading .l-thai, .pb-service_closing .l-thai { font-size: 10.5pt; }
     .pb-rubric, .pb-rubric .l-thai, p.pb-rubric { font-style: italic; font-size: 9.5pt; color: #333; }
     .pb-footnote { font-size: 9pt; }
+    .pb-divider {text-align:center; margin:3mm 0; letter-spacing:0.6em}
+.fn-sup { font-size: 0.6em; line-height: 0; vertical-align: super; }
     .pb-footnote .l-thai, .pb-footnote .l-english { font-size: 9pt; color: #333; }
 
     /* The photograph page: the picture fills nearly the whole page. */
@@ -443,12 +445,12 @@
     {# A verse line set as two half-lines, left and right (Ajarn Owen's layout). #}
     {% for row in h %}
     <div class="half-pair">
-        <p class="l-pali">{{ row[0]|pali_words }}</p><p class="l-pali">{{ row[1]|pali_words }}</p>
+        <p class="l-pali">{{ row[0]|pali_marked(v.marks, False) }}</p><p class="l-pali">{{ row[1]|pali_marked(v.marks, row[0]) }}</p>
         <p class="l-pali_roman">{{ row[2] }}</p><p class="l-pali_roman">{{ row[3] }}</p>
     </div>
     {% endfor %}
     {% else %}
-    {% if v.pali %}<p class="l-pali">{{ v.pali|pali_words }}</p>{% endif %}
+    {% if v.pali %}<p class="l-pali">{{ v.pali|pali_marked(v.marks) }}</p>{% endif %}
     {% if v.pali_roman %}<p class="l-pali_roman">{{ v.pali_roman }}</p>{% endif %}
     {% endif %}
     {% if v.thai %}<p class="l-thai">{{ v.thai }}</p>{% endif %}
@@ -461,7 +463,13 @@
    (2026-12-06, review question 12). Thai as printed, English underneath. #}
 {% macro page_blocks(blocks) %}
     {% for b in blocks %}
-    {% if b.type == 'invitation' %}
+    {% if b.type == 'divider' %}
+    {% if b.style == 'flourish' %}
+    <div class="pb-divider"><svg viewBox="0 0 120 16" width="30mm" height="4mm"><path d="M2 8 H44 M76 8 H118 M44 8 c4 -7 12 -7 12 0 s-8 4 -8 0 M76 8 c-4 -7 -12 -7 -12 0 s8 4 8 0 M56 8 c2 4 6 4 8 0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></div>
+    {% else %}
+    <div class="pb-divider">{{ b.thai }}</div>
+    {% endif %}
+    {% elif b.type == 'invitation' %}
     <div class="verse"><span class="num"></span><div class="lines">
         <span class="label">Invitation</span>
         {{ layers(b.invitation) }}
@@ -863,7 +871,7 @@
 <article class="chant{% if chant.id in tight_chants %} tight{% endif %}">
     <header class="chant-head">
         <span class="locator">{{ locator(chant.id) }}</span>
-        <span class="title-thai thai">{{ chant.title_thai }}</span>
+        <span class="title-thai thai">{{ chant.title_thai }}{% if chant.title_mark %}<sup class="fn-sup">{{ chant.title_mark }}</sup>{% endif %}</span>
         {% if chant.title_pali %}<span class="title-pali">{{ chant.title_pali }}</span>
         {# title_roman is JaiScript for some chants and romanised
            Pali for others. Pali's dotted and barred letters never occur in
@@ -922,6 +930,10 @@
     </div></div>
     {% endif %}
     {% if pm %}{{ page_blocks(pm.after) }}{% endif %}
+    {# The book's own reference footnote, with the number it prints. #}
+    {% if chant.source_printed and chant.source_printed_marker %}
+    <div class="pb pb-footnote"><p class="l-thai">{{ chant.source_printed_marker }}. {{ chant.source_printed }}</p></div>
+    {% endif %}
     </div>
 </article>
 {% endfor %}
@@ -997,7 +1009,7 @@
 </section>
 {% endif %}
 
-{# ── Part 18: reflections after morning and evening chanting
+{# ── The reflections part (Part 17 since 2026-12-06) after morning and evening chanting
    (chanting_reflections.py) ── romanised Pali with this edition's own English,
    and a Thai-script line made like Ajarn Owen's. #}
 {% if reflection_chants %}

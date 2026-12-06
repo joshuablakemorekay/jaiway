@@ -83,8 +83,8 @@ def test_a_known_chant_is_found_by_part_of_its_name():
         return [c['id'] for c in chanting.CHANTS
                 if any(wanted in name for name in names(c) if name)]
 
-    assert 'khemakhema-saranadipika' in matches('saranadipika')
-    assert 'khemakhema-saranadipika' in matches('Saraṇadīpikā')
+    assert 'khemakhema-saranadipika-plae' in matches('saranadipika')
+    assert 'khemakhema-saranadipika-plae' in matches('Saraṇadīpikā')
     assert matches('metta'), 'nothing found for "metta"'
 
 
