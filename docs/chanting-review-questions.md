@@ -96,7 +96,9 @@ Progress is kept at the bottom of this file.
     misprint at the book, so the app reads สะมาทิยามิ like the other seven.
     The later fidelity rule keeps misprints as printed and sends them to the
     teachers. **Keep your correction, or restore the printed reading?** It is
-    left corrected for now.
+    left corrected for now. The same ruling covers page 305's
+    **สัทธสัญญาสาธุการ** (ธ), which you corrected on the same day to match
+    page 306's สัททสัญญา; it is also left corrected.
 
 ## Still to sweep
 
@@ -274,8 +276,18 @@ Progress is kept at the bottom of this file.
 | 296 | ตัส๎มา ตุณ๎หี | ตุณหี, no mark, as printed; teacher item 28 |
 | 298 | ตุณ๎หัสสะ ×3; อุปัชฌาเยนะ in the second round | ตุณหัสสะ and อุปัชเฌเยนะ, as printed; teacher items 29–30 |
 | 299 | heading คำอาราธนาศีล ๘ | คำอาราธนาศีล 8, the Arabic digit the page prints (the contents keeps ๘) |
+| 304 | heading กิจวัตร ๑๐ อย่าง | กิจวัตร 10 อย่าง, the Arabic digits the page prints (the contents keeps ๑๐) |
+| 305, 306 | headings คำอปโลกน์กฐิน แบบ ๒ รูป / แบบ ๔ รูป | แบบ 2 รูป / แบบ 4 รูป, as printed (the contents keeps ๒ and ๔) |
+| 310 | gāthājinabañjara verse 1: ye pivimsu narāsabhā (an earlier note misread the page) | piviṃsu, as printed, matching page 238 |
+| 311 | āṭānāṭiyasuttakaṃ | ātānāṭiyasuttakaṃ, first t undotted as printed; teacher item 31 |
+| 314–316 | Yod Phrakantraipidok (roman): catutthajhāna; nevasaññānāsaññāyatana … samādhiñāṇa; dimasamaṇkhu; saraṇaṃ (item 10); sāvakasaṅgho vāhaparittaṃ.; vinassantu | catutṭhajhāna; nevasaññānāsaññayatana … samādhiñaṇa; dīmasaṃaṇkhu; sarañaṃ; sāvakasañgho vāhaparittaṃ (no stop); vināssantu — all as printed; teacher item 32 |
+| 318 | chetvā palighaṃ | palīghaṃ, as printed |
+| 321 | viṭuca viṭuṭo | viṭūca, as printed |
+| 322, 324 | ’Samayo, ’Pavutthajāti…, ’Etha. opened with a closing quote mark | ‘ opening quotes, as printed |
+| 325 | asayaṃvase. | asayaṃvase.” — the closing quote the page prints |
 
 ## Progress
 
-- Pages 1–300 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 158.
+- Pages 1–325 reviewed (2026-12-05): the review pass is complete. CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 44, carried over from pages already reviewed
+  (several sit with open questions 1, 2 and 13).

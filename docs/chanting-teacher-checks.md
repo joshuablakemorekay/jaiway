@@ -148,3 +148,16 @@ Josh decides those (see `chanting-review-questions.md`).
     pages 295–296 has ตุณ์หัสสะ. Intended?
 30. Page 298, the second round of the same — **อุปัชเฌเยนะ**, where every
     other line reads อุปัชฌาเยนะ (upajjhāyena). A misprint?
+
+## Roman-script appendix (pages 310–325)
+
+31. Page 311, gāthājinabañjara verse 11 — the book prints
+    **ātānāṭiyasuttakaṃ**, first t undotted. The sutta is the Āṭānāṭiya, and
+    the Thai printing on page 238 has อาฏานาฏิยะ. Should it be āṭā-?
+32. Pages 314–316, Yod Phrakantraipidok — the roman prints several forms that
+    look like typesetting slips: **catutṭhajhāna** (dot under the second t
+    only; usual catuttha-), **nevasaññānāsaññayatana … samādhiñaṇa** (two
+    long marks every other line has), **dīmasaṃaṇkhu** in item 9, **sarañaṃ**
+    for saraṇaṃ in item 10, **sāvakasañgho** (ñ for ṅ) in item 12, and
+    VIPASSIT **vināssantu** (long ā; the Thai copy on page 245 reads
+    วินาสสันตุ too, so this one may be intended). Misprints, or intended?
