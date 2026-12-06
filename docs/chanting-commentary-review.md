@@ -2,7 +2,7 @@
 
 Generated 2026-12-06 from `chanting.py`. Read-only extract: editing this file changes nothing.
 
-**306 of 306 chants have commentary. 0 still to write.**
+**310 of 310 chants have commentary. 0 still to write.**
 
 Everything below is prose written for this edition. The Pali, Thai and English of the verses themselves are not reproduced here — this is only the commentary, so that it can be read as writing rather than checked as data.
 
@@ -5512,6 +5512,62 @@ The second stanza describes the one who has finished. Having set down the heavy 
 
 ---
 
+## คาถาโพธิบาท — The Bodhibāt Verses
+
+*page 219 · English is a working translation*  
+`katha-phothibat`
+
+**Source:** *left empty — none could be given honestly.*
+
+**What it is.** A protective verse chanted toward each direction in turn: the virtues of the Buddha, the Dhamma and the Saṅgha are placed in that quarter, and suffering, sickness and danger are asked to turn away.
+
+**When it is chanted.** Chanted for protection and good fortune, for oneself or on another's behalf, going round the ten directions one round at a time.
+
+**Historical background**
+
+This is a Thai devotional verse rather than a text from the Pali canon. It is written in the sound of Pali — the endings -ัง and -เย, the opening บูระพารัส๎มิง — but mixes in Thai words throughout, so a Thai listener hears both the weight of the chanting language and plain words they understand.
+
+The page prints the verse once, for the east, and a note beneath it gives the rest of the round. Each repetition swaps only the first word for the next direction — south-east, south, south-west, west, north-west, north, north-east — and then the sky above and the earth below, ten rounds in all.
+
+The book gives no translation, so the English here was written for this edition.
+
+**Meaning and purpose**
+
+Each round sets the Three Jewels in one direction before asking for anything. The protection does not come from the direction itself but from what is placed there: the virtues of the Buddha, the Dhamma and the Saṅgha.
+
+The request is in two parts. First it asks that harm be turned away — suffering, sickness, danger, sorrow, misfortune and the ill omens Thai calls เสนียดจัญไร. Only then does it ask for something good: wealth and gain. The closing รักขันตุ สุรักขันตุ, may they protect, may they protect well, is the same ending many Thai protective chants share.
+
+The bracketed words after เม are an instruction, not a line to chant: when chanting for someone else, say เต (to you) in place of เม (to me).
+
+---
+
+## คาถามงคลจักรวาฬแปดทิศ — The Verses of Blessing for the Universe in the Eight Directions
+
+*page 219 · English is a working translation*  
+`katha-mongkhon-chakkawan-paet-thit`
+
+**Source:** *left empty — none could be given honestly.*
+
+**What it is.** A protective verse that calls the blessing of the whole universe to stand round the place like seven walls of crystal, and asks the net of the Buddha's power to guard it for a hundred thousand leagues.
+
+**When it is chanted.** Chanted to protect a place, a home or a boundary, usually straight after คาถาโพธิบาท, in four rounds.
+
+**Historical background**
+
+Like the verse before it, this is a Thai protective chant, not a canonical text. It opens in Pali, อิมัส๎มิง, in this, runs straight on into Thai — the seven walls of crystal, กำแพงแก้วทั้งเจ็ดชั้น — and returns to Pali for its close.
+
+The note beneath it gives four rounds. The first names the net of the Buddha, พุทธะชาละ; the following rounds name the net of the Dhamma, of the Paccekabuddhas and of the Saṅgha. Nothing else changes.
+
+The book gives no translation, so the English here was written for this edition.
+
+**Meaning and purpose**
+
+The picture is of enclosure. Blessing is asked to come from all eight directions and become a wall, then a wall seven layers deep, standing round and over everything inside. The Pali that follows widens the same idea to a boundary of a hundred thousand leagues in every direction.
+
+The last words carry the meaning of the whole: within the enclosing net of the Buddha, may there be protection. Each later round places the same enclosure under another of the noble refuges, so that by the fourth the place has been surrounded four times over.
+
+---
+
 ## ติโลกะวิชะยะราชะปัตติทานะคาถา — The Verses on Dedicating Merit, of the King Victorious in the Three Worlds
 
 *pages 220–221*  
@@ -5538,6 +5594,56 @@ The recipients are then defined as widely as the cosmology permits. Beings witho
 A practical difficulty follows, and the verses meet it directly. Merit dedicated to those who do not know of it might seem to fall idle, so the chant asks the devas to announce it to them. This is why pattidāna verses are so often chanted aloud: the giving is completed by its being made known, and where human speech cannot reach, the devas are asked to carry it.
 
 The closing movement narrows to a single, concrete wish. All beings in the world subsist by nutriment; may they all obtain food that is agreeable. Having dedicated merit in the largest possible terms, the chant ends by asking for the plainest possible good, and the Thai adds that this is done according to the reciter's own intention, in support of their welfare and happiness.
+
+---
+
+## คำแผ่เมตตาให้แก่ตนเอง — Spreading Loving-Kindness to Oneself
+
+*page 221*  
+`kham-phae-metta-tua-eng`
+
+**Source:** *left empty — none could be given honestly.*
+
+**What it is.** Six short wishes for one's own well-being: to be happy, free from suffering, from enmity, from affliction and from trouble, and to look after oneself in ease.
+
+**When it is chanted.** Chanted before spreading loving-kindness to others, often at the close of evening chanting or before meditation.
+
+**Historical background**
+
+The book prints this beside the verse for others that follows it, and the two belong together. Loving-kindness is begun with oneself, and only then turned outward.
+
+Each Pali line has the same frame — อะหัง … โหมิ, may I be — with one quality changing, which makes it easy to learn by heart and easy to follow when chanted.
+
+**Meaning and purpose**
+
+The first wish is for happiness. The next four ask for freedom from four kinds of harm: suffering, enmity, affliction and trouble. The Thai renders them as ปราศจากทุกข์, ปราศจากเวร, ปราศจากความลำบาก and ปราศจากอุปสรรค, free from each in turn.
+
+The last line, สุขี อัตตานัง ปะริหะรามิ, turns the wish into care: may I keep myself happy. It is the same line that closes the verse for others, changed only from 'I' to 'they'.
+
+---
+
+## คำแผ่เมตตาให้ผู้อื่น — Spreading Loving-Kindness to Others
+
+*page 221*  
+`kham-phae-metta-phu-uen`
+
+**Source:** *left empty — none could be given honestly.*
+
+**What it is.** The same wishes turned outward to all beings: may they be free from enmity, affliction and trouble, and keep themselves happy.
+
+**When it is chanted.** Chanted straight after spreading loving-kindness to oneself, very often at the end of evening chanting or of a meditation sitting.
+
+**Historical background**
+
+This is one of the most widely chanted short texts in Thai temples, and many lay people know it by heart. The Pali is four short lines; the Thai translation printed beside it is much longer, because it does not only translate but expands.
+
+The Thai of the first line describes who 'all beings' are: เพื่อนทุกข์, companions in suffering, who share birth, ageing, sickness and death.
+
+**Meaning and purpose**
+
+The Pali asks four things for all beings: that they be without enmity, without affliction, without trouble, and that they keep themselves happy. Each is the plural of a wish already made for oneself.
+
+The Thai of the last line goes further than the Pali. It asks that those who suffer be freed from suffering, and that those who are already happy become happier still, every one of them, and closes with เทอญ, so be it.
 
 ---
 

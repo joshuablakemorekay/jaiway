@@ -149,6 +149,11 @@ Josh decides those (see `chanting-review-questions.md`).
 30. Page 298, the second round of the same — **อุปัชเฌเยนะ**, where every
     other line reads อุปัชฌาเยนะ (upajjhāyena). A misprint?
 
+## General chanting — คำแผ่เมตตา (page 221)
+
+33. **คำแผ่เมตตาให้แก่ตนเอง**, the Thai of the last line — the book prints
+    ขอให้ข้าพเจ้า**มี่**ความสุขกาย. Should it be **มี**?
+
 ## Roman-script appendix (pages 310–325)
 
 31. Page 311, gāthājinabañjara verse 11 — the book prints

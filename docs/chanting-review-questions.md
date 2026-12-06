@@ -74,6 +74,13 @@ Progress is kept at the bottom of this file.
     full entry (Pali, roman, Thai, Paiboon+, English, commentary), so it is
     bigger than a review fix. **Add them before the print build?**
 
+    **Settled 2026-12-06.** Josh sent the page-219 photo (IMG_1842). All four
+    are entered as chants, with both หมายเหตุ notes as page blocks. The two
+    page-219 texts mix Thai into the Pali, so their JaiScript reads the
+    chanted line (`paiboon_reads_pali`) and the roman line keeps the Pali
+    words only, with "…" for the Thai (Josh's choice). The page-221 slip
+    มี่ is kept as printed and sent to the teachers (item 33).
+
 11. **Page 242: a line the photograph doesn't show.** In the Thai-script
     ยอดพระกัณฑ์ไตรปิฎก, verse 28 (อิติปิ โส ภะคะวา.) was added on 2026-08-28
     after a check of the physical book, to match the roman copy on page

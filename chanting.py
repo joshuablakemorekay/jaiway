@@ -81,6 +81,12 @@ Each verse carries up to five layers, and they are NOT interchangeable:
                    Jaiway addition, not a standard chanting-book layer.
   * `english`    — the meaning in English.
 
+A verse may set `paiboon_reads_pali: True`. Then `paiboon` reads the CHANTED
+line (`pali`) aloud instead of a translation. This is only for the few Thai
+protective chants that mix Thai words into the Pali and print no translation
+(page 219). There `pali_roman` keeps the Pali words only, with "…" standing
+for the Thai ones (Josh, 2026-12-06).
+
 Both chanted layers (`pali`, `pali_roman`) keep their couplet line break as a
 literal "\\n"; the template renders it with `white-space: pre-line` so the two
 scripts break in the same place and can be read side by side down the page.
@@ -2378,6 +2384,456 @@ CHANTS = [
                     "power of merit, according to my own intention in support "
                     "of their welfare and happiness. So it is."
                 ),
+            },
+        ],
+    },
+
+    {
+        # Entered 2026-12-06 [IMG_1842.jpeg, page 219] (review question 10):
+        #   the contents listed it but the text was never entered. One printed
+        #   paragraph, split here into sense lines; `layout: prose` flows them
+        #   back into one paragraph in book mode. The page's own note follows
+        #   as a page block (PAGE_BLOCKS, page 219).
+        # Mixed Pali and Thai, chanted straight through, so `paiboon` here
+        #   reads the CHANTED line (`pali`), not a translation — the book
+        #   prints none — and `paiboon_reads_pali` says so. `pali_roman` gives
+        #   the Pali words only, in IAST; "…" stands where the line has Thai
+        #   or Thai-made words (Josh, 2026-12-06).
+        # As printed: วิวัญชัยเย (the usual Pali is vivajjaye), ทุกขะโรคะภะยัง,
+        #   and the bracketed instruction inside the chanted line.
+        # ‼ CONVENTION: the page prints ส์ in บูระพารัส์มิง; entered as ๎.
+
+        'id': 'katha-phothibat',
+        'title_thai': 'คาถาโพธิบาท',
+        'title_pali': '',
+        'title_roman': 'kaa-tǎa poo-tí-bàat',
+        'title_english': 'The Bodhibāt Verses',
+        # Not a canonical text; no source is printed.
+        'source': '',
+        'group': 'General chanting',
+        'page_start': 219,
+        'layout': 'prose',
+        'english_unverified': True,
+
+        'summary': (
+            "A protective verse chanted toward each direction in turn: the "
+            "virtues of the Buddha, the Dhamma and the Saṅgha are placed in "
+            "that quarter, and suffering, sickness and danger are asked to "
+            "turn away."
+        ),
+
+        'when_chanted': (
+            "Chanted for protection and good fortune, for oneself or on "
+            "another's behalf, going round the ten directions one round at a "
+            "time."
+        ),
+
+        'background': [
+            "This is a Thai devotional verse rather than a text from the "
+            "Pali canon. It is written in the sound of Pali — the endings "
+            "-ัง and -เย, the opening บูระพารัส๎มิง — but mixes in Thai "
+            "words throughout, so a Thai listener hears both the weight of "
+            "the chanting language and plain words they understand.",
+
+            "The page prints the verse once, for the east, and a note "
+            "beneath it gives the rest of the round. Each repetition swaps "
+            "only the first word for the next direction — south-east, "
+            "south, south-west, west, north-west, north, north-east — and "
+            "then the sky above and the earth below, ten rounds in all.",
+
+            "The book gives no translation, so the English here was written "
+            "for this edition.",
+        ],
+
+        'meaning': [
+            "Each round sets the Three Jewels in one direction before asking "
+            "for anything. The protection does not come from the direction "
+            "itself but from what is placed there: the virtues of the "
+            "Buddha, the Dhamma and the Saṅgha.",
+
+            "The request is in two parts. First it asks that harm be turned "
+            "away — suffering, sickness, danger, sorrow, misfortune and the "
+            "ill omens Thai calls เสนียดจัญไร. Only then does it ask for "
+            "something good: wealth and gain. The closing รักขันตุ "
+            "สุรักขันตุ, may they protect, may they protect well, is the same "
+            "ending many Thai protective chants share.",
+
+            "The bracketed words after เม are an instruction, not a line to "
+            "chant: when chanting for someone else, say เต (to you) in place "
+            "of เม (to me).",
+        ],
+
+        'verses': [
+            {
+                'number': 1,
+                'pali': 'บูระพารัส๎มิง พระพุทธะคุณัง',
+                'pali_roman': '… buddhaguṇaṃ',
+                'thai': '',
+                'paiboon': 'buu-rá-paa-rát-sà-mǐŋ prá-pút-tá-kú-naŋ',
+                'paiboon_reads_pali': True,
+                'english': 'In the east, the virtues of the Buddha;',
+            },
+            {
+                'number': 2,
+                'pali': 'บูระพารัส๎มิง พระธัมเมตัง',
+                'pali_roman': '… dhammetaṃ',
+                'thai': '',
+                'paiboon': 'buu-rá-paa-rát-sà-mǐŋ prá-tam-mee-dtaŋ',
+                'paiboon_reads_pali': True,
+                'english': 'in the east, this Dhamma;',
+            },
+            {
+                'number': 3,
+                'pali': 'บูระพารัส๎มิง พระสังฆานัง',
+                'pali_roman': '… saṅghānaṃ',
+                'thai': '',
+                'paiboon': 'buu-rá-paa-rát-sà-mǐŋ prá-sǎŋ-kaa-naŋ',
+                'paiboon_reads_pali': True,
+                'english': 'in the east, the Saṅgha:',
+            },
+            {
+                'number': 4,
+                'pali': 'ทุกขะโรคะภะยัง วิวัญชัยเย',
+                'pali_roman': 'dukkharogabhayaṃ vivañjayye',
+                'thai': '',
+                'paiboon': 'túk-kà-roo-ká-pá-yaŋ wí-wan-chai-yee',
+                'paiboon_reads_pali': True,
+                'english': 'may suffering, sickness and danger be turned away.',
+            },
+            {
+                'number': 5,
+                'pali': 'สัพพะทุกข์ สัพพะโศก สัพพะโรค สัพพะภัย สัพพะเคราะห์ เสนียดจัญไร วิวัญชัยเย',
+                'pali_roman': '… vivañjayye',
+                'thai': '',
+                'paiboon': 'sàp-pá-túk sàp-pá-sòok sàp-pá-rôok sàp-pá-pai sàp-pá-kró sà-nìat-jan-rai wí-wan-chai-yee',
+                'paiboon_reads_pali': True,
+                'english': (
+                    'All suffering, all sorrow, all sickness, all danger, all '
+                    'misfortune, every ill omen and calamity — may they be '
+                    'turned away.'
+                ),
+            },
+            {
+                'number': 6,
+                'pali': 'สัพพะธะนัง สัพพะลาภัง ภะวันตุ เม (เต สำหรับสวดเพื่อผู้อื่น)',
+                'pali_roman': 'sabbadhanaṃ sabbalābhaṃ bhavantu me',
+                'thai': '',
+                'paiboon': 'sàp-pá-tá-naŋ sàp-pá-laa-paŋ pá-wan-dtù mee (dtee sǎm-ràp sùat pʉ̂a pûu-ʉ̀ʉn)',
+                'paiboon_reads_pali': True,
+                'english': (
+                    'May all wealth and all gain be mine (say เต, "yours", '
+                    'when chanting for another).'
+                ),
+            },
+            {
+                'number': 7,
+                'pali': 'รักขันตุ สุรักขันตุ ฯ',
+                'pali_roman': 'rakkhantu surakkhantu',
+                'thai': '',
+                'paiboon': 'rák-kǎn-dtù sù-rák-kǎn-dtù',
+                'paiboon_reads_pali': True,
+                'english': 'May they protect, may they protect well.',
+            },
+        ],
+    },
+
+    {
+        # Entered 2026-12-06 [IMG_1842.jpeg, page 219] (review question 10):
+        #   listed in the contents but never entered. One printed paragraph,
+        #   split here into sense lines; the page's note follows as a page
+        #   block. Mixed Pali and Thai, handled as คาถาโพธิบาท above.
+        # As printed: ทั่วอนัตตา, ราชะ, เสมานา, and สุรักขันตุฯ with no space.
+        # ‼ CONVENTION: the page prints ส์ in อิมัส์มิง (entered as ๎) and
+        #   draws ฬ like พ in จักรวาฬ (entered as ฬ).
+
+        'id': 'katha-mongkhon-chakkawan-paet-thit',
+        'title_thai': 'คาถามงคลจักรวาฬแปดทิศ',
+        'title_pali': '',
+        'title_roman': 'kaa-tǎa moŋ-kon jàk-grà-waan bpɛ̀ɛt tít',
+        'title_english': 'The Verses of Blessing for the Universe in the Eight Directions',
+        # Not a canonical text; no source is printed.
+        'source': '',
+        'group': 'General chanting',
+        'page_start': 219,
+        'layout': 'prose',
+        'english_unverified': True,
+
+        'summary': (
+            "A protective verse that calls the blessing of the whole universe "
+            "to stand round the place like seven walls of crystal, and asks "
+            "the net of the Buddha's power to guard it for a hundred thousand "
+            "leagues."
+        ),
+
+        'when_chanted': (
+            "Chanted to protect a place, a home or a boundary, usually "
+            "straight after คาถาโพธิบาท, in four rounds."
+        ),
+
+        'background': [
+            "Like the verse before it, this is a Thai protective chant, not a "
+            "canonical text. It opens in Pali, อิมัส๎มิง, in this, runs "
+            "straight on into Thai — the seven walls of crystal, "
+            "กำแพงแก้วทั้งเจ็ดชั้น — and returns to Pali for its close.",
+
+            "The note beneath it gives four rounds. The first names the net "
+            "of the Buddha, พุทธะชาละ; the following rounds name the net of "
+            "the Dhamma, of the Paccekabuddhas and of the Saṅgha. Nothing "
+            "else changes.",
+
+            "The book gives no translation, so the English here was written "
+            "for this edition.",
+        ],
+
+        'meaning': [
+            "The picture is of enclosure. Blessing is asked to come from all "
+            "eight directions and become a wall, then a wall seven layers "
+            "deep, standing round and over everything inside. The Pali that "
+            "follows widens the same idea to a boundary of a hundred thousand "
+            "leagues in every direction.",
+
+            "The last words carry the meaning of the whole: within the "
+            "enclosing net of the Buddha, may there be protection. Each later "
+            "round places the same enclosure under another of the noble "
+            "refuges, so that by the fourth the place has been surrounded "
+            "four times over.",
+        ],
+
+        'verses': [
+            {
+                'number': 1,
+                'pali': 'อิมัส๎มิงมงคลจักรวาฬทั้งแปดทิศ ประสิทธิ จงมาเป็นกำแพงแก้วทั้งเจ็ดชั้น มาป้องกันห้อมล้อมรอบครอบทั่วอนัตตา',
+                'pali_roman': 'imasmiṃ …',
+                'thai': '',
+                'paiboon': 'ì-mát-sà-mǐŋ moŋ-kon jàk-grà-waan táŋ bpɛ̀ɛt tít bprà-sìt-tí joŋ maa bpen gam-pɛɛŋ gɛ̂ɛo táŋ jèt chán maa bpɔ̂ŋ-gan hɔ̂ɔm lɔ́ɔm rɔ̂ɔp krɔ̂ɔp tûa à-nát-dtaa',
+                'paiboon_reads_pali': True,
+                'english': (
+                    'In this auspicious universe of all eight directions, may '
+                    'it be accomplished: come as walls of crystal seven layers '
+                    'deep, to protect, surround and enclose on every side;'
+                ),
+            },
+            {
+                'number': 2,
+                'pali': 'ราชะ เสมานา เขตเต สะมันตา สะตะโยชะนะสะตะสะหัสสานิ',
+                'pali_roman': 'rāja semānā khette samantā satayojanasatasahassāni',
+                'thai': '',
+                'paiboon': 'raa-chá sěe-maa-naa kèet-dtee sà-man-dtaa sà-dtà-yoo-chá-ná-sà-dtà-sà-hàt-sǎa-ní',
+                'paiboon_reads_pali': True,
+                'english': (
+                    'within the boundary, all around for a hundred thousand '
+                    'leagues,'
+                ),
+            },
+            {
+                'number': 3,
+                'pali': 'พุทธะชาละปะริกเขตเต รักขันตุ สุรักขันตุฯ',
+                'pali_roman': 'buddhajālaparikkhette rakkhantu surakkhantu',
+                'thai': '',
+                'paiboon': 'pút-tá-chaa-lá-bpà-rík-kèet-dtee rák-kǎn-dtù sù-rák-kǎn-dtù',
+                'paiboon_reads_pali': True,
+                'english': (
+                    "within the enclosing net of the Buddha: may there be "
+                    "protection, may there be good protection."
+                ),
+            },
+        ],
+    },
+
+    {
+        # Entered 2026-12-06 [IMG_0491.PNG, page 221] (review question 10):
+        #   listed in the contents but never entered. Pali left, Thai right,
+        #   one line each, as printed.
+        # As printed: ขอให้ข้าพเจ้ามี่ความสุขกาย (มี่, not มี) in line 6 — a
+        #   Thai-translation slip, kept per the fidelity rule.
+        # ‼ CONVENTION: the page prints อัพ์ยาปัชโฌ; entered as ๎.
+
+        'id': 'kham-phae-metta-tua-eng',
+        'title_thai': 'คำแผ่เมตตาให้แก่ตนเอง',
+        'title_pali': '',
+        'title_roman': 'kam pɛ̀ɛ mêet-dtaa hâi gɛ̀ɛ dton-eeŋ',
+        'title_english': 'Spreading Loving-Kindness to Oneself',
+        # Not printed with a source.
+        'source': '',
+        'group': 'General chanting',
+        'page_start': 221,
+
+        'summary': (
+            "Six short wishes for one's own well-being: to be happy, free "
+            "from suffering, from enmity, from affliction and from trouble, "
+            "and to look after oneself in ease."
+        ),
+
+        'when_chanted': (
+            "Chanted before spreading loving-kindness to others, often at the "
+            "close of evening chanting or before meditation."
+        ),
+
+        'background': [
+            "The book prints this beside the verse for others that follows "
+            "it, and the two belong together. Loving-kindness is begun with "
+            "oneself, and only then turned outward.",
+
+            "Each Pali line has the same frame — อะหัง … โหมิ, may I be — "
+            "with one quality changing, which makes it easy to learn by heart "
+            "and easy to follow when chanted.",
+        ],
+
+        'meaning': [
+            "The first wish is for happiness. The next four ask for freedom "
+            "from four kinds of harm: suffering, enmity, affliction and "
+            "trouble. The Thai renders them as ปราศจากทุกข์, ปราศจากเวร, "
+            "ปราศจากความลำบาก and ปราศจากอุปสรรค, free from each in turn.",
+
+            "The last line, สุขี อัตตานัง ปะริหะรามิ, turns the wish into "
+            "care: may I keep myself happy. It is the same line that closes "
+            "the verse for others, changed only from 'I' to 'they'.",
+        ],
+
+        'verses': [
+            {
+                'number': 1,
+                'pali': 'อะหัง สุขิโต โหมิ',
+                'pali_roman': 'ahaṃ sukhito homi',
+                'thai': 'ขอให้ข้าพเจ้าจงมีความสุข',
+                'paiboon': 'kɔ̌ɔ hâi kâa-pá-jâao joŋ mii kwaam sùk',
+                'english': 'May I be happy.',
+            },
+            {
+                'number': 2,
+                'pali': 'อะหัง นิททุกโข โหมิ',
+                'pali_roman': 'ahaṃ niddukkho homi',
+                'thai': 'ขอให้ข้าพเจ้าจงปราศจากทุกข์',
+                'paiboon': 'kɔ̌ɔ hâi kâa-pá-jâao joŋ bpràat-jàak túk',
+                'english': 'May I be free from suffering.',
+            },
+            {
+                'number': 3,
+                'pali': 'อะหัง อะเวโร โหมิ',
+                'pali_roman': 'ahaṃ avero homi',
+                'thai': 'ขอให้ข้าพเจ้าจงปราศจากเวร',
+                'paiboon': 'kɔ̌ɔ hâi kâa-pá-jâao joŋ bpràat-jàak ween',
+                'english': 'May I be free from enmity.',
+            },
+            {
+                'number': 4,
+                'pali': 'อะหัง อัพ๎ยาปัชโฌ โหมิ',
+                'pali_roman': 'ahaṃ abyāpajjho homi',
+                'thai': 'ขอให้ข้าพเจ้าจงปราศจากความลำบาก',
+                'paiboon': 'kɔ̌ɔ hâi kâa-pá-jâao joŋ bpràat-jàak kwaam lam-bàak',
+                'english': 'May I be free from affliction.',
+            },
+            {
+                'number': 5,
+                'pali': 'อะหัง อะนีโฆ โหมิ',
+                'pali_roman': 'ahaṃ anīgho homi',
+                'thai': 'ขอให้ข้าพเจ้าจงปราศจากอุปสรรค',
+                'paiboon': 'kɔ̌ɔ hâi kâa-pá-jâao joŋ bpràat-jàak ùp-pà-sàk',
+                'english': 'May I be free from trouble.',
+            },
+            {
+                'number': 6,
+                'pali': 'สุขี อัตตานัง ปะริหะรามิ.',
+                'pali_roman': 'sukhī attānaṃ pariharāmi.',
+                'thai': 'ขอให้ข้าพเจ้ามี่ความสุขกาย สุขใจ รักษาตนให้พ้นจากทุกข์ ตลอดกาลนาน เทอญ.',
+                'paiboon': 'kɔ̌ɔ hâi kâa-pá-jâao mîi kwaam sùk gaai sùk jai rák-sǎa dton hâi pón jàak túk dtà-lɔ̀ɔt gaan naan təən.',
+                'english': 'May I keep myself happy.',
+            },
+        ],
+    },
+
+    {
+        # Entered 2026-12-06 [IMG_0491.PNG, page 221] (review question 10):
+        #   listed in the contents but never entered. Pali left, Thai right.
+        #   The page wraps the long Thai of line 5 over four lines; joined.
+        # As printed: สุข ๆ in lines 2–3 but สุขๆ in line 4, and no full stop
+        #   after the closing เทอญ.
+        # ‼ CONVENTION: the page prints อัพ์ยาปัชฌา; entered as ๎.
+
+        'id': 'kham-phae-metta-phu-uen',
+        'title_thai': 'คำแผ่เมตตาให้ผู้อื่น',
+        'title_pali': '',
+        'title_roman': 'kam pɛ̀ɛ mêet-dtaa hâi pûu-ʉ̀ʉn',
+        'title_english': 'Spreading Loving-Kindness to Others',
+        # Not printed with a source.
+        'source': '',
+        'group': 'General chanting',
+        'page_start': 221,
+
+        'summary': (
+            "The same wishes turned outward to all beings: may they be free "
+            "from enmity, affliction and trouble, and keep themselves happy."
+        ),
+
+        'when_chanted': (
+            "Chanted straight after spreading loving-kindness to oneself, "
+            "very often at the end of evening chanting or of a meditation "
+            "sitting."
+        ),
+
+        'background': [
+            "This is one of the most widely chanted short texts in Thai "
+            "temples, and many lay people know it by heart. The Pali is four "
+            "short lines; the Thai translation printed beside it is much "
+            "longer, because it does not only translate but expands.",
+
+            "The Thai of the first line describes who 'all beings' are: "
+            "เพื่อนทุกข์, companions in suffering, who share birth, ageing, "
+            "sickness and death.",
+        ],
+
+        'meaning': [
+            "The Pali asks four things for all beings: that they be without "
+            "enmity, without affliction, without trouble, and that they keep "
+            "themselves happy. Each is the plural of a wish already made for "
+            "oneself.",
+
+            "The Thai of the last line goes further than the Pali. It asks "
+            "that those who suffer be freed from suffering, and that those "
+            "who are already happy become happier still, every one of them, "
+            "and closes with เทอญ, so be it.",
+        ],
+
+        'verses': [
+            {
+                'number': 1,
+                'pali': 'สัพเพ สัตตา,',
+                'pali_roman': 'sabbe sattā,',
+                'thai': 'สัตว์ทั้งหลาย, ที่เป็นเพื่อนทุกข์, เกิดแก่เจ็บตาย, ด้วยกันทั้งหมดทั้งสิ้น,',
+                'paiboon': 'sàt táŋ-lǎai, tîi bpen pʉ̂an túk, gə̀ət gɛ̀ɛ jèp dtaai, dûay gan táŋ-mòt táŋ-sîn,',
+                'english': 'All beings,',
+            },
+            {
+                'number': 2,
+                'pali': 'อะเวรา โหนตุ,',
+                'pali_roman': 'averā hontu,',
+                'thai': 'จงเป็นสุข ๆ เถิด, อย่าได้มีเวรแก่กันและกันเลย,',
+                'paiboon': 'joŋ bpen sùk sùk tə̀ət, yàa dâai mii ween gɛ̀ɛ gan lɛ́ gan ləəi,',
+                'english': 'may they be free from enmity,',
+            },
+            {
+                'number': 3,
+                'pali': 'อัพ๎ยาปัชฌา โหนตุ,',
+                'pali_roman': 'abyāpajjhā hontu,',
+                'thai': 'จงเป็นสุข ๆ เถิด, อย่าได้เบียดเบียนซึ่งกันและกันเลย,',
+                'paiboon': 'joŋ bpen sùk sùk tə̀ət, yàa dâai bìat-bian sʉ̂ŋ gan lɛ́ gan ləəi,',
+                'english': 'free from affliction,',
+            },
+            {
+                'number': 4,
+                'pali': 'อะนีฆา โหนตุ,',
+                'pali_roman': 'anīghā hontu,',
+                'thai': 'จงเป็นสุขๆ เถิด, อย่าได้มีความทุกข์กายทุกข์ใจเลย,',
+                'paiboon': 'joŋ bpen sùk sùk tə̀ət, yàa dâai mii kwaam túk gaai túk jai ləəi,',
+                'english': 'free from trouble,',
+            },
+            {
+                'number': 5,
+                'pali': 'สุขี อัตตานัง ปะริหะรันตุ.',
+                'pali_roman': 'sukhī attānaṃ pariharantu.',
+                'thai': 'จงมีความสุขกายสุขใจ, รักษาตนให้พ้นจากทุกข์ภัย ทั้งสิ้นเถิด, สัตว์ทั้งหลาย ที่ถึงทุกข์ ขอให้พ้นจากทุกข์, สัตว์ทั้งหลาย ที่ถึงสุข ขอให้ได้รับความสุข ยิ่งๆ ขึ้นไปด้วยกันทุกตนทุกคน เทอญ',
+                'paiboon': 'joŋ mii kwaam sùk gaai sùk jai, rák-sǎa dton hâi pón jàak túk-pai táŋ-sîn tə̀ət, sàt táŋ-lǎai tîi tʉ̌ŋ túk kɔ̌ɔ hâi pón jàak túk, sàt táŋ-lǎai tîi tʉ̌ŋ sùk kɔ̌ɔ hâi dâai ráp kwaam sùk yîŋ yîŋ kʉ̂n bpai dûay gan túk dton túk kon təən',
+                'english': 'and may they keep themselves happy.',
             },
         ],
     },
@@ -66495,6 +66951,35 @@ PAGE_BLOCKS = [
                 'type': 'heading',
                 'thai': 'บทสวดมนต์ ทำวัตรเช้า -เย็น แปล',
                 'english': 'The Chanting Book: the Morning and Evening Services, Translated',
+                'english_unverified': True,
+            },
+        ],
+    },
+    # ── Page 219 ───────────────────────────────────────────────────
+    # Entered 2026-12-06 [IMG_1842.jpeg] (review question 10). Each chant on
+    # this page is followed by the book's own note on the later rounds. The
+    # ✻ ✻ ✻ divider after the second note is not recorded, as on other pages.
+    # ส์ in the quoted words entered as ๎, as in the chants themselves.
+    {
+        'page': 219,
+        'after': 'katha-phothibat',
+        'blocks': [
+            {
+                'type': 'prose',
+                'thai': 'หมายเหตุ : เที่ยวต่อๆ ไปให้เปลี่ยน บูระพารัส๎มิง เป็น อาคะเนย์รัส๎มิง - ทักษิณรัส๎มิง - หรดีรัส๎มิง - ปัจจิมรัส๎มิง - พายัพรัส๎มิง - อุดรรัส๎มิง - อีสานรัส๎มิง - อากาศรัส๎มิง - ปฐวีรัส๎มิง นอกนั้นเหมือนกันหมด',
+                'english': 'Note: in each following round, change "in the east" to south-east, then south, south-west, west, north-west, north, north-east, the sky above and the earth below. Everything else stays the same.',
+                'english_unverified': True,
+            },
+        ],
+    },
+    {
+        'page': 219,
+        'after': 'katha-mongkhon-chakkawan-paet-thit',
+        'blocks': [
+            {
+                'type': 'prose',
+                'thai': 'หมายเหตุ : เที่ยวต่อๆ ไปให้เปลี่ยน พุทธะชาละปะริกเขตเต เป็น ธัมมะชาละปะริกเขตเต - ปัจเจกะพุทธะชาละปะริกเขตเต - สังฆะชาละปะริกเขตเต นอกนั้นเหมือนกันหมด',
+                'english': 'Note: in each following round, change "within the net of the Buddha" to the net of the Dhamma, then of the Paccekabuddhas, then of the Saṅgha. Everything else stays the same.',
                 'english_unverified': True,
             },
         ],
