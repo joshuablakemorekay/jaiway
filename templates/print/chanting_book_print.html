@@ -311,6 +311,15 @@
     .verse-section-end { break-after: auto; break-before: avoid; }
     .verse-section-end.is-major { font-size: 11.5pt; }
     .variant { font-size: 9.5pt; color: #333; margin-top: 0.6mm !important; }
+    /* The book's own page text (page_blocks), set apart from the verses:
+       no number, a little indent, instructions in italic. */
+    .pb { margin: 0 0 2.4mm 7.5mm; break-inside: avoid; }
+    .pb p { margin: 0; }
+    .pb-heading, .pb-service_closing { margin-left: 0; text-align: center; font-weight: 600; break-after: avoid; }
+    .pb-heading .l-thai, .pb-service_closing .l-thai { font-size: 10.5pt; }
+    .pb-rubric, .pb-rubric .l-thai, p.pb-rubric { font-style: italic; font-size: 9.5pt; color: #333; }
+    .pb-footnote { font-size: 9pt; }
+    .pb-footnote .l-thai, .pb-footnote .l-english { font-size: 9pt; color: #333; }
 
     /* The photograph page: the picture fills nearly the whole page. */
     .photo-page { break-before: page; text-align: center; }
@@ -445,6 +454,25 @@
     {% if v.thai %}<p class="l-thai">{{ v.thai }}</p>{% endif %}
     {% if v.paiboon %}<p class="l-paiboon">{{ v.paiboon|book_spelling }}</p>{% endif %}
     {% if v.english %}<p class="l-english">{{ v.english }}</p>{% endif %}
+{% endmacro %}
+
+{# The book's own page text — headings, instructions, service closings,
+   footnotes — tied to a chant by page_material() in the build script
+   (2026-12-06, review question 12). Thai as printed, English underneath. #}
+{% macro page_blocks(blocks) %}
+    {% for b in blocks %}
+    {% if b.type == 'invitation' %}
+    <div class="verse"><span class="num"></span><div class="lines">
+        <span class="label">Invitation</span>
+        {{ layers(b.invitation) }}
+    </div></div>
+    {% else %}
+    <div class="pb pb-{{ b.type }}">
+        {% if b.thai %}<p class="l-thai">{% if b.type == 'item' and b.number %}{{ b.number }}. {% elif b.type == 'footnote' and b.marker %}{{ b.marker }}. {% endif %}{{ b.thai }}</p>{% endif %}
+        {% if b.english %}<p class="l-english">{{ b.english }}</p>{% endif %}
+    </div>
+    {% endif %}
+    {% endfor %}
 {% endmacro %}
 
 
@@ -863,7 +891,9 @@
     <div class="the-chant-label">The chant</div>
 
     {% set wide = chant|is_verse_chant %}
+    {% set pm = page_material.get(chant.id) %}
     <div class="verses{% if wide %} verses-wide{% endif %}">
+    {% if pm %}{{ page_blocks(pm.before) }}{% endif %}
     {% if chant.invitation and chant.invitation.pali %}
     <div class="verse"><span class="num"></span><div class="lines">
         <span class="label">Invitation</span>
@@ -872,13 +902,16 @@
     {% endif %}
 
     {% for verse in chant.verses %}
+    {% if pm and verse.number in pm.before_verse %}{{ page_blocks(pm.before_verse[verse.number]) }}{% endif %}
     {% if verse.section %}<div class="verse-section">{{ verse.section }}</div>{% endif %}
+    {% if verse.rubric_before %}<p class="pb pb-rubric">{{ verse.rubric_before }}</p>{% endif %}
     <div class="verse"><span class="num">{{ verse.number }}</span><div class="lines">
         {{ layers(verse, wide) }}
         {% for variant in verse.variants %}
         <p class="variant">{{ variant.marker }} <span class="thai">{{ variant.word }}</span> — the book's footnote gives another reading: <span class="thai">{{ variant.reading }}</span>{% if variant.reading_roman %} ({{ variant.reading_roman }}){% endif %}</p>
         {% endfor %}
     </div></div>
+    {% if verse.rubric %}<p class="pb pb-rubric">{{ verse.rubric }}</p>{% endif %}
     {% if verse.section_end %}<div class="verse-section-end">{{ verse.section_end }}</div>{% endif %}
     {% if verse.section_end_major %}<div class="verse-section-end is-major">{{ verse.section_end_major }}</div>{% endif %}
     {% endfor %}
@@ -888,6 +921,7 @@
         {{ layers(chant.closing) }}
     </div></div>
     {% endif %}
+    {% if pm %}{{ page_blocks(pm.after) }}{% endif %}
     </div>
 </article>
 {% endfor %}

@@ -86,10 +86,19 @@ Progress is kept at the bottom of this file.
     The print templates (`chanting_book_print.html`, `chant_body.html`)
     render neither, so printed subtitles, (กราบ) lines and notes such as
     the one on page 252 don't appear in the PDF. A design choice or a gap?
+    **Settled 2026-12-06: a gap, now fixed.** The print build ties each run of
+    page text to the chant around it (headings before the chant they head,
+    closings and notes after, footnotes and mid-sutta headings where the page
+    turns), and prints verse rubrics above or below their line. The proof
+    copy grew from 754 to 774 pages.
 
 13. **สังขาระ contemplation (page 222): the source line.** The app gives
     "Dhammapada 277–279, 41", marked UNVERIFIED; the page prints no
     source. Keep it, verify it, or drop it?
+    **Settled 2026-12-06: verified.** Verses 1–3 are Dhammapada 277–279 and
+    verses 10–13 are Dhammapada 41, word for word; verses 4–9 are the
+    traditional death-recollection lines. The source now reads "Dhammapada
+    277–279 (verses 1–3) and 41 (verses 10–13)".
 
 14. **Page 300: สะทามิยามิ.** The second of the eight precepts prints
     สิกขาปะทัง **สะทามิยามิ** (ม and ท swapped). On 2026-08-28 you ruled it a
