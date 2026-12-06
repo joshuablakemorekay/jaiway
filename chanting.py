@@ -42296,16 +42296,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0544.PNG]: ⚠ THE OFFSET IS 268 ON THIS SHEET, NOT 267.
-        #   IMG_0544 reads 276, so the offset here is 268; from page 279
-        #   onward it is 267. The step happens across the ภาคผนวก divider on
-        #   277, whose blank verso — page 278 — was never photographed. Anyone
-        #   calculating a filename in this stretch from the 267 used later
-        #   will land one sheet out.
-        # ‼ CHECK [IMG_0544.PNG]: NO PALI ANYWHERE IN THIS ENTRY. The whole
-        #   chant is Thai explanation, so `pali` and `pali_roman` are empty on
-        #   every verse — the second such chant after คำอปโลกน์กฐิน on
-        #   305-307. `paiboon` is left empty too, flagged on page 306.
+        # Reviewed 2026-12-05 [IMG_0544]: page 276 checked; as printed, including
+        #   ระเบียบ นี้ and ปรกติ. Fixed: item 5 ends ผู้ตายด้วย. with the printed full stop.
         'id': 'kham-athibai-prakop',
         'title_thai': 'คำอธิบายประกอบ',
         'title_pali': '',
@@ -42348,9 +42340,6 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0544.PNG]: A SPACE INSIDE A PHRASE — item 1 prints
-            #   'ตามระเบียบ นี้' with a space before นี้, where the sense runs
-            #   straight on. Read at 5x. Kept as printed.
             {
                 'number': 1,
                 'page': 276,
@@ -42374,8 +42363,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Where there is no connecting cloth, the sacred thread may be used instead. If there is no cloth to lay out for the paṃsukūla, the monks take hold of the connecting cloth or the sacred thread for it.',
             },
-            # ‼ CHECK [IMG_0544.PNG]: The book uses the older spelling 'ปรกติ'
-            #   rather than ปกติ. Kept as printed.
             {
                 'number': 3,
                 'printed_number': 3,
@@ -42405,24 +42392,15 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'การชักผ้ามหาบังสุกุล ที่เจ้าภาพนำไปทอดไว้ที่หีบศพในเวลาก่อนจะทำการฌาปนกิจ ไม่มีการสวดมาติกาแต่อย่างใด ถือพัดมือซ้ายตรงขึ้นไปชักบังสุกุลเลย ชักเสร็จแล้วถือเอาผ้านั้นลงมา ส่วนเจ้าภาพผู้ทอดผ้าต้องยืนรออยู่จนกว่าพระจะชักบังสุกุลเสร็จ ขณะพระกล่าวคำชักบังสุกุล ประนมมือฟังตั้งใจอุทิศส่วนกุศลให้แก่ผู้ตายด้วย',
+                'thai': 'การชักผ้ามหาบังสุกุล ที่เจ้าภาพนำไปทอดไว้ที่หีบศพในเวลาก่อนจะทำการฌาปนกิจ ไม่มีการสวดมาติกาแต่อย่างใด ถือพัดมือซ้ายตรงขึ้นไปชักบังสุกุลเลย ชักเสร็จแล้วถือเอาผ้านั้นลงมา ส่วนเจ้าภาพผู้ทอดผ้าต้องยืนรออยู่จนกว่าพระจะชักบังสุกุลเสร็จ ขณะพระกล่าวคำชักบังสุกุล ประนมมือฟังตั้งใจอุทิศส่วนกุศลให้แก่ผู้ตายด้วย.',
                 'paiboon': '',
                 'english': 'For the drawing of the great paṃsukūla, which the host lays out on the coffin before the cremation is performed, there is no chanting of the mātikā at all. Holding the fan in the left hand, go straight up and draw the paṃsukūla; when it is drawn, carry the cloth down. The host who laid out the cloth must stand waiting until the monks have finished drawing it, and while the monks pronounce the words of the paṃsukūla, should listen with palms together and direct the merit to the dead.',
             },
         ],
     },
     {
-        # ‼ CHECK [IMG_0543.PNG]: ⚠ THE OFFSET IS 268 ON BOTH SHEETS, not the
-        #   267 used from page 279 onward. IMG_0543 reads 275 and IMG_0544
-        #   reads 276. The step happens across the unnumbered ภาคผนวก divider
-        #   on 277 and its unphotographed blank verso, page 278.
-        # ‼ CHECK [IMG_0543.PNG]: ⚠ THE INSTRUCTION ABOVE THIS CHANT USES
-        #   ฯเปฯ, NOT ฯลฯ. The Thai paragraph at the top of 275 — which
-        #   belongs to the chant beginning on 274 and is NOT entered here —
-        #   abbreviates Pali with ฯเปฯ, the peyyāla mark, where pages 282 and
-        #   295 abbreviate Thai with ฯลฯ. Two different abbreviation marks for
-        #   two different purposes, and worth knowing before either is read as
-        #   the other.
+        # Reviewed 2026-12-05 [IMG_0543-IMG_0544]: pages 275-276 checked; as printed,
+        #   the subtitle, (ว่า 3 จบ) and the two-column layout included.
         'id': 'katha-sarathaphrot',
         'title_thai': 'คาถาศราทธพรต',
         'title_pali': '',
@@ -42465,11 +42443,6 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0543.PNG]: THE SUBTITLE IS ENTERED AS A VERSE.
-            #   'ใช้สวดรับเทศน์ในงานพระราชพิธีเผาศพ' is printed centred
-            #   beneath the title, inside the chant, and a block could only
-            #   anchor above the title — so it is a Thai-only verse, as the
-            #   speaker labels on page 306 are.
             {
                 'number': 1,
                 'page': 275,
@@ -42491,11 +42464,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Homage to the Blessed One, the Worthy One, the Fully Enlightened One.',
             },
-            # ‼ CHECK [IMG_0543.PNG]: ⚠ A THIRD WORD FOR 'TIMES'. This sheet
-            #   prints '(ว่า 3 จบ)' where page 280 prints '(ว่า 3 หน)' and
-            #   everywhere else prints '(ว่า 3 ครั้ง)'. Three different words
-            #   — จบ, หน, ครั้ง — for the same instruction in one book. All
-            #   kept as printed.
             {
                 'number': 3,
                 'para_start': True,
@@ -42516,10 +42484,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': "These last words were spoken by that Blessed One who knows and sees, the worthy one, fully enlightened by himself: 'Now then, bhikkhus, I address you — formations are subject to decay; strive on with diligence.'",
             },
-            # ‼ CHECK [IMG_0543.PNG]: TWO COLUMNS READ ACROSS, and the refrain
-            #   'อะถะ นิพพินทะติ ทุกเข เอสะ มัคโค วิสุทธิยา' is printed THREE
-            #   TIMES — after impermanence, after suffering and after not-
-            #   self. That is the structure of the verse, not duplication.
             {
                 'number': 5,
                 'para_start': True,
@@ -42664,12 +42628,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0542.PNG]: ⚠ THE TITLE ITSELF SAYS (ย่อ), ABBREVIATED,
-        #   AND THE BOOK HAS THE FULL FORM ELSEWHERE. อาฏานาฏิยะปะริตตัง
-        #   อัฏฐะมัง is already entered from page 92. This is a SEPARATE,
-        #   shorter chant with its own contents line at ๒๗๔, entered under its
-        #   own id — the same treatment as the two printings of คำอนุโมทนากฐิน
-        #   and of the Mahāsamaya Sutta.
+        # Reviewed 2026-12-05 [IMG_0542]: page 274 checked; as printed, the (ย่อ)
+        #   title and the bare ฯ included.
         'id': 'atanatiya-parittam-yo',
         'title_thai': 'อาฏานาฏิยะปะริตตัง (ย่อ)',
         'title_pali': '',
@@ -42722,10 +42682,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Freed from all disease, spared from all torment,',
             },
-            # ‼ CHECK [IMG_0542.PNG]: ⚠ A BARE ฯ ENDS THE SECOND ROW —
-            #   'นิพพุโต จะ ตุวัง ภะวะ ฯ', the paiyannoi alone rather than the
-            #   ฯลฯ or ฯเปฯ pairs seen elsewhere. That is a third abbreviation
-            #   mark in this book. Kept exactly as printed.
             {
                 'number': 2,
                 'pali': 'สัพพะเวระมะติกกันโต นิพพุโต จะ ตุวัง ภะวะ ฯ',
@@ -42769,11 +42725,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0542.PNG]: THE HEADING IS NUMBERED — '12.
-        #   ระเบียบบังสุกุล' — where the contents lists it without the
-        #   numeral. The 12 is carried as book_number and book_number_printed
-        #   rather than being folded into the title, so the app's own title
-        #   matches the contents while the page's numeral is still recorded.
+        # Reviewed 2026-12-05 [IMG_0542-IMG_0543]: pages 274-275 checked; as printed,
+        #   including ธรรมเนียมเก่า/ปัจจุบัน and ยะถา-สัพพี. Fixed: อะนิทัสสะนาปปะฏิฆา
+        #   (the app had an extra ะ, นาปะปะ).
         'id': 'rabiap-bangsukun',
         'title_thai': 'ระเบียบบังสุกุล',
         'title_pali': '',
@@ -42860,14 +42814,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The homage passage, that is, the namo three times.',
             },
-            # ‼ CHECK [IMG_0542.PNG]: ⚠ THE NUMBERED ITEMS ARE INSTRUCTIONS,
-            #   NOT CHANTED LINES, so they are entered as THAI verses even
-            #   though each quotes Pali. Items 2, 3 and 4 name a passage and
-            #   give its opening and closing words with ฯเปฯ between —
-            #   'ธัมมะสังคะณีมาติกาปาฐะ ขึ้น กุสะลา ธัมมา … ฯเปฯ … ธัมมา.'
-            #   They tell the reader WHAT to chant rather than being the
-            #   chant, so putting them in `pali` would make the app offer a
-            #   direction as a line to recite.
             {
                 'number': 5,
                 'printed_number': 2,
@@ -42875,7 +42821,7 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'ธัมมะสังคะณีมาติกาปาฐะ ขึ้น กุสะลา ธัมมา อะกุสะลา ธัมมา อัพยากะตา ธัมมา ฯเปฯ อะนิทัสสะนาปะปะฏิฆา ธัมมา.',
+                'thai': 'ธัมมะสังคะณีมาติกาปาฐะ ขึ้น กุสะลา ธัมมา อะกุสะลา ธัมมา อัพยากะตา ธัมมา ฯเปฯ อะนิทัสสะนาปปะฏิฆา ธัมมา.',
                 'paiboon': '',
                 'english': 'The Dhammasaṅgaṇī mātikā passage, beginning kusalā dhammā, akusalā dhammā, abyākatā dhammā … ending anidassanāppaṭighā dhammā.',
             },
@@ -42911,15 +42857,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'When the chanting is finished the fans are set down as before. When the monks have finished the Paṭṭhāna mātikā passage, the host first presents the offerings, then prepares and spreads the connecting cloth, or the sacred thread used in its place, laying it in front of the monks from the head of the row to the end. The host then lays the prepared paṃsukūla cloth on the connecting cloth or thread, in front of each monk in turn.',
             },
-            # ‼ CHECK [IMG_0542.PNG]: ฯเปฯ APPEARS FIVE TIMES ACROSS THIS
-            #   CHANT, always abbreviating PALI. Page 275's closing paragraph
-            #   alone uses it twice. It is not the ฯลฯ of pages 282 and 295,
-            #   which abbreviates Thai.
-            # ‼ CHECK [IMG_0543.PNG]: THE BOOK RECORDS A CHANGE IN PRACTICE:
-            #   'ธรรมเนียมเก่าว่า 3 หน ธรรมเนียมปัจจุบันว่าหนเดียว' — the old
-            #   custom was three times, the present custom once. Kept as
-            #   printed; it is the book describing its own tradition rather
-            #   than prescribing.
             {
                 'number': 9,
                 'page': 275,
@@ -43354,11 +43291,7 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0541.PNG]: THE FIRST FOUR ROWS ARE ONE SENTENCE,
-            #   held open by a run of genitive plurals — ปะสันนานัง four times
-            #   — before the main clause arrives at row 5. Each row is still
-            #   its own verse, as the two-column setting prints them, but a
-            #   reader meeting row 1 alone is meeting half a thought.
+            # Reviewed 2026-12-05 [IMG_0541]: page 273 checked; as printed.
             {
                 'number': 1,
                 'page': 273,
@@ -43428,12 +43361,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0541.PNG]: ⚠ THE TITLE SAYS ปัจฉิมภาค, THE LATTER PART.
-        #   This is the closing section of the Tirokuḍḍa Kaṇḍa only; the book
-        #   cites its opening elsewhere — page 274's paṃsukūla instruction
-        #   names 'ติโรกุฑฑะกัณฑะคาถา ขึ้น อะทาสิ เม อะกาสิ เม', which is
-        #   where this text begins. Entered under its own id as the book
-        #   titles it, not merged with any fuller printing.
+        # Reviewed 2026-12-05 [IMG_0541]: page 273 checked; as printed, the deeper
+        #   indents and the change of layout included.
         'id': 'tirokuddakanda-pacchimaphak',
         'title_thai': 'ติโรกุฑฑะกัณฑะปัจฉิมภาค',
         'title_pali': '',
@@ -43510,10 +43439,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'is of no use to the departed, though the relatives go on so.',
             },
-            # ‼ CHECK [IMG_0541.PNG]: VERSES 5-6 ARE INDENTED further than
-            #   1-4, marking the turn from what does NOT help the departed to
-            #   what does — 'but this gift, given and well established in the
-            #   Saṅgha'. The indent is the book's own paragraphing.
             {
                 'number': 5,
                 'pali': 'อะยัญจะ โข ทักขิณา ทินนา สังฆัม๎หิ สุปะติฏฐิตา',
@@ -43530,13 +43455,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'serves for their long-lasting welfare, and at once.',
             },
-            # ‼ CHECK [IMG_0541.PNG]: ⚠ THE LAYOUT CHANGES INSIDE THIS CHANT.
-            #   Verses 1-6 are set in TWO COLUMNS read across; verses 7-10 are
-            #   set as CENTRED SINGLE-COLUMN lines, because they are a
-            #   different metre — eleven syllables rather than eight. The
-            #   change is the book's and is visible on the sheet; both halves
-            #   are entered one verse per printed line, which is what each
-            #   half prints.
             {
                 'number': 7,
                 'pali': 'โส ญาติธัมโม จะ อะยัง นิทัสสิโต',
@@ -43720,12 +43638,8 @@ CHANTS = [
                 'paiboon': '',
                 'english': '…continues.',
             },
-            # ‼ CHECK [IMG_0540.PNG]: ⚠ A BARE ฯ CLOSES THE FIRST PARAGRAPH —
-            #   'มะณิ โชติระโส ยะถาฯ', the paiyannoi run straight on to the
-            #   word with no space. Same mark as page 274's gāthā row. It is
-            #   Thai script inside a Pali line, so translit_pali passes it
-            #   through and check_batch flags it; the romanisation is written
-            #   out with … in its place.
+            # Reviewed 2026-12-05 [IMG_0540]: page 272 checked; as printed, the bare ฯ
+            #   and the threefold สัพพีติโย included.
             {
                 'number': 4,
                 'pali': 'จันโท ปัณณะระโส ยะถา มะณิ โชติระโส ยะถาฯ',
@@ -43734,16 +43648,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': '…continues.',
             },
-            # ‼ CHECK [IMG_0540.PNG]: ⚠ THE สัพพีติโย FORMULA IS PRINTED THREE
-            #   TIMES IN FULL inside ONE unbroken paragraph, with no commas
-            #   and no line breaks between the repetitions, then runs straight
-            #   on into the อะภิวาทะนะ verse. It is therefore ONE verse — a
-            #   long one — because that is what the sheet prints. Splitting it
-            #   into three would impose a division the book does not make.
-            # ‼ CHECK [IMG_0540.PNG]: A WORD BROKEN ACROSS A LINE BY A HYPHEN
-            #   — 'ภะวัตวัน-' at a line end and 'ตะราโย' at the next line's
-            #   start, for ภะวัตวันตะราโย. Rejoined; the hyphen is the
-            #   compositor's.
             {
                 'number': 5,
                 'para_start': True,
@@ -43757,15 +43661,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0540.PNG]: ⚠ THE FULL 'มงคลจักรวาฬน้อย' IS ALREADY IN
-        #   THE BOOK UNDER THE ID mongkhon-chakkrawan-noi, AND SO IS mongkhon-
-        #   chakkrawan-yai, THE GREATER ONE. This sheet prints a THIRD
-        #   version, titled (ย่อ) — abbreviated — with its own contents line
-        #   at ๒๗๒, so it is entered under its own id. That is the fifth text
-        #   this book prints more than once, after the Mahāsamaya Sutta,
-        #   คำอนุโมทนากฐิน, the Āṭānāṭiya and the precept lists. Checked
-        #   against the existing ids before writing, which is what stopped a
-        #   silent overwrite.
+        # Reviewed 2026-12-05 [IMG_0540]: page 272 checked; as printed. Fixed:
+        #   ชีวะสิทธี / jīvasiddhī with the long ī the page prints.
         'id': 'mongkhon-chakkrawan-noi-yo',
         'title_thai': 'มงคลจักรวาฬน้อย (ย่อ)',
         'title_pali': '',
@@ -43808,16 +43705,13 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0540.PNG]: PRINTED AS ONE UNBROKEN PARAGRAPH with
-            #   no commas anywhere, so it is one verse. Nothing has been split
-            #   at a phrase boundary the book does not mark.
             {
                 'number': 1,
                 'page': 272,
                 'para_start': True,
                 'para_layout': 'prose',
-                'pali': 'ระตะนัตตะยานุภาเวนะ ระตะนัตตะยะเตชะสา ทุกขะโรคะภะยา เวรา โสกา สัตตุ จุปัททะวา อะเนกา อันตะรายาปิ วินัสสันตุ อะเสสะโต ชะยะสิทธิ ธะนัง ลาภัง โสตถิ ภาคยัง สุขัง พะลัง สิริ อายุ จะ วัณโณ จะ โภคัง วุฑฒี จะ ยะสะวา สะตะวัสสา จะ อายู จะ ชีวะสิทธิ ภะวันตุ เต.',
-                'pali_roman': 'Ratanattayānubhāvena ratanattayatejasā dukkharogabhayā verā sokā sattu cupaddavā anekā antarāyāpi vinassantu asesato jayasiddhi dhanaṃ lābhaṃ sotthi bhāgyaṃ sukhaṃ balaṃ siri āyu ca vaṇṇo ca bhogaṃ vuḍḍhī ca yasavā satavassā ca āyū ca jīvasiddhi bhavantu te.',
+                'pali': 'ระตะนัตตะยานุภาเวนะ ระตะนัตตะยะเตชะสา ทุกขะโรคะภะยา เวรา โสกา สัตตุ จุปัททะวา อะเนกา อันตะรายาปิ วินัสสันตุ อะเสสะโต ชะยะสิทธิ ธะนัง ลาภัง โสตถิ ภาคยัง สุขัง พะลัง สิริ อายุ จะ วัณโณ จะ โภคัง วุฑฒี จะ ยะสะวา สะตะวัสสา จะ อายู จะ ชีวะสิทธี ภะวันตุ เต.',
+                'pali_roman': 'Ratanattayānubhāvena ratanattayatejasā dukkharogabhayā verā sokā sattu cupaddavā anekā antarāyāpi vinassantu asesato jayasiddhi dhanaṃ lābhaṃ sotthi bhāgyaṃ sukhaṃ balaṃ siri āyu ca vaṇṇo ca bhogaṃ vuḍḍhī ca yasavā satavassā ca āyū ca jīvasiddhī bhavantu te.',
                 'thai': '',
                 'paiboon': '',
                 'english': 'By the power of the Triple Gem and by its majesty, may suffering, disease, fear, enmity, sorrow, foes and calamities, and the many dangers too, perish without remainder. May victory and success, wealth, gain, well-being, fortune, happiness, strength, splendour, long life and beauty, riches and increase and renown, a hundred years of life, and success in living, be yours.',
@@ -43970,17 +43864,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0539.PNG]: ⚠ NO PALI AS CHANTED TEXT ANYWHERE IN THIS
-        #   ENTRY. Every Pali phrase on these sheets is QUOTED inside a Thai
-        #   instruction — naming a chant and giving its first and last words
-        #   with ฯเปฯ between — so all seven verses are Thai. Putting any of
-        #   it in `pali` would make the app offer a direction as a line to
-        #   recite, the same decision taken for page 274's numbered items.
-        # ‼ CHECK [IMG_0539.PNG]: THE ITEM ABOVE THIS CHANT IS NUMBERED WITH A
-        #   THAI NUMERAL — '๔. สวด ชะยะปะริตตะคาถา' — where page 274's list of
-        #   four uses Arabic 1-4. That item belongs to ระเบียบถวายพรพระ at ๒๗๐
-        #   and is left for that page, but the numeral difference is worth
-        #   recording where it was seen.
+        # Reviewed 2026-12-05 [IMG_0539-IMG_0540]: pages 271-272 checked; as printed,
+        #   including ต่อไป- ติโย, ยะถา- สัพพี - and the page-break split.
         'id': 'rabiap-anumothana',
         'title_thai': 'ระเบียบอนุโมทนา',
         'title_pali': '',
@@ -44036,15 +43921,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'It is the custom of the monks, when the meal is finished, to chant the anumodanā as a further blessing. The procedure is as follows. When the meal is finished, or when the host has finished presenting the offerings, the anumodanā begins thus:',
             },
-            # ‼ CHECK [IMG_0539.PNG]: ⚠ A PALI WORD IS DELIBERATELY SPLIT
-            #   BETWEEN TWO SPEAKERS, and the hyphen is not a line break. The
-            #   instruction reads 'รองประธานรับ สัพพี นอกนั้นสวดพร้อมกันต่อไป-
-            #   ติโย วิวัชชันตุ' — the deputy takes up สัพพี and the rest
-            #   continue -ติโย, together making สัพพีติโย. The hyphen shows
-            #   where one voice hands over to the others. Every other hyphen
-            #   met in this pass has been a compositor's line break to be
-            #   rejoined; this one is the book showing how the chant is shared
-            #   and MUST NOT be closed up.
             {
                 'number': 2,
                 'printed_number': 1,
@@ -44077,12 +43953,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'This is the ordinary anumodanā procedure. For the various ceremonies it is usual to chant verses or discourses suited to that ceremony, inserted between yathā … and bhavatu sabbamaṅgalaṃ …. This is called the special anumodanā, as follows:',
             },
-            # ‼ CHECK [IMG_0539.PNG]: TWO NUMBERED LISTS INSIDE ONE ENTRY,
-            #   each running 1-2 — the ordinary procedure first, then the
-            #   special one after the paragraph that introduces it.
-            #   printed_number restarts at 1, which is the book's own
-            #   structure and which check_printed_numbers has allowed since
-            #   pages 293-294 taught it.
             {
                 'number': 5,
                 'printed_number': 1,
@@ -44094,12 +43964,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'If it is an auspicious occasion, chant verses or discourses whose meaning bears on such an occasion — for instance the Devatādissadakkhiṇānumodanā verses, the Vihāradāna verses, the Kāladānasutta verses, the Aggappasāda Sutta and the Lesser Maṅgala Cakkavāḷa — after yathā-sabbī-, and then chant bhavatu sabbamaṅgalaṃ … For example, at a merit-making for long life: when yathā- sabbī- is finished, chant the Devatādissadakkhiṇānumodanā verses and the Devatābhisammantana verses straight through, that is yasmiṃ padese kappeti … tasmā hi ne rakkhaṇa appamattā; then chant so atthaladdho if the host is a man, or sā atthaladdhā if the host is a woman, or te atthaladdhā if the hosts',
             },
-            # ‼ CHECK [IMG_0540.PNG]: ⚠ A WORD IS SPLIT BY THE PAGE BREAK
-            #   ITSELF. Page 271 ends 'สำหรับเจ้าภาพ' and page 272 opens
-            #   'หลายคน', together สำหรับเจ้าภาพหลายคน — 'if the hosts are
-            #   several'. Verse 6 therefore carries para_layout and
-            #   deliberately NO para_start: it continues a paragraph rather
-            #   than opening one, which is the page-75 rule.
             {
                 'number': 6,
                 'page': 272,
@@ -44124,17 +43988,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0538.PNG]: ⚠ NO PALI AS CHANTED TEXT. Every Pali phrase
-        #   here is QUOTED inside a Thai instruction — naming a chant and
-        #   giving its opening and closing words with ฯเปฯ between — so all
-        #   six verses are Thai. Same decision as pages 271-272 and 274;
-        #   putting any of it in `pali` would make the app offer a direction
-        #   as a line to recite.
-        # ‼ CHECK [IMG_0538.PNG]: THE MATERIAL ABOVE THIS CHANT IS NOT ENTERED
-        #   HERE: items 8 and 9, the สวดท้ายนพเคราะห์ sub-heading with its
-        #   three items, and a SERVICE CLOSING — จบพิธีสวดนพเคราะห์ — all
-        #   belong to ระเบียบสวดมนต์นพเคราะห์, which the contents puts at ๒๖๘,
-        #   and are left for that page's batch.
+        # Reviewed 2026-12-05 [IMG_0538-IMG_0539]: pages 270-271 checked; as printed,
+        #   including the Thai numeral ๔. Fixed: the item showed both 4. and ๔.;
+        #   printed_number dropped so the printed ๔. shows once.
         'id': 'rabiap-thawai-phon-phra',
         'title_thai': 'ระเบียบถวายพรพระ',
         'title_pali': '',
@@ -44190,10 +44046,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'According to the custom at ceremonies where there is evening chanting and a morning or midday meal: the procedure for the evening chanting has already been explained, for both auspicious and inauspicious occasions. As for the time before the morning or midday meal on the following day, the procedure to be followed is this:',
             },
-            # ‼ CHECK [IMG_0538.PNG]: THE BOOK SAYS THE PARITTAS ARE NOT
-            #   REQUESTED HERE — 'ไม่ต้องอาราธนาพระปริตร' — which is why this
-            #   chant carries no invitation. That is the book stating the
-            #   absence rather than the absence being unrecorded.
             {
                 'number': 2,
                 'para_start': True,
@@ -44237,18 +44089,9 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'Chant the Jayamaṅgala verses, beginning bāhuṃ sahassamabhinimmitasāvudhantaṃ … ending mokkhaṃ sukhaṃ adhigameyya naro sapañño.',
             },
-            # ‼ CHECK [IMG_0539.PNG]: ⚠ THE NUMERAL SYSTEM CHANGES INSIDE ONE
-            #   LIST, ACROSS THE PAGE BREAK. Items 1, 2 and 3 are printed with
-            #   ARABIC numerals at the foot of page 270; item ๔ at the top of
-            #   page 271 is printed with the THAI numeral. One chant, one
-            #   list, four items, two numeral systems — and the break falls
-            #   exactly where the sheet does. printed_number carries 4 for all
-            #   purposes; the numeral itself is kept in the `thai` text as the
-            #   page sets it.
             {
                 'number': 6,
                 'page': 271,
-                'printed_number': 4,
                 'para_start': True,
                 'para_layout': 'prose',
                 'pali': '',
@@ -44416,27 +44259,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0536.PNG]: ⚠ THREE NUMBERED LISTS INSIDE ONE ENTRY —
-        #   1-5 for the opening passages, then 1-9 for the nine planets, then
-        #   1-3 for the closing. printed_number restarts TWICE, which is the
-        #   most restarts any chant in this book has, and which
-        #   check_printed_numbers has allowed since pages 293-294 taught it.
-        # ‼ CHECK [IMG_0537.PNG]: ⚠ ปะริตัง WITH ONE ต, WHERE EVERY OTHER LINE
-        #   ON THE SHEET HAS ปะริตตัง. Item 7 of the planets prints 'บทขัด
-        #   อาฏานาฏิยะปะริตัง' where the eight items around it all print
-        #   ปะริตตัง. Read at 5x. Kept as printed, NOT corrected.
-        # ‼ CHECK [IMG_0537.PNG]: THE BOOK UNDERLINES ONE PHRASE —
-        #   '(วันพุธกลางคืน)', Wednesday night, in item 7, marking when Rāhu's
-        #   turn falls. The app has no underline layer, so this is recorded
-        #   rather than reproduced; the words themselves are present.
-        # ‼ CHECK [IMG_0538.PNG]: TWO BOLD SUB-HEADINGS ARE ENTERED AS VERSES
-        #   — สวดนพเคราะห์ on 269 and สวดท้ายนพเคราะห์ on 270. Both are
-        #   printed inside this chant, below its own heading, and a block can
-        #   only anchor at a chant boundary. Same treatment as นิสัย 4 on page
-        #   290 and รูปที่ 1 on page 306.
-        # ‼ CHECK [IMG_0538.PNG]: THE SERVICE CLOSING จบพิธีสวดนพเคราะห์
-        #   closes the whole ceremony and is carried as the page-270 row's
-        #   service_closing, which is what that field is for.
+        # Reviewed 2026-12-05 [IMG_0536-IMG_0538]: pages 268-270 checked; as printed,
+        #   including ปะริตัง with one ต, the underlined (วันพุธกลางคืน), the bold
+        #   sub-headings and the closing จบพิธีสวดนพเคราะห์.
         'id': 'rabiap-suat-mon-noppakhro',
         'title_thai': 'ระเบียบสวดมนต์นพเคราะห์',
         'title_pali': '',
@@ -44714,24 +44539,9 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0534.PNG]: ⚠ THE OPENING PARAGRAPH RUNS ACROSS TWO
-        #   SHEETS AND IS CUT MID-PHRASE. Page 266 ends 'ตลอดถึง' and page 267
-        #   opens 'การลุกและยืนเดิน' — together 'even in rising and standing
-        #   and walking'. Verse 2 therefore carries para_layout and
-        #   deliberately NO para_start, the page-75 rule; the same happens
-        #   again at the 267/268 break, where item 4 ends 'ให้จุ่ม' and 268
-        #   opens 'เทียนลงในน้ำ'.
-        # ‼ CHECK [IMG_0534.PNG]: ⚠ NO PALI AS CHANTED TEXT. Every Pali phrase
-        #   here is QUOTED inside a Thai instruction, naming a passage and
-        #   giving its opening words with ฯเปฯ, so all verses are Thai. That
-        #   is now five consecutive chants entered this way — 266-268,
-        #   268-270, 270-271, 271-272 and 274 — because this whole stretch of
-        #   the book is procedural rather than liturgical.
-        # ‼ CHECK [IMG_0536.PNG]: THE BOOK WARNS AGAINST A COMMON MISTAKE —
-        #   'จงระมัดระวังมักเผลอไปขึ้นต้นบท ปะริตตานุภาโว', take care, it is
-        #   easy to slip and begin at parittānubhāvo instead. Worth noting
-        #   because it is the book correcting its readers rather than
-        #   instructing them.
+        # Reviewed 2026-12-05 [IMG_0534-IMG_0536]: pages 266-268 checked; as printed,
+        #   including the spaced สติ - สัมปชัญญะ and the three numbered lists. Fixed:
+        #   item 7 ends โบราณกาล. with the full stop the page prints.
         'id': 'athibai-rabiap-suat-mon-phiset',
         'title_thai': 'อธิบายระเบียบสวดมนต์พิเศษ',
         'title_pali': '',
@@ -44787,12 +44597,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'The purpose of chanting at the various ceremonies is that it may bring about auspiciousness and blessing for the host of the occasion, and that it may be a fruit of merit for those to whom the host owes gratitude who have passed away. A chanting ceremony is therefore held to be one of the most important of rites; if any religious occasion has no chanting in it, that occasion is held to be of no importance. This being so, monks invited to chant at the various ceremonies must chant correctly according to the procedure and with good order, as something that increases the faith and confidence of the host. For the sake of good order, and that it may succeed as a blessing as intended, there must always be rehearsal together. Besides rehearsing to chant in unison and training the voice to blend evenly, the monk must train himself in sitting, in holding the palms together, in holding the fan, and even in',
             },
-            # ‼ CHECK [IMG_0535.PNG]: ⚠ A SPACED HYPHEN INSIDE A COMPOUND —
-            #   'มีสติ - สัมปชัญญะ', with a space either side of the hyphen,
-            #   where the two words are ordinarily written together or with a
-            #   slash. It is neither a line break nor a speaker handover; it
-            #   is the book's own punctuation joining the pair. Kept exactly
-            #   as set.
             {
                 'number': 2,
                 'page': 267,
@@ -44896,20 +44700,14 @@ CHANTS = [
                 'para_layout': 'prose',
                 'pali': '',
                 'pali_roman': '',
-                'thai': 'ถ้าการสวดมนต์ไม่มีขัดบทชุมนุมเทวดา ไม่ต้องสวด เทวะตาอุยโยชะนะคาถา คือ ทุกขัปปัตตา จะ นิททุกขา ฯเปฯ คัจฉันตุ เทวะตาคะตา. ถ้ามีเชิญชุมนุมเทวดาแล้ว ต้องสวด เทวะตาอุยโยชะนะคาถา เสมอ คือบท สะรัชชัง สะเสนัง สะพันธุง นะรินทัง ฯเปฯ เป็นบทเชิญเทวดา มาชุมนุมอนุโมทนาในงานพิธี บททุกขัปปัตตา จะ นิททุกขา ฯเปฯ เป็นบทส่งเทวดากลับคืน เป็นคติถือสืบกันมาดังแต่โบราณกาล',
+                'thai': 'ถ้าการสวดมนต์ไม่มีขัดบทชุมนุมเทวดา ไม่ต้องสวด เทวะตาอุยโยชะนะคาถา คือ ทุกขัปปัตตา จะ นิททุกขา ฯเปฯ คัจฉันตุ เทวะตาคะตา. ถ้ามีเชิญชุมนุมเทวดาแล้ว ต้องสวด เทวะตาอุยโยชะนะคาถา เสมอ คือบท สะรัชชัง สะเสนัง สะพันธุง นะรินทัง ฯเปฯ เป็นบทเชิญเทวดา มาชุมนุมอนุโมทนาในงานพิธี บททุกขัปปัตตา จะ นิททุกขา ฯเปฯ เป็นบทส่งเทวดากลับคืน เป็นคติถือสืบกันมาดังแต่โบราณกาล.',
                 'paiboon': '',
                 'english': 'If the chanting has no introduction assembling the devas, the Devatā-uyyojana verses need not be chanted — that is dukkhappattā ca niddukkhā … ending gacchantu devatāgatā. If the devas have been invited to assemble, the Devatā-uyyojana verses must always be chanted. The passage sarajjaṃ sasenaṃ sabandhuṃ narindaṃ … is the passage inviting the devas to assemble and rejoice in the ceremony; the passage dukkhappattā ca niddukkhā … is the passage sending the devas back. This is a convention handed down since ancient times.',
             },
         ],
     },
     {
-        # ‼ CHECK [IMG_0532.PNG]: ⚠ A NEARLY IDENTICAL CHANT ALREADY EXISTS.
-        #   ระเบียบถวายพรพระ was entered from pages 270-271 with its own
-        #   contents line at ๒๗๐; this one, ระเบียบสวดถวายพรพระก่อนฉัน, is
-        #   listed at ๒๖๔ and is shorter — four items against that one's four
-        #   plus two instruction paragraphs, and different wording throughout.
-        #   Entered under its own id. Checked against the existing ids before
-        #   writing, as the Maṅgala on page 272 taught.
+        # Reviewed 2026-12-05 [IMG_0532]: page 264 checked; as printed.
         'id': 'rabiap-suat-thawai-phon-phra-kon-chan',
         'title_thai': 'ระเบียบสวดถวายพรพระก่อนฉัน',
         'title_pali': '',
@@ -45012,15 +44810,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0532.PNG]: TWO SUTTA NAMES ARE HYPHENATED ACROSS LINE
-        #   ENDS — 'อะนัตตะลักขะณะ-สุตตัง' in item 1 and 'อาทิตตะ-
-        #   ปะริยายะสุตตัง' in item 2. Both rejoined; they are compositor's
-        #   breaks, unlike the '.-' above.
-        # ‼ CHECK [IMG_0533.PNG]: THE BOOK GIVES THE BREAK POINTS INSIDE A
-        #   CHANTED SUTTA. Item 5 tells the one presiding exactly where to
-        #   stop and resume within the Anattalakkhaṇa Sutta — twice — and the
-        #   closing paragraphs do the same for three other suttas. This is the
-        #   book instructing on delivery rather than on order.
+        # Reviewed 2026-12-05 [IMG_0532-IMG_0534]: pages 264-266 checked; as printed,
+        #   including the break points inside each sutta.
         'id': 'rabiap-suat-mon-nai-ngan-phithi-awamongkhon',
         'title_thai': 'ระเบียบสวดมนต์ในงานพิธีอวมงคล',
         'title_pali': '',
@@ -45065,12 +44856,6 @@ CHANTS = [
             'english': '',
         },
         'verses': [
-            # ‼ CHECK [IMG_0532.PNG]: ⚠ THE PARAGRAPH ENDS WITH '.-' — A FULL
-            #   STOP FOLLOWED BY A HYPHEN. 'ดังจะแนะไว้ต่อไปนี้.-' introduces
-            #   the list that follows. It is neither a wrapping break nor a
-            #   compound joiner nor a speaker handover; it is a fifth job the
-            #   hyphen does in this book, here acting as a colon. Kept exactly
-            #   as set.
             {
                 'number': 1,
                 'page': 264,
@@ -45115,13 +44900,6 @@ CHANTS = [
                 'paiboon': '',
                 'english': 'For merit-making at a hundred days, called the satamavāra, the Satipaṭṭhāna passage is chanted.',
             },
-            # ‼ CHECK [IMG_0532.PNG]: ⚠ THE PAGE BREAK CUTS A SENTENCE AT THE
-            #   WORD 'หรือ'. Page 264's item 4 ends
-            #   'สุดแต่ผู้เป็นประธานจะพิจารณาเห็นสมควร หรือ' and page 265
-            #   opens 'เจ้าภาพงานนิมนต์เจาะจงไว้' — together 'as the one
-            #   presiding sees fit, OR as the host has specifically
-            #   requested'. Verse 5 therefore carries para_layout and
-            #   deliberately NO para_start, the page-75 rule.
             {
                 'number': 5,
                 'printed_number': 4,
@@ -45306,11 +45084,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0529.PNG]: TWO ITEMS ARE MARKED '(สวดเต็ม)' — CHANTED
-        #   IN FULL — where the rest of the list gives an opening and a
-        #   closing with ฯเปฯ between. The middling form is therefore not
-        #   uniformly abbreviated: two of its seven parittas are chanted
-        #   whole. Kept as printed.
+        # Reviewed 2026-12-05 [IMG_0529]: page 261 checked; as printed, the two
+        #   (สวดเต็ม) marks included.
         'id': 'rabiap-suat-chet-tamnan-yang-pan-klang',
         'title_thai': 'ระเบียบสวดเจ็ดตำนานอย่างปานกลาง',
         'title_pali': '',
@@ -45456,26 +45231,8 @@ CHANTS = [
         ],
     },
     {
-        # ‼ CHECK [IMG_0530.PNG]: ⚠ THREE NUMBERED LISTS INSIDE ONE ENTRY —
-        #   1-7 for the short Seven Tamnan, 1-5 for its closing, then 1-11 for
-        #   the same-day order. printed_number restarts TWICE, matching the
-        #   Navagraha chant on 268-270 for the most restarts in this book.
-        # ‼ CHECK [IMG_0531.PNG]: ⚠ ITEM 10 IS CUT BY THE PAGE BREAK MID-
-        #   PHRASE. Page 263 ends 'โมกขัง สุขัง อะธิคะเมยยะ' and page 264
-        #   opens 'นะโร สะปัญโญ.' — together the closing line of the Bāhuṃ.
-        #   The 264 verse therefore carries para_layout and deliberately NO
-        #   para_start, the page-75 rule.
-        # ‼ CHECK [IMG_0530.PNG]: ⚠ THE THREE FORMS DIFFER BY WHERE THEY
-        #   BEGIN, NOT ONLY BY LENGTH. The middling Karaṇīyametta begins
-        #   กะระณียะมัตถะกุสะเลนะ, the short one begins เมตตัญจะ
-        #   สัพพะโลกัส์มิง — a later point in the same sutta. The same is true
-        #   of the Khandha Paritta (วิรูปักเขหิ against อัปปะมาโณ) and the
-        #   Āṭānāṭiya. Reading the three orders as one text with cuts would
-        #   lose that entirely.
-        # ‼ CHECK [IMG_0531.PNG]: THE BOOK GIVES THE CANDLE-DIPPING MOMENT
-        #   INSIDE ITEM 6, telling the reader to begin dripping at ขีณัง
-        #   ปุราณัง and to dip exactly on the word นิพพันติ. Page 267 gives
-        #   the same instruction in its own words; the two agree.
+        # Reviewed 2026-12-05 [IMG_0529-IMG_0532]: pages 261-264 checked; as printed,
+        #   including the item cut by the page break and the candle-dipping note.
         'id': 'rabiap-suat-chet-tamnan-yang-yo',
         'title_thai': 'ระเบียบสวดเจ็ดตำนานอย่างย่อ',
         'title_pali': '',

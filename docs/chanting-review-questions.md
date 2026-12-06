@@ -251,8 +251,13 @@ Progress is kept at the bottom of this file.
 | 250 | สัตตาปะระชักขะชาติกา, in both requests | สัตตาปปะระชักขะชาติกา, two ป as printed |
 | 251 | การุญญะตะโมกะมันตะโต | การุญญะตะโมกกะมันตะโต, two ก as printed |
 | 255 | ปะริวัณณะยี, the canonical form | ปะริวัณณะนี, as printed; teacher item 27 |
+| 268 | ระเบียบสวดมนต์พิเศษ item 7 ended โบราณกาล with no full stop | โบราณกาล., as printed |
+| 271 | ระเบียบถวายพรพระ item ๔. shown twice (4. and ๔.) | `printed_number` dropped; the printed ๔. shows once |
+| 272 | มงคลจักรวาฬน้อย (ย่อ) ended ชีวะสิทธิ | ชีวะสิทธี / jīvasiddhī, the long ī the page prints |
+| 274 | อะนิทัสสะนาปะปะฏิฆา (an extra ะ) | อะนิทัสสะนาปปะฏิฆา, as printed |
+| 276 | คำอธิบายประกอบ item 5 ended ผู้ตายด้วย with no full stop | ผู้ตายด้วย., as printed |
 
 ## Progress
 
-- Pages 1–260 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
-- Remaining CHECK notes: 259.
+- Pages 1–277 reviewed (2026-12-05). CHECK notes: 2,100 at the start.
+- Remaining CHECK notes: 207.
