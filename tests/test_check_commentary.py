@@ -136,8 +136,8 @@ def test_the_real_book_is_unchanged_since_the_page_review():
     It first pinned `5d53f50~1`, the commit before Stage 3, to prove 77,000
     words of prose were written without moving a verse. The 2026-12 page
     review then changed the verses ON PURPOSE, each one against a photograph
-    of the printed book (PR #146), so the baseline is `d193be9`: the last
-    review commit plus the 2026-12-06 fidelity fixes (to Thai numerals). Every non-commentary field of every chant must
+    of the printed book (PR #146), so the baseline is `a8efa4f`: the last
+    review commit plus the 2026-12-06 fidelity fixes (to footnote marks). Every non-commentary field of every chant must
     still be identical to it: nothing may move without a new, deliberate
     re-pin.
 
@@ -145,7 +145,7 @@ def test_the_real_book_is_unchanged_since_the_page_review():
     and the 168 SPELLING_ADDED excuses are applied to both sides, as before.
     """
     import chanting
-    assert against('d193be9', chanting.CHANTS,
+    assert against('a8efa4f', chanting.CHANTS,
                    normalise=book_spelling_changes) == []
 
 
