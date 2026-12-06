@@ -14,7 +14,7 @@
         "script": "thai",
         "columns": 1,
         "chant": "mahasatipatthana-sutta-patho",
-        "verses": "130-142",
+        "verses": "134-146",
         "starts_here": false,
         "note": "The whole sheet, one chant, Pali only, one column. Thirteen indented paragraphs of two lines each, all in the THIRD truth and so all taking the abandoned-and-ceases tail. THREE sets meet here with nothing printed to mark the joins: the three external bases that CLOSE the six begun on page 150, the six consciousnesses, and four of the six contacts. ⚠️ ONE paragraph, มะโนวิญญาณัง, ends with a COMMA where the other twelve end with a full stop. NO completion row — page 150 ended at a full stop. The page also ends at a full stop, so nothing is cut."
       }
@@ -34,7 +34,7 @@
       },
       "verses": [
         {
-          "number": 130,
+          "number": 134,
           "page": 151,
           "pali": "ระสา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.",
           "pali_roman": "Rasā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.",
@@ -43,7 +43,7 @@
           "english": "Tastes in the world are dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases."
         },
         {
-          "number": 131,
+          "number": 135,
           "pali": "โผฏฐัพพา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.",
           "pali_roman": "Phoṭṭhabbā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.",
           "thai": "",
@@ -51,7 +51,7 @@
           "english": "Tangibles in the world are dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases."
         },
         {
-          "number": 132,
+          "number": 136,
           "pali": "ธัมมา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.",
           "pali_roman": "Dhammā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.",
           "thai": "",
@@ -59,7 +59,7 @@
           "english": "Mind-objects in the world are dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases."
         },
         {
-          "number": 133,
+          "number": 137,
           "pali": "จักขุวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.",
           "pali_roman": "Cakkhuviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.",
           "thai": "",
@@ -67,7 +67,7 @@
           "english": "Eye-consciousness in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases."
         },
         {
-          "number": 134,
+          "number": 138,
           "pali": "โสตะวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.",
           "pali_roman": "Sotaviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.",
           "thai": "",
@@ -75,7 +75,7 @@
           "english": "Ear-consciousness in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases."
         },
         {
-          "number": 135,
+          "number": 139,
           "pali": "ฆานะวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.",
           "pali_roman": "Ghānaviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.",
           "thai": "",
@@ -83,7 +83,7 @@
           "english": "Nose-consciousness in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases."
         },
         {
-          "number": 136,
+          "number": 140,
           "pali": "ชิวหาวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.",
           "pali_roman": "Jivhāviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.",
           "thai": "",
@@ -91,7 +91,7 @@
           "english": "Tongue-consciousness in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases."
         },
         {
-          "number": 137,
+          "number": 141,
           "pali": "กายะวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.",
           "pali_roman": "Kāyaviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.",
           "thai": "",
@@ -99,7 +99,7 @@
           "english": "Body-consciousness in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases."
         },
         {
-          "number": 138,
+          "number": 142,
           "pali": "มะโนวิญญาณัง โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ,",
           "pali_roman": "Manoviññāṇaṃ loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati,",
           "thai": "",
@@ -107,7 +107,7 @@
           "english": "Mind-consciousness in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases."
         },
         {
-          "number": 139,
+          "number": 143,
           "pali": "จักขุสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.",
           "pali_roman": "Cakkhusamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.",
           "thai": "",
@@ -115,7 +115,7 @@
           "english": "Eye-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases."
         },
         {
-          "number": 140,
+          "number": 144,
           "pali": "โสตะสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.",
           "pali_roman": "Sotasamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.",
           "thai": "",
@@ -123,7 +123,7 @@
           "english": "Ear-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases."
         },
         {
-          "number": 141,
+          "number": 145,
           "pali": "ฆานะสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.",
           "pali_roman": "Ghānasamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.",
           "thai": "",
@@ -131,7 +131,7 @@
           "english": "Nose-contact in the world is dear and agreeable; there this craving is abandoned when it is abandoned, and there it ceases when it ceases."
         },
         {
-          "number": 142,
+          "number": 146,
           "pali": "ชิวหาสัมผัสโส โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา ปะหิยยะมานา ปะหิยยะติ, เอตถะ นิรุชฌะมานา นิรุชฌะติ.",
           "pali_roman": "Jivhāsamphasso loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā pahiyyamānā pahiyyati, ettha nirujjhamānā nirujjhati.",
           "thai": "",

@@ -6,7 +6,7 @@ either breaks a chant deliberately in the way that actually happened, or pins a
 case that looks like a failure and is not.
 
 The last two tests run against the real `chanting.py`. They are the invariant
-the pass established — all 305 chants carrying the five commentary fields — and
+the pass established — all 310 chants (305 until the 2026-12 page review) carrying the five commentary fields — and
 without them nothing stops chant 306 arriving without any.
 """
 import os
@@ -130,23 +130,22 @@ def test_stripping_leaves_the_verses_and_removes_the_prose():
                    ('summary', 'when_chanted', 'source', 'background', 'meaning'))
 
 
-def test_the_real_book_is_unchanged_since_before_stage_3():
+def test_the_real_book_is_unchanged_since_the_page_review():
     """The whole safety argument of the commentary pass, as one assertion.
 
-    `5d53f50~1` is the commit before the first Stage 3 batch landed. Every
-    non-commentary field of every chant must still be identical to it: no
-    verse, title, page number, invitation, section label or rubric moved while
-    77,000 words of prose were written around them.
+    It first pinned `5d53f50~1`, the commit before Stage 3, to prove 77,000
+    words of prose were written without moving a verse. The 2026-12 page
+    review then changed the verses ON PURPOSE, each one against a photograph
+    of the printed book (PR #146), so the baseline is now `378f701`, the last
+    commit of that review. Every non-commentary field of every chant must
+    still be identical to it: nothing may move without a new, deliberate
+    re-pin.
 
-    The deliberate changes since are romanisation only, made 2026-10-14: the
-    long diphthongs (riian, tuua) moved to the app's ia/ua standard, plus the
-    single-word fixes in BOOK_CORRECTIONS. Those are applied to both sides, so
-    anything else that moved still fails. Since 2026-11-06 the 168 translation
-    lines in SPELLING_ADDED also carry JaiScript that was empty in
-    the baseline; only that one field on those verses is excused.
+    The romanisation normalisation (BOOK_CORRECTIONS, the ia/ua diphthongs)
+    and the 168 SPELLING_ADDED excuses are applied to both sides, as before.
     """
     import chanting
-    assert against('5d53f50~1', chanting.CHANTS,
+    assert against('378f701', chanting.CHANTS,
                    normalise=book_spelling_changes) == []
 
 
@@ -172,7 +171,7 @@ def test_the_spelling_rule_only_touches_long_diphthongs():
 
 
 def test_every_chant_in_the_real_book_has_its_commentary():
-    """305 of 305, and nothing else keeps it that way.
+    """310 of 310, and nothing else keeps it that way.
 
     The pass finished with every chant carrying all five fields. This is what
     stops the next chant being added without them and nobody noticing until a
@@ -180,7 +179,7 @@ def test_every_chant_in_the_real_book_has_its_commentary():
     """
     import chanting
     assert shape(chanting.CHANTS) == []
-    assert len(chanting.CHANTS) == 305
+    assert len(chanting.CHANTS) == 310
 
 
 def test_no_lao_and_no_untraceable_thai_in_the_real_book():

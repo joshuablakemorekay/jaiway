@@ -44,7 +44,7 @@
  "chants": [
   {
    "id": "unhissavijaya-gatha",
-   "title_thai": "อุณ์หิสสะวิชะยะคาถา",
+   "title_thai": "อุณ๎หิสสะวิชะยะคาถา",
    "title_pali": "",
    "title_roman": "Uṇhissavijayagāthā",
    "title_english": "The Uṇhissavijaya Verses",
@@ -577,7 +577,7 @@
   "paiboon_scan": "clean by absence on the verses. The only Paiboon is each chant's title_roman, following batch-193-193.",
   "pali_untouched": "Typed from the sheets and romanised mechanically. The Jinapañjara can be read against the roman copy at 310-311, and 8 differences were found that way.",
   "page_scan": "agrees. Three rows across two sheets: one chant complete on 237, one running 237 to 238.",
-  "notes": "⚠ A THIRD DOUBLED CHANT. The Jinapañjara is here in Thai script and at 310-311 in roman, after Mahāsamaya and ยอดพระกัณฑ์ไตรปิฎก. 8 differences between the printings were found by romanising this sheet and comparing, and none has been smoothed away. ⚠ The Thai printing also has TWO OPENING LINES and a RUBRIC that the roman copy lacks entirely. Its neighbour อุณ์หิสสะวิชะยะคาถา is new to the app and has no second witness.",
+  "notes": "⚠ A THIRD DOUBLED CHANT. The Jinapañjara is here in Thai script and at 310-311 in roman, after Mahāsamaya and ยอดพระกัณฑ์ไตรปิฎก. 8 differences between the printings were found by romanising this sheet and comparing, and none has been smoothed away. ⚠ The Thai printing also has TWO OPENING LINES and a RUBRIC that the roman copy lacks entirely. Its neighbour อุณ๎หิสสะวิชะยะคาถา is new to the app and has no second witness.",
   "diacritic_exceptions": []
  }
 }

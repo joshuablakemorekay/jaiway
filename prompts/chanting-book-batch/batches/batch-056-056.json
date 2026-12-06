@@ -53,8 +53,14 @@
         "blocks": [
           {
             "type": "prose",
-            "thai": "การสวด สีลุทเทสะปาฐะ นี้ สวดเฉพาะภิกษุ สามเณรให้หยุดเสียไม่ต้องสวด เมื่อภิกษุสวด สีลุทเทสะปาฐะ จบแล้ว สามเณรสวด สามเณรสิกขาต่อไป ตามระเบียบดังนี้ สามเณรรูปหนึ่ง สวดบทขัด สิกขาบท 10 คือ คำเชิญเป็นทำนองสรภัญญวิธี หยุดตามจุดลูกน้ำดังนี้.",
-            "english": "This Sīluddesapāṭha is chanted by bhikkhus only; sāmaṇeras are to stop and not chant it. When the bhikkhus have finished the Sīluddesapāṭha, the sāmaṇeras go on to chant the Sāmaṇerasikkhā, in this order: one sāmaṇera chants the introductory verse to the ten training rules, that is, the invitation in the sarabhañña manner, pausing at each comma, thus.",
+            "thai": "การสวด สีลุทเทสะปาฐะ นี้ สวดเฉพาะภิกษุ สามเณรให้หยุดเสียไม่ต้องสวด",
+            "english": "This Sīluddesapāṭha is chanted by bhikkhus only; sāmaṇeras are to stop and not chant it.",
+            "english_unverified": true
+          },
+          {
+            "type": "prose",
+            "thai": "เมื่อภิกษุสวด สีลุทเทสะปาฐะ จบแล้ว สามเณรสวด สามเณรสิกขาต่อไป ตามระเบียบดังนี้ สามเณรรูปหนึ่ง สวดบทขัด สิกขาบท 10 คือ คำเชิญเป็นทำนองสรภัญญวิธี หยุดตามจุดลูกน้ำดังนี้.",
+            "english": "When the bhikkhus have finished the Sīluddesapāṭha, the sāmaṇeras go on to chant the Sāmaṇerasikkhā, in this order: one sāmaṇera chants the introductory verse to the ten training rules, that is, the invitation in the sarabhañña manner, pausing at each comma, thus.",
             "english_unverified": true
           }
         ]

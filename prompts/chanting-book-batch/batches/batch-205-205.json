@@ -108,7 +108,7 @@
      "thai": "เราย่อมพิจารณา โดยแยบคายแล้ว นุ่งห่มจีวร,",
      "paiboon": "rao yɔ̂m pí-jaa-rá-naa dooy yɛ̂ɛp-kaai lɛ́ɛo nûŋ-hòm jii-wɔɔn,",
      "english": "Reflecting wisely, I make use of the robe:",
-     "rubric": "(ขณะใช้สอยจีวร)"
+     "rubric_before": "(ขณะใช้สอยจีวร)"
     },
     {
      "number": 2,
@@ -154,7 +154,7 @@
      "thai": "เราย่อมพิจารณา โดยแยบคายแล้ว ฉันบิณฑบาต,",
      "paiboon": "rao yɔ̂m pí-jaa-rá-naa dooy yɛ̂ɛp-kaai lɛ́ɛo chǎn bin-tá-bàat,",
      "english": "Reflecting wisely, I take alms food,",
-     "rubric": "(ขณะฉันบิณฑบาต)"
+     "rubric_before": "(ขณะฉันบิณฑบาต)"
     }
    ],
    "vocabulary": [

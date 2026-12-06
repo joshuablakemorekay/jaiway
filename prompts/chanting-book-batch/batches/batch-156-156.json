@@ -14,7 +14,7 @@
         "script": "thai",
         "columns": 1,
         "chant": "mahasatipatthana-sutta-patho",
-        "verses": "189",
+        "verses": "193",
         "starts_here": false,
         "note": "NOT a fresh reading of page 155 — that sheet is entered, as batch-155-155.json. The row is here because verse 189 is re-sent to COMPLETE the line the page turn cut at วิเนยยะ โลเก, and the completed verse still belongs to page 155, where its paragraph began."
       },
@@ -24,7 +24,7 @@
         "script": "thai",
         "columns": 1,
         "chant": "mahasatipatthana-sutta-patho",
-        "verses": "190-192",
+        "verses": "194-196",
         "starts_here": false,
         "note": "After the completion, THREE paragraphs and then a centred bold label. Right concentration is given as the four jhanas in one twelve-line paragraph; the fourth noble truth is closed in a single line; the refrain closes the contemplation of mind-objects. Then จะตูสุ อะริยะสัจเจสุ สัจจะปัพพัง. is set centred and bold BELOW the last paragraph — a section_end closing the truths, recorded on verse 192, which began on this sheet. No footnote and no rule anywhere."
       }
@@ -44,7 +44,7 @@
       },
       "verses": [
         {
-          "number": 189,
+          "number": 193,
           "pali": "กะตะมา จะ ภิกขะเว สัมมาสะติ. อิธะ ภิกขะเว ภิกขุ กาเย กายานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง เวทะนาสุ เวทะนานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง, จิตเต จิตตานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง, ธัมเมสุ ธัมมานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง, อะยัง วุจจะติ ภิกขะเว สัมมาสะติ.",
           "pali_roman": "Katamā ca bhikkhave sammāsati. Idha bhikkhave bhikkhu kāye kāyānupassī viharati, ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ vedanāsu vedanānupassī viharati, ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ, citte cittānupassī viharati, ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ, dhammesu dhammānupassī viharati, ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ, ayaṃ vuccati bhikkhave sammāsati.",
           "thai": "",
@@ -52,7 +52,7 @@
           "english": "And what, monks, is right mindfulness? Here, monks, a monk dwells contemplating the body in the body, ardent, clearly comprehending and mindful, having put away covetousness and grief for the world; he dwells contemplating feelings in feelings, ardent, clearly comprehending and mindful, having put away covetousness and grief for the world; he dwells contemplating mind in mind, ardent, clearly comprehending and mindful, having put away covetousness and grief for the world; he dwells contemplating mind-objects in mind-objects, ardent, clearly comprehending and mindful, having put away covetousness and grief for the world. This, monks, is called right mindfulness."
         },
         {
-          "number": 190,
+          "number": 194,
           "page": 156,
           "pali": "กะตะโม จะ ภิกขะเว สัมมาสะมาธิ, อิธะ ภิกขะเว ภิกขุ วิวิจเจวะ กาเมหิ วิวิจจะ อะกุสะเลหิ ธัมเมหิ, สะวิตักกัง สะวิจารัง วิเวกะชัมปีติสุขัง ปะฐะมัง ฌานัง อุปะสัมปัชชะ วิหะระติ. วิตักกะวิจารานัง วูปะสะมา, อัชฌัตตัง สัมปะสาทะนัง เจตะโส เอโกทิภาวัง อะวิตักกัง อะวิจารัง, สะมาธิชัมปีติสุขัง ทุติยัง ฌานัง อุปะสัมปัชชะ วิหะระติ. ปีติยา จะ วิราคา, อุเปกขะโก จะ วิหะระติ, สะโต จะ สัมปะชาโน สุขัญจะ กาเยนะ ปะฏิสังเวเทติ, ยันตัง อะริยา อาจิกขันติ อุเปกขะโก สะติมา สุขะวิหารีติ, ตะติยัง ฌานัง อุปะสัมปัชชะ วิหะระติ. สุขัสสะ จะ ปะหานา ทุกขัสสะ จะ ปะหานา, ปุพเพวะ โสมะนัสสะโทมะนัสสานัง อัตถังคะมา, อะทุกขะมะสุขัง อุเปกขาสะติปาริสุทธิง, จะตุตถัง ฌานัง อุปะสัมปัชชะ วิหะระติ, อะยัง วุจจะติ ภิกขะเว สัมมาสะมาธิ.",
           "pali_roman": "Katamo ca bhikkhave sammāsamādhi, idha bhikkhave bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi, savitakkaṃ savicāraṃ vivekajampītisukhaṃ paṭhamaṃ jhānaṃ upasampajja viharati. Vitakkavicārānaṃ vūpasamā, ajjhattaṃ sampasādanaṃ cetaso ekodibhāvaṃ avitakkaṃ avicāraṃ, samādhijampītisukhaṃ dutiyaṃ jhānaṃ upasampajja viharati. Pītiyā ca virāgā, upekkhako ca viharati, sato ca sampajāno sukhañca kāyena paṭisaṃvedeti, yantaṃ ariyā ācikkhanti upekkhako satimā sukhavihārīti, tatiyaṃ jhānaṃ upasampajja viharati. Sukhassa ca pahānā dukkhassa ca pahānā, pubbeva somanassadomanassānaṃ atthaṅgamā, adukkhamasukhaṃ upekkhāsatipārisuddhiṃ, catutthaṃ jhānaṃ upasampajja viharati, ayaṃ vuccati bhikkhave sammāsamādhi.",
@@ -61,7 +61,7 @@
           "english": "And what, monks, is right concentration? Here, monks, quite secluded from sensual pleasures, secluded from unwholesome states, a monk enters and dwells in the first jhāna, which is accompanied by thought and examination, with rapture and pleasure born of seclusion. With the stilling of thought and examination, he enters and dwells in the second jhāna, which has inner confidence and unification of mind, is without thought and without examination, and has rapture and pleasure born of concentration. With the fading away of rapture he dwells equanimous, mindful and clearly comprehending, and experiences pleasure with the body; he enters and dwells in the third jhāna, of which the noble ones declare: equanimous and mindful, he dwells pleasantly. With the abandoning of pleasure and the abandoning of pain, and with the earlier disappearance of gladness and grief, he enters and dwells in the fourth jhāna, which is neither painful nor pleasant and has purity of mindfulness through equanimity. This, monks, is called right concentration."
         },
         {
-          "number": 191,
+          "number": 195,
           "pali": "อิทัง วุจจะติ ภิกขะเว ทุกขะนิโรธะคามินี ปะฏิปะทา อะริยะสัจจัง.",
           "pali_roman": "Idaṃ vuccati bhikkhave dukkhanirodhagāminī paṭipadā ariyasaccaṃ.",
           "thai": "",
@@ -69,7 +69,7 @@
           "english": "This, monks, is called the noble truth of the way leading to the cessation of suffering."
         },
         {
-          "number": 192,
+          "number": 196,
           "section_end": "จะตูสุ อะริยะสัจเจสุ สัจจะปัพพัง.",
           "pali": "อิติ อัชฌัตตัง วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, พะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ, อัชฌัตตะพะหิทธา วา ธัมเมสุ ธัมมานุปัสสี วิหะระติ. สะมุทะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, วะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ, สะมุทะยะวะยะธัมมานุปัสสี วา ธัมเมสุ วิหะระติ. อัตถิ ธัมมาติ วา ปะนัสสะ สะติ ปัจจุปัฏฐิตา โหติ, ยาวะเทวะ ญาณะมัตตายะ ปะติสสะติมัตตายะ. อะนิสสิโต จะ วิหะระติ, นะ จะ กิญจิ โลเก อุปาทิยะติ, เอวัมปิ โข ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ.",
           "pali_roman": "Iti ajjhattaṃ vā dhammesu dhammānupassī viharati, bahiddhā vā dhammesu dhammānupassī viharati, ajjhattabahiddhā vā dhammesu dhammānupassī viharati. Samudayadhammānupassī vā dhammesu viharati, vayadhammānupassī vā dhammesu viharati, samudayavayadhammānupassī vā dhammesu viharati. Atthi dhammāti vā panassa sati paccupaṭṭhitā hoti, yāvadeva ñāṇamattāya paṭissatimattāya. Anissito ca viharati, na ca kiñci loke upādiyati, evampi kho bhikkhave bhikkhu dhammesu dhammānupassī viharati.",

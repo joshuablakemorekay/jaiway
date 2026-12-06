@@ -2494,20 +2494,20 @@ It was not: I had read three lines at the top of 242 where four are printed.
 Josh found it at the book. **Re-reading only the sheet you already doubt is how
 a transcription error gets promoted into a finding.**
 
-## ⚠ Exactly three deliberate departures from page fidelity
+## No departures from page fidelity (since 2026-12-06)
 
-All three ruled by Josh at the physical book on 2026-08-28, all three recording
-the printed reading beside the correction. The full list is also in a comment
-above page 300's verse in `chanting.py`:
+On 2026-08-28 Josh ruled three printed slips misprints and the app corrected
+them. On 2026-12-06 he reversed that: **everything is exactly as the book
+prints**, so all three are restored to the printed reading.
 
-| page | printed | entered |
+| page | printed (now shown) | was entered as |
 |---|---|---|
 | 300 | สะทามิยามิ | สะมาทิยามิ |
 | 258, 260 | สีรีมะโต | สิรีมะโต |
 | 305 | สัทธสัญญา | สัททสัญญา |
 
-**Everywhere else the book's own slips stay exactly as printed.** No other slip
-may be corrected without the same ruling, and the list should stay short.
+**The book's own slips stay exactly as printed, with no exceptions.** They go
+to `chanting-teacher-checks.md`, never into the text.
 
 ## Settled at the book, 2026-08-28 — do not re-open
 

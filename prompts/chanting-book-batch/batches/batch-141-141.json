@@ -14,7 +14,7 @@
         "script": "thai",
         "columns": 1,
         "chant": "mahasatipatthana-sutta-patho",
-        "verses": "31",
+        "verses": "35",
         "starts_here": false,
         "note": "NOT a fresh reading of page 140 — that sheet is entered, as batch-140-140.json. The row is here because verse 31 is re-sent in this batch to complete the line the page turn cut, and the completed verse still belongs to page 140, where it began."
       },
@@ -24,7 +24,7 @@
         "script": "thai",
         "columns": 1,
         "chant": "mahasatipatthana-sutta-patho",
-        "verses": "32-36",
+        "verses": "36-40",
         "starts_here": false,
         "note": "The whole sheet, one chant, Pali only, one column, no footnote, no heading and no label. One word — โพชฌังเคสุ. — finishes verse 31, then five of the seven factors of awakening: mindfulness, investigation, energy, rapture, and tranquillity, which the page foot cuts at ยะถา จะ อุปปันนัสสะ. One indented paragraph per factor, as the sense bases were set. ⚠️ The factor formula has FOUR clauses, not the hindrances' five: present, absent, how it arises, and how it comes to fulfilment — ภาวะนาปาริปูริ, not ปะหานัง, because these are to be developed rather than abandoned."
       }
@@ -44,7 +44,7 @@
       },
       "verses": [
         {
-          "number": 31,
+          "number": 35,
           "page": 140,
           "pali": "ปุนะ จะปะรัง ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, สัตตะสุ โพชฌังเคสุ. กะถัญจะ ภิกขะเว ภิกขุ ธัมเมสุ ธัมมานุปัสสี วิหะระติ, สัตตะสุ โพชฌังเคสุ.",
           "pali_roman": "Puna caparaṃ bhikkhave bhikkhu dhammesu dhammānupassī viharati, sattasu bojjhaṅgesu. Kathañca bhikkhave bhikkhu dhammesu dhammānupassī viharati, sattasu bojjhaṅgesu.",
@@ -53,7 +53,7 @@
           "english": "And again, monks, a monk dwells contemplating mind-objects in mind-objects as regards the seven factors of awakening. And how does a monk dwell contemplating mind-objects in mind-objects as regards the seven factors of awakening?"
         },
         {
-          "number": 32,
+          "number": 36,
           "page": 141,
           "pali": "อิธะ ภิกขะเว ภิกขุ สันตัง วา อัชฌัตตัง สะติสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง สะติสัมโพชฌังโคติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง สะติสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง สะติสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ สะติสัมโพชฌังคัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ สะติสัมโพชฌังคัสสะ ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ",
           "pali_roman": "Idha bhikkhave bhikkhu santaṃ vā ajjhattaṃ satisambojjhaṅgaṃ atthi me ajjhattaṃ satisambojjhaṅgoti pajānāti, asantaṃ vā ajjhattaṃ satisambojjhaṅgaṃ natthi me ajjhattaṃ satisambojjhaṅgoti pajānāti. Yathā ca anuppannassa satisambojjhaṅgassa uppādo hoti, tañca pajānāti, yathā ca uppannassa satisambojjhaṅgassa bhāvanāpāripūri hoti, tañca pajānāti",
@@ -62,7 +62,7 @@
           "english": "Here, monks, when the awakening factor of mindfulness is present in him, a monk knows 'the awakening factor of mindfulness is present in me'; when it is absent, he knows 'the awakening factor of mindfulness is absent in me'; and he knows how the unarisen awakening factor of mindfulness comes to arise, and how the arisen awakening factor of mindfulness comes to fulfilment by development."
         },
         {
-          "number": 33,
+          "number": 37,
           "pali": "สันตัง วา อัชฌัตตัง ธัมมะวิจะยะสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง ธัมมะวิจะยะสัมโพชฌังโคติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง ธัมมะวิจะยะสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง ธัมมะวิจะยะสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ ธัมมะวิจะยะสัมโพชฌังคัสสะ อุปปาโท โหติ. ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ ธัมมะวิจะยะสัมโพชฌังคัสสะ ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ.",
           "pali_roman": "Santaṃ vā ajjhattaṃ dhammavicayasambojjhaṅgaṃ atthi me ajjhattaṃ dhammavicayasambojjhaṅgoti pajānāti, asantaṃ vā ajjhattaṃ dhammavicayasambojjhaṅgaṃ natthi me ajjhattaṃ dhammavicayasambojjhaṅgoti pajānāti. Yathā ca anuppannassa dhammavicayasambojjhaṅgassa uppādo hoti. Tañca pajānāti, yathā ca uppannassa dhammavicayasambojjhaṅgassa bhāvanāpāripūri hoti, tañca pajānāti.",
           "thai": "",
@@ -70,7 +70,7 @@
           "english": "When the awakening factor of investigation of states is present in him, he knows it is present; when it is absent, he knows it is absent; and he knows how the unarisen awakening factor of investigation comes to arise, and how the arisen awakening factor of investigation comes to fulfilment by development."
         },
         {
-          "number": 34,
+          "number": 38,
           "pali": "สันตัง วา อัชฌัตตัง วิริยะสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง วิริยะสัมโพชฌังโคติ ปะชานาติ อะสันตัง วา อัชฌัตตัง วิริยะสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง วิริยะสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ วิริยะสัมโพชฌังคัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ วิริยะสัมโพชฌังคัสสะ ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ.",
           "pali_roman": "Santaṃ vā ajjhattaṃ viriyasambojjhaṅgaṃ atthi me ajjhattaṃ viriyasambojjhaṅgoti pajānāti asantaṃ vā ajjhattaṃ viriyasambojjhaṅgaṃ natthi me ajjhattaṃ viriyasambojjhaṅgoti pajānāti. Yathā ca anuppannassa viriyasambojjhaṅgassa uppādo hoti, tañca pajānāti, yathā ca uppannassa viriyasambojjhaṅgassa bhāvanāpāripūri hoti, tañca pajānāti.",
           "thai": "",
@@ -78,7 +78,7 @@
           "english": "When the awakening factor of energy is present in him, he knows it is present; when it is absent, he knows it is absent; and he knows how the unarisen awakening factor of energy comes to arise, and how the arisen awakening factor of energy comes to fulfilment by development."
         },
         {
-          "number": 35,
+          "number": 39,
           "pali": "สันตัง วา อัชฌัตตัง ปีติสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง ปีติสัมโพชฌังโคติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง ปีติสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง ปีติสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ ปีติสัมโพชฌังคัสสะ อุปปาโท โหติ, ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ ปีติสัมโพชฌังคัสสะ ภาวะนาปาริปูริ โหติ, ตัญจะ ปะชานาติ.",
           "pali_roman": "Santaṃ vā ajjhattaṃ pītisambojjhaṅgaṃ atthi me ajjhattaṃ pītisambojjhaṅgoti pajānāti, asantaṃ vā ajjhattaṃ pītisambojjhaṅgaṃ natthi me ajjhattaṃ pītisambojjhaṅgoti pajānāti. Yathā ca anuppannassa pītisambojjhaṅgassa uppādo hoti, tañca pajānāti, yathā ca uppannassa pītisambojjhaṅgassa bhāvanāpāripūri hoti, tañca pajānāti.",
           "thai": "",
@@ -86,7 +86,7 @@
           "english": "When the awakening factor of rapture is present in him, he knows it is present; when it is absent, he knows it is absent; and he knows how the unarisen awakening factor of rapture comes to arise, and how the arisen awakening factor of rapture comes to fulfilment by development."
         },
         {
-          "number": 36,
+          "number": 40,
           "pali": "สันตัง วา อัชฌัตตัง ปัสสัทธิสัมโพชฌังคัง อัตถิ เม อัชฌัตตัง ปัสสัทธิสัมโพชฌังโคติ ปะชานาติ, อะสันตัง วา อัชฌัตตัง ปัสสัทธิสัมโพชฌังคัง นัตถิ เม อัชฌัตตัง ปัสสัทธิสัมโพชฌังโคติ ปะชานาติ. ยะถา จะ อะนุปปันนัสสะ ปัสสัทธิสัมโพชฌังคัสสะ อุปปาโท โหติ. ตัญจะ ปะชานาติ, ยะถา จะ อุปปันนัสสะ […]",
           "pali_roman": "Santaṃ vā ajjhattaṃ passaddhisambojjhaṅgaṃ atthi me ajjhattaṃ passaddhisambojjhaṅgoti pajānāti, asantaṃ vā ajjhattaṃ passaddhisambojjhaṅgaṃ natthi me ajjhattaṃ passaddhisambojjhaṅgoti pajānāti. Yathā ca anuppannassa passaddhisambojjhaṅgassa uppādo hoti. Tañca pajānāti, yathā ca uppannassa […]",
           "thai": "",

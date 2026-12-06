@@ -44,7 +44,7 @@
     "script": "thai",
     "columns": 2,
     "chant": "withi-banphacha-upasombot-baep-esaham",
-    "verses": "40-60",
+    "verses": "40-64",
     "starts_here": false,
     "note": "The method continuing; this sheet carries NO heading of its own. Two-column question and answer."
    },
@@ -54,7 +54,7 @@
     "script": "thai",
     "columns": 2,
     "chant": "withi-banphacha-upasombot-baep-esaham",
-    "verses": "61-94",
+    "verses": "65-94",
     "starts_here": false,
     "note": "The method continuing; this sheet carries NO heading of its own. Two-column question and answer."
    },
@@ -245,7 +245,7 @@
      "number": 16,
      "pali": "",
      "pali_roman": "",
-     "thai": "ลำดับนั้น พระอาจารย์กล่าวคำนมัสการนำให้ผู้มุ่งบรรพชาว่าตามไปดังนี้",
+     "thai": "ลำดับนั้น พระอาจารย์กล่าวคำนมัสการนำให้ผู้มุ่งบรรพชาว่าตามไปดังนี้.",
      "paiboon": "",
      "english": "Then the teacher pronounces the homage, leading the candidate to repeat it thus:",
      "para_start": true,
@@ -380,8 +380,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from killing living beings.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 1
+     "para_layout": "lines"
     },
     {
      "number": 30,
@@ -391,8 +390,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from taking what is not given.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 2
+     "para_layout": "lines"
     },
     {
      "number": 31,
@@ -402,8 +400,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from unchastity.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 3
+     "para_layout": "lines"
     },
     {
      "number": 32,
@@ -413,8 +410,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from false speech.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 4
+     "para_layout": "lines"
     },
     {
      "number": 33,
@@ -424,8 +420,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from intoxicants, the basis of heedlessness.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 5
+     "para_layout": "lines"
     },
     {
      "number": 34,
@@ -435,8 +430,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from eating at the wrong time.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 6
+     "para_layout": "lines"
     },
     {
      "number": 35,
@@ -446,8 +440,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from dancing, singing, music and unseemly shows.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 7
+     "para_layout": "lines"
     },
     {
      "number": 36,
@@ -457,8 +450,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from garlands, scents, cosmetics and adornment.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 8
+     "para_layout": "lines"
     },
     {
      "number": 37,
@@ -468,8 +460,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from high and large beds and seats.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 9
+     "para_layout": "lines"
     },
     {
      "number": 38,
@@ -479,8 +470,7 @@
      "paiboon": "",
      "english": "I undertake the training rule of abstaining from accepting gold and silver.",
      "para_start": true,
-     "para_layout": "lines",
-     "printed_number": 10
+     "para_layout": "lines"
     },
     {
      "number": 39,
@@ -704,8 +694,7 @@
      "english": "Leprosy?",
      "para_start": true,
      "para_layout": "lines",
-     "printed_number": 1,
-     "page": 288
+     "printed_number": 1
     },
     {
      "number": 62,
@@ -743,7 +732,8 @@
      "english": "Skin disease?",
      "para_start": true,
      "para_layout": "lines",
-     "printed_number": 3
+     "printed_number": 3,
+     "page": 288
     },
     {
      "number": 66,

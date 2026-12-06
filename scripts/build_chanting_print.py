@@ -114,6 +114,62 @@ def find_chrome():
     sys.exit('Could not find Chrome or Edge to print the PDF with.')
 
 
+def page_material():
+    """The book's own page text (PAGE_BLOCKS), tied to the chants around it.
+
+    Added 2026-12-06 (review question 12): the print edition used to leave
+    this out, so printed headings, instructions, service closings and
+    footnotes were in the app but missing from the PDF.
+
+    The app shows the book page by page; this edition goes chant by chant. So
+    each run of blocks is attached to a chant, by where it sits in the book:
+
+      * inside a chant (the chant runs on past it): just before the first
+        line of the next page, which is where the book prints it — usually
+        a page's footnotes, or a heading partway through a long sutta;
+      * between two chants: headings go BEFORE the chant that starts next,
+        and everything else AFTER the chant it follows, so a service closing
+        never drifts to the top of the next Part;
+      * before the first chant or after the last: whichever chant is there.
+
+    Two kinds are left out because the edition already prints them: an
+    invitation block that names its chant (it prints under that chant's
+    title) and a heading that is a Part title (it prints as the Part heading).
+
+    Returns {chant id: {'before': [...], 'after': [...],
+                        'before_verse': {verse number: [...]}}}.
+    """
+    part_titles = {e['title'] for e in chanting.CONTENTS if e.get('level') == 'section'}
+    pages, _ = chanting.build_page_index()
+    seq = [entry for page in pages for entry in page['entries']]
+    out = collections.defaultdict(
+        lambda: {'before': [], 'after': [], 'before_verse': collections.defaultdict(list)})
+
+    for i, entry in enumerate(seq):
+        if entry.get('kind') != 'blocks':
+            continue
+        blocks = [b for b in entry['blocks']
+                  if not (b.get('type') == 'invitation' and b.get('chant'))
+                  and not (b.get('type') == 'heading' and b.get('thai') in part_titles)]
+        if not blocks:
+            continue
+        prev = next((e for e in reversed(seq[:i]) if e.get('kind') != 'blocks'), None)
+        nxt = next((e for e in seq[i + 1:] if e.get('kind') != 'blocks'), None)
+
+        if prev and nxt and prev['chant']['id'] == nxt['chant']['id'] and nxt['verses']:
+            out[nxt['chant']['id']]['before_verse'][nxt['verses'][0]['number']].extend(blocks)
+            continue
+        for block in blocks:
+            if nxt and (block.get('type') == 'heading' or prev is None):
+                out[nxt['chant']['id']]['before'].append(block)
+            else:
+                out[prev['chant']['id']]['after'].append(block)
+    return out
+
+
+PAGE_MATERIAL = page_material()
+
+
 def book_parts():
     """Every chant in book order, grouped under the book's own part headings.
 
@@ -439,6 +495,7 @@ def render_html(template, book, books, pages, proof, pad_blank=False, colour='mo
     return template.render(
         pad_blank=pad_blank,
         colour=colour,
+        page_material=PAGE_MATERIAL,
         app=app_colours() if colour == 'full' else {},
         spelling_font_url='file:///' + SPELLING_FONT.replace('\\', '/'),
         tight_chants=TIGHT_CHANTS,

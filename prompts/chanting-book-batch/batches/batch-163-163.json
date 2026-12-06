@@ -16,6 +16,13 @@
         "chant": "dhammacakkappavattana-suttam",
         "verses": "33-42",
         "starts_here": false,
+        "blocks": [
+          {
+            "type": "footnote",
+            "marker": "1",
+            "thai": "วิ. มหา. 4/17-23"
+          }
+        ],
         "note": "‼ THE CHANT ENDS ON THIS SHEET. The cry passes up through six more deva tiers to the Brahmā world, the proclamation is repeated in full, the ten-thousandfold world system shakes, the Buddha utters his exclamation and Koṇḍañña gets his name. Then a CENTRED BOLD COLOPHON, ธัมมะจักกัปปะวัตตะนะสุตตัง นิฏฐิตัง, and beneath a rule the SAME footnote citation page 159 already carries. The ‼ CONTINUES marker comes off this chant."
       }
     ]
@@ -98,8 +105,8 @@
         },
         {
           "number": 40,
-          "pali": "อิติหะ เตนะ ขะเณนะ เตนะ มุหุตเตนะ ยาวะ พ๎รัห๎มะโลกา สัทโท อัพภุคคัจฉิ. อะยัญจะ ทะสะสะหัสสี โลกะธาตุ สังกัมปิ สัมปะกัมปิ สัมปะเวธิ. อัปปะมาโณ จะ โอพาโร โอภาโส โลเก ปาตุระโหสิ อะติกกัมเมวะ เทวานัง เทวานุภาวัง.",
-          "pali_roman": "Itiha tena khaṇena tena muhuttena yāva brahmalokā saddo abbhuggacchi. Ayañca dasasahassī lokadhātu saṅkampi sampakampi sampavedhi. Appamāṇo ca obāro obhāso loke pāturahosi atikkammeva devānaṃ devānubhāvaṃ.",
+          "pali": "อิติหะ เตนะ ขะเณนะ เตนะ มุหุตเตนะ ยาวะ พ๎รัห๎มะโลกา สัทโท อัพภุคคัจฉิ. อะยัญจะ ทะสะสะหัสสี โลกะธาตุ สังกัมปิ สัมปะกัมปิ สัมปะเวธิ. อัปปะมาโณ จะ โอฬาโร โอภาโส โลเก ปาตุระโหสิ อะติกกัมเมวะ เทวานัง เทวานุภาวัง.",
+          "pali_roman": "Itiha tena khaṇena tena muhuttena yāva brahmalokā saddo abbhuggacchi. Ayañca dasasahassī lokadhātu saṅkampi sampakampi sampavedhi. Appamāṇo ca oḷāro obhāso loke pāturahosi atikkammeva devānaṃ devānubhāvaṃ.",
           "thai": "",
           "paiboon": "",
           "english": "So in that moment, in that instant, the cry reached as far as the Brahmā world. And this ten-thousandfold world system shook, quaked and trembled, and a boundless, magnificent radiance appeared in the world, surpassing the majesty of the devas."

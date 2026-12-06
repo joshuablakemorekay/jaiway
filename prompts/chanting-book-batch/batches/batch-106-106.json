@@ -115,7 +115,7 @@
     {
      "verse": null,
      "file": "IMG_0371.PNG",
-     "issue": "‼ A FOURTEENTH TITLE THE CONTENTS TEST CANNOT SEE, AND THIS ONE DIFFERS TWICE. The page prints บทขัด อะภิณหะปัจจะเวกขะณะปาฐะ — SPACED after บทขัด, and with a BARE ณ. The สารบัญ has บทขัดอะภิณ์หะปัจจะเวกขะณะปาฐะ — unspaced, and with the ์ cluster mark on ณ. Read at 4x to be sure the mark is absent. The page wins on both. title_roman is still the contents' value, because the ์ is a cluster mark and does not change the Paiboon."
+     "issue": "‼ A FOURTEENTH TITLE THE CONTENTS TEST CANNOT SEE, AND THIS ONE DIFFERS TWICE. The page prints บทขัด อะภิณหะปัจจะเวกขะณะปาฐะ — SPACED after บทขัด, and with a BARE ณ. The สารบัญ has บทขัดอะภิณ๎หะปัจจะเวกขะณะปาฐะ — unspaced, and with the ์ cluster mark on ณ. Read at 4x to be sure the mark is absent. The page wins on both. title_roman is still the contents' value, because the ์ is a cluster mark and does not change the Paiboon."
     },
     {
      "verse": 2,
@@ -153,7 +153,7 @@
     "conventions": "The heading prints a NUMBER, 17, which goes in book_number. title_roman is composed to match the PAGE, which ends ปาฐะ where the สารบัญ ends ปาโฐ.",
     "pages": "IMG_0371.PNG, page 106. The chant STARTS here and CONTINUES onto page 107 — the last verse breaks after กัมมัสสะโกมหิ."
    },
-   "title_thai": "อะภิณ์หะปัจจะเวกขะณะปาฐะ",
+   "title_thai": "อะภิณ๎หะปัจจะเวกขะณะปาฐะ",
    "title_pali": "",
    "title_roman": "Abhiṇhapaccavekkhaṇapāṭha",
    "title_english": "The Recitation of the Constant Reflections",
@@ -267,7 +267,7 @@
     {
      "verse": 1,
      "file": "IMG_0371.PNG",
-     "issue": "‼ THE PROSE USES อะภิณหัง WITH A BARE ณ THROUGHOUT, where the บทขัด above it prints อะภิณ์หัง WITH the cluster mark in its verse 2, and where this chant's own TITLE prints อะภิณ์หะ with the mark. Read at 6x on the first prose instance to be certain. Three spellings of one word on one page, all reproduced as printed."
+     "issue": "‼ THE PROSE USES อะภิณหัง WITH A BARE ณ THROUGHOUT, where the บทขัด above it prints อะภิณ์หัง WITH the cluster mark in its verse 2, and where this chant's own TITLE prints อะภิณ๎หะ with the mark. Read at 6x on the first prose instance to be certain. Three spellings of one word on one page, all reproduced as printed."
     },
     {
      "verse": 3,
@@ -322,7 +322,7 @@
   "paiboon_scan": "Nothing to scan. Both chants are printed in Pali only, so paiboon is empty on every verse.",
   "pali_untouched": true,
   "page_scan": "IMG_0371.PNG read end to end. Page number 106 read off the sheet. Two centred bold titles, one two-column block of five rows, one single-column prose paragraph to the foot. No footnote, no rule, no colophon. Two hands hold the page at the bottom margin and obscure nothing.",
-  "notes": "‼ ONE WORD, THREE SPELLINGS, ONE PAGE. The บทขัด title prints อะภิณหะ with a bare ณ; its verse 2 prints อะภิณ์หัง with the cluster mark; the numbered title prints อะภิณ์หะ with it; and the prose below uses the bare form throughout. Separately, พ์ยาธิ / พยาธิ is set both ways in verse 3 and both WITH the mark in verse 9. All reproduced as printed. Also the first hyphen of the run to split a word across the COLUMN GUTTER rather than a line ending.",
+  "notes": "‼ ONE WORD, THREE SPELLINGS, ONE PAGE. The บทขัด title prints อะภิณหะ with a bare ณ; its verse 2 prints อะภิณ์หัง with the cluster mark; the numbered title prints อะภิณ๎หะ with it; and the prose below uses the bare form throughout. Separately, พ์ยาธิ / พยาธิ is set both ways in verse 3 and both WITH the mark in verse 9. All reproduced as printed. Also the first hyphen of the run to split a word across the COLUMN GUTTER rather than a line ending.",
   "diacritic_exceptions": []
  }
 }

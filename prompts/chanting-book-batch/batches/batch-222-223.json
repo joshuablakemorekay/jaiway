@@ -37,10 +37,11 @@
    "verses": [
     {
      "number": 1,
+     "rubric_before": "(ทุกเวลาทำวัตรเช้าและเข้านอน)",
      "pali": "สัพเพ สังขารา อะนิจจา,",
      "pali_roman": "Sabbe saṅkhārā aniccā",
-     "thai": "สังขารคือร่างกายจิตใจ, และรูปธรรมนามธรรม ทั้งหมดทั้งสิ้น, มันไม่เที่ยง, เกิดขึ้นแล้วดับไป มีแล้ว หายไป",
-     "paiboon": "sǎŋ-kǎan kʉʉ râaŋ-gaai jìt-jai, lɛ́ rûup-bpà-tam naam-má-tam táŋ-mòt táŋ-sîn, man mâi tîaŋ, gə̀ət-kʉ̂n lɛ́ɛo dàp bpai mii lɛ́ɛo hǎai bpai",
+     "thai": "สังขารคือร่างกายจิตใจ, และรูปธรรมนามธรรม ทั้งหมดทั้งสิ้น, มันไม่เที่ยง, เกิดขึ้นแล้วดับไป มีแล้ว หายไป,",
+     "paiboon": "sǎŋ-kǎan kʉʉ râaŋ-gaai jìt-jai, lɛ́ rûup-bpà-tam naam-má-tam táŋ-mòt táŋ-sîn, man mâi tîaŋ, gə̀ət-kʉ̂n lɛ́ɛo dàp bpai mii lɛ́ɛo hǎai bpai,",
      "english": "All conditioned things — body and mind, and all material and mental phenomena without exception — are impermanent. Having arisen they cease; having been, they vanish.",
      "page": 222
     },
@@ -48,40 +49,40 @@
      "number": 2,
      "pali": "สัพเพ สังขารา ทุกขา,",
      "pali_roman": "Sabbe saṅkhārā dukkhā",
-     "thai": "สังขารคือร่างกายจิตใจ, และรูปธรรมนามธรรม ทั้งหมดทั้งสิ้น, มันเป็นทุกข์ทนได้ยากเพราะเกิดขึ้นแล้ว, แก่ เจ็บ ตายไป",
-     "paiboon": "sǎŋ-kǎan kʉʉ râaŋ-gaai jìt-jai, lɛ́ rûup-bpà-tam naam-má-tam táŋ-mòt táŋ-sîn, man bpen túk ton dâai yâak prɔ́ gə̀ət-kʉ̂n lɛ́ɛo, gɛ̀ɛ jèp dtaai bpai",
+     "thai": "สังขารคือร่างกายจิตใจ, และรูปธรรมนามธรรม ทั้งหมดทั้งสิ้น, มันเป็นทุกข์ทนได้ยาก เพราะเกิดขึ้นแล้ว, แก่ เจ็บ ตายไป,",
+     "paiboon": "sǎŋ-kǎan kʉʉ râaŋ-gaai jìt-jai, lɛ́ rûup-bpà-tam naam-má-tam táŋ-mòt táŋ-sîn, man bpen túk ton dâai yâak prɔ́ gə̀ət-kʉ̂n lɛ́ɛo, gɛ̀ɛ jèp dtaai bpai,",
      "english": "All conditioned things — body and mind, and all material and mental phenomena without exception — are suffering, hard to bear, because having arisen they age, sicken and die."
     },
     {
      "number": 3,
      "pali": "สัพเพ ธัมมา อะนัตตา,",
      "pali_roman": "Sabbe dhammā anattā",
-     "thai": "สิ่งทั้งหลายทั้งปวง, ทั้งที่เป็นสังขารและมิใช่สังขาร ทั้งหมดทั้งสิ้น, ไม่ใช่ตัวไม่ใช่ตน, ไม่ควรถือว่าเรา ว่า ของเรา ว่าตัวว่าตนของเรา",
-     "paiboon": "sìŋ táŋ-lǎai táŋ-bpuaŋ, táŋ tîi bpen sǎŋ-kǎan lɛ́ mí-châi sǎŋ-kǎan táŋ-mòt táŋ-sîn, mâi-châi dtua mâi-châi dton, mâi kuan tʉ̌ʉ wâa rao wâa kɔ̌ɔŋ rao wâa dtua wâa dton kɔ̌ɔŋ rao",
+     "thai": "สิ่งทั้งหลายทั้งปวง, ทั้งที่เป็นสังขารและมิใช่สังขาร ทั้งหมดทั้งสิ้น, ไม่ใช่ตัวไม่ใช่ตน, ไม่ควรถือว่าเรา ว่า ของเรา ว่าตัวว่าตนของเรา.",
+     "paiboon": "sìŋ táŋ-lǎai táŋ-bpuaŋ, táŋ tîi bpen sǎŋ-kǎan lɛ́ mí-châi sǎŋ-kǎan táŋ-mòt táŋ-sîn, mâi-châi dtua mâi-châi dton, mâi kuan tʉ̌ʉ wâa rao wâa kɔ̌ɔŋ rao wâa dtua wâa dton kɔ̌ɔŋ rao.",
      "english": "All things whatsoever, conditioned and unconditioned alike, are not self. They should not be held to as \"I\", as \"mine\", or as \"my self\"."
     },
     {
      "number": 4,
      "pali": "อะธุวัง ชีวิตัง,",
      "pali_roman": "Adhuvaṃ jīvitaṃ",
-     "thai": "ชีวิตเป็นของไม่ยั่งยืน",
-     "paiboon": "chii-wít bpen kɔ̌ɔŋ mâi yâŋ-yʉʉn",
+     "thai": "ชีวิตเป็นของไม่ยั่งยืน,",
+     "paiboon": "chii-wít bpen kɔ̌ɔŋ mâi yâŋ-yʉʉn,",
      "english": "Life is not enduring."
     },
     {
      "number": 5,
      "pali": "ธุวัง มะระณัง,",
      "pali_roman": "Dhuvaṃ maraṇaṃ",
-     "thai": "ความตายเป็นของยั่งยืน",
-     "paiboon": "kwaam-dtaai bpen kɔ̌ɔŋ yâŋ-yʉʉn",
+     "thai": "ความตายเป็นของยั่งยืน,",
+     "paiboon": "kwaam-dtaai bpen kɔ̌ɔŋ yâŋ-yʉʉn,",
      "english": "Death is enduring."
     },
     {
      "number": 6,
      "pali": "อะวัสสัง มะยา มะริตัพพัง,",
      "pali_roman": "Avassaṃ mayā maritabbaṃ",
-     "thai": "อันเราจะพึงตายเป็นแน่",
-     "paiboon": "an rao jà pʉŋ dtaai bpen nɛ̂ɛ",
+     "thai": "อันเราจะพึงตายเป็นแน่,",
+     "paiboon": "an rao jà pʉŋ dtaai bpen nɛ̂ɛ,",
      "english": "It is certain that I must die."
     },
     {
@@ -96,16 +97,16 @@
      "number": 8,
      "pali": "ชีวิตัง เม อะนิยะตัง,",
      "pali_roman": "Jīvitaṃ me aniyataṃ",
-     "thai": "ชีวิตของเรา เป็นของไม่เที่ยง",
-     "paiboon": "chii-wít kɔ̌ɔŋ rao bpen kɔ̌ɔŋ mâi tîaŋ",
+     "thai": "ชีวิตของเรา เป็นของไม่เที่ยง,",
+     "paiboon": "chii-wít kɔ̌ɔŋ rao bpen kɔ̌ɔŋ mâi tîaŋ,",
      "english": "My life is uncertain."
     },
     {
      "number": 9,
      "pali": "มะระณัง เม นิยะตัง,",
      "pali_roman": "Maraṇaṃ me niyataṃ",
-     "thai": "ความตายของเรา เป็นของเที่ยง",
-     "paiboon": "kwaam-dtaai kɔ̌ɔŋ rao bpen kɔ̌ɔŋ tîaŋ",
+     "thai": "ความตายของเรา เป็นของเที่ยง,",
+     "paiboon": "kwaam-dtaai kɔ̌ɔŋ rao bpen kɔ̌ɔŋ tîaŋ,",
      "english": "My death is certain."
     },
     {
@@ -120,8 +121,8 @@
      "number": 11,
      "pali": "ปะฐะวิง อะธิเสสสะติ,",
      "pali_roman": "Paṭhaviṃ adhisessati",
-     "thai": "จักนอนทับบนแผ่นดิน",
-     "paiboon": "jàk nɔɔn táp bon pɛ̀n-din",
+     "thai": "จักนอนทับบนแผ่นดิน,",
+     "paiboon": "jàk nɔɔn táp bon pɛ̀n-din,",
      "english": "It will lie upon the earth."
     },
     {
@@ -164,6 +165,7 @@
    "verses": [
     {
      "number": 1,
+     "rubric_before": "ธรรมที่ควรพิจารณาเนืองๆ",
      "pali": "ชะราธัมโมมหิ,",
      "pali_roman": "jarādhammomhi,",
      "thai": "เรามีความแก่เป็นธรรมดา",
@@ -287,7 +289,7 @@
      "number": 16,
      "pali": "เอวัง อัมเหหิ อะภิณหัง ปัจจะเวกขิตัพพัง.",
      "pali_roman": "evaṃ amhehi abhiṇhaṃ paccavekkhitabbaṃ.",
-     "thai": "เราทั้งหลาย พึงพิจารณาเนืองๆ อย่างนี้ แล.",
+     "thai": "เราทั้งหลาย พึงพิจารณาเนืองๆ อย่างนี้แล.",
      "paiboon": "rao táŋ-lǎai pʉŋ pí-jaa-rá-naa nʉaŋ nʉaŋ yàaŋ níi lɛɛ.",
      "english": "Thus should we reflect, frequently and in this way."
     }

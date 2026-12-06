@@ -14,7 +14,7 @@
         "script": "thai",
         "columns": 1,
         "chant": "mahasatipatthana-sutta-patho",
-        "verses": "182",
+        "verses": "186",
         "starts_here": false,
         "note": "NOT a fresh reading of page 154 — that sheet is entered, as batch-154-154.json. The row is here because verse 182 is re-sent to COMPLETE the line the page turn cut at อะยะเมวะ, and the completed verse still belongs to page 154, where its paragraph began."
       },
@@ -24,7 +24,7 @@
         "script": "thai",
         "columns": 1,
         "chant": "mahasatipatthana-sutta-patho",
-        "verses": "183-189",
+        "verses": "187-193",
         "starts_here": false,
         "note": "Dense prose, one chant, Pali only, one column. After the completion, SEVEN indented paragraphs define the limbs of the eightfold path one at a time — view, intention, speech, action, livelihood, effort, mindfulness. Nothing like the survey sheets that came before: the paragraphs run from two lines to ten. The last one, right mindfulness, RUNS OFF THE FOOT OF THE PAGE at วิเนยยะ โลเก, so verse 189 is CUT and marked […]. No footnote, heading or rule anywhere."
       }
@@ -44,7 +44,7 @@
       },
       "verses": [
         {
-          "number": 182,
+          "number": 186,
           "pali": "กะตะมัญจะ ภิกขะเว ทุกขะนิโรธะคามินี ปะฏิปะทา อะริยะสัจจัง. อะยะเมวะ อะริโย อัฏฐังคิโก มัคโค. เสยยะถีทัง. สัมมาทิฏฐิ สัมมาสังกัปโป, สัมมาวาจา สัมมากัมมันโต สัมมาอาชีโว, สัมมาวายาโม สัมมาสะติ สัมมาสะมาธิ.",
           "pali_roman": "Katamañca bhikkhave dukkhanirodhagāminī paṭipadā ariyasaccaṃ. Ayameva ariyo aṭṭhaṅgiko maggo. Seyyathīdaṃ. Sammādiṭṭhi sammāsaṅkappo, sammāvācā sammākammanto sammāājīvo, sammāvāyāmo sammāsati sammāsamādhi.",
           "thai": "",
@@ -52,7 +52,7 @@
           "english": "And what, monks, is the noble truth of the way leading to the cessation of suffering? It is this very noble eightfold path. That is to say: right view, right intention, right speech, right action, right livelihood, right effort, right mindfulness, right concentration."
         },
         {
-          "number": 183,
+          "number": 187,
           "page": 155,
           "pali": "กะตะมา จะ ภิกขะเว สัมมาทิฏฐิ. ยัง โข ภิกขะเว ทุกเข ญาณัง, ทุกขะสะมุทะเย ญาณัง, ทุกขะนิโรเธ ญาณัง, ทุกขะนิโรธะคามินิยา ปะฏิปะทายะ ญาณัง, อะยัง วุจจะติ ภิกขะเว สัมมาทิฏฐิ.",
           "pali_roman": "Katamā ca bhikkhave sammādiṭṭhi. Yaṃ kho bhikkhave dukkhe ñāṇaṃ, dukkhasamudaye ñāṇaṃ, dukkhanirodhe ñāṇaṃ, dukkhanirodhagāminiyā paṭipadāya ñāṇaṃ, ayaṃ vuccati bhikkhave sammādiṭṭhi.",
@@ -61,7 +61,7 @@
           "english": "And what, monks, is right view? Knowledge of suffering, knowledge of the arising of suffering, knowledge of the cessation of suffering, knowledge of the way leading to the cessation of suffering — this, monks, is called right view."
         },
         {
-          "number": 184,
+          "number": 188,
           "pali": "กะตะโม จะ ภิกขะเว สัมมาสังกัปโป เนกขัมมะสังกัปโป อัพ๎ยาปาทะสังกัปโป อะวิหิงสาสังกัปโป, อะยัง วุจจะติ ภิกขะเว สัมมาสังกัปโป.",
           "pali_roman": "Katamo ca bhikkhave sammāsaṅkappo nekkhammasaṅkappo abyāpādasaṅkappo avihiṃsāsaṅkappo, ayaṃ vuccati bhikkhave sammāsaṅkappo.",
           "thai": "",
@@ -69,7 +69,7 @@
           "english": "And what, monks, is right intention? The intention of renunciation, the intention of non-ill-will, the intention of harmlessness — this, monks, is called right intention."
         },
         {
-          "number": 185,
+          "number": 189,
           "pali": "กะตะมา จะ ภิกขะเว สัมมาวาจา. มุสาวาทา เวระมะณี, ปิสุณายะ วาจายะ เวระมะณี, ผะรุสายะ วาจายะ เวระมะณี, สัมผัปปะลาปา เวระมะณี, อะยัง วุจจะติ ภิกขะเว สัมมาวาจา.",
           "pali_roman": "Katamā ca bhikkhave sammāvācā. Musāvādā veramaṇī, pisuṇāya vācāya veramaṇī, pharusāya vācāya veramaṇī, samphappalāpā veramaṇī, ayaṃ vuccati bhikkhave sammāvācā.",
           "thai": "",
@@ -77,7 +77,7 @@
           "english": "And what, monks, is right speech? Refraining from false speech, refraining from malicious speech, refraining from harsh speech, refraining from idle chatter — this, monks, is called right speech."
         },
         {
-          "number": 186,
+          "number": 190,
           "pali": "กะตะโม จะ ภิกขะเว สัมมากัมมันโต. ปาณาติปาตา เวระมะณี, อะทินนาทานา เวระมะณี, กาเมสุ มิจฉาจารา เวระมะณี, อะยัง วุจจะติ ภิกขะเว สัมมากัมมันโต.",
           "pali_roman": "Katamo ca bhikkhave sammākammanto. Pāṇātipātā veramaṇī, adinnādānā veramaṇī, kāmesu micchācārā veramaṇī, ayaṃ vuccati bhikkhave sammākammanto.",
           "thai": "",
@@ -85,7 +85,7 @@
           "english": "And what, monks, is right action? Refraining from killing living beings, refraining from taking what is not given, refraining from sexual misconduct — this, monks, is called right action."
         },
         {
-          "number": 187,
+          "number": 191,
           "pali": "กะตะโม จะ ภิกขะเว สัมมาอาชีโว. อิธะ ภิกขะเว อะริยะสาวะโก มิจฉาอาชีวัง ปะหายะ, สัมมาอาชีเวนะ ชีวิกัง กัปเปติ, อะยัง วุจจะติ ภิกขะเว สัมมาอาชีโว.",
           "pali_roman": "Katamo ca bhikkhave sammāājīvo. Idha bhikkhave ariyasāvako micchāājīvaṃ pahāya, sammāājīvena jīvikaṃ kappeti, ayaṃ vuccati bhikkhave sammāājīvo.",
           "thai": "",
@@ -93,7 +93,7 @@
           "english": "And what, monks, is right livelihood? Here, monks, a noble disciple abandons wrong livelihood and makes his living by right livelihood — this, monks, is called right livelihood."
         },
         {
-          "number": 188,
+          "number": 192,
           "pali": "กะตะโม จะ ภิกขะเว สัมมาวายาโม. อิธะ ภิกขะเว ภิกขุ อะนุปปันนานัง ปาปะกานัง อะกุสะลานัง ธัมมานัง อะนุปปาทายะ, ฉันทัง ชะเนติ วายะมะติ วิริยัง อาระภะติ จิตตัง ปัคคัณหาติ ปะทะหะติ. อุปปันนานัง ปาปะกานัง อะกุสะลานัง ธัมมานัง ปะหานายะ, ฉันทัง ชะเนติ วายะมะติ วิริยัง อาระภะติ จิตตัง ปัคคัณหาติ ปะทะหะติ. อะนุปปันนานัง กุสะลานัง ธัมมานัง อุปปาทายะ, ฉันทัง ชะเนติ วายะมะติ วิริยัง อาระภะติ จิตตัง ปัคคัณหาติ ปะทะหะติ. อุปปันนานัง กุสะลานัง ธัมมานัง ฐิติยา อะสัมโมสายะ ภิยโยภาวายะ เวปุลลายะ ภาวะนายะ ปาริปูริยา, ฉันทัง ชะเนติ วายะมะติ วิริยัง อาระภะติ จิตตัง ปัคคัณหาติ ปะทะหะติ. อะยัง วุจจะติ ภิกขะเว สัมมาวายาโม.",
           "pali_roman": "Katamo ca bhikkhave sammāvāyāmo. Idha bhikkhave bhikkhu anuppannānaṃ pāpakānaṃ akusalānaṃ dhammānaṃ anuppādāya, chandaṃ janeti vāyamati viriyaṃ ārabhati cittaṃ paggaṇhāti padahati. Uppannānaṃ pāpakānaṃ akusalānaṃ dhammānaṃ pahānāya, chandaṃ janeti vāyamati viriyaṃ ārabhati cittaṃ paggaṇhāti padahati. Anuppannānaṃ kusalānaṃ dhammānaṃ uppādāya, chandaṃ janeti vāyamati viriyaṃ ārabhati cittaṃ paggaṇhāti padahati. Uppannānaṃ kusalānaṃ dhammānaṃ ṭhitiyā asammosāya bhiyyobhāvāya vepullāya bhāvanāya pāripūriyā, chandaṃ janeti vāyamati viriyaṃ ārabhati cittaṃ paggaṇhāti padahati. Ayaṃ vuccati bhikkhave sammāvāyāmo.",
           "thai": "",
@@ -101,7 +101,7 @@
           "english": "And what, monks, is right effort? Here, monks, a monk generates desire for the non-arising of unarisen evil unwholesome states, and he makes an effort, rouses energy, applies his mind and strives. He generates desire for the abandoning of arisen evil unwholesome states, and he makes an effort, rouses energy, applies his mind and strives. He generates desire for the arising of unarisen wholesome states, and he makes an effort, rouses energy, applies his mind and strives. He generates desire for the continuance, non-confusion, increase, expansion, development and fulfilment of arisen wholesome states, and he makes an effort, rouses energy, applies his mind and strives. This, monks, is called right effort."
         },
         {
-          "number": 189,
+          "number": 193,
           "pali": "กะตะมา จะ ภิกขะเว สัมมาสะติ. อิธะ ภิกขะเว ภิกขุ กาเย กายานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก อะภิชฌาโทมะนัสสัง เวทะนาสุ เวทะนานุปัสสี วิหะระติ, อาตาปี สัมปะชาโน สะติมา, วิเนยยะ โลเก […]",
           "pali_roman": "Katamā ca bhikkhave sammāsati. Idha bhikkhave bhikkhu kāye kāyānupassī viharati, ātāpī sampajāno satimā, vineyya loke abhijjhādomanassaṃ vedanāsu vedanānupassī viharati, ātāpī sampajāno satimā, vineyya loke […]",
           "thai": "",

@@ -765,6 +765,14 @@
         <div class="verse-para{% if para_prose %} is-prose-para{% endif %}">
         {% for verse in paragraph %}
         {% if verse.section %}<h4 class="verse-section">{{ verse.section }}</h4>{% endif %}
+        {# A direction the book prints ABOVE the line it governs — the
+           occasion lines (ขณะใช้สอยจีวร) of pages 205-209, which head each
+           requisite's lines. `rubric` (below) can only follow its verse, so a
+           line printed before a verse needs its own key, or it shows one
+           verse late. #}
+        {% if verse.rubric_before %}
+        <p class="block-rubric verse-rubric">{{ verse.rubric_before }}</p>
+        {% endif %}
         <div class="verse">
             <span class="verse-number">{{ verse.number }}</span>
             {# The number the BOOK prints beside this line, where it prints

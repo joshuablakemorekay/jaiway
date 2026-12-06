@@ -59,6 +59,15 @@
         "chant": "sarana-gamana-patha-chet-tamnan",
         "verses": "1-6",
         "starts_here": true,
+        "blocks": [
+          {
+            "type": "footnote",
+            "marker": "1",
+            "thai": "ใช้แต่ในราชพิธีและรัฐพิธี",
+            "english": "Used only in royal and state ceremonies.",
+            "english_unverified": true
+          }
+        ],
         "note": "Set as run-on prose in TWO indented paragraphs of three refuges each, not as nine separate lines. The sheet ends after the ทุติยัมปิ set, so the chant CONTINUES onto 165 with the ตะติยัมปิ set."
       }
     ]

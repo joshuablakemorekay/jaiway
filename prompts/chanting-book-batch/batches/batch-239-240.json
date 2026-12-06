@@ -33,16 +33,16 @@
  "chants": [
   {
    "id": "uddissanadhitthana-gatha-plae",
-   "title_thai": "อุททิสะนาธิฏฐานะคาถา",
+   "title_thai": "อุททิสสะนาธิฏฐานะคาถา",
    "title_pali": "",
-   "title_roman": "Uddisanādhiṭṭhānagāthā",
+   "title_roman": "Uddissanādhiṭṭhānagāthā",
    "title_english": "The Verses of Dedication and Resolve",
    "page_start": 239,
    "layout": "lines",
    "english_unverified": true,
    "invitation": {
-    "pali": "หันทะ มะยัง อุททิสะนาธิฏฐานะคาถาโย ภะณามะ เส.",
-    "pali_roman": "Handa mayaṃ uddisanādhiṭṭhānagāthāyo bhaṇāma se.",
+    "pali": "(หันทะ มะยัง อุททิสสะนาธิฏฐานะคาถาโย ภะณามะ เส.)",
+    "pali_roman": "(Handa mayaṃ uddissanādhiṭṭhānagāthāyo bhaṇāma se.)",
     "thai": "",
     "paiboon": "",
     "english": "Now let us recite the verses of dedication and resolve."
@@ -332,8 +332,8 @@
    ],
    "vocabulary": [
     {
-     "pali": "อุททิสะนา",
-     "pali_roman": "uddisanā",
+     "pali": "อุททิสสะนา",
+     "pali_roman": "uddissanā",
      "meaning": "dedication — the pointing of merit towards others, which is what the first half of this chant does"
     },
     {

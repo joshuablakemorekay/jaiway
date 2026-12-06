@@ -142,6 +142,7 @@ photograph.
 | 216 | IMG_0486 | 270 |
 | 217 | IMG_0487 | 270 |
 | 218 | IMG_0488 | 270 |
+| 219 | IMG_1842 (jpeg, added 2026-12-06) | 0 |
 | 220 | IMG_0490 | 270 |
 | 221 | IMG_0491 | 270 |
 | 222 | IMG_0492 | 270 |
@@ -383,8 +384,12 @@ own สารบัญ (already in `CONTENTS`) and the photos are the verified m
 | bhaddekaratta-gatha | 33 | IMG_0296 | to verify |
 | dhatupatikula-paccavekkhana | 61 **or** 207 | IMG_0324 / IMG_0477 | printed twice in the book |
 | dvattimsakara-patha | 217–218 | IMG_0487 / IMG_0488 | ✅ verified 2026-08-08 |
-| bharasutta-gatha | 218–219 | IMG_0488 / IMG_0489 | ✅ verified 2026-08-08 |
+| bharasutta-gatha | 218–219 | IMG_0488 / IMG_1842 | ✅ verified 2026-08-08 |
+| katha-phothibat | 219 | IMG_1842 | ✅ entered from the photo 2026-12-06 |
+| katha-mongkhon-chakkawan-paet-thit | 219 | IMG_1842 | ✅ entered from the photo 2026-12-06 |
 | **tilokavijaya-pattidana** | **220–221** | **IMG_0490 / IMG_0491** | **✅ verified and rebuilt 2026-08-08** |
+| kham-phae-metta-tua-eng | 221 | IMG_0491 | ✅ entered from the photo 2026-12-06 |
+| kham-phae-metta-phu-uen | 221 | IMG_0491 | ✅ entered from the photo 2026-12-06 |
 | sankhara-contemplation | 222 | IMG_0492 | to verify |
 | abhinha-paccavekkhana | 223 | IMG_0493 | to verify |
 

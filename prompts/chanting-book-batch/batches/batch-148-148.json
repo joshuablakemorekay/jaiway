@@ -14,7 +14,7 @@
         "script": "thai",
         "columns": 1,
         "chant": "mahasatipatthana-sutta-patho",
-        "verses": "92-104",
+        "verses": "96-108",
         "starts_here": false,
         "note": "The whole sheet, one chant, Pali only, one column. Thirteen indented paragraphs of two lines each, all sharing one tail and differing only in the term that opens them. THREE sets meet here with nothing printed to mark the joins: the three perceptions that CLOSE the six begun on page 147, the six volitions, and the first four cravings. NO completion row — page 147 ended at a full stop, so verse 92 opens rather than finishes a line. The page also ends at a full stop, so nothing is cut."
       }
@@ -34,7 +34,7 @@
       },
       "verses": [
         {
-          "number": 92,
+          "number": 96,
           "page": 148,
           "pali": "ระสะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.",
           "pali_roman": "Rasasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.",
@@ -43,7 +43,7 @@
           "english": "Perception of tastes in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles."
         },
         {
-          "number": 93,
+          "number": 97,
           "pali": "โผฏฐัพพะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.",
           "pali_roman": "Phoṭṭhabbasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.",
           "thai": "",
@@ -51,7 +51,7 @@
           "english": "Perception of tangibles in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles."
         },
         {
-          "number": 94,
+          "number": 98,
           "pali": "ธัมมะสัญญา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.",
           "pali_roman": "Dhammasaññā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.",
           "thai": "",
@@ -59,7 +59,7 @@
           "english": "Perception of mind-objects in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles."
         },
         {
-          "number": 95,
+          "number": 99,
           "pali": "รูปะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.",
           "pali_roman": "Rūpasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.",
           "thai": "",
@@ -67,7 +67,7 @@
           "english": "Volition regarding forms in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles."
         },
         {
-          "number": 96,
+          "number": 100,
           "pali": "สัททะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.",
           "pali_roman": "Saddasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.",
           "thai": "",
@@ -75,7 +75,7 @@
           "english": "Volition regarding sounds in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles."
         },
         {
-          "number": 97,
+          "number": 101,
           "pali": "คันธะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.",
           "pali_roman": "Gandhasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.",
           "thai": "",
@@ -83,7 +83,7 @@
           "english": "Volition regarding odours in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles."
         },
         {
-          "number": 98,
+          "number": 102,
           "pali": "ระสะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.",
           "pali_roman": "Rasasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.",
           "thai": "",
@@ -91,7 +91,7 @@
           "english": "Volition regarding tastes in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles."
         },
         {
-          "number": 99,
+          "number": 103,
           "pali": "โผฏฐัพพะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.",
           "pali_roman": "Phoṭṭhabbasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.",
           "thai": "",
@@ -99,7 +99,7 @@
           "english": "Volition regarding tangibles in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles."
         },
         {
-          "number": 100,
+          "number": 104,
           "pali": "ธัมมะสัญเจตะนา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.",
           "pali_roman": "Dhammasañcetanā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.",
           "thai": "",
@@ -107,7 +107,7 @@
           "english": "Volition regarding mind-objects in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles."
         },
         {
-          "number": 101,
+          "number": 105,
           "pali": "รูปะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.",
           "pali_roman": "Rūpataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.",
           "thai": "",
@@ -115,7 +115,7 @@
           "english": "Craving for forms in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles."
         },
         {
-          "number": 102,
+          "number": 106,
           "pali": "สัททะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.",
           "pali_roman": "Saddataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.",
           "thai": "",
@@ -123,7 +123,7 @@
           "english": "Craving for sounds in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles."
         },
         {
-          "number": 103,
+          "number": 107,
           "pali": "คันธะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.",
           "pali_roman": "Gandhataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.",
           "thai": "",
@@ -131,7 +131,7 @@
           "english": "Craving for odours in the world is dear and agreeable; there this craving arises when it arises, and there it settles when it settles."
         },
         {
-          "number": 104,
+          "number": 108,
           "pali": "ระสะตัณหา โลเก ปิยะรูปัง สาตะรูปัง, เอตเถสา ตัณหา อุปปัชชะมานา อุปปัชชะติ, เอตถะ นิวีสะมานา นิวีสะติ.",
           "pali_roman": "Rasataṇhā loke piyarūpaṃ sātarūpaṃ, etthesā taṇhā uppajjamānā uppajjati, ettha nivīsamānā nivīsati.",
           "thai": "",

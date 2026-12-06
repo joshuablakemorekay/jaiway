@@ -21,7 +21,8 @@
     "blocks": [
      {
       "type": "footnote",
-      "thai": "1. อํ. ทุก. 20/74-75",
+      "marker": "1",
+      "thai": "อํ. ทุก. 20/74-75",
       "english": "Aṅguttara Nikāya, Book of Twos, 20/74-75.",
       "english_unverified": true
      }
@@ -150,8 +151,8 @@
     {
      "number": 4,
      "page": 118,
-     "pali": "สัมมะเทวะ ปะหานายะ สังวัตตันติ ยะถากะมัง.",
-     "pali_roman": "Sammadeva pahānāya saṃvattanti yathākamaṃ.",
+     "pali": "สัมมะเทวะ ปะหานายะ สังวัตตันติ ยะถากกะมัง.",
+     "pali_roman": "Sammadeva pahānāya saṃvattanti yathākkamaṃ.",
      "thai": "",
      "paiboon": "",
      "english": "they lead to right abandoning, each in its own order."

@@ -63,7 +63,7 @@
     {
      "number": 54,
      "pali": "",
-     "pali_roman": "itipi so bhagavā catutthajhāna dhātu samādhiñāṇasampanno.",
+     "pali_roman": "itipi so bhagavā catutṭhajhāna dhātu samādhiñāṇasampanno.",
      "thai": "",
      "paiboon": "",
      "english": "Such is the Blessed One: perfect in the knowledge of concentration on the element of the fourth jhāna."
@@ -105,7 +105,7 @@
     {
      "number": 59,
      "pali": "",
-     "pali_roman": "itipi so bhagavā nevasaññānāsaññāyatana dhātu samādhiñāṇasampanno.",
+     "pali_roman": "itipi so bhagavā nevasaññānāsaññayatana dhātu samādhiñaṇasampanno.",
      "thai": "",
      "paiboon": "",
      "english": "Such is the Blessed One: perfect in the knowledge of concentration on the element of the base of neither-perception-nor-non-perception."
@@ -179,7 +179,7 @@
     {
      "number": 68,
      "pali": "",
-     "pali_roman": "kusalādhammā itipi so bhagavā a-ā yāvajīvaṃ buddhaṃ saraṇaṃ gacchāmi jambhūdīpañca issaro kusalādhammā namobuddhāya namodhammāya namosan—ghāya pañcabuddhānamāmihaṃ āpāmacupa dimasamaṇkhu saṃvidhāpukayapa upasajasahe pāsāyaso.",
+     "pali_roman": "kusalādhammā itipi so bhagavā a-ā yāvajīvaṃ buddhaṃ saraṇaṃ gacchāmi jambhūdīpañca issaro kusalādhammā namobuddhāya namodhammāya namosan—ghāya pañcabuddhānamāmihaṃ āpāmacupa dīmasaṃaṇkhu saṃvidhāpukayapa upasajasahe pāsāyaso.",
      "thai": "",
      "paiboon": "",
      "english": "Wholesome states. Such is the Blessed One. For as long as life lasts I go to the Buddha for refuge. Lord of the Jambū continent, wholesome states. Homage to the Buddha, homage to the Dhamma, homage to the Saṅgha. I revere the five Buddhas — followed by the heart-syllable formulas.",
@@ -298,6 +298,8 @@
   "pali_untouched": "Confirmed, with the sense inverted for this section. There is no Thai-script pali to leave untouched — every pali value is empty by design — and every pali_roman is the page's own roman text copied letter for letter: dotted m throughout, n with dot below in saraṇaṃ and ñāṇa, t with dot below in paṭhama, and the s with acute in iśvāsu left exactly as set. The em dash inside namosan—ghāya is kept; the wrapping hyphen in namodham-/māya is not.",
   "page_scan": "agrees. One row for one page covering verses 51-71, the whole of what this page adds. Verse 51 carries the page key. No verse is orphaned and none is claimed twice. No page blocks and no footnotes on this sheet.",
   "notes": "⚠ ITEM 9 IS AN UNREVIEWED DRAFT OF UNUSUALLY LOW CONFIDENCE and is the one place in this section that most needs the book in hand. Three findings. (1) THE SHEET CARRIES TWO LAYOUTS: seventeen formula lines that inherit the chant's 'lines' layout, then four PROSE paragraphs that each have to declare para_layout explicitly. (2) HEART-SYLLABLE MATERIAL CANNOT BE DIVIDED BY SENSE — sososasa, a-a-a-a-ni, āpāmacupa are abbreviations where each letter stands for a phrase, so the only guides are the page's measured spacing and the known Thai text. (3) THE BOOK USES AN EM DASH INSIDE A WORD, mid-line, in namosan—ghāya; that is kept, while the ordinary wrapping hyphen in namodham-/māya is not. Two different marks, two different decisions.",
-  "diacritic_exceptions": []
+  "diacritic_exceptions": [
+    "samādhiñaṇasampanno/samādhiñāṇasampanno — the book's roman prints both. Kept as printed (exactly as the book prints; teachers' list item 32)."
+  ]
  }
 }
