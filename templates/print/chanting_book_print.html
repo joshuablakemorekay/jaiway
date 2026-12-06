@@ -319,7 +319,8 @@
     .pb-heading .l-thai, .pb-service_closing .l-thai { font-size: 10.5pt; }
     .pb-rubric, .pb-rubric .l-thai, p.pb-rubric { font-style: italic; font-size: 9.5pt; color: #333; }
     .pb-footnote { font-size: 9pt; }
-    .pb-divider {text-align:center; margin:3mm 0; letter-spacing:0.6em}
+    .pb-divider {text-align:center; margin:3mm 0}
+.pb-divider svg {margin:0 3mm}
 .fn-sup { font-size: 0.6em; line-height: 0; vertical-align: super; }
     .pb-footnote .l-thai, .pb-footnote .l-english { font-size: 9pt; color: #333; }
 
@@ -467,7 +468,9 @@
     {% if b.style == 'flourish' %}
     <div class="pb-divider"><svg viewBox="0 0 120 16" width="30mm" height="4mm"><path d="M2 8 H44 M76 8 H118 M44 8 c4 -7 12 -7 12 0 s-8 4 -8 0 M76 8 c-4 -7 -12 -7 -12 0 s8 4 8 0 M56 8 c2 4 6 4 8 0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></div>
     {% else %}
-    <div class="pb-divider">{{ b.thai }}</div>
+    {# Drawn, not typed: no font the book uses has the ✻ star, and a
+       stand-in font would fail the build's font check. One star per ✻. #}
+    <div class="pb-divider">{% for ch in b.thai if ch == '✻' %}<svg viewBox="-6 -6 12 12" width="3.2mm" height="3.2mm"><g stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M0 -5 V5 M-4.3 -2.5 L4.3 2.5 M-4.3 2.5 L4.3 -2.5"/></g></svg>{% endfor %}</div>
     {% endif %}
     {% elif b.type == 'invitation' %}
     <div class="verse"><span class="num"></span><div class="lines">

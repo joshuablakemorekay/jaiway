@@ -44,7 +44,7 @@ guessed:
 All four are the same shape — content ends on a verso, divider on the recto,
 blank verso, content resumes on the next recto — and the offset arithmetic in
 the photo map closes exactly on them. **There is nothing on these sheets to
-transcribe.**
+transcribe.** Josh confirmed from his copy (2026-12-06) that all four are blank.
 
 ⚠️ **ONE DECISION IS OPEN AND IT IS JOSH'S:** the app currently SKIPS these four
 numbers, so a reader paging through goes 191 → 193. The alternative is to serve
