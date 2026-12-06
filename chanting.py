@@ -436,7 +436,6 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'Reflection on impermanence',
                 'rubric_before': '(ทุกเวลาทำวัตรเช้าและเข้านอน)',
                 'pali': 'สัพเพ สังขารา อะนิจจา,',
                 'pali_roman': 'Sabbe saṅkhārā aniccā',
@@ -462,7 +461,6 @@ CHANTS = [
             },
             {
                 'number': 4,
-                'section': 'Reflection on life and death',
                 'pali': 'อะธุวัง ชีวิตัง,',
                 'pali_roman': 'Adhuvaṃ jīvitaṃ',
                 'thai': 'ชีวิตเป็นของไม่ยั่งยืน,',
@@ -511,7 +509,6 @@ CHANTS = [
             },
             {
                 'number': 10,
-                'section': 'Reflection on the body',
                 'pali': 'อะจิรัง วะตะ อะยัง กาโย,',
                 'pali_roman': 'Aciraṃ vata ayaṃ kāyo',
                 'thai': 'ร่างกายนี้หนอ, เป็นภาวะที่ตั้งอยู่ไม่นานเลย',
@@ -654,7 +651,7 @@ CHANTS = [
             #              correction. Verify against the printed page.
             {
                 'number': 1,
-                'section': 'ขณะรับจีวร: While Receiving the Robe',
+                'rubric_before': '(ขณะรับจีวร)',
                 'pali': 'ยะถาปัจจะยัง ปะวัตตะมานัง ธาตุมัตตะเมเวตัง,',
                 'pali_roman': 'yathāpaccayaṃ pavattamānaṃ dhātumattamevetaṃ,',
                 'thai': 'สิ่งเหล่านี้ นี่เป็นสักว่าธาตุตามธรรมชาติเท่านั้น, กำลังเป็นไปตามเหตุตามปัจจัยอยู่เนืองนิจ,',
@@ -744,7 +741,7 @@ CHANTS = [
             #          parallel lines end with a comma. Reproduced as pasted.
             {
                 'number': 10,
-                'section': 'ขณะรับบิณฑบาต: While Receiving Almsfood',
+                'rubric_before': '(ขณะรับบิณฑบาต)',
                 'pali': 'ยะถาปัจจะยัง ปะวัตตะมานัง ธาตุมัตตะเมเวตัง,',
                 'pali_roman': 'yathāpaccayaṃ pavattamānaṃ dhātumattamevetaṃ,',
                 'thai': 'สิ่งเหล่านี้ นี่เป็นสักว่าธาตุตามธรรมชาติเท่านั้น, กำลังเป็นไปตามเหตุตามปัจจัยอยู่เนืองนิจ.',
@@ -829,7 +826,7 @@ CHANTS = [
             #          1, 10 and 28. Reproduced as pasted.
             {
                 'number': 19,
-                'section': 'ขณะรับเสนาสนะ: While Receiving Lodging',
+                'rubric_before': '(ขณะรับเสนาสนะ)',
                 'pali': 'ยะถาปัจจะยัง ปะวัตตะมานัง ธาตุมัตตะเมเวตัง,',
                 'pali_roman': 'yathāpaccayaṃ pavattamānaṃ dhātumattamevetaṃ,',
                 'thai': 'สิ่งเหล่านี้ นี่เป็นสักว่าธาตุตามธรรมชาติเท่านั้น กำลังเป็นไปตามเหตุตามปัจจัยอยู่เนืองนิจ',
@@ -919,7 +916,7 @@ CHANTS = [
             #              correction. Verify against the printed page.
             {
                 'number': 28,
-                'section': 'ขณะรับคิลานเภสัช: While Receiving Medicinal Support',
+                'rubric_before': '(ขณะรับคิลานเภสัช)',
                 'pali': 'ยะถาปัจจะยัง ปะวัตตะมานัง ธาตุมัตตะเมเวตัง,',
                 'pali_roman': 'yathāpaccayaṃ pavattamānaṃ dhātumattamevetaṃ,',
                 'thai': 'สิ่งเหล่านี้ นี่เป็นสักว่าธาตุตามธรรมชาติเท่านั้น, กำลังเป็นไปตามเหตุตามปัจจัยอยู่เนืองนิจ,',
@@ -1559,7 +1556,6 @@ CHANTS = [
             #          this chant except verse 16. Reproduced as pasted.
             {
                 'number': 1,
-                'section': 'อะภิณหะปัจจะเวกขะณะ: The Five Recollections',
                 'rubric_before': 'ธรรมที่ควรพิจารณาเนืองๆ',
                 'pali': 'ชะราธัมโมมหิ,',
                 'pali_roman': 'jarādhammomhi,',
@@ -1631,7 +1627,6 @@ CHANTS = [
             #          renders the repetition as kɔ̌ɔŋ kɔ̌ɔŋ.
             {
                 'number': 8,
-                'section': 'กรรม: The Reflection on Kamma',
                 'pali': 'กัมมัสสะโกมหิ,',
                 'pali_roman': 'kammassakomhi,',
                 'thai': 'เราเป็นผู้มีกรรมเป็นของๆ ตน',
@@ -1715,7 +1710,6 @@ CHANTS = [
             #          line.
             {
                 'number': 16,
-                'section': 'เอวัง: The Closing Exhortation',
                 'pali': 'เอวัง อัมเหหิ อะภิณหัง ปัจจะเวกขิตัพพัง.',
                 'pali_roman': 'evaṃ amhehi abhiṇhaṃ paccavekkhitabbaṃ.',
                 'thai': 'เราทั้งหลาย พึงพิจารณาเนืองๆ อย่างนี้แล.',
@@ -2844,7 +2838,7 @@ CHANTS = [
         #   พ๎รัห๎มะ, and six words a line-wrap had split (เอกาทะสานิสังสา ×2,
         #   เทวะตา, สะมาธิยะติ, อัปปะฏิวิชฌันโต, ภะคะวะโต); removed a stray quote.
         #   'ภะคะวา เอตะทะโวจะ.' closes the first paragraph, so it now ends verse 6.
-        #   Section labels are ours (question 1). Pali only; footnote as printed.
+        #   Our section labels removed 2026-12-06 (question 1). Pali only; footnote as printed.
 
         'id': 'mettanisamsa-sutta',
         'title_thai': 'เมตตานิสังสะสุตตัง',
@@ -2938,7 +2932,6 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'นิทานะ: The Setting',
                 'pali': 'เอวัมเม สุตัง,',
                 'pali_roman': 'evamme sutaṃ,',
                 'thai': '',
@@ -2987,7 +2980,6 @@ CHANTS = [
             },
             {
                 'number': 7,
-                'section': 'เอกาทะสานิสังสา: The Eleven Benefits',
                 'pali': 'เมตตายะ ภิกขะเว เจโตวิมุตติยา อาเสวิตายะ ภาวิตายะ พะหุลีกะตายะ ยานีกะตายะ วัตถุกะตายะ อะนุฏฐิตายะ ปะริจิตายะ สุสะมารัทธายะ,',
                 'pali_roman': 'mettāya bhikkhave cetovimuttiyā āsevitāya bhāvitāya bahulīkatāya yānīkatāya vatthukatāya anuṭṭhitāya paricitāya susamāraddhāya,',
                 'thai': '',
@@ -3100,7 +3092,6 @@ CHANTS = [
             },
             {
                 'number': 21,
-                'section': 'นิคะมะนะ: The Conclusion',
                 'pali': 'เมตตายะ ภิกขะเว เจโตวิมุตติยา อาเสวิตายะ ภาวิตายะ พะหุลีกะตายะ ยานีกะตายะ วัตถุกะตายะ อะนุฏฐิตายะ ปะริจิตายะ สุสะมารัทธายะ อิเม เอกาทะสานิสังสา ปาฏิกังขาติ.',
                 'pali_roman': 'mettāya bhikkhave cetovimuttiyā āsevitāya bhāvitāya bahulīkatāya yānīkatāya vatthukatāya anuṭṭhitāya paricitāya susamāraddhāya ime ekādasānisaṃsā pāṭikaṅkhāti.',
                 'thai': '',
@@ -4114,7 +4105,7 @@ CHANTS = [
         # Reviewed 2026-12-05 [IMG_0292/0294.PNG]: eleven two-column lines,
         #   read across the row, match the pages. Added the full stop after
         #   ปุกกุเส the book prints. Footnote 1 is สํ.ส. 15/148, shown once.
-        #   Closing without a full stop as printed. Section labels are ours (q.1).
+        #   Closing without a full stop as printed. Our section labels removed 2026-12-06 (q.1).
 
         'id': 'pabbatopama-gatha',
         'title_thai': 'ปัพพะโตปะมะคาถา',
@@ -4204,7 +4195,6 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'เสลา วิปุลา: The Simile of the Mountains',
                 'pali': 'ยะถาปิ เสลา วิปุลา นะภัง อาหัจจะ ปัพพะตา',
                 'pali_roman': 'yathāpi selā vipulā nabhaṃ āhacca pabbatā',
                 'thai': '',
@@ -4226,7 +4216,6 @@ CHANTS = [
             },
             {
                 'number': 3,
-                'section': 'ชะรา จะ มัจจุ จะ: Ageing and Death',
                 'pali': 'เอวัง ชะรา จะ มัจจุ จะ อะธิวัตตันติ ปาณิโน',
                 'pali_roman': 'evaṃ jarā ca maccu ca adhivattanti pāṇino',
                 'thai': '',
@@ -4281,7 +4270,6 @@ CHANTS = [
             },
             {
                 'number': 8,
-                'section': 'สัทธัง นิเวสะเย: Where Faith Is Placed',
                 'pali': 'ตัส๎มา หิ ปัณฑิโต โปโส สัมปัสสัง อัตถะมัตตะโน.',
                 'pali_roman': 'tasmā hi paṇḍito poso sampassaṃ atthamattano.',
                 'thai': '',
@@ -4336,7 +4324,7 @@ CHANTS = [
     {
         # Reviewed 2026-12-05 [IMG_0294.PNG]: six two-column lines match the
         #   page; the book prints no chant number. Footnote 2 corrected to
-        #   องฺ. จตุกฺก. 21/74 องฺ. ปญฺจก. 22/59, shown once. Section labels are ours.
+        #   องฺ. จตุกฺก. 21/74 องฺ. ปญฺจก. 22/59, shown once. Our section labels removed 2026-12-06 (q.1).
 
         'id': 'ariyadhana-gatha',
         'title_thai': 'อะริยะธะนะคาถา',
@@ -4423,7 +4411,6 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'อะริยะธะนะ: The Noble Wealth',
                 'pali': 'ยัสสะ สัทธา ตะถาคะเต อะจะลา สุปะติฏฐิตา',
                 'pali_roman': 'yassa saddhā tathāgate acalā supatiṭṭhitā',
                 'thai': '',
@@ -4467,7 +4454,6 @@ CHANTS = [
             },
             {
                 'number': 5,
-                'section': 'อะนุยุญเชถะ: The Exhortation',
                 'pali': 'ตัส๎มา สัทธัญจะ สีลัญจะ ปะสาทัง ธัมมะทัสสะนัง',
                 'pali_roman': 'tasmā saddhañca sīlañca pasādaṃ dhammadassanaṃ',
                 'thai': '',
@@ -4590,7 +4576,6 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'สมุทะยะวาระ: The Section on Origination',
                 'pali': 'อะวิชชาปัจจะยา สังขารา,',
                 'pali_roman': 'avijjāpaccayā saṅkhārā,',
                 'thai': '',
@@ -4703,7 +4688,6 @@ CHANTS = [
             },
             {
                 'number': 13,
-                'section': 'นิโรธะวาระ: The Section on Cessation',
                 'page': 32,
                 'pali': 'อะวิชชายะเต๎ววะ อะเสสะวิราคะนิโรธา สังขาระนิโรโธ,',
                 'pali_roman': (
@@ -4839,7 +4823,7 @@ CHANTS = [
         # Reviewed 2026-12-05 [IMG_0295.PNG]: twelve single-column lines match
         #   the page, repeats printed in full, ending สูโรวะ … ขันติ. with a stop.
         #   Footnote '4' (marker printed as 2) reproduced as printed, in its own
-        #   spacing. Section labels are ours (question 1). Pali only.
+        #   spacing. Our section labels removed 2026-12-06 (question 1). Pali only.
 
         'id': 'buddhaudana-gatha',
         'title_thai': 'พุทธะอุทานะคาถา',
@@ -4926,7 +4910,6 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'สะเหตุธัมมัง: Things Together With Their Causes',
                 'pali': 'ยะทา หะเว ปาตุภะวันติ ธัมมา',
                 'pali_roman': 'yadā have pātubhavanti dhammā',
                 'thai': '',
@@ -4959,7 +4942,6 @@ CHANTS = [
             },
             {
                 'number': 5,
-                'section': 'ขะยัง ปัจจะยานัง: The Destruction of Conditions',
                 'pali': 'ยะทา หะเว ปาตุภะวันติ ธัมมา',
                 'pali_roman': 'yadā have pātubhavanti dhammā',
                 'thai': '',
@@ -4992,7 +4974,6 @@ CHANTS = [
             },
             {
                 'number': 9,
-                'section': 'มาระเสนัง: The Host of Māra Scattered',
                 'pali': 'ยะทา หะเว ปาตุภะวันติ ธัมมา',
                 'pali_roman': 'yadā have pātubhavanti dhammā',
                 'thai': '',
@@ -5037,7 +5018,7 @@ CHANTS = [
         # Reviewed 2026-12-05 [IMG_0296.PNG]: eight two-column lines match the
         #   page, including วิทธา, สังคะรันเตนะ and the solid ยะทะตีตัมปะหีนันตัง.
         #   The marks in นาน๎วา- and มะนุพ๎รู- are yamakkan (a consonant follows).
-        #   Footnote 1 ม.อุ. 14/348 shown once. Section labels are ours (q.1).
+        #   Footnote 1 ม.อุ. 14/348 shown once. Our section labels removed 2026-12-06 (q.1).
 
         'id': 'bhaddekaratta-gatha',
         'title_thai': 'ภัทเทกะรัตตะคาถา',
@@ -5130,7 +5111,6 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'อะตีตัง นาน์วาคะเมยยะ: Neither Past nor Future',
                 'pali': 'อะตีตัง นาน๎วาคะเมยยะ นัปปะฏิกังเข อะนาคะตัง',
                 'pali_roman': 'atītaṃ nānvāgameyya nappaṭikaṅkhe anāgataṃ',
                 'thai': '',
@@ -5153,7 +5133,6 @@ CHANTS = [
             },
             {
                 'number': 3,
-                'section': 'ปัจจุปปันนัง: Seeing the Present',
                 'pali': 'ปัจจุปปันนัญจะ โย ธัมมัง ตัตถะ ตัตถะ วิปัสสะติ',
                 'pali_roman': 'paccuppannañca yo dhammaṃ tattha tattha vipassati',
                 'thai': '',
@@ -5176,7 +5155,6 @@ CHANTS = [
             },
             {
                 'number': 5,
-                'section': 'อัชเชวะ กิจจะมาตัปปัง: The Urgency of Today',
                 'pali': 'อัชเชวะ กิจจะมาตัปปัง โก ชัญญา มะระณัง สุเว',
                 'pali_roman': 'ajjeva kiccamātappaṃ ko jaññā maraṇaṃ suve',
                 'thai': '',
@@ -5199,7 +5177,6 @@ CHANTS = [
             },
             {
                 'number': 7,
-                'section': 'ภัทเทกะรัตโต: The Auspicious Single Night',
                 'pali': 'เอวัง วิหาริมาตาปิง อะโหรัตตะมะตันทิตัง',
                 'pali_roman': 'evaṃ vihārimātāpiṃ ahorattamatanditaṃ',
                 'thai': '',
@@ -5329,7 +5306,6 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'คำบูชาพระรัตนตรัย: Offering to the Triple Gem',
                 'pali': 'โย โส ภะคะวา อะระหัง สัมมาสัมพุทโธ,',
                 'pali_roman': 'Yo so bhagavā arahaṃ sammāsambuddho,',
                 'thai': '',
@@ -6174,9 +6150,9 @@ CHANTS = [
         #   batch-001-003 (page 3, IMG_0266.PNG) and verses 5-16 from
         #   batch-004-006 (page 4, IMG_0267.PNG). Joined and verified to run
         #   1-16 with no gap and no repeat. It no longer continues.
-        # ‼ CHECK [IMG_0266.PNG]: The section label on verse 1 is MINE, not
-        #   the book's — the book prints no heading inside this chant. Say if
-        #   you would rather it were dropped.
+        # ‼ RESOLVED [IMG_0266.PNG]: the book prints no heading inside this
+        #   chant, so the section labels that were ours are removed
+        #   (question 1, Josh 2026-12-06: exactly as the book prints).
         'id': 'ratanattayappanamagatha',
         'title_thai': 'ระตะนัตตะยัปปะณามะคาถา',
         'title_pali': 'Ratanattayappaṇāmagāthā',
@@ -6214,9 +6190,8 @@ CHANTS = [
             "figures are the work of a poet drawing on the tradition rather "
             "than a text being quoted.",
 
-            "The three section labels inside this chant are editorial, added "
-            "for this edition. The book separates the salutations by layout "
-            "alone and prints no headings between them.",
+            "The book separates the salutations by layout alone and prints "
+            "no headings between them.",
         ],
 
         'meaning': [
@@ -6256,7 +6231,6 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'พุทโธ: Salutation to the Buddha',
                 'pali': 'พุทโธ สุสุทโธ กะรุณามะหัณณะโว,',
                 'pali_roman': 'Buddho susuddho karuṇā-mahaṇṇavo,',
                 'thai': '',
@@ -6292,7 +6266,6 @@ CHANTS = [
             {
                 'number': 5,
                 'page': 4,
-                'section': 'ธัมโม: Salutation to the Dhamma',
                 'pali': 'ธัมโม ปะทีโป วิยะ ตัสสะ สัตถุโน,',
                 'pali_roman': 'Dhammo padīpo viya tassa satthuno,',
                 'thai': '',
@@ -6329,7 +6302,6 @@ CHANTS = [
             #   yamakkan over ภ, read letter by letter; correct.
             {
                 'number': 9,
-                'section': 'สังโฆ: Salutation to the Sangha',
                 'pali': 'สังโฆ สุเขตตาภ๎ยะติเขตตะสัญญิโต,',
                 'pali_roman': 'Saṅgho sukhettābhyatikhetta-saññito,',
                 'thai': '',
@@ -6366,7 +6338,6 @@ CHANTS = [
             #   words. Say if you would rather they were dropped.
             {
                 'number': 13,
-                'section': 'อิจเจวะมะ: The Dedication',
                 'pali': 'อิจเจวะเมกันตะภิปูชะเนยยะกัง,',
                 'pali_roman': 'Iccevamekantabhipūjaneyyakaṃ,',
                 'thai': '',
@@ -6825,8 +6796,8 @@ CHANTS = [
         #   longer continues.
         # Reviewed 2026-12-05 [IMG_0269.PNG]: the book prints อุณหัสสะ
         #   WITHOUT the yamakkan here (verses 3 and 13; corrected). The
-        #   section labels are ours — see question 1 in
-        #   docs/chanting-review-questions.md.
+        #   section labels that were ours are removed (question 1,
+        #   2026-12-06): exactly as the book prints.
         
 'id': 'tangkhanika-paccavekkhana-patho',
         'title_thai': 'ตังขะณิกะปัจจะเวกขะณะปาโฐ',
@@ -6866,7 +6837,6 @@ CHANTS = [
             "it in the morning rehearses a form meant to be used again "
             "during the day.",
 
-            "The four section labels are editorial, added for this edition. "
             "The book separates the reflections by a blank line only and "
             "prints no headings between them.",
         ],
@@ -6904,7 +6874,6 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'จีวะรัง: The Robe',
                 'pali': 'ปะฏิสังขา โยนิโส จีวะรัง ปะฏิเสวามิ,',
                 'pali_roman': 'Paṭisaṅkhā yoniso cīvaraṃ paṭisevāmi,',
                 'thai': '',
@@ -6947,7 +6916,6 @@ CHANTS = [
             },
             {
                 'number': 6,
-                'section': 'ปิณฑะปาตัง: The Almsfood',
                 'pali': 'ปะฏิสังขา โยนิโส ปิณฑะปาตัง ปะฏิเสวามิ,',
                 'pali_roman': 'Paṭisaṅkhā yoniso piṇḍapātaṃ paṭisevāmi,',
                 'thai': '',
@@ -6989,7 +6957,6 @@ CHANTS = [
             },
             {
                 'number': 11,
-                'section': 'เสนาสะนัง: The Lodging',
                 'pali': 'ปะฏิสังขา โยนิโส เสนาสะนัง ปะฏิเสวามิ,',
                 'pali_roman': 'Paṭisaṅkhā yoniso senāsanaṃ paṭisevāmi,',
                 'thai': '',
@@ -7041,7 +7008,6 @@ CHANTS = [
             },
             {
                 'number': 16,
-                'section': 'คิลานะปัจจะยะ: The Medicine',
                 'pali': 'ปะฏิสังขา โยนิโส คิลานะปัจจะยะเภสัชชะปะริกขารัง ปะฏิเสวามิ,',
                 'pali_roman': 'Paṭisaṅkhā yoniso gilānapaccaya-bhesajja-parikkhāraṃ paṭisevāmi,',
                 'thai': '',
@@ -7252,7 +7218,6 @@ CHANTS = [
             #   runs on. Worth deciding when you have the book open.
             {
                 'number': 13,
-                'section': 'ฐาตุ จิรัง: The Closing Blessing',
                 'pali': 'ฐาตุ จิรัง สะตัง ธัมโม ธัมมัทธะรา จะ ปุคคะลา',
                 'pali_roman': 'Ṭhātu ciraṃ sataṃ dhammo dhammaddharā ca puggalā',
                 'thai': '',
@@ -8739,7 +8704,7 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'สารุปปะ 26 สิกขาบท: Sāruppa — the twenty-six training rules on proper deportment',
+                'section': 'สารุปปะ 26 สิกขาบท',
                 'printed_number': 1,
                 'pali': 'ปะริมัณฑะลัง นิวาเสสสามีติ สิกขา กะระณียา.',
                 'pali_roman': 'parimaṇḍalaṃ nivāsessāmīti sikkhā karaṇīyā.',
@@ -9052,7 +9017,7 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'โภชะนะปะฏิสังยุต 30 สิกขาบท: Bhojanapaṭisaṃyutta — the thirty training rules on receiving and eating almsfood',
+                'section': 'โภชะนะปะฏิสังยุต 30 สิกขาบท',
                 'printed_number': 1,
                 'pali': 'สักกัจจัง ปิณฑะปาตัง ปะฏิคคะเหสสามีติ สิกขา กะระณียา.',
                 'pali_roman': 'sakkaccaṃ piṇḍapātaṃ paṭiggahessāmīti sikkhā karaṇīyā.',
@@ -9398,7 +9363,7 @@ CHANTS = [
             #   ปาทุการูฬ๎หัสสะ, อุปาหะนารูฬ๎หัสสะ: this book's typeface draws ฬ like พ, so ฬ follows the canon (house rule).
             {
                 'number': 1,
-                'section': 'ธัมมะเทสะนาปะฏิสังยุต 16 สิกขาบท: Dhammadesanāpaṭisaṃyutta — the sixteen training rules on teaching the Dhamma',
+                'section': 'ธัมมะเทสะนาปะฏิสังยุต 16 สิกขาบท',
                 'printed_number': 1,
                 'pali': 'นะ ฉัตตะปาณิสสะ อะคิลานัสสะ ธัมมัง เทเสสสามีติ สิกขา กะระณียา.',
                 'pali_roman': 'na chattapāṇissa agilānassa dhammaṃ desessāmīti sikkhā karaṇīyā.',
@@ -9605,7 +9570,7 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'ปกิณณะกะ 3 สิกขาบท: Pakiṇṇaka — the three miscellaneous training rules',
+                'section': 'ปกิณณะกะ 3 สิกขาบท',
                 'printed_number': 1,
                 'pali': 'นะ ฐิโต อะคิลาโน อุจจารัง วา ปัสสาวัง วา กะริสสามีติ สิกขา กะระณียา.',
                 'pali_roman': 'na ṭhito agilāno uccāraṃ vā passāvaṃ vā karissāmīti sikkhā karaṇīyā.',
@@ -21600,8 +21565,8 @@ CHANTS = [
         # Reviewed 2026-12-05 [IMG_0335-0339.PNG]: the บทขัด rows, the gāthās
         #   and the prose paragraphs match the pages word for word, paragraph
         #   breaks where printed. ปาติ- with ต here, วิหะระต without ิ (teachers'
-        #   list) and ตัส๎มาติหัมเหหิ as printed. The English half of each section
-        #   label is ours (open question 1).
+        #   list) and ตัส๎มาติหัมเหหิ as printed. Section labels keep only the
+        #   printed Thai; our English halves removed 2026-12-06 (question 1).
         'id': 'ovada-patimokkhadi-patha',
         'title_thai': 'โอวาทะปาติโมกขาทิปาฐะ สำหรับสวดในวันมาฆบูชา',
         'title_pali': '',
@@ -21673,7 +21638,7 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
-                'section': 'บทขัด: The Prefatory Verse',
+                'section': 'บทขัด',
                 'pali': 'สัตตันนัง ภะคะวันตานัง สัมพุทธานัง มะเหสินัง',
                 'pali_roman': 'Sattannaṃ bhagavantānaṃ sambuddhānaṃ mahesinaṃ',
                 'thai': '',
@@ -21715,7 +21680,7 @@ CHANTS = [
             },
             {
                 'number': 6,
-                'section': 'โอวาทะปาติโมกขาทิปาโฐ: The Exhortation Pāṭimokkha Passage',
+                'section': 'โอวาทะปาติโมกขาทิปาโฐ',
                 'para_start': True,
                 'para_layout': 'prose',
                 'pali': 'อุททิฏฐัง โข เตนะ ภะคะวะตา ชานะตา ปัสสะตา อะระหะตา สัมมาสัมพุทเธนะ,',

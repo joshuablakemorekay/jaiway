@@ -20,26 +20,36 @@ Progress is kept at the bottom of this file.
    ตังขะณิกะปัจจะเวกขะณะปาโฐ (p.6–7) and ปัตติทานะคาถา's "ฐาตุ จิรัง" verses
    (p.7–8).)
 
+    **Settled 2026-12-06 — exactly as the book prints.** Labels the book does not print are removed from 12 chants. Where the book prints the heading (the four sekhiya groups, บทขัด and โอวาทะปาติโมกขาทิปาโฐ), only the printed Thai is kept. The ธาตุปะฏิกูละ labels are now the bracketed lines the book prints, (ขณะรับจีวร) and so on.
+
 2. **สัพพะทุกขูกะสะมะ (page 9, the long invitation).** The book clearly
    prints ก — สัพพะทุกขูกะสะมะ — where the Pali word is upasama, normally
    written สัพพะทุกขูปะสะมะ (with ป). The app shows it as printed. **Is this a
    misprint to correct (ป), or the way your temple chants it?** A question for
    the Abbot or your Thai teachers.
 
+    **Settled 2026-12-06 — kept exactly as the book prints** (Josh). The app already showed it as printed; nothing changed.
+
 3. **"องค์ 5 ประการ" in the คำแปล of คำประกาศอุโบสถ (page 11).** The
    translation lists all eight precepts and says "องค์ 8 ประการ" twice
    before, but then says "จงสมาทานองค์ 5 ประการนั้นโดยเคารพ" — five. The
    book clearly prints 5. **Correct it to 8, or keep the book's wording?**
+
+    **Settled 2026-12-06 — kept exactly as the book prints** (Josh). The app already showed it as printed; nothing changed.
 
 4. **Footnote "วิ. มหา. 252-557" (page 17).** The pages either side print
    "วิ. มหา 2/531-542" and "วิ. มหา 2/558-570", so this one was surely meant
    to be "2/543-557". The book clearly prints 252-557. **Correct it, or keep
    the book's wording?**
 
+    **Settled 2026-12-06 — kept exactly as the book prints** (Josh). The app already showed it as printed; nothing changed.
+
 5. **"อิทัมปิ สังเฆ" in the ยัมพุทธะเสฏโฐ verse (ปะริตตะกะระณะปาฐะ,
    page 21).** This verse praises concentration, which is the Dhamma, and
    the Ratana Sutta reads "อิทัมปิ ธัมเม" here. The book clearly prints
    สังเฆ. **Correct it to ธัมเม, or keep the book's wording?**
+
+    **Settled 2026-12-06 — kept exactly as the book prints** (Josh). The app already showed it as printed; nothing changed.
 
 6. **Footnotes 1 and 2 on page 41 (พระกะถาวัตถุ and พระยะมะกะ).** In the
    Thai Tipiṭaka the Kathāvatthu is volume 37, the Yamaka 38–39 and the
@@ -48,17 +58,23 @@ Progress is kept at the bottom of this file.
    same as footnote 3), so the references look shifted by one. **Correct them
    (probably อภิ.ก. 37/1 and อภิ.ยม. 38/1), or keep the book's wording?**
 
+    **Settled 2026-12-06 — kept exactly as the book prints** (Josh). The app already showed it as printed; nothing changed.
+
 7. **Two misprints in the novices' chants (pages 57–58).** บทขัดสิกขาบท 10
    prints มะหาการุณิโก **มุน**, where the word is มุนี (the Sage).
    บทขัดนาสะนังคะ prints สัก๎ยะปุตโต **ปะนันทะสะ** … **ทุสิ**, where the
    Vinaya reads สัก๎ยะปุตตัสสะ อุปะนันทัสสะ … ทูเสสิ. All are clearly
    printed and kept. **Correct them, or keep the book's wording?**
 
+    **Settled 2026-12-06 — kept exactly as the book prints** (Josh). The app already showed it as printed; nothing changed.
+
 8. **Misprints in the festival chants (pages 64–70).** The Visākha
    สะระภัญญะคาถา prints **กะโรนาตา** and **เอกัตตะ** (page 68), where its
    Aṭṭhamī twin prints กะโรนตา and เอกัตถะ (page 70), the standard forms.
    The Aṭṭhamī one prints สัพพะ**คัมธานัง** (gandhānaṃ, usually คันธานัง).
    All clearly printed and kept. **Correct them, or keep the book's wording?**
+
+    **Settled 2026-12-06 — kept exactly as the book prints** (Josh). The app already showed it as printed; nothing changed.
 
 9. **Thai teachers.** Questions about the Thai and Pali wording are also
    collected, by chant name, in `chanting-teacher-checks.md`, ready to send.

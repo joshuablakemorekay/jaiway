@@ -226,7 +226,7 @@ This is the first chant on these pages whose title the book actually prints, cen
 
 The verses are a composition rather than a canonical passage, and their vocabulary is more ornamented than the formulas that precede them: the Buddha as กะรุณามะหัณณะโว, a great ocean of compassion, the Dhamma as ปะทีโป วิยะ, like a lamp. The figures are the work of a poet drawing on the tradition rather than a text being quoted.
 
-The three section labels inside this chant are editorial, added for this edition. The book separates the salutations by layout alone and prints no headings between them.
+The book separates the salutations by layout alone and prints no headings between them.
 
 **Meaning and purpose**
 
@@ -286,7 +286,7 @@ Unlike the chants around it, this one carries a reference printed in the book it
 
 ตังขะณิกะ means at that moment, and the title is doing real work. This is not a reflection on requisites in general but one made at the instant of use: while putting on the robe, before eating, on entering the lodging, when taking medicine. Chanting it in the morning rehearses a form meant to be used again during the day.
 
-The four section labels are editorial, added for this edition. The book separates the reflections by a blank line only and prints no headings between them.
+The book separates the reflections by a blank line only and prints no headings between them.
 
 **Meaning and purpose**
 
