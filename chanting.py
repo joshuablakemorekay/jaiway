@@ -49234,8 +49234,8 @@ CHANTS = [
     {
         # Reviewed 2026-12-05 [IMG_0464.PNG]: page 194 checked. The page prints no
         #   title, so title_thai is now empty and the app's English title shows as
-        #   the app's own. The ✻ ✻ ✻ ornament above it is not entered (no ornament
-        #   type). Everything else as printed.
+        #   the app's own. The ✻ ✻ ✻ ornament above it is a `divider` page block
+        #   (2026-12-06). Everything else as printed.
         # Reviewed 2026-12-05 [IMG_0464.PNG]: the page prints no title here,
         # so title_thai is empty and the app shows its English title, marked
         # as the app's own.
@@ -66372,6 +66372,11 @@ PAGE_BLOCKS = [
                 'english': 'The Morning Chanting, Translated',
                 'english_unverified': True,
             },
+            {
+                # The printed flourish under the section title.
+                'type': 'divider',
+                'style': 'flourish',
+            },
         ],
     },
     # ── Page 203 ───────────────────────────────────────────────────
@@ -66398,6 +66403,20 @@ PAGE_BLOCKS = [
             },
         ],
     },
+    # ── Page 194 ───────────────────────────────────────────────────
+    # The three-star divider between the end of คำบูชาพระรัตนตรัย and
+    # อะระหัง สัมมาสัมพุทโธ [IMG_0464.PNG]. Added 2026-12-06.
+    {
+        'page': 194,
+        'after': 'kham-bucha-phra-ratanattaya-plae',
+        'blocks': [
+            {
+                # The page's own divider: three stars, centred.
+                'type': 'divider',
+                'thai': '✻ ✻ ✻',
+            },
+        ],
+    },
     # ── Page 224 ───────────────────────────────────────────────────
     # Written from batch-224-225.json.
     {
@@ -66408,6 +66427,11 @@ PAGE_BLOCKS = [
                 'thai': 'ทำวัตรเย็นแปล',
                 'english': 'The Evening Service, Translated',
                 'english_unverified': True,
+            },
+            {
+                # The printed flourish under the section title.
+                'type': 'divider',
+                'style': 'flourish',
             },
         ],
     },
@@ -66427,7 +66451,7 @@ PAGE_BLOCKS = [
     # ── Page 219 ───────────────────────────────────────────────────
     # Entered 2026-12-06 [IMG_1842.jpeg] (review question 10). Each chant on
     # this page is followed by the book's own note on the later rounds. The
-    # ✻ ✻ ✻ divider after the second note is not recorded, as on other pages.
+    # ✻ ✻ ✻ divider after the second note is entered as a `divider` block.
     # ส์ in the quoted words entered as ๎, as in the chants themselves.
     {
         'page': 219,
@@ -66450,6 +66474,11 @@ PAGE_BLOCKS = [
                 'thai': 'หมายเหตุ : เที่ยวต่อๆ ไปให้เปลี่ยน พุทธะชาละปะริกเขตเต เป็น ธัมมะชาละปะริกเขตเต - ปัจเจกะพุทธะชาละปะริกเขตเต - สังฆะชาละปะริกเขตเต นอกนั้นเหมือนกันหมด',
                 'english': 'Note: in each following round, change "within the net of the Buddha" to the net of the Dhamma, then of the Paccekabuddhas, then of the Saṅgha. Everything else stays the same.',
                 'english_unverified': True,
+            },
+            {
+                # The page's own divider: three stars, centred.
+                'type': 'divider',
+                'thai': '✻ ✻ ✻',
             },
         ],
     },
@@ -68831,7 +68860,10 @@ def check_page_blocks(chants=None, page_blocks=None):
             # in book mode rather than being hidden as a translation, so they
             # are not blank; but only where that flag says the words are the
             # book's own.
+            # A flourish divider prints a drawn ornament, not text.
             if not (block.get('thai')
+                    or (block.get('type') == 'divider'
+                        and block.get('style') == 'flourish')
                     or (block.get('english_printed') and block.get('english'))):
                 problems.append(f'{where}: no `thai`, so it renders as nothing')
             if block.get('type') == 'item' and block.get('number') is None:

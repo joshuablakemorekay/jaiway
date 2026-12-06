@@ -162,7 +162,10 @@ def page_material():
             out[nxt['chant']['id']]['before_verse'][nxt['verses'][0]['number']].extend(blocks)
             continue
         for block in blocks:
-            if nxt and (block.get('type') == 'heading' or prev is None):
+            # A title's flourish stays with the heading it sits under.
+            heads = block.get('type') == 'heading' or (
+                block.get('type') == 'divider' and block.get('style') == 'flourish')
+            if nxt and (heads or prev is None):
                 out[nxt['chant']['id']]['before'].append(block)
             else:
                 out[prev['chant']['id']]['after'].append(block)

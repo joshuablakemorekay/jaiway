@@ -319,7 +319,8 @@
     .pb-heading .l-thai, .pb-service_closing .l-thai { font-size: 10.5pt; }
     .pb-rubric, .pb-rubric .l-thai, p.pb-rubric { font-style: italic; font-size: 9.5pt; color: #333; }
     .pb-footnote { font-size: 9pt; }
-    .fn-sup { font-size: 0.6em; line-height: 0; vertical-align: super; }
+    .pb-divider {text-align:center; margin:3mm 0; letter-spacing:0.6em}
+.fn-sup { font-size: 0.6em; line-height: 0; vertical-align: super; }
     .pb-footnote .l-thai, .pb-footnote .l-english { font-size: 9pt; color: #333; }
 
     /* The photograph page: the picture fills nearly the whole page. */
@@ -462,7 +463,13 @@
    (2026-12-06, review question 12). Thai as printed, English underneath. #}
 {% macro page_blocks(blocks) %}
     {% for b in blocks %}
-    {% if b.type == 'invitation' %}
+    {% if b.type == 'divider' %}
+    {% if b.style == 'flourish' %}
+    <div class="pb-divider"><svg viewBox="0 0 120 16" width="30mm" height="4mm"><path d="M2 8 H44 M76 8 H118 M44 8 c4 -7 12 -7 12 0 s-8 4 -8 0 M76 8 c-4 -7 -12 -7 -12 0 s8 4 8 0 M56 8 c2 4 6 4 8 0" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></div>
+    {% else %}
+    <div class="pb-divider">{{ b.thai }}</div>
+    {% endif %}
+    {% elif b.type == 'invitation' %}
     <div class="verse"><span class="num"></span><div class="lines">
         <span class="label">Invitation</span>
         {{ layers(b.invitation) }}
