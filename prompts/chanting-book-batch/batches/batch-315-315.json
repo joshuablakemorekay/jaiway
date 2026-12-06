@@ -205,6 +205,8 @@
   "pali_untouched": "Confirmed, with the sense inverted for this section. There is no Thai-script pali to leave untouched — every pali value is empty by design — and every pali_roman is the page's own roman text copied letter for letter: dotted m throughout, n with dot below in saraṇaṃ and guṇaṃ, long ū in hulū and lokavidū, long ī in nimmānaratī and paranimmitavasavattī. The three words broken across line ends are rejoined and recorded; nothing else is joined or divided.",
   "page_scan": "agrees. One row for one page covering verses 72-82, the whole of what this page adds. Verse 72 carries the page key. No verse is orphaned and none is claimed twice. No page blocks and no footnotes on this sheet.",
   "notes": "⚠ AN UNREVIEWED DRAFT, and like page 314 it carries invocation material that sense cannot check. Two findings. (1) WORDS BREAK ACROSS LINE ENDS WITH NO HYPHEN on this sheet — three times — where page 314 used a visible hyphen for the same thing. An unhyphenated break leaves two nonsense fragments and no mark to warn you, so it is the easiest fault in this section to miss; all three are recorded by name. (2) THE SETTING IS TOO DENSE TO READ AT PAGE ZOOM. Five crops at 1.55x were needed. That is now twice in this chant that magnification changed the reading, and it should be the default for the whole roman section rather than a fallback.",
-  "diacritic_exceptions": []
+  "diacritic_exceptions": [
+    "sarañaṃ/saraṇaṃ — the book's roman prints both. Kept as printed (exactly as the book prints; teachers' list item 32)."
+  ]
  }
 }

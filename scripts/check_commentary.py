@@ -23,7 +23,7 @@ Three checks, and what each is for
 ----------------------------------
 `shape`   Every chant carries the five commentary keys, of the right types,
           with no empty strings. This is the invariant the pass established —
-          305 of 305 — and nothing else stops chant 306 arriving without it.
+          310 of 310 — and nothing else stops chant 311 arriving without it.
 
 `script`  No Lao codepoints anywhere in the prose, and every run of Thai in it
           traces back to text already in the file. Both caught real errors.

@@ -298,6 +298,8 @@
   "pali_untouched": "Confirmed, with the sense inverted for this section. There is no Thai-script pali to leave untouched — every pali value is empty by design — and every pali_roman is the page's own roman text copied letter for letter: dotted m throughout, n with dot below in saraṇaṃ and ñāṇa, t with dot below in paṭhama, and the s with acute in iśvāsu left exactly as set. The em dash inside namosan—ghāya is kept; the wrapping hyphen in namodham-/māya is not.",
   "page_scan": "agrees. One row for one page covering verses 51-71, the whole of what this page adds. Verse 51 carries the page key. No verse is orphaned and none is claimed twice. No page blocks and no footnotes on this sheet.",
   "notes": "⚠ ITEM 9 IS AN UNREVIEWED DRAFT OF UNUSUALLY LOW CONFIDENCE and is the one place in this section that most needs the book in hand. Three findings. (1) THE SHEET CARRIES TWO LAYOUTS: seventeen formula lines that inherit the chant's 'lines' layout, then four PROSE paragraphs that each have to declare para_layout explicitly. (2) HEART-SYLLABLE MATERIAL CANNOT BE DIVIDED BY SENSE — sososasa, a-a-a-a-ni, āpāmacupa are abbreviations where each letter stands for a phrase, so the only guides are the page's measured spacing and the known Thai text. (3) THE BOOK USES AN EM DASH INSIDE A WORD, mid-line, in namosan—ghāya; that is kept, while the ordinary wrapping hyphen in namodham-/māya is not. Two different marks, two different decisions.",
-  "diacritic_exceptions": []
+  "diacritic_exceptions": [
+    "samādhiñaṇasampanno/samādhiñāṇasampanno — the book's roman prints both. Kept as printed (exactly as the book prints; teachers' list item 32)."
+  ]
  }
 }
