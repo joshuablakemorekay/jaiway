@@ -77,6 +77,9 @@ def visible_text(html: str) -> str:
     """
     text = re.sub(r"<script.*?</script>", " ", html, flags=re.S)
     text = re.sub(r"<style.*?</style>", " ", text, flags=re.S)
+    # The book's raised footnote marks sit inside a line (ถูโป¹ ตัง); they
+    # are not words of the line, so drop them before matching the text.
+    text = re.sub(r'<sup class="fn-sup">.*?</sup>', "", text, flags=re.S)
     text = re.sub(r"<[^>]+>", " ", text)
     return flatten(text)
 

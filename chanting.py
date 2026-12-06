@@ -59,11 +59,20 @@ are all absent from the chants entered before that view existed:
                         is the book citing itself, and it is worth keeping
                         separate from `source`: `source` may have been written
                         for this app, `source_printed` never is.
+  * `source_printed_marker` — the number the page prints before that
+                        footnote ('1', or '๑' on page 7), shown as the book shows it.
+  * `title_mark`      — a footnote mark the book raises on the TITLE itself
+                        (pages 26 and 28).
 
 A page may print a chant with a Thai translation, in Pali only, or mix chants
 of both kinds — so every layer below is written ONLY where the book gives it.
 A Pali-only chant simply has no `thai`, and therefore no `paiboon`. Nothing
 fills those in.
+
+A verse may also carry `marks`: the raised footnote marks the page prints
+in its line, each {'mark': '1'} at the end of the line or {'mark': '2',
+'after': 'กะโต'} straight after those words, written exactly as printed
+(1 or ๑). Read off the photographs on 2026-12-06.
 
 Each verse carries up to five layers, and they are NOT interchangeable:
 
@@ -638,6 +647,8 @@ CHANTS = [
             },
             {
                 'number': 17,
+                # Footnote mark(s) the page prints in this line (page 28).
+                'marks': [{'mark': '1'}],
                 'pali': 'ขีณาสะวา ชุติมันโต เต โลเก ปะรินิพพุตาติ.',
                 'pali_roman': 'khīṇāsavā jutimanto te loke parinibbutāti.',
                 'thai': '',
@@ -669,6 +680,8 @@ CHANTS = [
         #   footnotes, kept in page 28's blocks. Page 215 prints it again
         #   with a Thai translation ('khemakhema-saranadipika-plae').
         'id': 'khemakhema-saranagamana-p28',
+        # The page prints footnote mark 2 on the title itself.
+        'title_mark': '2',
         'title_thai': 'เขมาเขมะสะระณะคะมะนะปะริทีปิกาคาถา',
         'title_pali': 'Khemākhemasaraṇagamanaparidīpikāgāthā',
         'title_roman': '',
@@ -799,6 +812,8 @@ CHANTS = [
             },
             {
                 'number': 10,
+                # Footnote mark(s) the page prints in this line (page 28).
+                'marks': [{'mark': '3'}],
                 'pali': 'เอตัง สะระณะมาคัมมะ สัพพะทุกขา ปะมุจจะตีติ.',
                 'pali_roman': 'etaṃ saraṇamāgamma sabbadukkhā pamuccatīti.',
                 'thai': '',
@@ -1037,6 +1052,8 @@ CHANTS = [
         #   Book number 7 as printed; closing is the centred colophon. Pali only.
 
         'id': 'devatadissa-dakkhinanumodana',
+        # The page prints footnote mark 1 on the title itself.
+        'title_mark': '1',
         'title_thai': 'เทวะตาทิสสะทักขิณานุโมทะนาคาถา',
         'title_pali': 'Devatādissadakkhiṇānumodanāgāthā',
         # The book prints no separate romanised Thai title, so this
@@ -1131,6 +1148,8 @@ CHANTS = [
             },
             {
                 'number': 2,
+                # Footnote mark(s) the page prints in this line (page 26).
+                'marks': [{'mark': '2'}],
                 'pali': 'สีละวันเตตถะ โภเชต๎วา สัญญะเต พ๎รัห๎มะจาริโน.',
                 'pali_roman': 'sīlavantettha bhojetvā saññate brahmacārino.',
                 'thai': '',
@@ -1425,6 +1444,8 @@ CHANTS = [
             },
             {
                 'number': 16,
+                # Footnote mark(s) the page prints in this line (page 27).
+                'marks': [{'mark': '1'}],
                 'pali': 'ตัส๎มา หิ เน รักขะถะ อัปปะมัตตา.',
                 'pali_roman': 'tasmā hi ne rakkhatha appamattā.',
                 'thai': '',
@@ -2166,6 +2187,7 @@ CHANTS = [
         'page_start': 22,
         'layout': 'prose',
         'source_printed': 'องฺ เอกาทสก. 24/370-371',
+        'source_printed_marker': '1',
 
         # The book prints Pali only for this chant — no Thai
         # translation layer exists. The English below was written for
@@ -2419,6 +2441,8 @@ CHANTS = [
             },
             {
                 'number': 23,
+                # Footnote mark(s) the page prints in this line (page 22).
+                'marks': [{'mark': '1'}],
                 'pali': 'อัตตะมะนา เต ภิกขู ภะคะวะโต ภาสิตัง อะภินันทุนติ.',
                 'pali_roman': 'attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.',
                 'thai': '',
@@ -2744,6 +2768,8 @@ CHANTS = [
             },
             {
                 'number': 20,
+                # Footnote mark(s) the page prints in this line (page 23).
+                'marks': [{'mark': '1'}],
                 'pali': 'อะมิตตา นัปปะสะหันติ โย มิตตานัง นะ ทุพภะตีติ.',
                 'pali_roman': 'amittā nappasahanti yo mittānaṃ na dubbhatīti.',
                 'thai': '',
@@ -3613,6 +3639,8 @@ CHANTS = [
             },
             {
                 'number': 11,
+                # Footnote mark(s) the page prints in this line (page 31).
+                'marks': [{'mark': '1'}],
                 'pali': 'อิเธวะ นัง ปะสังสันติ เปจจะ สัคเค ปะโมทะติ.',
                 'pali_roman': 'idheva naṃ pasaṃsanti pecca sagge pamodati.',
                 'thai': '',
@@ -3776,6 +3804,8 @@ CHANTS = [
             },
             {
                 'number': 6,
+                # Footnote mark(s) the page prints in this line (page 31).
+                'marks': [{'mark': '2'}],
                 'pali': 'อะนุยุญเชถะ เมธาวี สะรัง พุทธานะ สาสะนันติ.',
                 'pali_roman': 'anuyuñjetha medhāvī saraṃ buddhāna sāsananti.',
                 'thai': '',
@@ -3989,6 +4019,8 @@ CHANTS = [
             },
             {
                 'number': 12,
+                # Footnote mark(s) the page prints in this line (page 31).
+                'marks': [{'mark': '3'}],
                 'pali': 'เอวะเมตัสสะ เกวะลัสสะ ทุกขักขันธัสสะ สะมุทะโย โหติ.',
                 'pali_roman': 'evametassa kevalassa dukkhakkhandhassa samudayo hoti.',
                 'thai': '',
@@ -4119,6 +4151,8 @@ CHANTS = [
             },
             {
                 'number': 24,
+                # Footnote mark(s) the page prints in this line (page 32).
+                'marks': [{'mark': '1'}],
                 'pali': 'เอวะเมตัสสะ เกวะลัสสะ ทุกขักขันธัสสะ นิโรโธ โหติ.',
                 'pali_roman': 'evametassa kevalassa dukkhakkhandhassa nirodho hoti.',
                 'thai': '',
@@ -4309,6 +4343,8 @@ CHANTS = [
             },
             {
                 'number': 12,
+                # Footnote mark(s) the page prints in this line (page 32).
+                'marks': [{'mark': '2'}],
                 'pali': 'สูโรวะ โอภาสะยะมันตะลิกขันติ.',
                 'pali_roman': 'sūrova obhāsayamantalikkhanti.',
                 'thai': '',
@@ -4499,6 +4535,8 @@ CHANTS = [
             },
             {
                 'number': 8,
+                # Footnote mark(s) the page prints in this line (page 33).
+                'marks': [{'mark': '1'}],
                 'pali': 'ตัง เว ภัทเทกะรัตโตติ สันโต อาจิกขะเต มุนีติ.',
                 'pali_roman': "taṃ ve bhaddekarattoti santo ācikkhate munīti.'",
                 'thai': '',
@@ -6119,6 +6157,7 @@ CHANTS = [
         'source': '',
         'page_start': 6,
         'source_printed': 'นัย ม. มู ๑๒/๑๗-๘',
+        'source_printed_marker': '๑',
         'layout': 'prose',
         'group': 'General chanting',
         'english_unverified': True,
@@ -6338,6 +6377,8 @@ CHANTS = [
             #   doc). Kept as source_printed, in Thai numerals.
             {
                 'number': 18,
+                # Footnote mark(s) the page prints in this line (page 7).
+                'marks': [{'mark': '๑', 'after': 'อัพ๎ยาปัชฌะปะระมะตายาติ'}],
                 'pali': 'อัพ๎ยาปัชฌะปะระมะตายาติ ฯ',
                 'pali_roman': 'Abyāpajjha-paramatāyāti.',
                 'thai': '',
@@ -6680,6 +6721,8 @@ CHANTS = [
             #   is the book's note for laywomen (คะตา), kept as a page block.
             {
                 'number': 1,
+                # Footnote mark(s) the page prints in this line (page 8).
+                'marks': [{'mark': '1'}],
                 'pali': 'จิระปะรินิพพุตัมปิ ตัง ภะคะวันตัง สะระณัง คะโต,',
                 'pali_roman': 'Cira-parinibbutampi taṃ bhagavantaṃ saraṇaṃ gato,',
                 'thai': '',
@@ -7319,6 +7362,8 @@ CHANTS = [
             },
             {
                 'number': 6,
+                # Footnote mark(s) the page prints in this line (page 12).
+                'marks': [{'mark': '1'}],
                 'pali': 'ตะติยัมปิ พุทธัง สะระณัง คัจฉามิ, ตะติยัมปิ ธัมมัง สะระณัง คัจฉามิ, ตะติยัมปิ สังฆัง สะระณัง คัจฉามิ.',
                 'pali_roman': 'tatiyampi buddhaṃ saraṇaṃ gacchāmi, tatiyampi dhammaṃ saraṇaṃ gacchāmi, tatiyampi saṅghaṃ saraṇaṃ gacchāmi.',
                 'thai': '',
@@ -7468,6 +7513,8 @@ CHANTS = [
             },
             {
                 'number': 8,
+                # Footnote mark(s) the page prints in this line (page 12).
+                'marks': [{'mark': '1'}],
                 'printed_number': 8,
                 'pali': 'อุจจาสะยะนะมะหาสะยะนา เวระมะณี สิกขาปะทัง สะมาทิยามิ.',
                 'pali_roman': 'uccāsayanamahāsayanā veramaṇī sikkhāpadaṃ samādiyāmi.',
@@ -7712,6 +7759,8 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
+                # Footnote mark(s) the page prints in this line (page 13).
+                'marks': [{'mark': '1'}],
                 'pali': 'อะหัง พุทธัญจะ ธัมมัญจะ สังฆัญจะ สะระณัง คะโต',
                 'pali_roman': 'ahaṃ buddhañca dhammañca saṅghañca saraṇaṃ gato',
                 'thai': '',
@@ -7720,6 +7769,8 @@ CHANTS = [
             },
             {
                 'number': 2,
+                # Footnote mark(s) the page prints in this line (page 13).
+                'marks': [{'mark': '2', 'after': 'อุปาสะกัตตัง'}],
                 'pali': 'อุปาสะกัตตัง เทเสสิง ภิกขุสังฆัสสะ สัมมุขา.',
                 'pali_roman': 'upāsakattaṃ desesiṃ bhikkhusaṅghassa sammukhā.',
                 'thai': '',
@@ -8239,6 +8290,8 @@ CHANTS = [
             },
             {
                 'number': 26,
+                # Footnote mark(s) the page prints in this line (page 16).
+                'marks': [{'mark': '1'}],
                 'printed_number': 26,
                 'pali': 'นะ ปัลลัตถิกายะ อันตะระฆะเร นิสีทิสสามีติ สิกขา กะระณียา.',
                 'pali_roman': 'na pallatthikāya antaraghare nisīdissāmīti sikkhā karaṇīyā.',
@@ -8588,6 +8641,8 @@ CHANTS = [
             },
             {
                 'number': 30,
+                # Footnote mark(s) the page prints in this line (page 17).
+                'marks': [{'mark': '1'}],
                 'printed_number': 30,
                 'pali': 'นะ สะสิตถะกัง ปัตตะโธวะนัง อันตะระฆะเร ฉัฑเฑสสามีติ สิกขา กะระณียา.',
                 'pali_roman': 'na sasitthakaṃ pattadhovanaṃ antaraghare chaḍḍessāmīti sikkhā karaṇīyā.',
@@ -8671,6 +8726,8 @@ CHANTS = [
             #   ปาทุการูฬ๎หัสสะ, อุปาหะนารูฬ๎หัสสะ: this book's typeface draws ฬ like พ, so ฬ follows the canon (house rule).
             {
                 'number': 1,
+                # Footnote mark(s) the page prints in this line (page 17).
+                'marks': [{'mark': '2', 'after': 'สิกขา'}],
                 'section': 'ธัมมะเทสะนาปะฏิสังยุต 16 สิกขาบท',
                 'printed_number': 1,
                 'pali': 'นะ ฉัตตะปาณิสสะ อะคิลานัสสะ ธัมมัง เทเสสสามีติ สิกขา กะระณียา.',
@@ -8897,6 +8954,8 @@ CHANTS = [
             },
             {
                 'number': 3,
+                # Footnote mark(s) the page prints in this line (page 18).
+                'marks': [{'mark': '1'}],
                 'printed_number': 3,
                 'pali': 'นะ อุทะเก อะคิลาโน อุจจารัง วา ปัสสาวัง วา เขฬัง วา กะริสสามีติ สิกขา กะระณียา.',
                 'pali_roman': 'na udake agilāno uccāraṃ vā passāvaṃ vā kheḷaṃ vā karissāmīti sikkhā karaṇīyā.',
@@ -9101,6 +9160,8 @@ CHANTS = [
             },
             {
                 'number': 13,
+                # Footnote mark(s) the page prints in this line (page 20).
+                'marks': [{'mark': '1'}],
                 'pali': 'อิเม โข ภิกขะเว ทะสะ ธัมมา, ปัพพะชิเตนะ อะภิณ๎หัง ปัจจะเวกขิตัพพาติ, อิทะมะโวจะ ภะคะวา, อัตตะมะนา เต ภิกขู ภะคะวะโต ภาสิตัง อะภินันทุนติ.',
                 'pali_roman': 'ime kho bhikkhave dasa dhammā, pabbajitena abhiṇhaṃ paccavekkhitabbāti, idamavoca bhagavā, attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.',
                 'thai': '',
@@ -9308,6 +9369,7 @@ CHANTS = [
         'book_number': 5,
         'page_start': 24,
         'source_printed': 'ขุ.ขุ. เตมิย. 2/11',
+        'source_printed_marker': '1',
         'group': 'General chanting',
         'english_unverified': True,
 
@@ -9631,6 +9693,8 @@ CHANTS = [
             },
             {
                 'number': 33,
+                # Footnote mark(s) the page prints in this line (page 25).
+                'marks': [{'mark': '1'}],
                 'pali': 'ตัส๎มา ธีรา ปะสังสันติ ปัณฑิตา กะตะปุญญะตันติ.',
                 'pali_roman': 'tasmā dhīrā pasaṃsanti paṇḍitā katapuññatanti.',
                 'thai': '',
@@ -9978,6 +10042,7 @@ CHANTS = [
         'book_number': 11,
         'page_start': 29,
         'source_printed': 'วิ.จู. 7/87-88-121-2',
+        'source_printed_marker': '1',
         'group': 'General chanting',
         'english_unverified': True,
 
@@ -10120,6 +10185,8 @@ CHANTS = [
             },
             {
                 'number': 11,
+                # Footnote mark(s) the page prints in this line (page 29).
+                'marks': [{'mark': '1'}],
                 'pali': 'ยัง โส ธัมมะมิธัญญายะ ปะรินิพพาต๎ยะนาสะโวติ.',
                 'pali_roman': 'yaṃ so dhammamidhaññāya parinibbātyanāsavoti.',
                 'thai': '',
@@ -10317,6 +10384,8 @@ CHANTS = [
             },
             {
                 'number': 14,
+                # Footnote mark(s) the page prints in this line (page 30).
+                'marks': [{'mark': '1'}],
                 'pali': 'ยะทิ สัจจา ทะมา จาคา ขันต๎ยา ภิยโยธะ วิชชะตีติ.',
                 'pali_roman': 'yadi saccā damā cāgā khantyā bhiyyodha vijjatīti.',
                 'thai': '',
@@ -10450,6 +10519,8 @@ CHANTS = [
             },
             {
                 'number': 7,
+                # Footnote mark(s) the page prints in this line (page 30).
+                'marks': [{'mark': '2'}],
                 'pali': 'อิเธวะ นัง ปะสังสันติ เปจจะ สัคเค ปะโมทะตีติ.',
                 'pali_roman': 'idheva naṃ pasaṃsanti pecca sagge pamodatīti.',
                 'thai': '',
@@ -11314,6 +11385,8 @@ CHANTS = [
             },
             {
                 'number': 21,
+                # Footnote mark(s) the page prints in this line (page 37).
+                'marks': [{'mark': '1'}],
                 'pali': 'วุฏฐะหิ จะ ภะคะวา ตัมหา อาพาธา, ตะถาปะหีโน จะ ภะคะวะโต โส อาพาโธ อะโหสีติ.',
                 'pali_roman': 'vuṭṭhahi ca bhagavā tamhā ābādhā, tathāpahīno ca bhagavato so ābādho ahosīti.',
                 'thai': '',
@@ -11421,6 +11494,8 @@ CHANTS = [
             },
             {
                 'number': 3,
+                # Footnote mark(s) the page prints in this line (page 38).
+                'marks': [{'mark': '1'}],
                 'pali': 'กิส๎มิง วัตถุส๎มินติ สุทินโน กะลันทะปุตโต ปุราณะทุติยิกายะ เมถุนัง ธัมมัง ปะฏิเสวิ ตัส๎มิง วัตถุส๎มินติ.',
                 'pali_roman': 'kismiṃ vatthusminti sudinno kalandaputto purāṇadutiyikāya methunaṃ dhammaṃ paṭisevi tasmiṃ vatthusminti.',
                 'thai': '',
@@ -11469,6 +11544,8 @@ CHANTS = [
             },
             {
                 'number': 9,
+                # Footnote mark(s) the page prints in this line (page 38).
+                'marks': [{'mark': '2'}],
                 'pali': 'สาธุ โข ปะนะ ตะถารูปานัง อะระหะตัง ทัสสะนัง โหตีติ.',
                 'pali_roman': 'sādhu kho pana tathārūpānaṃ arahataṃ dassanaṃ hotīti.',
                 'thai': '',
@@ -11578,6 +11655,8 @@ CHANTS = [
             },
             {
                 'number': 4,
+                # Footnote mark(s) the page prints in this line (page 39).
+                'marks': [{'mark': '1'}],
                 'pali': 'อิติหะ เต อุโภ อาจะริยันเตวาสี อัญญะมัญญัสสะ อุชุวิปัจจะนิกะวาทา ภะคะวันตัง ปิฏฐิโต ปิฏฐิโต อะนุพันธา โหนติ ภิกขุสังฆัญจะ.',
                 'pali_roman': 'itiha te ubho ācariyantevāsī aññamaññassa ujuvipaccanikavādā bhagavantaṃ piṭṭhito piṭṭhito anubandhā honti bhikkhusaṅghañca.',
                 'thai': '',
@@ -12223,6 +12302,8 @@ CHANTS = [
             },
             {
                 'number': 18,
+                # Footnote mark(s) the page prints in this line (page 40).
+                'marks': [{'mark': '1'}],
                 'pali': 'อะระหา อะระหัตตายะ ปะฏิปันโน.',
                 'pali_roman': 'arahā arahattāya paṭipanno.',
                 'thai': '',
@@ -12341,6 +12422,8 @@ CHANTS = [
             },
             {
                 'number': 5,
+                # Footnote mark(s) the page prints in this line (page 41).
+                'marks': [{'mark': '1'}],
                 'pali': 'โย สัจฉิกัตโถ ปะระมัตโถ, ตะโต โส ปุคคะโล อุปะลัพภะติ สัจฉิกัตถะปะระมัตเถนาติ มิจฉา.',
                 'pali_roman': 'yo sacchikattho paramattho, tato so puggalo upalabbhati sacchikatthaparamatthenāti micchā.',
                 'thai': '',
@@ -12449,6 +12532,8 @@ CHANTS = [
             },
             {
                 'number': 4,
+                # Footnote mark(s) the page prints in this line (page 41).
+                'marks': [{'mark': '2'}],
                 'pali': 'เย วา ปะนะ กุสะละมูเลนะ เอกะมูลา, สัพเพ เต ธัมมา กุสะลา.',
                 'pali_roman': 'ye vā pana kusalamūlena ekamūlā, sabbe te dhammā kusalā.',
                 'thai': '',
@@ -12720,6 +12805,8 @@ CHANTS = [
             },
             {
                 'number': 24,
+                # Footnote mark(s) the page prints in this line (page 41).
+                'marks': [{'mark': '3'}],
                 'pali': 'อะวิคะตะปัจจะโย.',
                 'pali_roman': 'avigatapaccayo.',
                 'thai': '',
@@ -12979,6 +13066,8 @@ CHANTS = [
             },
             {
                 'number': 22,
+                # Footnote mark(s) the page prints in this line (page 43).
+                'marks': [{'mark': '๑'}],
                 'pali': 'สะนิทัสสะนะสัปปะฏิฆา ธัมมา, อะนิทัสสะนะสัปปะฏิฆา ธัมมา, อะนิทัสสะนาปปะฏิฆา ธัมมา.',
                 'pali_roman': 'sanidassanasappaṭighā dhammā, anidassanasappaṭighā dhammā, anidassanāppaṭighā dhammā.',
                 'thai': '',
@@ -14046,6 +14135,8 @@ CHANTS = [
             },
             {
                 'number': 7,
+                # Footnote mark(s) the page prints in this line (page 47).
+                'marks': [{'mark': '๑'}],
                 'pali': 'ปุญญานิ ปะระโลกัส๎มิง ปะติฏฐา โหนติ ปาณินันติ.',
                 'pali_roman': 'puññāni paralokasmiṃ patiṭṭhā honti pāṇinanti.',
                 'thai': '',
@@ -16897,6 +16988,8 @@ CHANTS = [
             },
             {
                 'number': 14,
+                # Footnote mark(s) the page prints in this line (page 57).
+                'marks': [{'mark': '๑'}],
                 'pali': 'ชาตะรูปะระชะตะปะฏิคคะหะณา เวระมะณีติ.',
                 'pali_roman': 'Jātarūparajatapaṭiggahaṇā veramaṇīti.',
                 'thai': '',
@@ -17456,6 +17549,8 @@ CHANTS = [
             },
             {
                 'number': 11,
+                # Footnote mark(s) the page prints in this line (page 59).
+                'marks': [{'mark': '1'}],
                 'pali': 'อิเมหิ ปัญจะหิ อังเคหิ สะมันนาคะตัสสะ สามะเณรัสสะ ทัณฑะกัมมัง กาตุนติ.',
                 'pali_roman': 'Imehi pañcahi aṅgehi samannāgatassa sāmaṇerassa daṇḍakammaṃ kātunti.',
                 'thai': '',
@@ -17482,6 +17577,7 @@ CHANTS = [
         'page_start': 60,
         'layout': 'prose',
         'source_printed': 'นัย ม.มู. 12/17-8',
+        'source_printed_marker': '1',
         'group': 'General chanting',
         'english_unverified': True,
 
@@ -17703,6 +17799,8 @@ CHANTS = [
             },
             {
                 'number': 20,
+                # Footnote mark(s) the page prints in this line (page 60).
+                'marks': [{'mark': '1'}],
                 'pali': 'อัพ๎ยาปัชฌะปะระมะตายาติ.',
                 'pali_roman': 'Abyāpajjhaparamatāyāti.',
                 'thai': '',
@@ -19005,6 +19103,8 @@ CHANTS = [
             },
             {
                 'number': 40,
+                # Footnote mark(s) the page prints in this line (page 67).
+                'marks': [{'mark': '1', 'after': 'ถูโป'}, {'mark': '2', 'after': 'อุททิสสะ กะโต'}],
                 'pali': 'อะยัง โข ปะนะ ถูโป ตัง ภะคะวันตัง อุททิสสะ กะโต ยาวะเทวะ ทัสสะเนนะ,',
                 'pali_roman': 'Ayaṃ kho pana thūpo taṃ bhagavantaṃ uddissa kato yāvadeva dassanena,',
                 'thai': '',
@@ -19101,6 +19201,8 @@ CHANTS = [
             },
             {
                 'number': 52,
+                # Footnote mark(s) the page prints in this line (page 67).
+                'marks': [{'mark': '3', 'after': 'อิมัง ถูปัง'}],
                 'pali': 'อิมัง ถูปัง ติกขัตตุง ปะทักขิณัง กะริสสามะ,',
                 'pali_roman': 'Imaṃ thūpaṃ tikkhattuṃ padakkhiṇaṃ karissāma,',
                 'thai': '',
@@ -19861,6 +19963,8 @@ CHANTS = [
             },
             {
                 'number': 39,
+                # Footnote mark(s) the page prints in this line (page 69).
+                'marks': [{'mark': '1', 'after': 'ถูโป'}, {'mark': '2', 'after': 'อุททิสสะ กะโต'}],
                 'pali': 'อะยัง โข ปะนะ ถูโป ตัง ภะคะวันตัง อุททิสสะ กะโต ยาวะเทวะ ทัสสะเนนะ,',
                 'pali_roman': 'Ayaṃ kho pana thūpo taṃ bhagavantaṃ uddissa kato yāvadeva dassanena,',
                 'thai': '',
@@ -19957,6 +20061,8 @@ CHANTS = [
             },
             {
                 'number': 51,
+                # Footnote mark(s) the page prints in this line (page 69).
+                'marks': [{'mark': '3', 'after': 'อิมัง ถูปัง'}],
                 'pali': 'อิมัง ถูปัง ติกขัตตุง ปะทักขิณัง กะริสสามะ,',
                 'pali_roman': 'Imaṃ thūpaṃ tikkhattuṃ padakkhiṇaṃ karissāma,',
                 'thai': '',
@@ -21889,6 +21995,8 @@ CHANTS = [
             },
             {
                 'number': 20,
+                # Footnote mark(s) the page prints in this line (page 76).
+                'marks': [{'mark': '1', 'after': 'อิมัง ถูปัง'}],
                 'pali': 'อิมัง ถูปัง ติกขัตตุง ปะทักขิณัง กะริสสามะ,',
                 'pali_roman': 'Imaṃ thūpaṃ tikkhattuṃ padakkhiṇaṃ karissāma,',
                 'thai': '',
@@ -22005,6 +22113,8 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
+                # Footnote mark(s) the page prints in this line (page 77).
+                'marks': [{'mark': '1'}],
                 'page': 77,
                 'pali': '(สะรัชชัง สะเสนัง สะพันธุง นะรินทัง, ปะริตตานุภาโว สะทา รักขะตูติ)',
                 'pali_roman': '(Sarajjaṃ sasenaṃ sabandhuṃ narindaṃ, parittānubhāvo sadā rakkhatū ti)',
@@ -22236,6 +22346,7 @@ CHANTS = [
             'english': '',
         },
         'source_printed': 'ขุ. ขุ. มหา. 25/1',
+        'source_printed_marker': '1',
         'verses': [
             # Reviewed 2026-12-05 [IMG_0341/0342.PNG]: three run-on paragraphs
             #   matching the pages; footnote 1 ขุ. ขุ. มหา. 25/1 at the foot of page 78.
@@ -22309,6 +22420,8 @@ CHANTS = [
             },
             {
                 'number': 9,
+                # Footnote mark(s) the page prints in this line (page 78).
+                'marks': [{'mark': '1'}],
                 'pali': 'ตะติยัมปิ สังฆัง สะระณัง คัจฉามิ.',
                 'pali_roman': 'Tatiyampi saṅghaṃ saraṇaṃ gacchāmi.',
                 'thai': '',
@@ -23248,6 +23361,7 @@ CHANTS = [
             'english': '',
         },
         'source_printed': 'ขุ. ขุ. 25/3 ขุ. สุ. 25/376',
+        'source_printed_marker': '1',
         'closing': {
             'pali': 'มังคะละสุตตัง นิฏฐิตัง.',
             'pali_roman': 'Maṅgalasuttaṃ niṭṭhitaṃ.',
@@ -23479,6 +23593,8 @@ CHANTS = [
             },
             {
                 'number': 28,
+                # Footnote mark(s) the page prints in this line (page 82).
+                'marks': [{'mark': '๑'}],
                 'pali': 'สัพพัตถะ โสตถิง คัจฉันติ ตันเตสัง มังคะละมุตตะมันติ.',
                 'pali_roman': 'Sabbattha sotthiṃ gacchanti tantesaṃ maṅgalamuttamanti.',
                 'thai': '',
@@ -23753,6 +23869,7 @@ CHANTS = [
             'english': '',
         },
         'source_printed': 'ขุ. ขุ. 25/5 ขุ.สุ. 25/367',
+        'source_printed_marker': '1',
         'closing': {
             'pali': 'ระตะนะสุตตัง นิฏฐิตัง.',
             'pali_roman': 'Ratanasuttaṃ niṭṭhitaṃ.',
@@ -24464,6 +24581,8 @@ CHANTS = [
             },
             {
                 'number': 85,
+                # Footnote mark(s) the page prints in this line (page 85).
+                'marks': [{'mark': '1'}],
                 'pali': 'ธัมมัง นะมัสสามะ สุวัตถิ โหตุ.',
                 'pali_roman': 'Dhammaṃ namassāma suvatthi hotu.',
                 'thai': '',
@@ -24498,6 +24617,8 @@ CHANTS = [
             },
             {
                 'number': 89,
+                # Footnote mark(s) the page prints in this line (page 86).
+                'marks': [{'mark': '1'}],
                 'pali': 'สังฆัง นะมัสสามะ สุวัตถิ โหตุ.',
                 'pali_roman': 'Saṅghaṃ namassāma suvatthi hotu.',
                 'thai': '',
@@ -24667,6 +24788,7 @@ CHANTS = [
             'english': '',
         },
         'source_printed': 'ขุ. ขุ. 25/13 ขุ.สุ. 25/353',
+        'source_printed_marker': '1',
         'closing': {
             'pali': 'กะระณียะเมตตะสุตตัง นิฏฐิตัง.',
             'pali_roman': 'Karaṇīyamettasuttaṃ niṭṭhitaṃ.',
@@ -24831,6 +24953,8 @@ CHANTS = [
             },
             {
                 'number': 20,
+                # Footnote mark(s) the page prints in this line (page 87).
+                'marks': [{'mark': '1'}],
                 'pali': 'กาเมสุ วิเนยยะ เคธัง นะ หิ ชาตุ คัพภะเสยยัง ปุนะเรตีติ.',
                 'pali_roman': 'Kāmesu vineyya gedhaṃ na hi jātu gabbhaseyyaṃ punaretīti.',
                 'thai': '',
@@ -25001,6 +25125,7 @@ CHANTS = [
             'english': '',
         },
         'source_printed': 'วิ.จู. 7/11-12 อํ.จตุกก. 21/94-95',
+        'source_printed_marker': '1',
         'verses': [
             {
                 'number': 1,
@@ -25152,6 +25277,8 @@ CHANTS = [
             },
             {
                 'number': 19,
+                # Footnote mark(s) the page prints in this line (page 88).
+                'marks': [{'mark': '1'}],
                 'pali': 'นะโม สัตตันนัง สัมมาสัมพุทธานัง.',
                 'pali_roman': 'Namo sattannaṃ sammāsambuddhānaṃ.',
                 'thai': '',
@@ -25980,6 +26107,7 @@ CHANTS = [
         ],
         'page_start': 90,
         'source_printed': 'สํ.ส. 15/320-223',
+        'source_printed_marker': '1',
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
@@ -26643,6 +26771,8 @@ CHANTS = [
             },
             {
                 'number': 80,
+                # Footnote mark(s) the page prints in this line (page 92).
+                'marks': [{'mark': '1'}],
                 'pali': 'ภะยัง วา ฉัมภิตัตตัง วา โลมะหังโส นะ เหสสะตีติ.',
                 'pali_roman': 'Bhayaṃ vā chambhitattaṃ vā lomahaṃso na hessatīti.',
                 'thai': '',
@@ -26877,6 +27007,8 @@ CHANTS = [
             },
             {
                 'number': 12,
+                # Footnote mark(s) the page prints in this line (page 93).
+                'marks': [{'mark': '1'}],
                 'pali': 'วิชชาจะระณะสัมปันนัง มะหันตัง วีตะสาระทัง.',
                 'pali_roman': 'Vijjācaraṇasampannaṃ mahantaṃ vītasāradaṃ.',
                 'thai': '',
@@ -27006,6 +27138,8 @@ CHANTS = [
             },
             {
                 'number': 28,
+                # Footnote mark(s) the page prints in this line (page 93).
+                'marks': [{'mark': '2'}],
                 'para_start': True,
                 'pali': 'เอเต จัญเญ จะ สัมพุทธา อะเนกะสะตะโกฏะโย',
                 'pali_roman': 'Ete caññe ca sambuddhā anekasatakoṭayo',
@@ -32382,6 +32516,7 @@ CHANTS = [
         'book_number': '13',
         'page_start': 100,
         'source_printed': 'พระราชนิพนธ์ในพระบาทสมเด็จพระจอมเกล้าเจ้าอยู่หัว',
+        'source_printed_marker': '1',
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
@@ -32590,6 +32725,8 @@ CHANTS = [
             },
             {
                 'number': 22,
+                # Footnote mark(s) the page prints in this line (page 100).
+                'marks': [{'mark': '1'}],
                 'page': 100,
                 'pali': 'เอตัส๎มิง ระตะนัตตะยัส๎มิง สัมปะสาทะนะเจตะโส.',
                 'pali_roman': 'Etasmiṃ ratanattayasmiṃ sampasādanacetaso.',
@@ -32746,6 +32883,7 @@ CHANTS = [
         'book_number': '14',
         'page_start': 101,
         'source_printed': 'สมเด็จพระพุทธโฆษาจารย์ (ฉิม) วัดมหาธาตุ รจนา',
+        'source_printed_marker': '1',
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
@@ -32936,6 +33074,8 @@ CHANTS = [
             },
             {
                 'number': 20,
+                # Footnote mark(s) the page prints in this line (page 101).
+                'marks': [{'mark': '1'}],
                 'page': 101,
                 'pali': 'เอวัง ธัมเมนะ ราชาโน ปะชัง รักขันตุ สัพพะทา.',
                 'pali_roman': 'Evaṃ dhammena rājāno pajaṃ rakkhantu sabbadā.',
@@ -38860,6 +39000,7 @@ CHANTS = [
             'english': '',
         },
         'source_printed': 'อํ. ทสก. 24/25-6-7',
+        'source_printed_marker': '1',
         'closing': {
             'pali': 'ทะสะนาถะกะระณะธัมมะสุตตัง นิฏฐิตัง',
             'pali_roman': '',
@@ -38999,6 +39140,8 @@ CHANTS = [
             },
             {
                 'number': 13,
+                # Footnote mark(s) the page prints in this line (page 105).
+                'marks': [{'mark': '1'}],
                 'page': 105,
                 'para_start': True,
                 'pali': 'อิทะมะโวจะ ภะคะวา. อัตตะมะนา เต ภิกขู ภะคะวะโต ภาสิตัง อะภินันทุนติ.',
@@ -41860,6 +42003,7 @@ CHANTS = [
             'english': '',
         },
         'source_printed': 'อํ. ปญฺจก. 22/81-2-3',
+        'source_printed_marker': '1',
         'closing': {
             'pali': 'อะภิณหะปัจจะเวกขะณะปาโฐ นิฏฐิโต.',
             'pali_roman': '',
@@ -42089,6 +42233,8 @@ CHANTS = [
             },
             {
                 'number': 25,
+                # Footnote mark(s) the page prints in this line (page 107).
+                'marks': [{'mark': '1'}],
                 'page': 107,
                 'pali': 'สัพเพ สัตตา กัมมัสสะกา กัมมะทายาทา กัมมะโยนี กัมมะพันธุ กัมมะปะฏิสะระณา, ยัง กัมมัง กะริสสันติ กัล๎ยาณัง วา ปาปะกัง วา, ตัสสะ ทายาทา ภะวิสสันติ, ตัง กุเตตถะ ลัพภาติ.',
                 'pali_roman': 'Sabbe sattā kammassakā kammadāyādā kammayonī kammabandhu kammapaṭisaraṇā, yaṃ kammaṃ karissanti kalyāṇaṃ vā pāpakaṃ vā, tassa dāyādā bhavissanti, taṃ kutettha labbhāti.',
@@ -42999,6 +43145,7 @@ CHANTS = [
             'english': '',
         },
         'source_printed': 'สํ.มหา. 19/10-12',
+        'source_printed_marker': '1',
         'closing': {
             'pali': 'มัคคะวิภังคะสุตตัง นิฏฐิตา',
             'pali_roman': '',
@@ -43098,6 +43245,8 @@ CHANTS = [
             },
             {
                 'number': 10,
+                # Footnote mark(s) the page prints in this line (page 110).
+                'marks': [{'mark': '1'}],
                 'page': 110,
                 'para_start': True,
                 'pali': 'อิทะมะโวจะ ภะคะวา, อัตตะมะนา เต ภิกขู ภะคะวะโต ภาสิตัง อะภินันทุนติ.',
@@ -44818,6 +44967,7 @@ CHANTS = [
         ],
         'page_start': 110,
         'source_printed': 'ขุ.ธ. 25/51',
+        'source_printed_marker': '2',
         'group': 'General chanting',
         'english_unverified': True,
         'invitation': {
@@ -44900,6 +45050,8 @@ CHANTS = [
             },
             {
                 'number': 8,
+                # Footnote mark(s) the page prints in this line (page 110).
+                'marks': [{'mark': '2'}],
                 'page': 110,
                 'pali': 'ปะฏิปันนา ปะโมกขันติ ฌายิโน มาระพันธะนาติ.',
                 'pali_roman': 'Paṭipannā pamokkhanti jhāyino mārabandhanāti.',
@@ -46007,6 +46159,7 @@ CHANTS = [
             'english': '',
         },
         'source_printed': 'อํ. ทุก. 20/73-74',
+        'source_printed_marker': '1',
         'closing': {
             'pali': 'กะระณียากะระณียะสุตตัง นิฏฐิตัง.',
             'pali_roman': '',
@@ -46028,6 +46181,8 @@ CHANTS = [
             },
             {
                 'number': 2,
+                # Footnote mark(s) the page prints in this line (page 112).
+                'marks': [{'mark': '1'}],
                 'page': 112,
                 'para_start': True,
                 'pali': 'เอกังเสนาหัง อานันทะ กะระณียัง วะทามิ. กายะสุจะริตัง วะจีสุจะริตัง มะโนสุจะริตังติ. ยะมิทัง ภันเต ภะคะวะตา เอกังเสนะ กะระณียัง อักขาตัง, กายะสุจะริตัง วะจีสุจะริตัง มะโนสุจะริตัง. ตัส๎มิง กะระณีเย กะยิระมาเน, โก อานิสังโส ปาฏิกังโขติ. ยะมิทัง อานันทะ มะยา เอกังเสนะ กะระณียัง อักขาตัง, กายะสุจะริตัง วะจีสุจะริตัง มะโนสุจะริตัง, ตัส๎มิง กะระณีเย กะยิระมาเน, อะยัง อานิสังโส ปาฏิกังโข. อัตตาปิ อัตตานัง นะ อุปะวะทะติ, อะนุวิจจะ วิญญู ปะสังสันติ, กัล๎ยาโณ กิตติสัทโท อัพภุคคัจฉะติ, อะสัมมุฬโห กาลัง กะโรติ, กายัสสะ เภทา ปะรัมมะระณา สุคะติง สัคคัง โลกัง อุปะปัชชะติ, ยะมิทัง อานันทะ มะยา เอกังเสนะ กะระณียัง อักขาตัง, กายะสุจะริตัง วะจีสุจะริตัง มะโนสุจะริตัง. ตัส๎มิง กะระณีเย กะยิระมาเน, อะยัง อานิสังโส ปาฏิกังโขติ. อิทะมะโวจะ ภะคะวา, อัตตะมะโน อายัส๎มา อานันโท ภะคะวะโต ภาสิตัง อะภินันทีติ.',
@@ -46594,6 +46749,7 @@ CHANTS = [
             'english': '',
         },
         'source_printed': 'อํ. จตุกฺก. 21/44',
+        'source_printed_marker': '1',
         'closing': {
             'pali': 'อัคคัปปะสาทะสุตตัง นิฏฐิตัง',
             'pali_roman': '',
@@ -46730,6 +46886,8 @@ CHANTS = [
             },
             {
                 'number': 14,
+                # Footnote mark(s) the page prints in this line (page 113).
+                'marks': [{'mark': '1'}],
                 'page': 113,
                 'pali': 'เทวะภูโต มะนุสโส วา อัคคัปปัตโต ปะโมทะตีติ.',
                 'pali_roman': 'Devabhūto manusso vā aggappatto pamodatīti.',
@@ -48035,6 +48193,8 @@ CHANTS = [
             },
             {
                 'number': 8,
+                # Footnote mark(s) the page prints in this line (page 115).
+                'marks': [{'mark': '1'}],
                 'page': 115,
                 'pali': 'อิเม โข ภิกขะเว ฉะ ธัมมา สาราณียา ปิยะกะระณา คะรุกะระณา, สังคะหายะ อะวิวาทายะ สามัคคิยา เอกีภาวายะ สังวัตตันตีติ. อิทะมะโวจะ ภะคะวา, อัตตะมะนา เต ภิกขู ภะคะวะโต ภาสิตัง อะภินันทุนติ.',
                 'pali_roman': 'Ime kho bhikkhave cha dhammā sārāṇīyā piyakaraṇā garukaraṇā, saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṃvattantīti. idamavoca bhagavā, attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.',
@@ -55015,6 +55175,8 @@ CHANTS = [
             },
             {
                 'number': 24,
+                # Footnote mark(s) the page prints in this line (page 190).
+                'marks': [{'mark': '1'}],
                 'pali': 'สัมมัปปะชานาติ ภะวัสสะ ปาระคูติ.',
                 'pali_roman': 'Sammappajānāti bhavassa pāragūti.',
                 'thai': '',
@@ -55329,6 +55491,8 @@ CHANTS = [
             },
             {
                 'number': 4,
+                # Footnote mark(s) the page prints in this line (page 118).
+                'marks': [{'mark': '๑'}],
                 'page': 118,
                 'pali': 'อิทะมะโวจะ ภะคะวา อัตตะมะนา เต ภิกขู ภะคะวะโต ภาสิตัง อะภินันทุนติ.',
                 'pali_roman': 'Idamavoca bhagavā attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.',
@@ -55528,6 +55692,8 @@ CHANTS = [
             },
             {
                 'number': 14,
+                # Footnote mark(s) the page prints in this line (page 186).
+                'marks': [{'mark': '1'}],
                 'pali': 'อะถะโข อายัส๎มา อานันโท ภะคะวะโต สันติเก อิมา ทะสะ สัญญา อุคคะเหต๎วา, เยนายัส๎มา คิริมานันโท, เตนุปะสังกะมิ, อุปะสังกะมิต๎วา อายัส๎มะโต คิริมานันทัสสะ อิมา ทะสะ สัญญา อะภาสิ. อะถะโข อายัส๎มะโต คิริมานันทัสสะ อิมา ทะสะ สัญญา สุต๎วา โส อาพาโธ ฐานะโส ปะฏิปปัสสัมภิ, วุฏฐะหิ จายัส๎มา คิริมานันโท ตัมหา อาพาธา ตะถาปะหีโน จะ ปะนายัส๎มะโต คิริมานันทัสสะ โส อาพาโธ อะโหสีติ.',
                 'pali_roman': 'Athakho āyasmā ānando bhagavato santike imā dasa saññā uggahetvā, yenāyasmā girimānando, tenupasaṅkami, upasaṅkamitvā āyasmato girimānandassa imā dasa saññā abhāsi. athakho āyasmato girimānandassa imā dasa saññā sutvā so ābādho ṭhānaso paṭippassambhi, vuṭṭhahi cāyasmā girimānando tamhā ābādhā tathāpahīno ca panāyasmato girimānandassa so ābādho ahosīti.',
                 'thai': '',
@@ -55922,6 +56088,8 @@ CHANTS = [
             },
             {
                 'number': 5,
+                # Footnote mark(s) the page prints in this line (page 120).
+                'marks': [{'mark': '๑'}],
                 'page': 120,
                 'pali': 'อิทะมะโวจะ ภะคะวา, อัตตะมะนา เต ภิกขู ภะคะวะโต ภาสิตัง อะภินันทุนติ.',
                 'pali_roman': 'Idamavoca bhagavā, attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.',
@@ -57879,6 +58047,8 @@ CHANTS = [
             },
             {
                 'number': 167,
+                # Footnote mark(s) the page prints in this line (page 182).
+                'marks': [{'mark': '1'}],
                 'page': 182,
                 'pali': 'โมทันติ สะหะ ภูเตหิ สาวะกา เต ชะเนสุตาติ.',
                 'pali_roman': 'Modanti saha bhūtehi sāvakā te janesutāti.',
@@ -58424,6 +58594,7 @@ CHANTS = [
             'english': '',
         },
         'source_printed': 'ที. มหา. 10/324, ม. มู. 12/303',
+        'source_printed_marker': '1',
         'closing': {
             'pali': 'มะหาสะติปัฏฐานะสุตตะปาโฐ นิฏฐิโต',
             'pali_roman': 'Mahāsatipaṭṭhānasuttapāṭho niṭṭhito',
@@ -60179,6 +60350,9 @@ CHANTS = [
             },
             {
                 'number': 197,
+                'para_start': True,
+                # Pages 157-158 run verses 197-212 on as ONE paragraph.
+                'para_layout': 'prose',
                 'page': 157,
                 'pali': 'โย หิ โกจิ ภิกขะเว อิเม จัตตาโร สะติปัฏฐาเน เอวัง ภาเวยยะ สัตตะ วัสสานิ. ตัสสะ ท๎วินนัง ผะลานัง อัญญะตะรัง ผะลัง ปาฏิกังขัง, ทิฏเฐวะ ธัมเม อัญญา, สะติ วา อุปาทิเสเส อะนาคามิตา. ติฏฐันตุ ภิกขะเว สัตตะ วัสสานิ.',
                 'pali_roman': 'Yo hi koci bhikkhave ime cattāro satipaṭṭhāne evaṃ bhāveyya satta vassāni. Tassa dvinnaṃ phalānaṃ aññataraṃ phalaṃ pāṭikaṅkhaṃ, diṭṭheva dhamme aññā, sati vā upādisese anāgāmitā. Tiṭṭhantu bhikkhave satta vassāni.',
@@ -60313,6 +60487,9 @@ CHANTS = [
             },
             {
                 'number': 213,
+                # Footnote mark(s) the page prints in this line (page 158).
+                'marks': [{'mark': '1'}],
+                'para_start': True,
                 'pali': 'เอกายะโน อะยัง ภิกขะเว มัคโค, สัตตานัง วิสุทธิยา, โสกะปะริเทวานัง สะมะติกกะมายะ, ทุกขะโทมะนัสสานัง อัฏฐังคะมายะ, ญายัสสะ อะธิคะมายะ, นิพพานัสสะ สัจฉิกิริยายะ, ยะทิทัง จัตตาโร สะติปัฏฐานาติ. อิติ ยันตัง วุตตัง อิทะเมตัง ปะฏิจจะ วุตตันติ. อิทะมะโวจะ ภะคะวา. อัตตะมะนา เต ภิกขู ภะคะวะโต ภาสิตัง อะภินันทุนติ.',
                 'pali_roman': 'Ekāyano ayaṃ bhikkhave maggo, sattānaṃ visuddhiyā, sokaparidevānaṃ samatikkamāya, dukkhadomanassānaṃ aṭṭhaṅgamāya, ñāyassa adhigamāya, nibbānassa sacchikiriyāya, yadidaṃ cattāro satipaṭṭhānāti. Iti yantaṃ vuttaṃ idametaṃ paṭicca vuttanti. Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṃ abhinandunti.',
                 'thai': '',
@@ -60495,6 +60672,8 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
+                # Footnote mark(s) the page prints in this line (page 159).
+                'marks': [{'mark': '1', 'after': 'วิหะระติ'}],
                 'page': 159,
                 'pali': 'เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา พาราณะสิยัง วิหะระติ อิสิปะตะเน มิคะทาเย. ตัต๎ระ โข ภะคะวา ปัญจะวัคคิเย ภิกขู อามันเตสิ.',
                 'pali_roman': 'Evamme sutaṃ. Ekaṃ samayaṃ bhagavā bārāṇasiyaṃ viharati isipatane migadāye. Tatra kho bhagavā pañcavaggiye bhikkhū āmantesi.',
@@ -60504,6 +60683,8 @@ CHANTS = [
             },
             {
                 'number': 2,
+                # Footnote mark(s) the page prints in this line (page 159).
+                'marks': [{'mark': '2', 'after': 'เสวิตัพพา.'}],
                 'pali': 'เท๎วเม ภิกขะเว อันตา ปัพพะชิเตนะ นะ เสวิตัพพา. โย จายัง กาเมสุ กามะสุขัลลิกานุโยโค หีโน คัมโม โปถุชชะนิโก อะนะริโย อะนัตถะสัญ๎หิโต. โย จายัง อัตตะกิละมะถานุโยโค ทุกโข อะนะริโย อะนัตถะสัญหิโต.',
                 'pali_roman': 'Dveme bhikkhave antā pabbajitena na sevitabbā. Yo cāyaṃ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasañhito. Yo cāyaṃ attakilamathānuyogo dukkho anariyo anatthasañhito.',
                 'thai': '',
@@ -60831,6 +61012,8 @@ CHANTS = [
             },
             {
                 'number': 42,
+                # Footnote mark(s) the page prints in this line (page 163).
+                'marks': [{'mark': '1'}],
                 'pali': 'อิติหิทัง อายัส๎มะโต โกณฑัญญัสสะ อัญญาโกณฑัญโญเต๎ววะ นามัง อะโหสีติ.',
                 'pali_roman': 'Itihidaṃ āyasmato koṇḍaññassa aññākoṇḍaññotveva nāmaṃ ahosīti.',
                 'thai': '',
@@ -60887,6 +61070,8 @@ CHANTS = [
         'verses': [
             {
                 'number': 1,
+                # Footnote mark(s) the page prints in this line (page 164).
+                'marks': [{'mark': '1'}],
                 'page': 164,
                 'pali': '(สะรัชชัง สะเสนัง สะพันธุง นะรินทัง, ปะริตตานุภาโว สะทา รักขะตูติ)',
                 'pali_roman': '(Sarajjaṃ sasenaṃ sabandhuṃ narindaṃ, parittānubhāvo sadā rakkhatūti)',
@@ -61560,6 +61745,7 @@ CHANTS = [
             'english': '',
         },
         'source_printed': 'ขุ. ขุ. 25/3 ขุ. สุ. 25/376',
+        'source_printed_marker': '1',
         'verses': [
             {
                 'number': 1,
@@ -61749,6 +61935,8 @@ CHANTS = [
             },
             {
                 'number': 24,
+                # Footnote mark(s) the page prints in this line (page 167).
+                'marks': [{'mark': '1'}],
                 'pali': 'สัพพัตถะ โสตถิง คัจฉันติ ตันเตสัง มังคะละมุตตะมันติ.',
                 'pali_roman': 'Sabbattha sotthiṃ gacchanti tantesaṃ maṅgalamuttamanti.',
                 'thai': '',
@@ -62420,6 +62608,7 @@ CHANTS = [
             'english': '',
         },
         'source_printed': 'สํ. ส. 15/320-223',
+        'source_printed_marker': '1',
         'verses': [
             {
                 'number': 1,
@@ -62523,6 +62712,8 @@ CHANTS = [
             },
             {
                 'number': 13,
+                # Footnote mark(s) the page prints in this line (page 170).
+                'marks': [{'mark': '1'}],
                 'pali': 'ภะยัง วา ฉัมภิตัตตัง วา โลมะหังโส นะ เหสสะตีติ.',
                 'pali_roman': 'Bhayaṃ vā chambhitattaṃ vā lomahaṃso na hessatīti.',
                 'thai': '',
@@ -67588,6 +67779,27 @@ _CONTENTS_ENGLISH = {
 }
 
 THAI_DIGITS = '๐๑๒๓๔๕๖๗๘๙'
+
+
+def with_marks(text, marks):
+    """Raise the book's footnote marks inside a line, as the page prints them.
+
+    `marks` is a verse's list of {'mark', 'after'}: the mark goes straight
+    after the first `after` in the text, or at the very end when `after` is
+    absent. Returns Markup so the template can show the raised marks.
+    """
+    from markupsafe import Markup, escape
+    out = str(escape(text))
+    tail = ''
+    for item in marks or ():
+        sup = f'<sup class="fn-sup">{escape(item["mark"])}</sup>'
+        after = item.get('after')
+        if after and str(escape(after)) in out:
+            i = out.index(str(escape(after))) + len(str(escape(after)))
+            out = out[:i] + sup + out[i:]
+        else:
+            tail += sup
+    return Markup(out + tail)
 
 
 def thai_digits(number):

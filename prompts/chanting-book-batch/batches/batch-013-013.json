@@ -320,6 +320,7 @@
       "verses": [
         {
           "number": 1,
+          "marks": [{"mark": "1"}],
           "pali": "อะหัง พุทธัญจะ ธัมมัญจะ สังฆัญจะ สะระณัง คะโต",
           "pali_roman": "ahaṃ buddhañca dhammañca saṅghañca saraṇaṃ gato",
           "thai": "",
@@ -328,6 +329,7 @@
         },
         {
           "number": 2,
+          "marks": [{"mark": "2", "after": "อุปาสะกัตตัง"}],
           "pali": "อุปาสะกัตตัง เทเสสิง ภิกขุสังฆัสสะ สัมมุขา.",
           "pali_roman": "upāsakattaṃ desesiṃ bhikkhusaṅghassa sammukhā.",
           "thai": "",

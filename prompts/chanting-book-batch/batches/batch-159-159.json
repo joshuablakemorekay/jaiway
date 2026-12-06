@@ -213,6 +213,7 @@
       "verses": [
         {
           "number": 1,
+          "marks": [{"mark": "1", "after": "วิหะระติ"}],
           "page": 159,
           "pali": "เอวัมเม สุตัง. เอกัง สะมะยัง ภะคะวา พาราณะสิยัง วิหะระติ อิสิปะตะเน มิคะทาเย. ตัต๎ระ โข ภะคะวา ปัญจะวัคคิเย ภิกขู อามันเตสิ.",
           "pali_roman": "Evamme sutaṃ. Ekaṃ samayaṃ bhagavā bārāṇasiyaṃ viharati isipatane migadāye. Tatra kho bhagavā pañcavaggiye bhikkhū āmantesi.",
@@ -222,6 +223,7 @@
         },
         {
           "number": 2,
+          "marks": [{"mark": "2", "after": "เสวิตัพพา."}],
           "pali": "เท๎วเม ภิกขะเว อันตา ปัพพะชิเตนะ นะ เสวิตัพพา. โย จายัง กาเมสุ กามะสุขัลลิกานุโยโค หีโน คัมโม โปถุชชะนิโก อะนะริโย อะนัตถะสัญ๎หิโต. โย จายัง อัตตะกิละมะถานุโยโค ทุกโข อะนะริโย อะนัตถะสัญหิโต.",
           "pali_roman": "Dveme bhikkhave antā pabbajitena na sevitabbā. Yo cāyaṃ kāmesu kāmasukhallikānuyogo hīno gammo pothujjaniko anariyo anatthasañhito. Yo cāyaṃ attakilamathānuyogo dukkho anariyo anatthasañhito.",
           "thai": "",

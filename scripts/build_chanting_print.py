@@ -253,6 +253,36 @@ def pali_words(text):
     return Markup(' '.join(out))
 
 
+def pali_marked(text, marks, first_half=None):
+    """`pali_words`, with the book's raised footnote marks put back.
+
+    A mark with `after` follows the word that ends that text; one without
+    goes at the end of the line. For a line set as two halves, pass the
+    other half as `first_half` when rendering the SECOND half: an `after`
+    mark found in the first half is not repeated, and end marks only go on
+    the second. Called with `first_half=False` for the first half.
+    """
+    if not text:
+        return text
+    if not marks:
+        return pali_words(text)
+    words = [str(pali_words(word)) for word in text.split(' ')]
+    second = first_half not in (None, False)
+    for item in marks:
+        sup = '<sup class="fn-sup">%s</sup>' % escape(item['mark'])
+        after = item.get('after')
+        if after:
+            if second and after in first_half:
+                continue
+            if after not in text:
+                continue
+            end = text.index(after) + len(after)
+            words[text[:end].count(' ')] += sup
+        elif first_half is None or second:
+            words[-1] += sup
+    return Markup(' '.join(words))
+
+
 # ── Contents, organised like Ajarn Owen's and Ajarn Sujan's books ──
 # (Josh, 2026-11-06.) The parts stay in the temple book's order, so monks
 # chanting from its Thai text can follow; they are numbered and given short,
@@ -650,6 +680,7 @@ def main():
                       autoescape=True)
     env.filters['book_spelling'] = book_spelling
     env.filters['pali_words'] = pali_words
+    env.filters['pali_marked'] = pali_marked
     env.filters['halves'] = halves
     env.filters['is_verse_chant'] = is_verse_chant
     template = env.get_template('print/chanting_book_print.html')

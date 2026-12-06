@@ -437,6 +437,7 @@
     }
     .page-footnotes p { margin: 0.5rem 0 0; }
     .page-footnotes .fn-mark { font-weight: bold; }
+    .fn-sup { font-size: 0.6em; line-height: 0; }
 
     /* The honesty note for a Pali-only chant. Quiet, but present in BOTH
        modes — it is true of the book, not of the app's presentation of it. */
@@ -719,7 +720,7 @@
                own way of saying the same thing and is hidden there instead;
                showing both would print the number twice. #}
             {% if chant.book_number %}<span class="chant-number-printed">{{ chant.book_number_printed or chant.book_number }}.</span> {% endif %}
-            {% if chant.title_thai %}{{ chant.title_thai }}{% elif chant.title_pali %}{{ chant.title_pali }}{% else %}{{ chant.title_english }}{% endif %}
+            {% if chant.title_thai %}{{ chant.title_thai }}{% elif chant.title_pali %}{{ chant.title_pali }}{% else %}{{ chant.title_english }}{% endif %}{% if chant.title_mark %}<sup class="fn-sup">{{ chant.title_mark }}</sup>{% endif %}
             {% if chant.title_thai and chant.title_pali %}<span class="page-chant-roman">{{ chant.title_pali }}</span>
             {% elif chant.title_thai and chant.title_roman %}<span class="page-chant-roman">{{ chant.title_roman }}</span>{% endif %}
             {% if chant.title_english and chant.title_thai or chant.title_english and chant.title_pali %}<span class="page-chant-english">{{ chant.title_english }}</span>{% endif %}
@@ -786,7 +787,8 @@
             {# Only the layers the book actually prints are ever guaranteed.
                A Pali-only page has no `thai`, and therefore no `paiboon`;
                nothing here fills that in. #}
-            {% if verse.pali %}<p class="layer layer-pali">{{ verse.pali }}</p>{% endif %}
+            {# `marks` are the raised footnote marks the page prints in this line. #}
+            {% if verse.pali %}<p class="layer layer-pali">{% if verse.marks %}{{ verse.pali|with_marks(verse.marks) }}{% else %}{{ verse.pali }}{% endif %}</p>{% endif %}
             {# `is-printed` marks a roman line the BOOK itself sets, rather than
                one this app romanised from the Thai. The back of the book — the
                Mahāsamaya Sutta and the suttas around it — is printed in roman
@@ -914,8 +916,10 @@
     <hr>
     {% for chant in noted %}
     <p>
-        <span class="fn-mark">{{ chant.title_english or chant.title_thai }}</span>
-        — {{ chant.source_printed }}
+        {# As the book prints it: the marker, then the reference. #}
+        {% if chant.source_printed_marker %}<span class="fn-mark">{{ chant.source_printed_marker }}.</span> {{ chant.source_printed }}
+        {% else %}<span class="fn-mark">{{ chant.title_english or chant.title_thai }}</span>
+        — {{ chant.source_printed }}{% endif %}
     </p>
     {% endfor %}
 </div>

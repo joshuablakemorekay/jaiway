@@ -161,6 +161,10 @@ Progress is kept at the bottom of this file.
   without the printed marker number (1., ๑.). 23 pages do this (7, 22, 25,
   29, 60, 78, 82, …). Not wrong text, but not the page's look either; one
   template change would add the marker. Page 59's is now a real footnote.
+  **Done 2026-12-06.** Every footnote now shows its printed number (1., ๑.),
+  and the raised marks are back in the lines: 80 marks on 72 pages, read off
+  the photographs, Thai ๑ where the page prints it (pages 7, 43, 47, 57, 82,
+  118, 120). The print PDF shows them too.
 
 - **A chant's last paragraph that starts on one page and ends on the
   next** shows wholly on the second page (so the colophon lands right).
@@ -186,6 +190,7 @@ Progress is kept at the bottom of this file.
 - **Printed stanza numbers in Thai digits.** The app shows every
   `printed_number` as 1., 2. …, but pages 241–245 print ๑., ๒. … (page
   237 prints Arabic). A small template change could follow each page.
+  **Done 2026-12-06** (`printed_numerals: 'thai'`, pages 216 and 241-245).
 
 - **Pali words quoted inside Thai prose keep ์.** The yamakkan fix
   (501547f) changed only `pali`, `word` and `reading` values, so Pali
@@ -209,6 +214,8 @@ Progress is kept at the bottom of this file.
   duration, because the prose layout can only be set for a whole chant.
   Same words, different look. **Josh's call:** leave it, or add a
   per-verse prose flag so a passage can run on.
+  **Done 2026-12-06** (Josh: as the book prints). Verses 197-212 now run on
+  as one paragraph, using the existing `para_start`/`para_layout` keys.
 
 ## Fixed so far (for the record)
 

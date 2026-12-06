@@ -121,6 +121,7 @@
         },
         {
           "number": 42,
+          "marks": [{"mark": "1"}],
           "pali": "อิติหิทัง อายัส๎มะโต โกณฑัญญัสสะ อัญญาโกณฑัญโญเต๎ววะ นามัง อะโหสีติ.",
           "pali_roman": "Itihidaṃ āyasmato koṇḍaññassa aññākoṇḍaññotveva nāmaṃ ahosīti.",
           "thai": "",

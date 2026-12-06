@@ -80,6 +80,7 @@
         },
         {
           "number": 26,
+          "marks": [{"mark": "1"}],
           "pali": "นะ ปัลลัตถิกายะ อันตะระฆะเร นิสีทิสสามีติ สิกขา กะระณียา.",
           "pali_roman": "na pallatthikāya antaraghare nisīdissāmīti sikkhā karaṇīyā.",
           "thai": "",

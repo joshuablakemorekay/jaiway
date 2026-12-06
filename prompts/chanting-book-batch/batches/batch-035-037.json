@@ -506,6 +506,7 @@
         },
         {
           "number": 21,
+          "marks": [{"mark": "1"}],
           "pali": "วุฏฐะหิ จะ ภะคะวา ตัมหา อาพาธา, ตะถาปะหีโน จะ ภะคะวะโต โส อาพาโธ อะโหสีติ.",
           "pali_roman": "vuṭṭhahi ca bhagavā tamhā ābādhā, tathāpahīno ca bhagavato so ābādho ahosīti.",
           "thai": "",

@@ -332,6 +332,7 @@
         },
         {
           "number": 7,
+          "marks": [{"mark": "๑"}],
           "pali": "ปุญญานิ ปะระโลกัส๎มิง ปะติฏฐา โหนติ ปาณินันติ.",
           "pali_roman": "puññāni paralokasmiṃ patiṭṭhā honti pāṇinanti.",
           "thai": "",

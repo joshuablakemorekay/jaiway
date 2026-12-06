@@ -246,6 +246,7 @@
         },
         {
           "number": 11,
+          "marks": [{"mark": "1"}],
           "pali": "อิเมหิ ปัญจะหิ อังเคหิ สะมันนาคะตัสสะ สามะเณรัสสะ ทัณฑะกัมมัง กาตุนติ.",
           "pali_roman": "Imehi pañcahi aṅgehi samannāgatassa sāmaṇerassa daṇḍakammaṃ kātunti.",
           "thai": "",

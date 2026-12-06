@@ -86,6 +86,7 @@
    "verses": [
     {
      "number": 1,
+     "marks": [{"mark": "1"}],
      "page": 77,
      "pali": "(สะรัชชัง สะเสนัง สะพันธุง นะรินทัง, ปะริตตานุภาโว สะทา รักขะตูติ)",
      "pali_roman": "(Sarajjaṃ sasenaṃ sabandhuṃ narindaṃ, parittānubhāvo sadā rakkhatū ti)",

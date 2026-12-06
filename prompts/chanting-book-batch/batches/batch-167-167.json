@@ -135,6 +135,7 @@
         },
         {
           "number": 24,
+          "marks": [{"mark": "1"}],
           "pali": "สัพพัตถะ โสตถิง คัจฉันติ ตันเตสัง มังคะละมุตตะมันติ.",
           "pali_roman": "Sabbattha sotthiṃ gacchanti tantesaṃ maṅgalamuttamanti.",
           "thai": "",

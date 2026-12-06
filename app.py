@@ -1646,6 +1646,7 @@ app.jinja_env.globals.update(get_formality_badge=get_formality_badge)
 # `entry.verses | verse_paragraphs`.
 app.jinja_env.filters['verse_paragraphs'] = chanting.verse_paragraphs
 app.jinja_env.filters['thai_digits'] = chanting.thai_digits
+app.jinja_env.filters['with_marks'] = chanting.with_marks
 app.jinja_env.filters['verse_halves'] = chanting_layout.halves
 app.jinja_env.filters['is_verse_chant'] = chanting_layout.is_verse_chant
 
