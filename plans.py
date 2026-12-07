@@ -115,7 +115,7 @@ SUBSCRIPTION_TIERS = {
             '✓ Survival Thai — phrases to start speaking straight away',
             '✓ Personal learning path, with weekly targets',
             '✓ Theravada Buddhism teachings, and how to practise them anywhere',
-            '✓ The Chanting Book — 305 chants with commentary',
+            '✓ The Chanting Book — 308 chants with commentary',
             '✓ Dhamma talks, in Thai and English wherever a translation exists',
             '✓ Pra Kru Bob Dhamma articles',
             '✓ Guided meditation sessions, timer & techniques',
