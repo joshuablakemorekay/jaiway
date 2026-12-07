@@ -6,7 +6,7 @@ either breaks a chant deliberately in the way that actually happened, or pins a
 case that looks like a failure and is not.
 
 The last two tests run against the real `chanting.py`. They are the invariant
-the pass established — all 310 chants (305 until the 2026-12 page review) carrying the five commentary fields — and
+the pass established — all 308 chants (305 until the 2026-12 page review) carrying the five commentary fields — and
 without them nothing stops chant 306 arriving without any.
 """
 import os

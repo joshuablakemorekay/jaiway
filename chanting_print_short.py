@@ -7,7 +7,7 @@ two or three sentences per section, keeping where the chant comes from and
 what it means.
 
 Kept in its own file rather than as extra fields in chanting.py, because
-chanting.py holds 305 chants of verified Pali and editing every one of
+chanting.py holds 308 chants of verified Pali and editing every one of
 them is exactly the kind of change that file's workflow avoids. The app
 never reads this file.
 
