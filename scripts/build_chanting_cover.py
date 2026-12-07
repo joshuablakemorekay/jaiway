@@ -78,7 +78,7 @@ def main():
     html = env.get_template('print/chanting_cover.html').render(
         book=chanting.BOOK, title=PRINT_TITLE, proof=not args.final, built_on=datetime.date.today().isoformat(),
         trim_w=TRIM_W, bleed=BLEED, spine=spine, sheet_w=sheet_w, sheet_h=sheet_h,
-        spine_font=spine_font, volume=volume,
+        spine_font=spine_font, volume=volume, chant_count=len(chanting.PRINTED_CHANTS),
         print_fonts_url='file:///' + PRINT_FONTS.replace(os.sep, '/'),
         emblem_url=('file:///' + emblem.replace(os.sep, '/')) if emblem else None)
 
