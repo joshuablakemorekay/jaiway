@@ -44,7 +44,17 @@ MAIN_PHOTO = '68E77843-0923-436B-9897-9F1A1DF70679.jpg'
 # Left out of the collage at Josh's request (2026-12-05), to give the others
 # more room: two monks under the autumn trees, and the framed portrait with
 # the fan (the main monk again). The files stay in the Photos folder.
-LEFT_OUT = {'IMG_1808.jpg', 'IMG_1824.jpg'}
+LEFT_OUT = {'IMG_1808.jpg', 'IMG_1824.jpg',
+            # Taken out on 2026-12-11 (Josh). They stay in Photos because
+            # build_monk_portraits.py still crops IMG_1725, IMG_1759 and
+            # IMG_1779 for the monks page.
+            'IMG_1725.jpg',     # chanting beside the yellow 170 fan
+            'IMG_1801.jpg',     # meditating in the shrine room
+            'IMG_1759.JPG',     # by the window with the red fan (also a monks-page portrait)
+            'IMG_1779.JPG',     # hands together, yellow fan (also a monks-page portrait)
+            # Replaced by "IMG_1805 replacement (screenshot 2026-12-11).png",
+            # Josh's choice, knowing it is only 223 x 276 pixels.
+            'IMG_1805.jpg'}
 # The backdrop behind the main monk: the top of this photo of the shrine,
 # above the three monks seated in front of it.
 BACKDROP, BACKDROP_TOP = 'IMG_1711.JPG', 0.55
@@ -59,6 +69,24 @@ NOT_FIRST = {'81117F8C-7160-4FB5-99FA-F8A7A1030670.PNG',   # sofa: laughing monk
 NOT_LAST = {'IMG_1719.jpg'}                                # reading by the window
 # Photos that must sit in the top row of the right page (Josh, 2026-12-05).
 TOP_ROW = {'IMG_1829.JPG'}                                 # the temple steps and the fan
+# Photos to print bigger: the layout puts them in the tallest row of their
+# part of the page (Josh, 2026-12-11).
+BIG = {'IMG_1719.jpg',                                     # reading by the window
+       'IMG_1711.JPG'}                                     # three monks at the shrine
+# BIG photos that also move to the right page, where the rows are taller.
+RIGHT_PAGE = {'IMG_1719.jpg'}
+# Pairs of photos that swap places in the running order, which decides the
+# part of the page each lands in (Josh, 2026-12-11: the shrine photo takes the
+# big place of the monk in yellow, who moves up among the small rows).
+SWAPS = [('IMG_1711.JPG', 'IMG_1762.JPG')]
+# Photos with someone at their LEFT edge who must not be cut or faded (Josh,
+# 2026-12-11): never first in a row, painted over their left neighbour, and
+# any side trim comes off the right only.
+KEEP_LEFT = {'IMG_1931.jpg',                               # the woman behind, top left
+             '079A17D9-EC54-414B-AE80-C8446207CE85.PNG'}   # the monk by the temple sign
+# Photos with a head right at their TOP edge: a narrow fade along the top, so
+# the photo above does not show through the face (Josh, 2026-12-11).
+KEEP_TOP = {'IMG_1762.JPG'}                                # the monk in yellow, centre
 
 
 class Aspect(float):
@@ -97,6 +125,24 @@ def feather_mask(w, h, f):
     m = Image.new('L', (w, h), 0)
     m.paste(255, (f, f, w - f, h - f))
     return m.filter(ImageFilter.GaussianBlur(f / 1.5))
+
+
+def pad_mirror(im, top, left):
+    """Grow a photo by `top` and `left` pixels, filling the new strips with a
+    blurred mirror of the photo's own edge."""
+    out = Image.new('RGB', (im.width + left, im.height + top))
+    out.paste(im, (left, top))
+    if top:
+        band = im.crop((0, 0, im.width, top)).transpose(Image.FLIP_TOP_BOTTOM)
+        out.paste(band, (left, 0))
+    if left:
+        band = out.crop((left, 0, left + left, out.height)).transpose(Image.FLIP_LEFT_RIGHT)
+        out.paste(band, (0, 0))
+    blurred = out.filter(ImageFilter.GaussianBlur(max(top, left) / 3))
+    keep = Image.new('L', out.size, 0)
+    keep.paste(255, (left, top, out.width, out.height))
+    keep = keep.filter(ImageFilter.GaussianBlur(max(top, left) / 6))
+    return Image.composite(out, blurred, keep)
 
 
 def partition(aspects, k):
@@ -139,7 +185,8 @@ def plan(aspects, W, H, k=None):
             if any(len(r) < 2 or len(r) > 6 for r in rows):
                 continue
             if any(getattr(a[r[0]], 'name', '') in NOT_FIRST or
-                   getattr(a[r[-1]], 'name', '') in NOT_LAST for r in rows):
+                   getattr(a[r[-1]], 'name', '') in NOT_LAST or
+                   getattr(a[r[0]], 'name', '') in KEEP_LEFT for r in rows):
                 continue
             if any(getattr(a[i], 'name', '') in TOP_ROW for r in rows[1:] for i in r):
                 continue
@@ -155,6 +202,9 @@ def plan(aspects, W, H, k=None):
                 score = trim
             else:
                 score = (1 - T / H) * 3   # gaps cost side trims, so weigh them heavily
+            # A BIG photo in anything shorter than the tallest row costs a lot.
+            score += 0.15 * sum(1 - heights[n] / max(heights) for n, r in enumerate(rows)
+                         for i in r if getattr(a[i], 'name', '') in BIG)
             if best is None or score < best[0]:
                 best = (score, [[order[i] for i in r] for r in rows], heights, T)
     return best
@@ -177,11 +227,13 @@ def render(page, files, aspects, x0, y0, W, H, k=None):
             tiles.append((rn, cn, i, x, y, w, h * s, p))
             x += w
         y += p
+    for r, h in zip(rows, heights):
+        print('   ', round(h / MM), 'mm:', ', '.join(os.path.basename(files[i])[:12] for i in r))
     print(f'  rows={[len(r) for r in rows]} bottom-trim={100 * (1 - s):.1f}% spare={spare / MM:.1f}mm')
     worst = 0
     # Paint top row first, so each lower row lies over the robes at the bottom
     # of the row above, never over the heads at the top of its own photos.
-    for rn, cn, i, x, y, w, ch, p in sorted(tiles, key=lambda t: (t[0], os.path.basename(files[t[2]]) in NOT_LAST, t[1] % 2)):
+    for rn, cn, i, x, y, w, ch, p in sorted(tiles, key=lambda t: (t[0], os.path.basename(files[t[2]]) in NOT_LAST | KEEP_LEFT, t[1] % 2)):
         im = load(files[i])
         im = im.crop((0, 0, im.width, round(im.height * s)))      # bottom trim only
         dw, dh = round(w + 2 * OVERLAP), round(p + 2 * OVERLAP)
@@ -191,9 +243,20 @@ def render(page, files, aspects, x0, y0, W, H, k=None):
         worst = max(worst, side)
         if side > MAX_SIDE:
             print(f'    ! {os.path.basename(files[i])} loses {100 * side:.1f}% each side')
-        ox = (im.width - dw) // 2
-        im = im.crop((ox, 0, ox + dw, dh))                         # keep the top
-        page.paste(im, (round(x - OVERLAP), round(y - OVERLAP)), feather_mask(dw, dh, FEATHER))
+        name = os.path.basename(files[i])
+        # A face right at the top (or left) edge would sit in the soft fade.
+        # So the photo is drawn a fade's width further in, and the strip it
+        # leaves is filled with a blurred mirror of its own edge: the normal
+        # soft fade then falls on that strip, never on the face, and there is
+        # no hard line anywhere (Josh, 2026-12-11).
+        pt = round(FEATHER * 1.2) if name in KEEP_TOP | KEEP_LEFT else 0
+        pl = round(FEATHER * 1.2) if name in KEEP_LEFT else 0
+        ox = 0 if name in KEEP_LEFT else (im.width - dw) // 2
+        im = im.crop((ox, 0, ox + dw - pl, dh - pt))               # keep the top
+        if pt or pl:
+            im = pad_mirror(im, pt, pl)
+        mask = feather_mask(dw, dh, FEATHER)
+        page.paste(im, (round(x - OVERLAP), round(y - OVERLAP)), mask)
     print(f'  most trimmed from one side of any photo: {100 * worst:.1f}%')
     return rows
 
@@ -290,6 +353,15 @@ def main():
     keep = [n for n, f in enumerate(files)
             if os.path.basename(f) != MAIN_PHOTO and os.path.basename(f) not in LEFT_OUT]
     files, aspects = [files[n] for n in keep], [aspects[n] for n in keep]
+    # RIGHT_PAGE photos go last, so they fall on the right page (Josh, 2026-12-11).
+    last = [n for n, f in enumerate(files) if os.path.basename(f) in RIGHT_PAGE]
+    order = [n for n in range(len(files)) if n not in last] + last
+    names = [os.path.basename(files[n]) for n in order]
+    for a, b in SWAPS:
+        i, j = names.index(a), names.index(b)
+        order[i], order[j] = order[j], order[i]
+        names[i], names[j] = names[j], names[i]
+    files, aspects = [files[n] for n in order], [aspects[n] for n in order]
 
     # Left page: the main monk of all and his title fan, cut out of their
     # background, standing large in the top-left corner IN FRONT of the photos
@@ -299,7 +371,9 @@ def main():
     main_fig = soft_hem(sized(Image.open(MAIN_CUTOUT).convert('RGBA'), width=W * 0.62))
     side_h = round(main_fig.height * 1.0)    # rows beside him; the rows below start under his hem, not behind it
     side_x = round(main_fig.width * 0.93)    # only the very edge of his robe stands over these photos
-    fig = sized(remove_white(load(CUTOUT)), height=H * 0.45)
+    # A soft hem like the main monk's, so his robe has no straight cut-off
+    # line at the bottom (Josh, 2026-12-11: no hard lines anywhere).
+    fig = soft_hem(sized(remove_white(load(CUTOUT)), height=H * 0.45), share=0.08)
     top_h = H - round(fig.height * 0.88)     # only the top of the bowl monk's head rises over these rows
     side_w = W - round(fig.width * 0.80)     # and only the edge of his robe over these
 
