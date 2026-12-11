@@ -31,7 +31,7 @@ import sys
 from collections import deque
 
 import numpy as np
-from PIL import Image, ImageFilter, ImageOps
+from PIL import Image, ImageChops, ImageFilter, ImageOps
 
 FOLDER = os.path.join(os.path.expanduser('~'), 'OneDrive', 'Documents', 'Documents',
                       'SMOALD', 'Jaiway', 'Digital Chanting Book')
@@ -91,6 +91,27 @@ KEEP_LEFT = {'IMG_1931.jpg',                               # the woman behind, t
 # Photos with a head right at their TOP edge: a narrow fade along the top, so
 # the photo above does not show through the face (Josh, 2026-12-11).
 KEEP_TOP = {'IMG_1762.JPG'}                                # the monk in yellow, centre
+# The main monk is drawn a little smaller than the space the layout keeps for
+# him (Josh, 2026-12-11), so every photo stays exactly where it was.
+MAIN_LAYOUT_W, MAIN_DRAWN_W = 0.62, 0.57    # shares of the page width
+# Photos redrawn on top once the rows are done (Josh, 2026-12-11).
+REDRAW = {'IMG_1717.PNG': dict(grow_down=9, keep_top=True)}                # on the temple steps: show the sandals
+# Moved from the left page to the right one (Josh, 2026-12-11). It keeps its
+# place in the left page's layout, so nothing else there moves, but is not
+# drawn there: the shrine backdrop shows in its spot instead.
+HIDE = {'6E431919-17A8-44F5-BA1B-5C0989B8D7FC.PNG'}            # praying monk
+# On the right page, inside the place of the photo with the certificate
+# (Josh, 2026-12-11): that photo drawn a bit smaller at the right of its
+# place, the praying monk (whole) in the room on its left, and a soft blur
+# of the certificate photo filling the place underneath so there are no
+# gaps. Boxes are (left, top, width, height) in mm on the page.
+SHRINK_PLACE = 'IMG_1785.jpg'
+PLACE_ON_RIGHT = [('IMG_1785.jpg', (90, 64.5, 73, 50)),
+                  ('6E431919-17A8-44F5-BA1B-5C0989B8D7FC.PNG', (62, 62.5, 30.4, 54))]
+# Below this many mm from the top of the page the shrine backdrop behind the
+# main monk is a soft blurred mirror of itself, so the strip under his hem
+# (with the top of a seated monk's head in it) is gone (Josh, 2026-12-11).
+BACKDROP_END_MM = 126
 
 
 class Aspect(float):
@@ -214,7 +235,7 @@ def plan(aspects, W, H, k=None):
     return best
 
 
-def render(page, files, aspects, x0, y0, W, H, k=None):
+def render(page, files, aspects, x0, y0, W, H, k=None, cover=None):
     score, rows, heights, T = plan(aspects, W, H, k)
     names = lambda i: os.path.basename(files[i])
     for a, b in PLACE_SWAPS:
@@ -268,9 +289,84 @@ def render(page, files, aspects, x0, y0, W, H, k=None):
         if pt or pl:
             im = pad_mirror(im, pt, pl)
         mask = feather_mask(dw, dh, FEATHER)
-        page.paste(im, (round(x - OVERLAP), round(y - OVERLAP)), mask)
+        if name == SHRINK_PLACE:
+            im = im.filter(ImageFilter.GaussianBlur(FEATHER))
+        if name not in HIDE:
+            at = (round(x - OVERLAP), round(y - OVERLAP))
+            page.paste(im, at, mask)
+            if cover is not None:   # how much of each spot the photos cover
+                box = (*at, at[0] + dw, at[1] + dh)
+                cover.paste(ImageChops.lighter(cover.crop(box), mask), box)
+        PLACES[name] = (files[i], x, y, w, p)
     print(f'  most trimmed from one side of any photo: {100 * worst:.1f}%')
     return rows
+
+
+PLACES = {}   # photo name -> (file, x, y, width, height) where render() put it
+
+
+def mirror_below(im, h):
+    """Make a photo h pixels tall by mirroring its own bottom edge, blurred,
+    into the extra strip, so a soft fade there never shows a hard line."""
+    if im.height >= h:
+        return im
+    band = im.crop((0, 2 * im.height - h, im.width, im.height)).transpose(Image.FLIP_TOP_BOTTOM)
+    tall = Image.new('RGB', (im.width, h))
+    tall.paste(im, (0, 0))
+    tall.paste(band.filter(ImageFilter.GaussianBlur(FEATHER / 4)), (0, im.height))
+    return tall
+
+
+def soft_extend(im, n, down):
+    """Grow a picture n pixels downwards (or to the right) with a blurred
+    mirror of its own edge, joined by a soft seam."""
+    w, h = im.size
+    if down:
+        n = min(n, h)
+        band = im.crop((0, h - n, w, h)).transpose(Image.FLIP_TOP_BOTTOM)
+        out = Image.new('RGB', (w, h + n)); out.paste(im, (0, 0)); out.paste(band, (0, h))
+        seam = Image.new('L', out.size, 0); seam.paste(255, (0, h, w, h + n))
+    else:
+        n = min(n, w)
+        band = im.crop((w - n, 0, w, h)).transpose(Image.FLIP_LEFT_RIGHT)
+        out = Image.new('RGB', (w + n, h)); out.paste(im, (0, 0)); out.paste(band, (w, 0))
+        seam = Image.new('L', out.size, 0); seam.paste(255, (w, 0, w + n, h))
+    seam = seam.filter(ImageFilter.GaussianBlur(FEATHER / 2))
+    return Image.composite(out.filter(ImageFilter.GaussianBlur(FEATHER)), out, seam)
+
+
+def place(page, f, x, y, w, h):
+    """Draw a whole photo, sharpened a touch, with its soft edge, so that it
+    fills the box (x, y, w, h) in pixels plus the usual overlap round it."""
+    im = load(f)
+    dw, dh = round(w + 2 * OVERLAP), round(h + 2 * OVERLAP)
+    sc = max(dw / im.width, dh / im.height)
+    im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
+    ox, oy = (im.width - dw) // 2, (im.height - dh) // 2
+    im = im.crop((ox, oy, ox + dw, oy + dh))
+    im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+    page.paste(im, (round(x - OVERLAP), round(y - OVERLAP)), feather_mask(dw, dh, FEATHER))
+
+
+def redraw(page, name, grow_down=0, keep_top=False):
+    """Draw a photo again over its own place, now that the rows are done,
+    its place made grow_down mm taller to show more of its bottom. With
+    keep_top the top half is left as first drawn (the scale is the same, so
+    it lines up) and only the bottom changes."""
+    f, x, y, w, p = PLACES[name]
+    im = load(f)
+    dh = round(p + grow_down * MM + 2 * OVERLAP)
+    dw = round(w + 2 * OVERLAP)
+    sc = dw / im.width if keep_top else max(dw / im.width, dh / im.height)
+    im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
+    im = mirror_below(im, dh)
+    ox = (im.width - dw) // 2
+    im = im.crop((ox, 0, ox + dw, dh))
+    mask = feather_mask(dw, dh, FEATHER)
+    if keep_top:
+        ramp = np.clip((np.arange(dh) / dh - 0.4) / 0.2, 0, 1)
+        mask = Image.fromarray((np.asarray(mask) * ramp[:, None]).astype(np.uint8))
+    page.paste(im, (round(x - OVERLAP), round(y - OVERLAP)), mask)
 
 
 def remove_white(im, thresh=232):
@@ -380,9 +476,11 @@ def main():
     # (Josh, 2026-12-05), to match the monk with the bowl at the bottom right
     # of the next page. 23 photos run on beside and below him.
     left = Image.new('RGB', (PAGE_W, PAGE_H), BG)
-    main_fig = soft_hem(sized(Image.open(MAIN_CUTOUT).convert('RGBA'), width=W * 0.62))
-    side_h = round(main_fig.height * 1.0)    # rows beside him; the rows below start under his hem, not behind it
-    side_x = round(main_fig.width * 0.93)    # only the very edge of his robe stands over these photos
+    main_cut = Image.open(MAIN_CUTOUT).convert('RGBA')
+    layout_fig = sized(main_cut, width=W * MAIN_LAYOUT_W)
+    main_fig = soft_hem(sized(main_cut, width=W * MAIN_DRAWN_W))
+    side_h = round(layout_fig.height * 1.0)  # rows beside him; the rows below start under his hem, not behind it
+    side_x = round(layout_fig.width * 0.93)  # only the very edge of his robe stands over these photos
     # A soft hem like the main monk's, so his robe has no straight cut-off
     # line at the bottom (Josh, 2026-12-11: no hard lines anywhere).
     fig = soft_hem(sized(remove_white(load(CUTOUT)), height=H * 0.45), share=0.08)
@@ -405,9 +503,10 @@ def main():
     print(f'{n_left} photos on the left page, {len(files) - n_left} on the right')
     lf, la = files[:n_left], aspects[:n_left]
     print('left page, beside the main monk')
-    render(left, lf[:n_side], la[:n_side], OUTER + side_x, TOP, W - side_x, side_h)
+    cover = Image.new('L', (PAGE_W, PAGE_H), 0)
+    render(left, lf[:n_side], la[:n_side], OUTER + side_x, TOP, W - side_x, side_h, cover=cover)
     print('left page, below')
-    render(left, lf[n_side:], la[n_side:], OUTER, TOP + side_h, W, H - side_h)
+    render(left, lf[n_side:], la[n_side:], OUTER, TOP + side_h, W, H - side_h, cover=cover)
     # Behind him and the fan: the shrine at Wat Mahathat, taken from the top of
     # one of the photos (above the monks seated in it), so he stands IN FRONT
     # of the collage like the bowl monk, without covering anyone (Josh,
@@ -419,13 +518,30 @@ def main():
     shrine = shrine.resize((round(shrine.width * sc), round(shrine.height * sc)), Image.LANCZOS)
     ox = (shrine.width - bw) // 2
     shrine = shrine.crop((ox, 0, ox + bw, bh))
+    # Same scale and place as before, but from BACKDROP_END_MM down (where
+    # the top of a seated monk's head was) it is a soft blurred mirror of
+    # the shrine just above, and it carries on the same way under the photos
+    # beside and below, so its own soft edge fades out UNDER them instead of
+    # leaving a pale band (Josh, 2026-12-11).
+    cut = min(bh, round(BACKDROP_END_MM * MM - (TOP - OVERLAP)))
+    reach = round(FEATHER * 4)
+    shrine = shrine.crop((0, 0, bw, cut))
+    shrine = soft_extend(soft_extend(shrine, bh + reach - cut, down=True), reach, down=False)
+    bw, bh = shrine.size
     # Painted under the photos beside and below, so they keep their edges.
     under = left.copy()
     left.paste(BG, (0, 0, PAGE_W, PAGE_H))
     left.paste(shrine, (round(OUTER - OVERLAP), round(TOP - OVERLAP)), feather_mask(bw, bh, FEATHER * 4))
-    painted = Image.fromarray((np.asarray(under).astype(np.int16) != np.array(BG)).any(axis=2)
-                              .astype(np.uint8) * 255).filter(ImageFilter.GaussianBlur(2))
-    left.paste(under, (0, 0), painted)
+    # The photos' soft edges fade into the backdrop, not into a cream band
+    # (Josh, 2026-12-11): take the cream back out of each edge pixel, then
+    # lay the photos over the backdrop by how much they cover.
+    a = np.asarray(cover).astype(np.float32)[:, :, None] / 255
+    u = np.asarray(under).astype(np.float32)
+    photo = (u - (1 - a) * np.array(BG, np.float32)) / np.maximum(a, 1e-3)
+    photo = Image.fromarray(np.clip(photo, 0, 255).astype(np.uint8))
+    left.paste(photo, (0, 0), cover)
+    for name, args in REDRAW.items():
+        redraw(left, name, **args)
     # A tighter glow than the bowl monk's: photos sit close beside him.
     stand(left, main_fig, round(OUTER * 0.5), round(TOP * 0.5), reach_mm=4)
 
@@ -438,6 +554,8 @@ def main():
     render(right, rf[:n_top], ra[:n_top], INNER, TOP, W, top_h, 3)
     print('right page, beside the figure')
     render(right, rf[n_top:], ra[n_top:], INNER, TOP + top_h, side_w, H - top_h, 2)
+    for name, (bx, by, bw_, bh_) in PLACE_ON_RIGHT:
+        place(right, os.path.join(PHOTOS, name), bx * MM, by * MM, bw_ * MM, bh_ * MM)
     stand(right, fig, round(PAGE_W - OUTER * 0.5 - fig.width), round(PAGE_H - BOTTOM * 0.5 - fig.height),
           reach_mm=4)
 
