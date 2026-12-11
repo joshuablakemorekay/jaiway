@@ -79,6 +79,10 @@ RIGHT_PAGE = {'IMG_1719.jpg'}
 # part of the page each lands in (Josh, 2026-12-11: the shrine photo takes the
 # big place of the monk in yellow, who moves up among the small rows).
 SWAPS = [('IMG_1711.JPG', 'IMG_1762.JPG')]
+# Pairs of photos that swap their finished places on the page, after the
+# layout is worked out (Josh, 2026-12-11: the monk reading by the window and
+# the two monks with the woman behind, in the bottom row of the right page).
+PLACE_SWAPS = [('IMG_1719.jpg', 'IMG_1931.jpg')]
 # Photos with someone at their LEFT edge who must not be cut or faded (Josh,
 # 2026-12-11): never first in a row, painted over their left neighbour, and
 # any side trim comes off the right only.
@@ -212,6 +216,14 @@ def plan(aspects, W, H, k=None):
 
 def render(page, files, aspects, x0, y0, W, H, k=None):
     score, rows, heights, T = plan(aspects, W, H, k)
+    names = lambda i: os.path.basename(files[i])
+    for a, b in PLACE_SWAPS:
+        at = {names(i): (r, c) for r, row in enumerate(rows) for c, i in enumerate(row)}
+        if a in at and b in at:
+            (ra, ca), (rb, cb) = at[a], at[b]
+            rows[ra][ca], rows[rb][cb] = rows[rb][cb], rows[ra][ca]
+    heights = [W / sum(aspects[i] for i in r) for r in rows]
+    T = sum(heights)
     s = min(1.0, H / T)                    # share of each photo's height kept
     # Any spare height is shared out by making every row a little taller
     # (photos grow and lose a sliver from each side), instead of leaving gaps.
