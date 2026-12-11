@@ -26,7 +26,7 @@ OUT = os.path.join(BOOK_FOLDER, 'Monks')
 # key: (original file in Photos, crop box)
 PORTRAITS = {
     'laow':    ('68E77843-0923-436B-9897-9F1A1DF70679.jpg', (80, 0, 934, 854)),
-    'robert':  ('IMG_1785.jpg', (300, 0, 1099, 799)),
+    'robert':  ('IMG_1785.jpg', (380, 215, 920, 755)),   # tighter, face matches the others (2026-12-11)
     'wichet':  ('IMG_1779.JPG', (0, 40, 1206, 1246)),
     'apichat': ('IMG_1759.JPG', (0, 380, 1366, 1746)),
     'joshua':  ('IMG_1725.jpg', (170, 0, 817, 647)),
