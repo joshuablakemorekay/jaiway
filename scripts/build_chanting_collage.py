@@ -112,6 +112,22 @@ PLACE_ON_RIGHT = [('IMG_1785.jpg', (90, 64.5, 73, 50)),
 # main monk is a soft blurred mirror of itself, so the strip under his hem
 # (with the top of a seated monk's head in it) is gone (Josh, 2026-12-11).
 BACKDROP_END_MM = 126
+# A different photo drawn in a photo's place, the layout left exactly as it
+# was (Josh, 2026-12-12, the row of three in the middle of the right page):
+# the 170-fan screenshot moves into the place of the monk praying in the
+# shrine room, the Wat Mahathat house fills the fan's old place, and the
+# golden Buddha by the temple sign takes the place of the monk meditating in
+# the shrine room. Each new photo is cropped to fill its place.
+SUBSTITUTE = {'IMG_1802.jpg': 'IMG_1805 replacement (screenshot 2026-12-11).png',
+              'IMG_1805 replacement (screenshot 2026-12-11).png': 'IMG_1514.jpeg',
+              'IMG_1803.jpg': 'IMG_1958.JPG'}
+# Photos only ever drawn in another photo's place, never laid out themselves.
+ONLY_SUBSTITUTE = {'IMG_1514.jpeg', 'IMG_1958.JPG'}
+# The left edge of a photo's place moved this many mm to the right, and its
+# left neighbour made that much wider (Josh, 2026-12-12: the tree and the red
+# sign come off the left of the golden Buddha, and more of the house shows).
+# The photo keeps its size and the rest of it stays where it was.
+MOVE_LEFT_EDGE = {'IMG_1803.jpg': 20}
 
 
 class Aspect(float):
@@ -260,6 +276,14 @@ def render(page, files, aspects, x0, y0, W, H, k=None, cover=None):
             tiles.append((rn, cn, i, x, y, w, h * s, p))
             x += w
         y += p
+    cut = {}   # tile index -> pixels taken off its left by MOVE_LEFT_EDGE
+    for n, t in enumerate(tiles):
+        d = MOVE_LEFT_EDGE.get(os.path.basename(files[t[2]]), 0) * MM
+        if d and t[1] > 0:
+            cut[t[2]] = round(d)
+            tiles[n] = t[:3] + (t[3] + d, t[4], t[5] - d) + t[6:]
+            m = n - 1   # its left neighbour, the tile just before it
+            tiles[m] = tiles[m][:5] + (tiles[m][5] + d,) + tiles[m][6:]
     for r, h in zip(rows, heights):
         print('   ', round(h / MM), 'mm:', ', '.join(os.path.basename(files[i])[:12] for i in r))
     print(f'  rows={[len(r) for r in rows]} bottom-trim={100 * (1 - s):.1f}% spare={spare / MM:.1f}mm')
@@ -267,12 +291,14 @@ def render(page, files, aspects, x0, y0, W, H, k=None, cover=None):
     # Paint top row first, so each lower row lies over the robes at the bottom
     # of the row above, never over the heads at the top of its own photos.
     for rn, cn, i, x, y, w, ch, p in sorted(tiles, key=lambda t: (t[0], os.path.basename(files[t[2]]) in NOT_LAST | KEEP_LEFT, t[1] % 2)):
-        im = load(files[i])
+        name = os.path.basename(files[i])
+        im = load(os.path.join(PHOTOS, SUBSTITUTE[name]) if name in SUBSTITUTE else files[i])
         im = im.crop((0, 0, im.width, round(im.height * s)))      # bottom trim only
         dw, dh = round(w + 2 * OVERLAP), round(p + 2 * OVERLAP)
-        sc = max(dw / im.width, dh / im.height)
+        c = cut.get(i, 0)
+        sc = max((dw + c) / im.width, dh / im.height)   # its size before the cut
         im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
-        side = (im.width - dw) / 2 / im.width
+        side = (im.width - dw - c) / 2 / im.width
         worst = max(worst, side)
         if side > MAX_SIDE:
             print(f'    ! {os.path.basename(files[i])} loses {100 * side:.1f}% each side')
@@ -284,7 +310,7 @@ def render(page, files, aspects, x0, y0, W, H, k=None, cover=None):
         # no hard line anywhere (Josh, 2026-12-11).
         pt = round(FEATHER * 1.2) if name in KEEP_TOP | KEEP_LEFT else 0
         pl = round(FEATHER * 1.2) if name in KEEP_LEFT else 0
-        ox = 0 if name in KEEP_LEFT else (im.width - dw) // 2
+        ox = 0 if name in KEEP_LEFT else (im.width - dw - c) // 2 + c
         im = im.crop((ox, 0, ox + dw - pl, dh - pt))               # keep the top
         if pt or pl:
             im = pad_mirror(im, pt, pl)
@@ -459,7 +485,7 @@ def main():
     # The main monk's photo is not in the rows (he stands cut out at the top
     # left), and nor are the two left out.
     keep = [n for n, f in enumerate(files)
-            if os.path.basename(f) != MAIN_PHOTO and os.path.basename(f) not in LEFT_OUT]
+            if os.path.basename(f) != MAIN_PHOTO and os.path.basename(f) not in LEFT_OUT | ONLY_SUBSTITUTE]
     files, aspects = [files[n] for n in keep], [aspects[n] for n in keep]
     # RIGHT_PAGE photos go last, so they fall on the right page (Josh, 2026-12-11).
     last = [n for n, f in enumerate(files) if os.path.basename(f) in RIGHT_PAGE]
