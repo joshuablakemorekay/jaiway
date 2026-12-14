@@ -646,11 +646,29 @@ def book_ids(book):
     return ids
 
 
+# Three layers print in their own colours, not the app's (Josh, 2026-12-14).
+# A printed page cannot switch on the app's colour-blind mode, so the book
+# has to work for everyone at once:
+# - the app's green JaiScript and clay Pali look almost the same to
+#   red-green colour-blind readers (about 1 in 12 men);
+# - the app's Thai purple (#2D1B4E) is so dark it prints nearly black.
+# These three were chosen together so that every pair of colours on a chant
+# page stays clearly different in normal, deuteranope and protanope vision,
+# and each passes 5.5:1 contrast on white: teal JaiScript, a deeper
+# orange-brown Pali and a clear mid purple Thai. Change them together.
+PRINT_LAYER_COLOURS = {
+    'paiboon': '#006D6F',      # JaiScript: teal (app: green #1B6E1B)
+    'pali_roman': '#9C4A00',   # Pali, romanised: orange-brown (app: #A0522D)
+    'thai': '#8E44AD',         # Thai meaning: mid purple (app: #2D1B4E)
+}
+
+
 def app_colours():
     """The app's own colours, for the full-colour edition, read from the
     same places the app reads them: the palette in static/css/base.css and
     each layer's colour in chanting.CHANT_LAYERS. Nothing is copied by hand,
-    so the printed book can never drift from /chanting.
+    so the printed book can never drift from /chanting, except the three
+    layers PRINT_LAYER_COLOURS sets on purpose for print.
 
     Only the FIRST :root block counts. Later blocks (colour-blind mode, for
     one) override some values for readers who switch them on, and the book
@@ -673,8 +691,10 @@ def app_colours():
             return resolve(m.group(2))
         raise KeyError(f'{m.group(1)} is not set in the :root block of base.css')
 
+    layers = {layer['key']: resolve(layer['colour']) for layer in chanting.CHANT_LAYERS}
+    layers.update(PRINT_LAYER_COLOURS)
     return {
-        'layers': {layer['key']: resolve(layer['colour']) for layer in chanting.CHANT_LAYERS},
+        'layers': layers,
         'purple': palette['--royal-purple'],
         'red': palette['--temple-red'],
         'saffron': palette['--saffron-text'],
