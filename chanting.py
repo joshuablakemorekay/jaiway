@@ -63874,10 +63874,14 @@ apply_corrections(CHANTS)
 # scripts); the three meaning layers are cool or neutral, so a glance tells you
 # whether you are looking at something to chant or something to understand.
 #
-# JaiScript reads through --cb-paiboon first. That variable only
-# exists while Learning Support's colour-blind option is on, and it turns the
-# layer blue: in green it looked almost the same as the clay Pali (Romanised)
-# line to red-green colour-blind readers, and both are italic Latin text.
+# Pali (Romanised), Thai, JaiScript and English were chosen together (Josh,
+# 2026-12-14) so that every pair of layer colours stays clearly different in
+# normal vision AND with red-green colour blindness, with at least 5.5:1
+# contrast on white. They replaced clay, a near-black purple and green, which
+# needed a colour-blind mode to turn JaiScript blue; a printed book cannot
+# switch modes, so the colours now work for everyone at once and the app and
+# the printed edition share them. English went from #555555 to #333333 so
+# teal JaiScript stays apart from it too. Change these four together.
 #
 # `note` is the short label under each toggle; `description` is the fuller
 # sentence used in "How to use this chanting book" and in the printed edition's
@@ -63890,12 +63894,12 @@ CHANT_LAYERS = [
     },
     {
         'key': 'pali_roman', 'label': 'Pali (Romanised)',
-        'note': 'The same, in our script', 'colour': 'var(--isan-clay)',
+        'note': 'The same, in our script', 'colour': '#9C4A00',   # orange-brown
         'description': 'The same Pali written in the Latin alphabet to aid pronunciation.',
     },
     {
         'key': 'thai', 'label': 'Thai translation',
-        'note': 'The meaning, in Thai', 'colour': 'var(--deep-purple)',
+        'note': 'The meaning, in Thai', 'colour': '#8E44AD',   # mid purple
         'description': (
             'The meaning in Thai. In many Thai temples, this is also recited '
             'after the Pali.'
@@ -63903,7 +63907,7 @@ CHANT_LAYERS = [
     },
     {
         'key': 'paiboon', 'label': 'Thai (JaiScript)',
-        'note': 'Read the Thai aloud', 'colour': 'var(--cb-paiboon, var(--bodhi-green))',
+        'note': 'Read the Thai aloud', 'colour': '#006D6F',   # teal
         'description': (
             'The Thai translation romanised for readers who cannot yet read '
             'Thai script.'
@@ -63911,7 +63915,7 @@ CHANT_LAYERS = [
     },
     {
         'key': 'english', 'label': 'English translation',
-        'note': 'The meaning, in English', 'colour': '#555555',
+        'note': 'The meaning, in English', 'colour': '#333333',
         'description': 'The meaning in English.',
     },
 ]

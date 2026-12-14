@@ -2083,8 +2083,6 @@ html.rs-colour {
     --cb-good-bg: #E3EFFA;
     --cb-bad: #A84300;
     --cb-bad-bg: #FCE9D9;
-    /* Chanting book: JaiScript layer (see CHANT_LAYERS in chanting.py) */
-    --cb-paiboon: #005A9C;
 }
 
 /* Answer buttons with a coloured border (Alphabet quiz, Sentences listening) */

@@ -116,13 +116,41 @@ def test_every_recoloured_selector_is_still_real(selector, source):
         assert selector in text, f"{selector} gone from {source}"
 
 
-def test_chanting_spelling_layer_turns_blue_in_colour_blind_mode():
-    """Green JaiScript and clay Pali (Romanised) are both italic
-    Latin text, and look almost the same with red-green colour blindness."""
+def _lab(hex_colour, sim=None):
+    """CIELAB of a colour, optionally as seen with colour blindness
+    (Machado 2009 simulation matrices)."""
+    def lin(c):
+        return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+    rgb = [lin(int(hex_colour[i:i + 2], 16) / 255) for i in (1, 3, 5)]
+    if sim:
+        rgb = [max(0, min(1, sum(sim[i][j] * rgb[j] for j in range(3)))) for i in range(3)]
+    r, g, b = rgb
+    x = (0.4124 * r + 0.3576 * g + 0.1805 * b) / 0.95047
+    y = 0.2126 * r + 0.7152 * g + 0.0722 * b
+    z = (0.0193 * r + 0.1192 * g + 0.9505 * b) / 1.08883
+    f = lambda t: t ** (1 / 3) if t > 0.008856 else 7.787 * t + 16 / 116  # noqa: E731
+    return (116 * f(y) - 16, 500 * (f(x) - f(y)), 200 * (f(y) - f(z)))
+
+
+DEUTERANOPIA = [[0.367322, 0.860646, -0.227968], [0.280085, 0.672501, 0.047413],
+                [-0.011820, 0.042940, 0.968881]]
+PROTANOPIA = [[0.152286, 1.052583, -0.204868], [0.114503, 0.786281, 0.099216],
+              [-0.003882, -0.048116, 1.051998]]
+
+
+@pytest.mark.parametrize("a, b", [("pali_roman", "paiboon"), ("pali_roman", "thai"),
+                                  ("paiboon", "thai"), ("paiboon", "english"),
+                                  ("thai", "english"), ("pali_roman", "english")])
+def test_chanting_layers_stay_apart_with_colour_blindness(a, b):
+    """The chanting book has no colour-blind switch (a printed copy cannot
+    have one), so its Latin-script and meaning layers must stay clearly
+    different for everyone. Green JaiScript and clay Pali once scored 8."""
+    import math
     import chanting
-    layer = next(l for l in chanting.CHANT_LAYERS if l["key"] == "paiboon")
-    assert layer["colour"].startswith("var(--cb-paiboon,")
-    assert "cb-paiboon" in _palette()
+    colours = {l["key"]: l["colour"] for l in chanting.CHANT_LAYERS}
+    for sim in (None, DEUTERANOPIA, PROTANOPIA):
+        gap = math.dist(_lab(colours[a], sim), _lab(colours[b], sim))
+        assert gap >= 20, f"{a} and {b} only {gap:.0f} apart"
 
 
 def test_calendar_christian_marks_change_shape():
