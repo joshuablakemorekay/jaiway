@@ -449,6 +449,14 @@
     .toc-spelling, .ix-roman.spelling { color: {{ app.layers.paiboon }}; }
     .toc-entry .toc-title .thai { color: {{ app.layers.thai }}; }
     .toc-no, .toc-page, .ix-ref { color: {{ app.purple }}; }
+    {# The pronunciation guide teaches the two scripts the chant pages
+       colour, so its examples wear the same colours; and the book's title
+       and the editor's name on the imprint and credit pages in purple
+       (Josh, 2026-12-14). Colour only. #}
+    .guide h3 { color: {{ app.purple }}; }
+    .guide .spelling { color: {{ app.layers.paiboon }}; }
+    .guide .thai { color: {{ app.layers.thai }}; }
+    .imprint .i-title, .credit-page .credit-name, .credit-page .credit-url { color: {{ app.purple }}; }
     {% endif %}
     {# Two-colour printing has only black and red ink, so a colour photo
        cannot print: it goes grey, as it would on the press anyway. #}
