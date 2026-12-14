@@ -441,6 +441,14 @@
     {% for key, c in app.layers.items() %}
     .l-{{ key }} { color: {{ c }}; }
     {% endfor %}
+    {# The contents and the two indexes in the same colours as the chant
+       pages (Josh, 2026-12-14: pages with no Part heading came out all
+       black). Pali in the Pali colour, JaiScript in the JaiScript colour,
+       the Thai in the Thai colour, numbers in purple. Colour only. #}
+    .toc-title em, .ix-title em { color: {{ app.layers.pali_roman }}; }
+    .toc-spelling, .ix-roman.spelling { color: {{ app.layers.paiboon }}; }
+    .toc-entry .toc-title .thai { color: {{ app.layers.thai }}; }
+    .toc-no, .toc-page, .ix-ref { color: {{ app.purple }}; }
     {% endif %}
     {# Two-colour printing has only black and red ink, so a colour photo
        cannot print: it goes grey, as it would on the press anyway. #}
