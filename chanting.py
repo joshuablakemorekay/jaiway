@@ -63947,6 +63947,14 @@ HOW_TO_USE = {
         'for those who chant it in Thai temples — switch them off if they are '
         'not for you.'
     ),
+    # The same for the printed book, where nothing can be switched off.
+    'no_thai_needed_print': (
+        'You do not need to read Thai to use this book. The chant itself is '
+        'Pali, and the romanised Pali plus the English will carry you through '
+        'it. The two Thai layers are a Thai translation of the meaning, kept '
+        'for those who chant it in Thai temples — skip them if they are '
+        'not for you.'
+    ),
     # Said ONCE, here, rather than in a box on every chant: most chants carry
     # it, so repeating it 275 times turned a note into noise. Shown in the
     # app's How to use panel and at the front of the printed book.
