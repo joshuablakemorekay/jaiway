@@ -118,6 +118,15 @@
     .layer-key { margin: 3mm 0 0; padding: 0; list-style: none; }
     .layer-key li { margin: 0 0 2.5mm; }
     .layer-key .sample { display: block; }
+    /* The key is read as one thing: its heading and all five layers stay on
+       one page (Josh, 2026-12-16: the English line had slipped overleaf). */
+    .layer-key-block { break-inside: avoid; margin-top: 9mm; }
+    .layer-key-block h1.front-heading { margin-bottom: 3mm; }
+    /* Sample and meaning on one line, so the whole key is short enough to
+       stay on one page without pushing Volume One's front pages over. */
+    .layer-key-block .layer-key li { margin-bottom: 1.2mm; }
+    .layer-key-block .layer-key .sample { display: inline; margin-right: 3mm; }
+    .layer-key-roles { margin: 1mm 0 0; }
 
     /* The publishing page: the back of the title page. */
     .imprint { text-align: center; padding-top: 40mm; font-size: 10pt; }
@@ -435,12 +444,22 @@
     {% if colour == 'full' %}
     .chant-head { border-top-color: {{ app.gold }}; }
     .chant-head .title-thai { color: {{ app.purple }}; }
-    .chant-head .title-pali { color: {{ app.red }}; }
+    {# The reading under a title wears its script's layer colour, as in the
+       contents: romanised Pali orange-brown, JaiScript teal (Josh,
+       2026-12-16: the app's red was all but the Pali-in-Thai burgundy). #}
+    .chant-head .title-pali { color: {{ app.layers.pali_roman }}; }
+    .chant-head .title-pali.spelling { color: {{ app.layers.paiboon }}; }
     .chant-head .title-english { color: {{ app.brown }}; }
     .verse-section, .verse-section-end, .owen-h, .owen-section { color: {{ app.purple }}; }
     {% for key, c in app.layers.items() %}
     .l-{{ key }} { color: {{ c }}; }
     {% endfor %}
+    {# The temple book's own page text is not a layer, so it does not wear
+       the Thai layer's purple (Josh, 2026-12-16): its instructions and notes
+       are grey like "(bow together)", its headings and closings the heading
+       purple. Placed after the layer rules so these win. #}
+    .pb-prose .l-thai, .pb-item .l-thai { color: #333; }
+    .pb-heading .l-thai, .pb-service_closing .l-thai { color: {{ app.purple }}; }
     {# The contents and the two indexes in the same colours as the chant
        pages (Josh, 2026-12-14: pages with no Part heading came out all
        black). Pali in the Pali colour, JaiScript in the JaiScript colour,
@@ -624,8 +643,9 @@
     {# The same words as the app's How to use panel — said once, here,
        rather than on every chant. #}
     <p>{{ how.english_note }}</p>
-    <p>{{ how.no_thai_needed }}</p>
+    <p>{{ how.no_thai_needed_print }}</p>
 
+    <div class="layer-key-block">
     <h1 class="front-heading">How each verse is set</h1>
     <ul class="layer-key">
         <li><span class="sample l-pali">บาลี</span>Pali, in Thai script — what is chanted</li>
@@ -634,6 +654,9 @@
         <li><span class="sample l-paiboon">kam bplae paa-sǎa tai</span>The Thai in JaiScript, to read it aloud</li>
         <li><span class="sample l-english">The meaning in English</span>The English translation</li>
     </ul>
+    {# Only the full-colour edition has these two colours to explain. #}
+    {% if colour == 'full' %}<p class="layer-key-roles">Headings are dark purple; the book's own instructions are grey.</p>{% endif %}
+    </div>
 
     {# Names exactly as Josh gave them (2026-11-06/07); not to be "corrected".
        Ajarn Owen IS Pra Maha Napon. Vassa counts as of 1 November 2026. #}
