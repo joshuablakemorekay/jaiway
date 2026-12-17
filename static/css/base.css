@@ -134,9 +134,13 @@
             src: url('../fonts/thaibridge-spelling.woff2') format('woff2');
         }
 
-        /* Romanization text - FIXED WIDTH SOLUTION */
-        .paiboon, .romanized, .paiboon-text, 
-        [class*="paiboon"], [class*="romaniz"] {
+        /* Romanization text - FIXED WIDTH SOLUTION
+           `:not(.hide-paiboon)`: the chanting book puts `hide-paiboon` on its
+           whole wrapper when the Paiboon layer is switched off, and the
+           "contains paiboon" match would otherwise turn every word of the
+           book into spaced-out monospace. */
+        .paiboon, .romanized, .paiboon-text,
+        [class*="paiboon"]:not(.hide-paiboon), [class*="romaniz"] {
             font-family: 'JaiScript', 'Consolas', 'Monaco', monospace !important;
             font-weight: 400 !important;
             -webkit-font-smoothing: antialiased;
