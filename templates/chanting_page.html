@@ -487,6 +487,11 @@
            turn buttons, which are the ones used mid-chant. */
         .page-jump { width: 100%; }
         .page-jump input { flex: 1; width: auto; min-width: 0; }
+        /* Justified prose stretches a phone's few-word lines into big gaps,
+           and Thai, with no spaces, gets its letters pulled apart. A phone
+           can't reproduce the book's line breaks anyway, so line the text up
+           on the left here; pages, paragraphs and indents stay as printed. */
+        .page-body.view-book .verse-para.is-prose-para { text-align: left; }
     }
 
     @media print {
