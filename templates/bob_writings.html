@@ -171,7 +171,22 @@
 
     @media (max-width: 700px) {
         .writings-title { font-size: 1.9rem; }
-        .article-container { padding: 1.5rem; }
+        /* Justified text stretches a phone's few-word lines into big gaps. */
+        .article-content p { text-align: left; margin: 1rem 0; }
+        .article-content { line-height: 1.7; font-size: 1.05rem; }
+        .article-container { padding: 1.25rem 1rem; margin: 1.25rem auto; }
+        .article-header { padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
+        .article-title { font-size: 1.6rem; margin-bottom: 0.5rem; }
+        .article-subtitle { font-size: 1.15rem; }
+        .author-info { margin: 0.5rem 0 0; }
+        .article-content h2 { font-size: 1.4rem; margin: 2rem 0 0.75rem; padding-bottom: 0.4rem; }
+        .article-content h3 { font-size: 1.25rem; margin: 1.5rem 0 0.6rem; padding-left: 0.75rem; }
+        .article-content h4 { font-size: 1.15rem; margin: 1.25rem 0 0.5rem; }
+        .article-content h5 { font-size: 1.05rem; margin: 1rem 0 0.4rem; }
+        .article-content ul { margin: 0.75rem 0 0.75rem 1.25rem; line-height: 1.7; }
+        .article-content li { margin: 0.5rem 0; }
+        /* These headings have their own gold line; drop the site-wide second one. */
+        .article-title::after, .article-content h2::after { content: none; }
     }
 </style>
 {% endblock %}

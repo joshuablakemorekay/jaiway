@@ -781,7 +781,7 @@
         
         .card-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
             gap: 2rem;
             margin: 2.5rem 0;
         }
@@ -2344,5 +2344,57 @@ main:focus { outline: none; }
     #main-nav > li.dropdown-right > .dropdown-content {
         right: 0;
         left: auto;
+    }
+}
+
+/* ============================================
+   PHONE SPACING (2026-12-30)
+   One place for the spacing every page shares on a small screen. `main` in
+   front of a selector lets it win over a page's own <style>, which loads
+   after this file; !important is only used where the desktop value is an
+   inline style or already !important.
+   The chanting book is left out (its <main> has .own-spacing): its spacing
+   follows the printed page and is set in its own templates.
+   ============================================ */
+@media (max-width: 600px) {
+    /* Boxes sit inside boxes on many pages, and each one's padding came off
+       the width left for the words. */
+    main:where(:not(.own-spacing)) .card { padding: 1.1rem 1rem; margin-bottom: 1.25rem; }
+    main:where(:not(.own-spacing)) .section-content { padding: 1rem 0.75rem; }
+    main:where(:not(.own-spacing)) .card-grid { gap: 1.25rem; margin: 1.5rem 0; }
+    main:where(:not(.own-spacing)) .card-grid > .card { margin-bottom: 0; }
+
+    /* Headings: less empty space, and none above one that opens a card. */
+    :where(main:not(.own-spacing)) h2 { margin: 1.75rem 0 1rem; padding-bottom: 0.25rem; }
+    :where(main:not(.own-spacing)) h3 { margin: 1.25rem 0 0.75rem; }
+    main:where(:not(.own-spacing)) .card > :is(h2, h3, h4):first-child { margin-top: 0; }
+
+    /* The decorative line under a heading became a column of its own inside
+       these purple bars, squashing the title into a tall, thin stack. */
+    main:where(:not(.own-spacing)) .section-header::after,
+    main:where(:not(.own-spacing)) .section-header :is(h2, h3)::after { content: none; }
+    main:where(:not(.own-spacing)) .section-header { padding: 0.85rem 1rem; }
+    main:where(:not(.own-spacing)) .section-header :is(h2, h3) { margin: 0 !important; }
+
+    /* Spacing resets to 0 site-wide, so paragraphs ran into each other and
+       into the box below. :where() keeps this weaker than any page's rule. */
+    :where(main:not(.own-spacing)) p + p { margin-top: 0.75rem; }
+    :where(main:not(.own-spacing)) p + .card { margin-top: 1rem; }
+
+    /* JaiScript is set wide for a big screen. On a phone that split short
+       phrases over several far-apart lines. */
+    main:where(:not(.own-spacing)) .paiboon, main:where(:not(.own-spacing)) .romanized, main:where(:not(.own-spacing)) .paiboon-text,
+    main:where(:not(.own-spacing)) [class*="paiboon"]:not(.hide-paiboon), main:where(:not(.own-spacing)) [class*="romaniz"] {
+        letter-spacing: 0.04em;
+        word-spacing: 0;
+        line-height: 1.7 !important;
+    }
+    /* inline-block takes a cell out of its table row. */
+    main:where(:not(.own-spacing)) td[class*="paiboon"]:not(.hide-paiboon) { display: table-cell; }
+
+    /* Side-by-side columns written into the page: one above the other. */
+    main:where(:not(.own-spacing)) [style*="grid-template-columns: 1fr 1fr"],
+    main:where(:not(.own-spacing)) [style*="grid-template-columns: 1fr 2fr"] {
+        grid-template-columns: minmax(0, 1fr) !important;
     }
 }
