@@ -46,3 +46,11 @@ def test_only_the_chanting_book_keeps_its_own_spacing(make_client, url, left_out
     html = make_client().get(url).get_data(as_text=True)
     main_tag = re.search(r"<main[^>]*>", html).group(0)
     assert ("own-spacing" in main_tag) is left_out
+
+
+def test_purple_section_bars_keep_their_white_titles():
+    # An inline colour beat the bar's white and left dark text on purple.
+    for path in SCREEN_TEMPLATES:
+        html = path.read_text(encoding="utf-8")
+        for style in re.findall(r'<div class="section-header"[^>]*>\s*<h[23][^>]*style="([^"]*)"', html):
+            assert not re.search(r"(^|;)\s*color:", style), f"{path.name}: {style}"
