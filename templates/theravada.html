@@ -251,6 +251,13 @@
     .bob-icon {
         font-size: 1.2rem;
     }
+
+    /* Justified text stretches a phone's few-word lines into big gaps. */
+    @media (max-width: 700px) {
+        .bob-excerpt { text-align: left; }
+        .bob-article-card { padding: 1.25rem 1rem; }
+        .bob-article-title { font-size: 1.4rem; }
+    }
 </style>
 {% endblock %}
 

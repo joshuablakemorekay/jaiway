@@ -689,7 +689,7 @@
         list-style: none;
         padding-left: 0;
         display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
         gap: 0.6rem;
     }
 
@@ -721,7 +721,7 @@
 
     .subscription-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
         gap: 2rem;
         margin: 2rem 0;
     }

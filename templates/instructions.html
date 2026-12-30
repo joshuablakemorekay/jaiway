@@ -15,7 +15,11 @@
     .guide-short { margin-top: 1rem; padding: 0.6rem 0.9rem; border-left: 4px solid var(--monk-saffron);
                    background: #fff8ec; border-radius: 4px; }
     .guide-short strong { color: var(--saffron-text); }
-    @media (max-width: 640px) { .guide-contents { columns: 1; } }
+    @media (max-width: 640px) {
+        .guide-contents { columns: 1; }
+        /* Room for the numbers and bullets, which sat on the box's edge. */
+        .card > ol, .card > ul { padding-left: 1.3rem; }
+    }
 </style>
 
 <h1>
