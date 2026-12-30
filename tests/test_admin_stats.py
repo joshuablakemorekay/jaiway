@@ -93,7 +93,8 @@ def test_the_ai_warning_says_when_the_last_error_was():
     from app import AiUsage
     with app.app_context():
         row = AiUsage(feature="chat", outcome="error", error_type="out_of_budget",
-                      created_at=datetime(2026, 11, 18, 18, 28))
+                      # Recent, not a set date: /admin only counts the last 30 days.
+                      created_at=utcnow() - timedelta(hours=1))
         db.session.add(row)
         db.session.commit()
         row_id = row.id
